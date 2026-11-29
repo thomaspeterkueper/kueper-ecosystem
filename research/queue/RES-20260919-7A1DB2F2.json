@@ -1,6 +1,6 @@
 {
   "id": "RES-20260919-7A1DB2F2",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-09-19T08:21:46+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -45,5 +45,21 @@
   },
   "fingerprint": "7a1db2f252a3bd93",
   "updated_at": "2026-09-19T08:30:32+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/136"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/136",
+  "validated_at": "2026-11-29T14:29:52+00:00",
+  "validation_summary": "Der Candidate auditet die realweltliche Physik von OTA-TEC-0109 (Blob 2a071ce3 stimmt mit dem gepinnten Stand überein). Er bestätigt die tragenden Aussagen des Dossiers: die Weigerung, eine universelle kW/m²-Zahl zu setzen, ist evidenzkonform; Einstrahlung ist Treiber erster Ordnung und Spektrum zweiter Ordnung; Staub bzw. Deposition ist der lebensdauerbestimmende Term auf Mars; die Tharsis-Entscheidung in OTA-TEC-0094 (Solar ergänzend, nicht lebenserhaltend primär) ist gestützt. Daraus ergeben sich zwei konkrete OTA-Aktionen: (1) der kombinierte Mars-/Mond-Satz zur Staubdominanz überzeichnet die elektrostatische Anhaftung auf Mars und sollte getrennt bzw. abgestuft klassifiziert werden (verification); (2) die [R]-Liste der Ertragstreiber ist gegenüber dem eigenen Dossier (Speicher, Verkabelung, MPPT, Verfügbarkeit, Reinigung) unvollständig und sollte qualitativ ergänzt werden (enrichment). NOXIA-Balancing, Kosten und Build-Ticks bleiben ausdrücklich unberührt; für SSF/KG ergibt sich k",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261129-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261129-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
