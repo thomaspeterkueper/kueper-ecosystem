@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261129-F5DE68E8",
+  "status": "queued",
+  "created": "2026-11-29T12:13:07+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/class-a-vacuum-reference-annex-v0.1.md",
+  "source_ref": "c8f1e434bc9ae11ae7aa1e692ba9758c7865549d",
+  "source_blob_sha": "061a605f794cb173c3318c25a7f75033a5bf74e7",
+  "title": "Höherordnungsige und nichtlokale Vakuum-Effektivwirkungen als Test-B-Träger: zusätzliche Anfangsdaten, Geister und Reduktion auf Y(a*)",
+  "question": "Welche publizierten nichtlokalen beziehungsweise höherordnungsigen Vakuum-Effektivwirkungen im FLRW-Hintergrund — insbesondere die nichtlokale Parker–Raval-Wirkung ohne Reduktion auf R = m², RVM-Terme höherer adiabatischer Ordnung mit Ḧ beziehungsweise H⁴ sowie verwandte nichtlokale Gravitationsterme — besitzen mehr unabhängige Anfangsdaten als ΛCDM, und lässt sich ihre Dynamik dennoch vollständig auf den momentanen Standardzustand Y(a*) reduzieren? Welche Rolle spielen dabei Ostrogradsky-Geister, Stabilitäts- und Anfangsbedingungsbedingungen sowie perturbative Ordnungsreduktion, und existiert ein konkret ausgearbeitetes Modell, das bei Y_A(a*) = Y_B(a*) zwei physikalisch zulässige Historien mit unterschiedlichem Vakuumzustand erlaubt, ohne die Bianchi-Identität, den ΛCDM-Nullfall oder bestehende Präzisionsgrenzen zu verletzen? Lässt sich daraus ein belastbarer Test-B-Pfad über Klasse A konstruieren, oder bleibt Klasse A auch in diesen Erweiterungen ein reiner Y(a*)-Träger?",
+  "why_now": "Der Klasse-A-Referenzannex vom 28.11.2026 hat die Reduktion für RVM Typ I/II, Vakuum-Metamorphose und Λ(t)CDM explizit hergeleitet, markiert aber genau zwei Zeilen — Ḧ-Terme höherer Ordnung und die nichtlokale Parker–Raval-Effektivwirkung — als offene Verifikationsaufgaben „vor jeder Klasse-A-Nutzung“. Klasse A ist derzeit der einzige quantitativ anschlussfähige kosmologische Pfad; solange diese beiden Zeilen offen sind, ist unklar, ob Klasse A überhaupt jemals ein Test-B-Träger sein kann oder ob die Reduktion auf Y(a*) für alle zulässigen Vakuumwirkungen gilt.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "D",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Publizierte nichtlokale und höherordnungsige Vakuum-Effektivwirkungen in gekrümmter Raumzeit (Parker–Raval, nichtlokale Gravitation, RVM höherer adiabatischer Ordnung) sowie die Ostrogradsky-/Anfangswert-Theorie höherordnungsiger Gravitation.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.85,
+  "relevance_score": 0.85,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.75,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.88
+  },
+  "related_research_ids": [
+    "RES-20260916-0D488933"
+  ],
+  "novelty_reason": "Die frühere Recherche RES-20260916-0D488933 und der daraus entstandene Annex haben die Reduktion nur für die Standardimplementierungen bewiesen und die beiden nichtstandardisierten Zeilen ausdrücklich offen gelassen. Die neue Frage zielt genau auf diese materiell ungelöste Dimension: ob höhere Ordnung oder Nichtlokalität echte zusätzliche Anfangsdaten beziehungsweise Gedächtnisstruktur tragen und damit die Test-B-Schlussfolgerung des Annex umstoßen könnten. Das ist keine Umformulierung der Frameworksuche, sondern die Prüfung der einzigen verbliebenen Angriffsfläche des Klasse-A-Reduktionsgates.",
+  "fingerprint": "f5de68e8d81a42ae"
+}
