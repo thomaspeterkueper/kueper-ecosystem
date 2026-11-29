@@ -1,6 +1,6 @@
 {
   "id": "RES-20261129-188C0623",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-29T13:27:42+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -39,5 +39,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriges OTA-Recherchethema prüft Strahlungsdosimetrie, NASA-STD-3001 oder SPE-Shelter-Annahmen. Die thematisch nächsten Themen betreffen Mars-Thermik und Rover-Spezifikationen (RES-20261129-D4566236) sowie ECLSS- und Triebwerksfragen (RES-20261122-4FB6F525, RES-20261115-07084E21), nicht die Strahlenumgebung.",
-  "fingerprint": "188c062337daa7e7"
+  "fingerprint": "188c062337daa7e7",
+  "updated_at": "2026-11-29T13:49:21+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/341"
 }
