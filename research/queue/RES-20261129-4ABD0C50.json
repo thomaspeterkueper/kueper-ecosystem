@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261129-4ABD0C50",
+  "status": "queued",
+  "created": "2026-11-29T12:13:09+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/class-a-vacuum-reference-annex-v0.1.md",
+  "source_ref": "c8f1e434bc9ae11ae7aa1e692ba9758c7865549d",
+  "source_blob_sha": "061a605f794cb173c3318c25a7f75033a5bf74e7",
+  "title": "Primärquellenprüfung der Running-Vacuum-Grenzen: BBN-ν-Intervall, Ġ/G, Bayes-Faktoren und DESI-Ära",
+  "question": "Welche Werte, Unsicherheiten und Modellvoraussetzungen für ν, ν̃, ε und c₂ sind in den Primärarbeiten zum Running Vacuum tatsächlich belegt, und wie sind die im AVI-Annex als unverifiziert markierten Angaben zu bewerten? Konkret: Gilt das BBN-Intervall −0,0023 ≲ ν ≲ 0,0023, oder folgt aus der Arbeit nur ν > 0? Ist die Aussage, Varianten mit c₂ ≥ 0 erfüllten die BBN-Grenze nicht, mit dem Abstract „all models can satisfy the BBN constraints“ vereinbar? Welche Ġ/G-Grenze ergibt sich aus Pulsar- und Sonnensystemdaten für RVM Typ II? Wie ist die frequentistische Präferenz ν = 0,0054 ± 0,0011 gegenüber dem Bayes-Faktor 0,0162 zugunsten von ΛCDM einzuordnen? Welche unabhängigen DESI-Ära-Analysen 2025–2026 existieren, und welche Evidenz haben sie gegenüber ΛCDM und w₀wₐCDM?",
+  "why_now": "Der Annex A.2 vom 28.11.2026 kennzeichnet fünf zentrale Zahlenangaben als „nicht verifiziert“ und dokumentiert einen offenen Widerspruch zwischen Kandidatenangabe und Abstract. Die verbindliche Positionierungsregel A.3 verlangt, jede künftige Klasse-A-Variante gegen den RVM-Nullfall sowie BBN- und Ġ/G-Grenzen zu positionieren — mit Zahlen, die derzeit ausdrücklich nicht verwendet werden dürfen. Ohne Primärquellenklärung bleibt der Annex als Referenzdokument unbrauchbar, obwohl er die einzige Stelle ist, an der AVI die empirische Landschaft dynamischer Vakuumenergie führt.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Primärquellen zu Running-Vacuum-/Λ(t)CDM-Parametergrenzen aus BBN, Ġ/G-Beobachtungen, SN+BAO+CMB-Likelihood-Analysen und Bayesianischer Modellwahl der DESI-Ära.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.85,
+  "relevance_score": 0.8,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.82,
+    "uncertainty": 0.62,
+    "evidence_potential": 0.92
+  },
+  "related_research_ids": [
+    "RES-20260916-0D488933"
+  ],
+  "novelty_reason": "Die frühere Recherche lieferte die Rahmen und übernahm mehrere Zahlen aus einem nicht-kanonischen Kandidaten; der Annex markiert genau diese Zahlen als nicht verifiziert beziehungsweise als Widerspruch zum Abstract. Die neue Aufgabe ist die Adjudikation an den Originaltexten und die Aktualisierung auf den DESI-Stand 2025–2026 — eine materiell ungelöste Verifikationsdimension, nicht eine erneute Frameworksuche.",
+  "fingerprint": "4abd0c50fec61d7b"
+}
