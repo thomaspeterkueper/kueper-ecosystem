@@ -140,8 +140,19 @@ Stelle bei der Registrierung **immer** einen External Task an `KG`, um
 auch wenn du keine Accounts führst. Das ist unabhängig von Punkt 2 unten und
 wird leicht vergessen, weil es nicht offensichtlich mit „personenbezogene
 Daten" verbunden wirkt: Ein Impressum ist in Deutschland fast immer
-Pflicht, sobald eine Seite öffentlich erreichbar ist — unabhängig davon, ob
-Nutzerdaten verarbeitet werden.
+Pflicht, sobald eine Seite öffentlich erreichbar und nicht ausschließlich
+persönlich oder familiär ist – unabhängig davon, ob Nutzerdaten verarbeitet
+werden. Rechtsgrundlage sind zwei Normen mit verschiedenen Auslösern: § 5
+Abs. 1 DDG verlangt die Anbieterkennzeichnung bei geschäftsmäßigen, in der
+Regel gegen Entgelt angebotenen digitalen Diensten; § 18 Abs. 1 MStV verlangt
+Name und Anschrift für alle Telemedien, die nicht ausschließlich persönlichen
+oder familiären Zwecken dienen, ohne Geschäftsmäßigkeit oder Entgelt
+vorauszusetzen. Die „fast immer“-Wirkung ergibt sich aus § 18 MStV als
+Auffangnorm. Davon getrennt sind die Informationspflicht nach Art. 13 DSGVO
+(ausgelöst durch die Verarbeitung personenbezogener Daten, z. B. Server-Logs)
+und die Einwilligungspflicht nach § 25 TDDDG (ausgelöst durch Speichern oder
+Auslesen von Informationen auf dem Endgerät, z. B. nicht notwendige Cookies)
+– drei Pflichten, drei verschiedene Auslöser.
 
 Falls du eine eigene Nutzerverwaltung (z. B. eigenes Supabase-Projekt)
 betreibst, zusätzlich:
@@ -189,3 +200,4 @@ Vollständige Regeln: `docs/` und `decisions/` in diesem Repository
 | Datum | Änderung |
 |---|---|
 | 2026-07-12 | Erstfassung, aus dem Onboarding von `noxia-universe` und `mishkenaz.org` abgeleitet. |
+| 2026-11-29 | §5: Impressumspflicht auf § 5 Abs. 1 DDG (geschäftsmäßig) und § 18 Abs. 1 MStV (Auffangnorm) gestützt; Abgrenzung zu Art. 13 DSGVO und § 25 TDDDG (EXT-KG-ECO-20261128-001, Normtext geprüft 29.11.2026). |
