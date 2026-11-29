@@ -1,0 +1,43 @@
+{
+  "id": "RES-20261129-188C0623",
+  "status": "queued",
+  "created": "2026-11-29T13:27:42+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0082-2026-DE.md",
+  "source_ref": "4ed1f3d3899eae27bcfcef52fb46970604351610",
+  "source_blob_sha": "83fa0e1b5b93f775205fc86f95a32ae1405a20c8",
+  "selection_method": "deterministic-document-scope-v1",
+  "selection_score": 186,
+  "context_paths": [
+    "src/content/documents/OTA-TEC-0022-2025-DE.md",
+    "src/content/documents/OTA-TEC-0025-2050-DE.md",
+    "src/content/documents/OTA-TEC-0025-2091-DE.md"
+  ],
+  "title": "Realwelt-Audit der Strahlenanker in OTA-TEC-0082 (v1.9, §9): Artemis-I-Orion-Dosimetrie 0,96–1,24 mSv/Tag und 26,7–35,4 mSv Gesamtdosis, Van-Allen-Anteil 1,80–3,94 mSv, NASA-STD-3001-Grenzen 600/250 mSv und <1,3 mSv/Tag sowie der August-1972-SPE-Shelter ~10 g/cm²",
+  "question": "Quellengestützter Audit der vollständig als [R] geführten Strahlenaussagen von OTA-TEC-0082-2026-DE (§9 'Strahlungs- und Umweltgrenzen' und 'Realanker Strahlung'), gepinnt auf die im Workspace vorliegende v1.9 (Status AKTIV, Stand 2026-10-18). Das Dokument trägt seine gesamte Umgebungs- und Schutzkalibrierung auf vier externen Zuschreibungen und leitet daraus ausdrücklich keine CYGNUS-Missionsdosis ab. (1) Artemis-I-Dosimetrie verifizieren: Prüfe George et al., *Nature* 2024 (Artemis-I-Orion-Strahlungsmessungen), sowie die NASA Space Radiation Analysis Group. Kläre, ob die 25,5-tägige unbemannte Mission tatsächlich berechnete Dosisäquivalentraten von etwa 0,96–1,24 mSv/Tag im Orion ergab, an welchen Detektor-/Abschirmpositionen diese Spanne gilt, ob es sich um Dosisäquivalent oder effektive Dosis handelt und über welchen Missionsabschnitt gemittelt wurde. Prüfe die Gesamtdosis 26,7–35,4 mSv, den Van-Allen-Anteil 1,80–3,94 mSv und die Aussage, dass Orientierung und lokale Abschirmung die Raten während der Protonengürtelpassage deutlich veränderten; rechne die innere Konsistenz nach (25,5 d × 0,96–1,24 mSv/d gegenüber der Gesamtdosis) und erkläre die Differenz aus Missionsprofil, Gürtelpassage und Nicht-GCR-Anteilen. (2) NASA-STD-3001 prüfen: Verifiziere, ob NASA-STD-3001 Volume 1 tatsächlich eine universelle Karrieregrenze von 600 mSv effektiver Dosis, eine Design-Referenz-SPE-Grenze von 250 mSv effektiver Dosis pro Ereignis und für bewohnbare Freiraumsysteme mit >60 Tagen Crewunterstützung einen GCR-Designwert von <1,3 mSv/Tag führt. Kläre ausdrücklich, ob diese Werte als harte Grenzwerte, als Designanforderungen oder als Risikoreferenzen (z. B. 3 % REID-Kriterium, alters-/geschlechtsabhängige Grenzen, BFO-Auslegung) formuliert sind, für welche Population sie gelten und ob die OTA-Zusammenfassung 'Grenzwerte sind Schutz-/Designanforderungen' werktreu ist. Melde jede Abweichung in Zahl, Einheit oder Bezugsgröße. (3) SPE-Shelter: Prüfe die Aussage, historische NASA-Analysen des August-1972-Ereignisses zeigten, dass ein lokaler Shelter in der Größenordnung von ~10 g/cm² Aluminium-/Wasseräquivalent die Exposition stark reduzieren und damalige 30-Tage-Organdosisgrenzen einhalten konnte. Berichte, welche Analysen (Zeitpunkt, Autoren, Referenzereignis, Spektrum) diese Größenordnung tragen, welche reale Arealdichtespanne für dieses Ereignis in der Literatur genannt wird, wie stark die Reduktion tatsächlich ausfällt und ob '~10 g/cm²' als belegter Wert oder als Größenordnungsangabe zu führen ist. (4) Aktualität: Prüfe, ob neuere Auswertungen (u. a. Artemis I Folgeanalysen, SPE-Statistiken, GCR-Modelle) die zitierten Raten oder Grenzwerte verändert haben, und ob die Aussage, die Spanne sei 'ein realer Orion-/Missionsreferenzfall, keine universelle CYGNUS-Rate', sachlich trägt. (5) Reklassifizieren: Nenne die Sätze, die [R] bleiben können (GCR ist kontinuierlicher Hintergrund außerhalb des geomagnetischen Schutzes; SPE können innerhalb von Stunden bis Tagen weit höhere Dosen liefern; erhöhte wasserstoffreiche Abschirmung reduziert die Exposition; Fenster sind kein Null-Schild), die zu '[R] Quelleninhalt, Detektorposition und Bezugsgröße offen' abzuschwächen sind (die konkreten Tages- und Gesamtdosiswerte, der Van-Allen-Anteil, die 600-/250-mSv-/<1,3-mSv-Tag-Zuschreibung, ~10 g/cm²) und die [OFFEN] bleiben müssen (CYGNUS-spezifische Missionsdosis, erforderliche Schilddicke, Storm-Shelter-Ausführung). Stelle fest, dass keine kanonische Tagesdosis, keine kanonische Schildarealdichte und kein kanonischer Grenzwert in den Kanon oder in NOXIA-Standardwerte aufgenommen wird.",
+  "why_now": "Die v1.9 ist AKTIV und versorgt mehrere Dokumente mit dem einzigen quantitativen Strahlungsrahmen; die Zahlen sind teils aus einer einzelnen Nature-Publikation und einer Standardzuschreibung abgeleitet, deren Bezugsgrößen (Dosisäquivalent vs. effektive Dosis, Karriere- vs. Ereignisgrenze, Designwert vs. Grenzwert) im Dokument nicht getrennt werden. Eine Prüfung ist jetzt relevant, weil §9 die Grundlage für Crew- und Shielding-Entscheidungen bildet und die Zuschreibung an NASA-STD-3001 in dieser Form ungeprüft ist.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "George et al., *Nature* 2024 (Artemis-I-Orion-Strahlungsmessungen) und NASA Space Radiation Analysis Group; NASA-STD-3001 Volume 1 (Radiation Limits / Design Requirements); NASA-Analysen des solar particle event vom August 1972.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.8625,
+  "scores": {
+    "project_relevance": 0.95,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.65,
+    "evidence_potential": 0.95
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriges OTA-Recherchethema prüft Strahlungsdosimetrie, NASA-STD-3001 oder SPE-Shelter-Annahmen. Die thematisch nächsten Themen betreffen Mars-Thermik und Rover-Spezifikationen (RES-20261129-D4566236) sowie ECLSS- und Triebwerksfragen (RES-20261122-4FB6F525, RES-20261115-07084E21), nicht die Strahlenumgebung.",
+  "fingerprint": "188c062337daa7e7"
+}
