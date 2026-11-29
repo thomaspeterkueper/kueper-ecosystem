@@ -1,6 +1,6 @@
 {
   "id": "RES-20260919-97BB266E",
-  "status": "candidate-pr",
+  "status": "validated-no-action",
   "created": "2026-09-19T08:10:55+00:00",
   "source_project": "zereya",
   "source_repository": "thomaspeterkueper/zereya.de",
@@ -34,5 +34,7 @@
   "novelty_reason": "Nicht identisch mit RES-20260827-358BDF84 (dort: kanonische Schreibweise und Etymologie geteilter Begriffe, u. a. ‚Zereya' und ‚Fluíde' — eine sprachlich-orthografische Frage) und nicht mit RES-20260827-46EBEEB6 (dort: Bestand der Omnizedenz-Essays und der Begriffe Fluíde Hermeneutik / Resonanz-Ethik als geisteswissenschaftliche Konzepte). Die hier gestellte Frage betrifft ausschließlich die reale Physik von Schwingung und Feldontologie; sie berührt weder Terminologiepolitik noch Essay-Bestände.",
   "fingerprint": "97bb266e1e8e9d60",
   "updated_at": "2026-09-19T08:27:20+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/135"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/135",
+  "validated_at": "2026-11-29T14:27:01+00:00",
+  "validation_summary": "Kein begründeter Projekt-Handlungsbedarf. Das deklarierte Quelldokument README.md (Blob f7f704d42b34b61576ab9b68d5cbbf3f75109d94, identisch mit dem aktuellen README.md in HEAD) enthält keine physikalische Aussage und keine der im Kandidaten geprüften Saga-Prämissen; der Kandidat stellt dies in seiner eigenen Audit-Feststellung ausdrücklich fest. Auch der übrige Repository-Bestand (ein Commit, README, zwei offene External Tasks zu BFSG/DDG/DSGVO für den Webauftritt) enthält keinen Kanon, keine Saga-Texte und keine Aussage zu Atomen, Liedern, Resonanz oder Schwingung. Es gibt damit keinen aktuellen Projektinhalt, der mit der realwissenschaftlichen Evidenz in Konflikt stehen, angereichert oder vor weiterer Arbeit verifiziert werden müsste. Die Saga-Prämisse ist eine bewusste fiktionale Setzung ([F]) und wird vom Kandidaten selbst nicht gegen Physik geprüft; eine Abweichung von der Realität ist bei Fiktion nicht als Fehler zu werten. Die belastbaren physikalischen Befunde (Normalschwingung"
 }
