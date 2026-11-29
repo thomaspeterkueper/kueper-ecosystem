@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261129-2ABBCD75",
+  "status": "queued",
+  "created": "2026-11-29T12:13:10+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/observational-test-matrix-v0.1.md",
+  "source_ref": "c8f1e434bc9ae11ae7aa1e692ba9758c7865549d",
+  "source_blob_sha": "503d4f20134d4d143f688ef09a1ffa15f6f59cb7",
+  "title": "Likelihood-fähige öffentliche Datenprodukte für OBS-01–OBS-04: Releases, Kovarianzen, Systematiken und Datenunabhängigkeit",
+  "question": "Welche konkreten öffentlichen Releases, Datenvektoren, Kovarianzmatrizen und Systematikbehandlungen existieren 2026 für OBS-01 (Supernovae Unite beziehungsweise Pantheon+ und DES-SN5YR), OBS-02 (DESI-BAO-Familie), OBS-03 (Planck sowie ACT-CMB) und OBS-04 (lokale H0-Distanzleiter), und welche davon erlauben eine unabhängige Reproduktion des jeweiligen publizierten Flat-ΛCDM-Referenzfits? Welche Produkte sind tatsächlich likelihood-fähig, welche nur graphisch oder über Näherungen verfügbar, welche Kalibrationen, Fiducial-Annahmen und Eingangskarten werden zwischen den Kanälen geteilt, und welche Datenabhängigkeiten müssen bei einer gemeinsamen AVI-Modellbewertung explizit modelliert werden, damit geteilte Systematiken nicht als unabhängige Bestätigung zählen?",
+  "why_now": "Die Beobachtungs-Testmatrix v0.2 nennt als nächsten Ausbauschritt ausdrücklich, OBS-02 bis OBS-04 mit konkreten Releases und Datenprodukten zu belegen, und verlangt für OBS-01 zuerst die Reproduktion des publizierten Flat-ΛCDM-Referenzfits. Mit dem Klasse-A-Annex liegt inzwischen die Modellseite für einen Hintergrundvergleich vor; der Engpass ist nun die Datenseite. Ohne diese Bestandsaufnahme bleibt jede spätere AVI-Modellbewertung nicht reproduzierbar und die in §3 der Matrix geforderte Vergleichsdisziplin uneinlösbar.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Offizielle öffentliche Releases und Likelihood-Produkte von DES-SN5YR/Pantheon+/Supernovae Unite, DESI-BAO, Planck PR4/NPIPE, ACT DR6 und lokalen H0-Distanzleiter-Kompilationen.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.85,
+  "relevance_score": 0.8275,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.86,
+    "uncertainty": 0.62,
+    "evidence_potential": 0.95
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres Research-Topic behandelt die Datenprodukte der Kanäle OBS-01–OBS-04; die bisherigen OBS-Kandidaten betreffen ausschließlich OBS-07 (Standard-Sirenen) und OBS-08 (TRGB). Die Frage ist neu und setzt den in der Matrix selbst formulierten nächsten Ausbauschritt um.",
+  "fingerprint": "2abbcd7552dfdc54"
+}
