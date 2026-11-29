@@ -1,6 +1,6 @@
 {
   "id": "RES-20261129-B38D95B9",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-29T13:27:41+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -40,5 +40,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriges OTA-Recherchethema behandelt Rotationsgravitation, vestibuläre Toleranz oder die NASA-Human-Factors-Kriterien. Die OTA-TEC-0085-Themen (RES-20261115-07084E21, RES-20261115-48D2DB51) betreffen ausschließlich Triebwerksleistung und Restart-/Reuse-Lebensdauer, nicht die Crew-Physiologie; RES-20261129-D4566236 betrifft Mars-Schwerkraft und Rover-Spezifikationen, nicht Rotation.",
-  "fingerprint": "b38d95b92ca7adbd"
+  "fingerprint": "b38d95b92ca7adbd",
+  "updated_at": "2026-11-29T13:38:07+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/340"
 }
