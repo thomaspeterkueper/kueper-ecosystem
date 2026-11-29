@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261129-D4566236",
+  "status": "queued",
+  "created": "2026-11-29T12:43:59+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0003-2087-DE.md",
+  "source_ref": "4ed1f3d3899eae27bcfcef52fb46970604351610",
+  "source_blob_sha": "455ff4db8e08965379e8d3aa42d6fccdbe822859",
+  "document_signature": "OTA-TEC-0003-2087-DE",
+  "title": "Surveyor-9 in einer Mars-Lavaröhre: reale Plausibilitätsanker für Thermik und Rover-Spezifikationen",
+  "question": "Welche realen thermischen und geologischen Bedingungen herrschen in Martianischen Lavaröhren in rund 800 m Tiefe, und kann dort ein lokalisierter Temperaturkontrast von +13 K (−5 °C Objekt gegenüber −18 °C Umgebung) physikalisch plausibel erklärt werden – etwa durch Eis-/Mineralvorkommen, geothermalen Wärmefluss oder Gasströmung? Welche der Surveyor-9-Spezifikationen sind mit realer Mars-Robotik und dem Mars-Gravitationsfeld vereinbar und wo liegen die Grenzen: 0,5 mm Lidar-Präzision auf 500 m, XRF-Nachweis von 42 Mineralen, 1000 m Glasfaser-Tether mit 10 Gbps, UHF-Durchdringung von 50 m Gestein sowie 4,2 kg Marsgewicht bei 11,1 kg Erdgewicht (0,379 g)?",
+  "why_now": "Höchste Priorität im Workqueue (10) und bislang ohne jede externe Prüfung. Das Dokument behauptet ausdrücklich eine 'reale Basis'; eine belastbare Thermik- und Sensorikgrundlage verhindert, dass der zentrale Anomalie-Trope als physikalisch unmöglich gelesen wird, und liefert verwertbare Grenzen für die verknüpfte Spektralanalyse in OTA-SCI-0004-2087-DE.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "F",
+    "T",
+    "R"
+  ],
+  "real_world_anchor": "Mars-Oberflächengravitation (~0,379 g; 11,1 kg × 0,379 ≈ 4,2 kg); reale Mars-Lavaröhren- und Höhlenforschung samt Thermalsignaturen (u. a. MRO/THERMIS, Detektion von Höhlenschloten); Stand der Rover-Lidar-, XRF- und Tether-Kommunikationstechnik; planetare Geothermik.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.675,
+  "scores": {
+    "project_relevance": 0.75,
+    "cross_project_reuse": 0.6,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.65
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Zu OTA-TEC-0003 bzw. Surveyor-9 existiert keine frühere Research- oder KUE-Aufgabe. Die Prüfung liefert reale Plausibilitätsanker und physikalische Grenzen für die fiktionale Anomalie, ohne sie zu validieren, und ist daher weder eine semantische noch eine prozedurale Dublette.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 280,
+    "quality_flags": [
+      "GENERIC_SUMMARY",
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "NO_HEADINGS",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "d45662368bbcb16a"
+}
