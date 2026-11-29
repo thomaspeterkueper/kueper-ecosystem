@@ -1,0 +1,44 @@
+{
+  "id": "RES-20261129-B38D95B9",
+  "status": "queued",
+  "created": "2026-11-29T13:27:41+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0082-2026-DE.md",
+  "source_ref": "4ed1f3d3899eae27bcfcef52fb46970604351610",
+  "source_blob_sha": "83fa0e1b5b93f775205fc86f95a32ae1405a20c8",
+  "selection_method": "deterministic-document-scope-v1",
+  "selection_score": 186,
+  "context_paths": [
+    "src/content/documents/OTA-TEC-0022-2025-DE.md",
+    "src/content/documents/OTA-TEC-0025-2050-DE.md",
+    "src/content/documents/OTA-TEC-0025-2091-DE.md"
+  ],
+  "title": "Realwelt-Audit der Rotationsgravitation in OTA-TEC-0082 (v1.9, §5): 0,2 g bei 12 m Durchmesser und 5,46 U/min — die zitierten NASA-Kriterien 4/6 U/min, 15,2–16,8 m Radius und 15 % Kopf-Fuß-Gradient gegen die reale Human-Factors-Evidenz",
+  "question": "Quellengestützter Audit der [R]/[R/H]/[H/OFFEN]-Schicht von OTA-TEC-0082-2026-DE (§5 'Rotationsgravitation und Human Factors' und 'Realanker Rotationsgravitation'), gepinnt auf die im Workspace vorliegende v1.9 (Status AKTIV, Stand 2026-10-18). Das Dokument leitet den kanonischen Auslegungspunkt 0,2 g bei 12 m Rotationsdurchmesser (r = 6 m, ω ≈ 0,5717 rad/s ≈ 5,46 U/min) korrekt aus a = ω²r ab, stellt aber selbst fest, dass dieser Punkt mit rund 30 % Kopf-Fuß-Gradient außerhalb eines zitierten 15-%-Designkriteriums liegt und für 72–84 h kontinuierliche Rotation keine direkt passende Humandatengrundlage existiert. (1) Historische Kriterien verifizieren: Prüfe NASA-CR-114982 (1971), NASA-SP-314 / Stone, 'An Overview of Artificial Gravity' (1973/1974), NASA-CR-2129 (1972, Human Performance bis 6 U/min) und die Rockwell-Sicherheitsrichtlinie D2-113070-5 (1970, Rotation Radius Lower Limit) bibliographisch und inhaltlich. Kläre, ob 'etwa 6 U/min als oberer historischer Versuchs-/Designbereich' und '4 U/min als konservativere Empfehlung' so berichtet werden, worauf sich diese Zahlen beziehen (Toleranz, Wohlbefinden, Leistungsfähigkeit, Trainingszustand) und ob der 'wünschenswerte Mindest-Rotationsradius von etwa 15,2–16,8 m' korrekt zugeordnet ist. Prüfe ausdrücklich, ob '15 % Unterschied der künstlichen Schwere zwischen Fuß- und Kopfhöhe' tatsächlich als NASA-Sicherheitsrichtlinienwert belegt ist, auf welchen Körperhöhen-/Radiusbezug er sich gründet und ob die im Dokument verwendete Näherung Δg/g_Fuß ≈ 1,8 m / r (30 % bei r = 6 m, 15 % bei r = 12 m) die Größe richtig definiert. (2) Reale Toleranz- und Adaptationsevidenz: Berichte den Stand der begutachteten Literatur zu rotierenden Räumen, Kurzarmzentrifugen und künstlicher Gravitation — Inzidenz und Zeitverlauf der Bewegungs-/Raumkrankheit, Coriolis- und Cross-Coupling-Effekte, Kopf-Bewegungs-Toleranz bei 3–6 U/min, Adaptationsdauer und Readaptation, sowie die Befunde zu kurzen Radien (< 10 m) gegenüber langen Radien. (3) 0,2-g-Frage: Prüfe, ob es überhaupt Humandaten zu kontinuierlicher 0,2-g-Exposition über 72–84 h gibt; welche realen Analogien bestehen (Apollo-Aufenthalte auf der Mondoberfläche bei ~0,16 g über maximal etwa drei Tage, Bettruhe-/Head-down-Tilt-Studien, Zentrifugenstudien mit Teil-g) und was daraus für die Übertragbarkeit folgt. Stelle ausdrücklich fest, dass aus einer vorhandenen Teil-g-Analogie keine Toleranz bei 5,46 U/min über 72–84 h folgt. (4) Belastbarkeit der Kanonentscheidung: Prüfe die im Dokument gezogenen Grenzen — 'historische Designkriterien, keine universellen physiologischen Naturgrenzen', '2 U/min als konservativer Entwurfswert, keine bewiesene Komfortschwelle', 'größerer Radius bei festem 0,2 g senkt die Drehzahl' — gegen die reale Literatur und melde jede Zuschreibung, die als gesicherter Stand ausgegeben wird, obwohl sie Auslegungsannahme ist. (5) Reklassifizieren: Nenne die Sätze, die [R] bleiben können (a = ω²r; Coriolis-/Cross-Coupling-Effekte sind real; Rotationsraten und Radius sind gekoppelte Human-Factors-Größen; eine Radiusvergrößerung senkt bei festem g die Drehzahl), die zu '[R] Quelleninhalt, Bezugsgröße und Zuschreibung offen' abzuschwächen sind (die konkrete Zuordnung von 4/6 U/min, 15,2–16,8 m und 15 %), die als [H] zu führen sind (Adaptierbarkeit höherer Raten; Komfortgewinn durch Radius) und die [OFFEN] bleiben müssen (Tolerabilität des kanonischen 6-m-/5,46-U/min-Punkts über 72–84 h; Vorakklimatisierungs- und Bewegungsprotokolle). Stelle fest, dass keine kanonische Drehzahlgrenze, kein kanonischer Mindestradius und kein kanonischer Kopf-Fuß-Schwellenwert in den Kanon oder in NOXIA-Standardwerte aufgenommen wird.",
+  "why_now": "Die v1.9 ist seit 2026-10-18 AKTIV und kanonisch; der einzige quantitative Human-Factors-Punkt des Fahrzeugs (0,2 g, 5,46 U/min, r = 6 m) wird im Dokument selbst als außerhalb des zitierten 15-%-Kriteriums und ohne Langzeit-Humandatengrundlage markiert. Damit ist die Toleranzfrage entscheidungsrelevant für Crew-Dimensionierung, Missionsdauer und die in §10/§13 noch offenen Architekturpunkte — und sie ist in keinem bisherigen Recherchethema geprüft.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "NASA-CR-114982 (1971); NASA-SP-314 / Stone, 'An Overview of Artificial Gravity' (1973/1974); NASA-CR-2129 (1972, Human Performance bis 6 U/min); Rockwell Safety Guideline D2-113070-5 (1970, Rotation Radius Lower Limit); begutachtete Literatur zu rotierenden Räumen, Kurzarmzentrifugen, vestibulärer Adaptation und künstlicher Gravitation.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.8875,
+  "scores": {
+    "project_relevance": 0.95,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriges OTA-Recherchethema behandelt Rotationsgravitation, vestibuläre Toleranz oder die NASA-Human-Factors-Kriterien. Die OTA-TEC-0085-Themen (RES-20261115-07084E21, RES-20261115-48D2DB51) betreffen ausschließlich Triebwerksleistung und Restart-/Reuse-Lebensdauer, nicht die Crew-Physiologie; RES-20261129-D4566236 betrifft Mars-Schwerkraft und Rover-Spezifikationen, nicht Rotation.",
+  "fingerprint": "b38d95b92ca7adbd"
+}
