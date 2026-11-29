@@ -39,3 +39,7 @@ Trends über Workflows, PRs, Branches, External Tasks und Research-Queue mit
 Vorwochenvergleich. Die JSON-Datei ist der Vergleichsstand für den nächsten
 Lauf. Ein Workflow `weekly-health.yml` ist noch nicht angelegt (Freigabe für
 `.github/` offen); bis dahin wird der Bericht von Hand bzw. vom Claude-Lauf erzeugt.
+
+## website-traffic-2026-11.md
+
+Einmalige, nur lesend erhobene Bestandsaufnahme der Zugriffsmessung über alle öffentlichen Projekte (Issue #154, 29.11.2026): welche Messquelle je Projekt aktiv ist und welche Zahlen vorliegen. Wird ergänzt, sobald eine Quelle freigegeben und aktiv ist.
