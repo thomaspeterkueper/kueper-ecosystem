@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261130-8308C7CD",
+  "status": "queued",
+  "created": "2026-11-30T14:01:32+00:00",
+  "source_project": "ssf",
+  "source_repository": "thomaspeterkueper/solarsciencefoundation",
+  "source_path": "learning/mond-lavaroehren-grail.md",
+  "source_ref": "5da68f944bc728cdfd8de80449a66eafdfcca083",
+  "source_blob_sha": "64209ab8bf2a0a4709e872420111b2f755c652da",
+  "title": "Verify the 2026 GRAIL lunar lava-tube candidates and reconcile their dimensions, depth and stability",
+  "question": "learning/mond-lavaroehren-grail.md (the 29.11.2026 authoring source for the NOXIA/SSF lunar-base case) reports four candidate voids from the GRAIL GL1800F gravity model (Losarcos & Dombard, Icarus 2026, DOI 10.1016/j.icarus.2026.117396): widths about 1.4-1.8 km, heights about 350-560 m, lengths from about 10 km to more than 20 km, roughly 100 m overburden, and about 6 km effective resolution. It also flags unresolved conflicts: more than 20 km versus at least 30 km length in press reports; earlier roughly 9 km widths versus newer stability models; possible gravity-gradient artefacts or low-density-rock alternatives; and a missing LGM2026 source. What do the primary paper, LPSC 2026 abstract 1312, the Zenodo dataset and the 2025 Space Science Reviews review actually establish for (a) the gravity-inversion method and its resolution and ambiguity; (b) which dimensions and overburden values are model fits rather than measurements; (c) the maximum credible stable span of a lunar lava tube under lunar gravity and the stated overburden; (d) the competing interpretations (void versus low-density terrain; inflation versus thermal/mechanical erosion); and (e) how the 1.4-1.8 km versus about 9 km and more than 20 km versus at least 30 km discrepancies should be resolved?",
+  "why_now": "The lava-tube note was added on 29.11.2026 as an open authoring source under EXT-NOXIA-SSF-20261129-001. It states that the Icarus paper was not read and explicitly lists unresolved length, width and stability conflicts. Any SSF learning path or NOXIA lunar-base setting that treats the tubes as candidate habitats depends on resolving those geophysical questions and on not presenting model fits as confirmed voids.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Losarcos & Dombard (2026) Icarus GRAIL GL1800F lava-tube study; LPSC 2026 abstract 1312; Zenodo dataset 'Current Evidence of Lunar Lava Tubes and Associated Surface Features'; Space Science Reviews 221:127 (2025)",
+  "publication_route_hint": null,
+  "project_weight": 0.8,
+  "relevance_score": 0.87,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.86,
+    "evidence_potential": 0.84
+  },
+  "related_research_ids": [],
+  "novelty_reason": "No prior topic covers lunar lava tubes or GRAIL gravity inversion. The note itself leaves the primary study unread and records unresolved dimension and stability conflicts, so this is a new geophysical-evidence question rather than a rephrasing of the lunar-navigation topic (RES-20261105-F5B8BA2E) or the Mars habitat topics. It also differs from the Mars regolith and water topics because the object is a subsurface lunar void, not surface chemistry or life support.",
+  "fingerprint": "8308c7cd3e2aeeb1"
+}
