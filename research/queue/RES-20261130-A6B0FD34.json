@@ -1,6 +1,6 @@
 {
   "id": "RES-20261130-A6B0FD34",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-11-30T14:01:29+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -32,5 +32,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "No prior topic addresses ECLSS/ISS water recovery or the Mars water-treatment chain. The closest prior item, RES-20261118-0D46EC08, concerns oxygen/CO2 physiology, the Armstrong limit and vehicle reserve sizing; it does not examine water recovery fractions, distillation energy, membrane selection or resupply cost. This gap adds a water-specific mass/energy/quality audit and resolves a cross-path '93% recovery equals 7% daily loss' category error.",
-  "fingerprint": "a6b0fd34f5c489f5"
+  "fingerprint": "a6b0fd34f5c489f5",
+  "updated_at": "2026-11-30T14:29:37+00:00",
+  "last_error": "candidate for science lacks a strong source type marker"
 }
