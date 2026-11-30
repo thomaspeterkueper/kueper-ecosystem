@@ -1,6 +1,6 @@
 {
   "id": "RES-20260920-1C540EFB",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-09-20T08:56:56+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -45,5 +45,27 @@
   },
   "fingerprint": "1c540efbe388652d",
   "updated_at": "2026-09-20T09:09:14+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/138"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/138",
+  "validated_at": "2026-11-30T17:19:19+00:00",
+  "validation_summary": "Der Kandidat auditierte die [R]-Physikschicht und die [A/F]-Dimensionierungsannahme in OTA-TEC-0098 (Tharsis Hub, Radiatorfelder). Ergebnis: Die beiden Kernaussagen 'kein universeller W/m2-Wert' und 'Leistung haengt von T, Emissivitaet, Solarabsorptivitaet, Orientierung, Sichtfaktoren, atmosphaerischer IR-Last, duenner Konvektion und Staub ab' sind mehrfach belegt und bleiben [R]. Die unqualifizierte [R]-Aussage 'Marsstaub kann die effektive Emissivitaet deutlich verschlechtern' ist dagegen fuer duenne (sub-Monolagen-)Bedeckung ueberzogen: dort dominiert die Erhoehung der Solarabsorptivitaet alpha, die Emissivitaetsaenderung bleibt gering (<=16 Prozent, bei Ag/FEP sogar positiv), waehrend der ~50-Prozent-Verlust nur fuer mehrappige Schichten (~100 Mikrometer) auf weissen Hoch-Emissivitaetslacken und stark staubtypabhaengig belegt ist. Die 6-MW-Last selbst ist laut Auftrag nicht pruefbar (OTA-TEC-0094/0038) und wird nicht bewertet; die N-1-Logik ist rechnerisch konsistent, aber die Kopp",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-003",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-004",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-005",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
