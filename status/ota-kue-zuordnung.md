@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-11-28 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-11-30 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -44,6 +44,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-TEC-0021-2025-DE | MOF-STABILISIERUNG FÜR SUPERIONISCHES GOLDHYDRID | FHRS | KUE-SCI-0183 | geprüft 2026-11-14 – KUE-Gegenstück vorhanden (KUE-SCI-0183 v0.2), Realteil bereits auf Grundinformation + Verweis reduziert, Konfinement-Hypothese/Saga bleiben; kein Request |
 | OTA-TEC-0029-2048-DE | Quantensensorik & KI-Integration für LOD-Validierung | FHRT | KUE-SCI-0177 | geprüft 2026-11-12 – KUE-Gegenstück vorhanden, aber unvollständig; Uhrenwerte/Atominterferometer/Tageslänge nach KUE per EXT-OTA-KUE-20261112-002, AVI-/SSF-Teil bleibt; Kürzung OTA-REQ-20261112-002 – KUE-SCI-0177 v0.2 gemergt 2026-11-14, umgesetzt 2026-11-14 (v1.3) |
 | OTA-SCI-0045-2026-DE | Die Λambda-Haplogruppe – mtDNA, piRNA, Frequenz-Sensitivität | RTSF | KUE-SCI-0175, KUE-SCI-0176 | geprüft 2026-11-26 (Zeile ergänzt) – KUE-Gegenstück vorhanden (KUE-SCI-0175/0176), mtDNA-Vererbung als Ergänzung nach KUE-SCI-0176, Λ-Setzung bleibt; Korrektur/Kürzung OTA-REQ-20261126-003 (A/B1 sofort, B2 nach KUE-Merge, C wartet auf Thomas), EXT-OTA-KUE-20261126-003 |
+| OTA-TEC-0084-2026-DE | PELICAN Lunar Shuttle – Mond-Oberflächenzugangsfahrzeug (Zeile ergänzt) | RHTFOFFEN | KUE-SCI-0185, KUE-SCI-0182, KUE-SCI-0173 | geprüft 2026-11-30 – KUE-Gegenstück vorhanden (KUE-SCI-0185 Mondstaub, KUE-SCI-0182 Landearchitektur/Artemis-Stand); NOXIA-Fahrzeugdossier bleibt OTA; Quellen und Artemis-/HLS-Stand per OTA-REQ-20261130-004 (A sofort, B Kürzung nach KUE-Merge), Oberflächenpotentiale/Dotson 2025/EDS-TRL/Rev. F nach KUE per EXT-OTA-KUE-20261130-003 |
 
 ## A – Kandidaten für vollständigen Umzug
 
@@ -68,7 +69,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0110-2026-DE | Adaptive Fertigung und Physical AI: Digitale Zwillinge, | HIOFFENR |  | geprüft 2026-11-16 – ganz nach KUE (Realteil), NOXIA-Anschluss/A0–A5/Archivregel bleiben; EXT-OTA-KUE-20261116-002, OTA-REQ-20261116-002 – umgesetzt 2026-11-28 (OTA-SCI-0110 v1.1, KUE-SCI-0229) |
 | OTA-SCI-0111-2026-DE | β Pictoris b im Radio: Aurorale Emission, Magnetfeld-In | HIOFFENR |  | geprüft 2026-11-17 – ganz nach KUE (Realteil), NOXIA-Modell/SSF-Set/Archivregel bleiben; EXT-OTA-KUE-20261117-001, danach Brücke OTA-REQ-20261117-001 |
 | OTA-SCI-0112-2026-DE | Mars-Siedlungen als Stoffstromsystem: ECLSS, Nahrung, I | HIOFFENR |  | geprüft 2026-11-07 – ganz nach KUE (Realteil), NOXIA-Regeln §18/21/24/27/30 bleiben; EXT-OTA-KUE-20261107-001, danach Brückendokument OTA-REQ-20261107-002 |
-| OTA-TEC-0126-2026-DE | Verteilte Robotik und MiniNode: Evidenzbasis für hetero | HOFFENRT |  | geprüft 2026-11-17 – abweichend Teile nach KUE (Realanker), MiniNode-Bewertung bleibt; EXT-OTA-KUE-20261117-002, danach Kürzung OTA-REQ-20261117-002 |
+| OTA-TEC-0126-2026-DE | Verteilte Robotik und MiniNode: Evidenzbasis für hetero | HOFFENRT |  | geprüft 2026-11-17 – abweichend Teile nach KUE (Realanker), MiniNode-Bewertung bleibt; EXT-OTA-KUE-20261117-002, danach Kürzung OTA-REQ-20261117-002 – umgesetzt 2026-11-30 (v1.1, KUE-SCI-0232) |
 
 ## B – Teile nach KUE
 
@@ -101,8 +102,8 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0044-2026-DE | Extragalaktische organische Chemie: JWST-Befunde in IRA | RT | 7.1 Kernaussagen [R]; 7.2 Theoretische Einordnung [T] | geprüft 2026-11-22 – ganz nach KUE (reines Realdossier, AVI-Übertragung liegt in OTA-FND-0012), viele unbelegte Zahlen; erst Korrektur, dann Brückendokument; EXT-OTA-KUE-20261122-001, OTA-REQ-20261122-001 (A umsetzbar, B wartet auf Thomas) – A umgesetzt 2026-11-24 (v1.1), C umgesetzt 2026-11-25 (OTA-SCI-0044 v1.2, KUE-SCI-0218); B wartet auf Thomas |
 | OTA-SCI-0046-2026-DE | OTA-SCI-0046-2026-DE | HRT |  | offen |
 | OTA-SCI-0048-NACHTRAG-2026-DE | Λ-Haplogruppe: Drei Ergänzungsmodule — UPE-FSS-Detektio | FRST | MODUL A: UPE-FSS-DETEKTIONSPROTOKOLL [R→T→S]; A.1 Realweltlicher Sockel [R] | offen |
-| OTA-SCI-0059-2026-DE | OTA-SCI-0059-2026-DE | RST |  | offen |
-| OTA-SCI-0061-2026-DE | Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, | RT | I. EINLEITUNG `[R]`; II. CHEMIE DER DISULFIDBRÜCKE `[R]` | offen |
+| OTA-SCI-0059-2026-DE | OTA-SCI-0059-2026-DE | RST |  | geprüft 2026-11-30 – KUE-Gegenstück vorhanden (KUE-SCI-0059 I–III, KUE-SCI-0174, KUE-SCI-0226), Inventur B ist faktisch K; KUE-SCI-0059 trägt dieselben Fehler, KUE-REQ-20261029-001 ergänzt (kein eigener EXT-Request); Korrektur/Kürzung OTA-REQ-20261130-002 (A sofort, B nach KUE-SCI-0059 v1.1, C wartet auf Thomas: Magnetit-Träger, Sauerland-Anker, Thorium) |
+| OTA-SCI-0061-2026-DE | Disulfidbrücken in Proteinen: Chemie, Strukturfunktion, | RT | I. EINLEITUNG `[R]`; II. CHEMIE DER DISULFIDBRÜCKE `[R]` | geprüft 2026-11-30 – Teile nach KUE (umfangreicher als I/II: II–V, 6.1/6.2), kein KUE-Gegenstück; Raman-Tabelle, Vorkommen, allosterische S-S, PDI, NF-κB, Mechanochemie korrigiert vorgeschlagen; Quellen Creighton/Berg/Adar geklärt, Wang 2016 teilweise; OTA-REQ-20261130-001 (A sofort, B nach KUE-Merge, C wartet auf Thomas), EXT-OTA-KUE-20261130-001 |
 | OTA-SCI-0063-2026-DE | Die Belousov-Zhabotinsky-Reaktion: Selbstorganisierte D | RT | II. HISTORISCHER AUSGANG: ABLEHNUNG ALS MUSTER `[R-Anker]`; 2.1 Boris Belousov u | geprüft 2026-11-26 – Teile nach KUE, Korrektur OTA-REQ-20261126-004 (C wartet auf Thomas), EXT-OTA-KUE-20261126-004 |
 | OTA-SCI-0065-2026-DE | OTA-SCI-0065-2026-DE | RT |  | offen |
 | OTA-SCI-0066-2026-DE | OTA-SCI-0066-2026-DE | RT |  | offen |
@@ -113,7 +114,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0093-2026-DE | Standard-Sirenen — Umgebungsbeschleunigung als systemat | HOFFENR |  | offen |
 | OTA-SCI-0094-2026-DE | Lokale Zustandsrekonstruktion und H0 — TRGB-Distanzleit | HOFFENR |  | offen |
 | OTA-SCI-0095-2026-DE | Galaktische zentrale Oberflächendichte — emergente Grav | HOFFENR |  | geprüft 2026-11-20 – Teile nach KUE (§1–4), AVI-Teil bleibt; EXT-OTA-KUE-20261120-002, Quellen/Kürzung OTA-REQ-20261120-002 – umgesetzt 2026-11-22 (v1.2, KUE-SCI-0215) |
-| OTA-SCI-0096-2026-DE | Magnetobiologie künstlicher Habitate — Hypomagnetfeld,  | HOFFENRT |  | offen |
+| OTA-SCI-0096-2026-DE | Magnetobiologie künstlicher Habitate — Hypomagnetfeld,  | HOFFENRT |  | geprüft 2026-11-30 – ganz nach KUE (kein Gegenstück; KUE-SCI-0170/0223 Querverweise), §7 KG/NOXIA bleibt als Brücke; Quellenprüfungspunkte geklärt (beide korrekt), Vornamen §3 falsch; EXT-OTA-KUE-20261130-002, OTA-REQ-20261130-003 (A sofort, A5 nach Volltext, B nach KUE-Merge) |
 | OTA-SCI-0098-2026-DE | Orbitaler Quantentest des schwachen Äquivalenzprinzips  | R |  | offen |
 | OTA-SCI-0099-2026-DE | Ausschluss des generalisierten Károlyházy-Dekohärenzmod | NULLR |  | offen |
 | OTA-SCI-0100-2026-DE | Primordiale Gezeitenmomente in heutigen Galaxienspins — | NULLRT |  | offen |
@@ -140,7 +141,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-FND-0015-2026-DE | RKF: Epistemologische Schichtung | FRSTW | RKF (eigener Formalismus) | offen |
 | OTA-OBS-0005-2026-DE | LOD-REVERSAL | HRW | LOD-Vorhersage aus AVI | offen |
 | OTA-RED-0023-2026-DE | Vom QCD-Vakuum zur Raumzeit-Geometrie — Vakuumresonanz  | HRST | eigene QCD/Raumzeit-Hypothese | offen |
-| OTA-SCI-0023-2025-DE | Schwefel, Quellen und Bewusstsein: Neurotoxikologische  | IRS | χ-/Bewusstseins-Anteil | geprüft 2026-11-21 – Teile nach KUE ([R]-Blöcke §1.1–2.5, Neurotoxikologie H₂S/SO₂), [I]-Deutungen, GANDHAKA und KN-5.1 bleiben; EXT-OTA-KUE-20261121-001, Quellen/Kürzung OTA-REQ-20261121-001 (KN-Punkte warten auf Thomas) – A umgesetzt 2026-11-23 (v1.2) |
+| OTA-SCI-0023-2025-DE | Schwefel, Quellen und Bewusstsein: Neurotoxikologische  | IRS | χ-/Bewusstseins-Anteil | geprüft 2026-11-21 – Teile nach KUE ([R]-Blöcke §1.1–2.5, Neurotoxikologie H₂S/SO₂), [I]-Deutungen, GANDHAKA und KN-5.1 bleiben; EXT-OTA-KUE-20261121-001, Quellen/Kürzung OTA-REQ-20261121-001 (KN-Punkte warten auf Thomas) – A umgesetzt 2026-11-23 (v1.2); C umgesetzt 2026-11-30 (v1.3, KUE-SCI-0231) |
 | OTA-SCI-0036-2026-DE | OMNIZEDENZ v2.3 | HRT | Omnizedenz | offen |
 | OTA-SCI-0038-2026-EN | Quantum-Geometric Portals in Loop Quantum Gravity: A Te | HR | eigene LQG-Hypothese (KUE-SCI-QUANTUM-GRAVITY im Entwurf) | geprüft 2026-11-26 – Entscheidung Thomas (eigenes LQG-Modell; KUE-SCI-QUANTUM-GRAVITY deckt LQG/Spinschaum nicht ab), Korrektur OTA-REQ-20261126-001 (C wartet auf Thomas), kein KUE-Request |
 | OTA-SCI-0041-2026-DE | OTA-SCI-0041-2026-DE | HRS | H-lastig, prüfen | geprüft 2026-11-27 – Entscheidung Thomas (AVI/R(a)); nur Studiendarstellung werkneutral → neues KUE-Dokument per EXT-OTA-KUE-20261127-002; Korrektur OTA-REQ-20261127-003 (A sofort, B/C warten auf Thomas) |
