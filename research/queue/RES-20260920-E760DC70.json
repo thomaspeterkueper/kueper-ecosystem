@@ -1,6 +1,6 @@
 {
   "id": "RES-20260920-E760DC70",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-09-20T08:56:56+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -45,5 +45,27 @@
   },
   "fingerprint": "e760dc7030bcfd97",
   "updated_at": "2026-09-20T09:17:42+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/139"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/139",
+  "validated_at": "2026-11-30T17:26:26+00:00",
+  "validation_summary": "Der Kandidat auditiert die extern pruefbaren Praemissen von OTA-TEC-0106-2026-DE gegen reale Tiefraumkommunikations-, Kommando-/Kontroll- und Autonomieliteratur. Die 2/3/2-Topologie und alle NOXIA-Werte bleiben [F] und werden vom Audit ausdruecklich nicht beruehrt; der Lichtzeitbereich wird als Praemisse gesetzt, nicht neu hergeleitet. Der Kandidat bestaetigt die Echtzeit-Aussage als stark gestuetzt (Konjunktionsmoratorium, Plan-then-Execute, NASA-EIO), markiert aber drei materielle Einengungen: (1) 'Black Start' und kolonieweit autonome ECLSS-Funktionen sind fuer Habitate nicht belegt und bei NASA-EIO ein offener Technologieposten; (2) zwei replizierte Kontrollknoten liefern keine Crash-/Byzantine-Toleranz (2f+1/3f+1), die Schutzfunktion traegt die Interlock-/Lokalcontrollerebene, und die absolute Druckentlastungs-Forderung ist strenger als die reale Human-Rating-Norm; (3) die Zwei-Stationen-Redundanz ist nur als Separationsprinzip gedeckt (DSN-Dreikomplex-Geometrie), und fuer drei Ob",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-006",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-007",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-008",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
