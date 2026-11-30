@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261130-A6B0FD34",
+  "status": "queued",
+  "created": "2026-11-30T14:01:29+00:00",
+  "source_project": "ssf",
+  "source_repository": "thomaspeterkueper/solarsciencefoundation",
+  "source_path": "lib/learningPaths.ts",
+  "source_ref": "5da68f944bc728cdfd8de80449a66eafdfcca083",
+  "source_blob_sha": "c256bf547ef973f359f538e61bdd83334f3f48be",
+  "title": "Correct the ISS water-recovery and Mars water-treatment claims in the water-processing path",
+  "question": "PATH:SSF:CHE-WASSER-AUFBEREITUNG-0001 (lib/learningPaths.ts; the same 93% figure is repeated in PATH:SSF:ENG-STATION-FOUND-0001) teaches that the ISS recycles 93% of its water with a 'loss rate of 7% per day', that 'vacuum distillation at Mars pressure needs less energy', that reverse osmosis is 'indispensable on Mars' because it gives the 'highest recycling rate', that the ISS's 'main loss source is cabin humidity', and that Mars resupply costs '10,000 USD/kg'. What do NASA ECLSS/ISS water-processor data and the Mars ISRU water-treatment literature actually establish for (a) what the 93% figure measures (per-pass recovery, total inventory closure, or something else) and whether a 7%/day loss is a valid inference from it; (b) the real energy balance of vapour-compression or vacuum distillation, including latent heat, compression/pumping work and why a lower boiling point does not by itself lower the specific energy; (c) which process train the ISS actually uses (WPA, UPA, VCD, multifiltration, catalytic reactor) and whether RO is used there or is defensible for Mars urine/brine; (d) defensible and dateable launch/resupply cost figures for Mars; and (e) which statements are measured ISS performance, design targets, or didactic assumptions?",
+  "why_now": "Both PATH:SSF:CHE-WASSER-AUFBEREITUNG-0001 and PATH:SSF:ENG-STATION-FOUND-0001 present '93% / 7% per day' as fact, and the water path supplies the NOXIA water-processing unlock chain. The repository's own Mars colony audit uses 3.8-4.2 kg/person/day and 98% water recovery, so the learner-facing numbers currently conflict with the internal evidence base and with the 'measured vs design target' labelling required by docs/SSF-BELEGSTUFEN.md.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "R",
+    "S"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "ISS ECLSS water processor assembly/urine processor/vapour-compression distillation performance; NASA life-support and Mars ISRU water-treatment data; dated launch/resupply cost estimates",
+  "publication_route_hint": null,
+  "project_weight": 0.8,
+  "relevance_score": 0.88,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.88,
+    "uncertainty": 0.82,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "No prior topic addresses ECLSS/ISS water recovery or the Mars water-treatment chain. The closest prior item, RES-20261118-0D46EC08, concerns oxygen/CO2 physiology, the Armstrong limit and vehicle reserve sizing; it does not examine water recovery fractions, distillation energy, membrane selection or resupply cost. This gap adds a water-specific mass/energy/quality audit and resolves a cross-path '93% recovery equals 7% daily loss' category error.",
+  "fingerprint": "a6b0fd34f5c489f5"
+}
