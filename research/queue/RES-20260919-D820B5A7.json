@@ -1,6 +1,6 @@
 {
   "id": "RES-20260919-D820B5A7",
-  "status": "validation-error",
+  "status": "consumer-requests",
   "created": "2026-09-19T08:21:46+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -47,6 +47,20 @@
   "fingerprint": "d820b5a77c904313",
   "updated_at": "2026-09-19T08:47:59+00:00",
   "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/137",
-  "validated_at": "2026-11-29T14:29:54+00:00",
-  "validation_error": "[Errno 7] Argument list too long: 'claude'"
+  "validated_at": "2026-11-30T06:40:00+00:00",
+  "validation_summary": "Übernahme durch Claude (Lauf 2, 30.11.2026) nach validation-error vom 29.11. (Argument list too long: Candidate ~132 KB als Kommandozeilenargument). OTA-TEC-0100 (Blob a502458e) unverändert. Der Candidate stützt die Richtung des Dossiers (kein Pflanzenmodul im Startbestand), korrigiert aber die Zahlenbasis: die [R]-Spanne 0,57–0,91 t/Tag mischt zwei NASA-Bilanzierungsbasen, 'mindestens 27 t' entspricht dem laut BVAD nicht energiedeckenden 1,83-kg-Wert. Daraus ein conflict-Request (Bezugsbasis/Untergrenze) und ein enrichment-Request (reale Begründung der Verschiebung, Akzeptanz statt Haltbarkeit, Volumen, Nahrungswasser).",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261130-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
