@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261130-B0EB51F2",
+  "status": "queued",
+  "created": "2026-11-30T14:40:22+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0103-2026-DE.md",
+  "source_ref": "171e83d25b78b0ae7a7a7063cfe73704e88b9006",
+  "source_blob_sha": "8cb25557a454f528cd0e84b7f199197ef869e810",
+  "document_signature": "OTA-SCI-0103-2026-DE",
+  "title": "Realwelt-Audit der Demenzpräventions- und Biomarker-Anker in OTA-SCI-0103 (v1.1): die Lancet-Commission-2024-Zahlen (14 Risikofaktoren, ~45 %), die 'WHO-Leitlinien 2026 (2. Aufl.)' samt Seh-/Schlaf-Evidenzurteil und der Status von Sprach-/Blutmarkern",
+  "question": "Quellengestützter Audit der als [R] geführten Realgrundlage von OTA-SCI-0103-2026-DE (Abschnitt '1. Realgrundlage (Kurzfassung)'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF, Stand 25.11.2026; Frontmatter ['R','I','OFFEN']; review.reason verweist auf 'EXT-OTA-KUE-20261115-001' und einen 6-Monats-Takt wegen schnell bewegter Biomarker-Lage). Die Quellenprüfung 2026-11 führt OTA-SCI-0103 ausdrücklich mit '2 zu ungenau' und OTA-REQ-20261106-quellenpruefung nennt OTA-SCI-0095 bis -0115 als Schwerpunkt der noch nicht abgeschlossenen bibliographischen Prüfung. Das Dokument ist ein schlankes Brückendokument; der quantitative und normative Gehalt steckt allein in vier [R]-Sätzen. (1) Lancet Commission: Verifiziere die 2024er Lancet Commission on Dementia ('Dementia prevention, intervention, and care: 2024 report', Lancet 2024) bibliographisch (Autorenschaft, Band, Seiten, DOI, Publikationsdatum) und inhaltlich. Nenne die tatsächlich geführten modifizierbaren Risikofaktoren, prüfe ausdrücklich, ob es genau 14 sind (und welche 2017/2020/2024 hinzukamen bzw. wegfallen), ob der gemeinsame populationsbezogene Anteil mit 'etwa 45 %' werktreu berichtet wird, auf welche Population/Region er sich bezieht, mit welchem Unsicherheits-/Schätzmodell er gewonnen wurde und ob die Formulierung 'Planungsgröße, keine individuelle Prognose' der Primärquelle entspricht. (2) WHO-Leitlinien 2026 (2. Aufl.): Prüfe, ob eine 2. Auflage 2026 der WHO-Leitlinie zur Risikoreduktion kognitiven Abbaus und Demenz existiert – Titel, Veröffentlichungsdatum, Versionsnummer, Autorschaft (WHO), und ob die reale 1. Auflage 2019 ('Risk reduction of cognitive decline and dementia: WHO guidelines') die einzige bis dahin ist. Prüfe die Zuschreibung, die Empfehlungen seien überwiegend bedingte (conditional) Empfehlungen und lebenslauf-/bereichsübergreifend, gegen die reale Empfehlungsliste und das GRADE-Kennzeichnungssystem der WHO. Prüfe insbesondere die Aussage, die WHO halte die Evidenz 'für Interventionen bei Sehverlust und Schlaf-Wach-Störungen' für unzureichend: Gehören Sehverlust bzw. Schlaf zu den real von der WHO bewerteten Domänen, und wird dort tatsächlich ein Evidenzmangel oder eine andere Einstufung berichtet? Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen WHO-/Leitlinien-Dokumente, ohne sie stillschweigend zu substituieren. (3) Biomarker: Prüfe die [R]-Aussage, Sprach- und Blutmarker gälten als Hilfsmittel der Früherkennung, nicht als Ursachen oder eigenständige Diagnosen. Berichte den realen Stand zu Blut-Biomarkern (Plasma-p-tau217, Aβ42/40, GFAP, NfL, p-tau-Varianten), zu den 2025/2026 erteilten FDA-Zulassungen/Clearances für Blutdiagnostika und zum Sprach-/Screeningstand; stelle fest, welche Markersätze als Screening-/Triagierungshilfe gelten, wo sie bereits in Diagnosealgorithmen integriert sind und ob 'Hilfsmittel, nicht eigenständige Diagnose' die reale Regulierungs- und Konsensuslage (z. B. NIA-AA-Kriterien) trifft. (4) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Existenz der Lancet-Commission-Berichte und des WHO-Leitlinienrahmens; Demenz hat modifizierbare Risikofaktoren; Blutmarker existieren und werden als Früherkennungshilfen diskutiert), die zu '[R] Quelleninhalt, Bezugsgröße und Auflage offen' abzuschwächen sind (die '14', die '~45 %', die Existenz/Reichweite einer 'WHO-Leitlinien 2026, 2. Aufl.', die Seh-/Schlaf-Evidenzaussage) und die [OFFEN]/[I] bleiben müssen (individuelle Prognose; Übertragbarkeit der Populationsanteile). Stelle fest, dass keine kanonische Risikofaktorzahl, kein kanonischer Attributionsanteil und keine kanonische Biomarker-Schwelle in den Kanon oder in KG-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Vergabe von KG-Kandidatenclaim-IDs, die OTA-Anschlusslogik an OTA-SCI-0019 und OTA-SCI-0102 als Autorenentscheidung, die Auslagerungs-/Routingentscheidung nach KUE-SCI-0220 als solche sowie alle NOXIA-/OTA-Balancing-Werte. NICHT erneut zu erheben: die Autophagie-Flux-Studie aus OTA-SCI-0102 (RES-20261125-0360A4F3) und die Mousley-Gehirnepochen aus OTA-KARTE-0002 (RES-20261115-0C48D6FB) – nur als bestehende Grenzen zitieren.",
+  "why_now": "OTA-REQ-20261106-quellenpruefung (Status offen) führt OTA-SCI-0103 weiterhin mit '2 zu ungenau', und der Schwerpunkt der ungeprüften Angaben (OTA-SCI-0095 bis -0115) ist nicht abgeschlossen. Kein bisheriger Research-Topic adressiert OTA-SCI-0103. Zugleich ist das Feld schnellläufig (FDA-Bluttest-Zulassungen 2025/2026; mögliche Aktualisierung/2. Auflage der WHO-Leitlinie), weshalb das Dokument selbst einen 6-Monats-Prüfrhythmus trägt. Die 'WHO-Leitlinien 2026 (2. Aufl.)' ist ein konkreter, womöglich nicht existenter Anker, dessen Verifikation den [R]-Bestand des Brückendokuments materiell klärt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Lancet Commission on Dementia 2024 (Risikofaktorenanzahl und populationsbezogener Attributionsanteil); WHO-Leitlinie 'Risk reduction of cognitive decline and dementia' (1. Auflage 2019, behauptete 2. Auflage 2026); reale Blut-/Sprachbiomarker-Lage und FDA-Clearances 2025/2026 (z. B. Plasma-p-tau217, Aβ42/40, GFAP, NfL) sowie NIA-AA-Konsensuskriterien.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.84,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein vorheriger OTA-Research-Topic behandelt OTA-SCI-0103; die angrenzenden Topics betreffen andere Dokumente (Autophagie/OTA-SCI-0102: RES-20261125-0360A4F3; Gehirnepochen/OTA-KARTE-0002: RES-20261115-0C48D6FB). Der Realteil wurde redaktionell nach KUE-SCI-0220 geroutet, ist aber kein abgeschlossener Executor-Audit; die konkreten R-Zahlen und die WHO-Auflagenfrage sind bislang ungeprüft und durch die Quellenprüfung 2026-11 als 'zu ungenau' markiert.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 172,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "b0eb51f251087b4f"
+}
