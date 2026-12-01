@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261201-8635CC2B",
+  "status": "queued",
+  "created": "2026-12-01T21:32:38+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "src/content/kue/his/kue-his-0003-2026-de.md",
+  "source_ref": "b64129ab566b7802ee232b1f64c75a99046e3fae",
+  "source_blob_sha": "d4ec3e6011ef2c6da5a96e3c6c93cba7028bc523",
+  "title": "KUE-HIS-0003: Masada – Nordpalast-Datierung, Terrassenhöhen und Wassersystem an den Grabungsendpublikationen prüfen",
+  "question": "Lassen sich die im Entwurf KUE-HIS-0003 offen geführten archäologischen Angaben an den Endpublikationen und der aktuellen Fachliteratur klären? Konkret: (1) Welcher herodianischen Bauphase und welcher absoluten Datierung ordnet die Grabungspublikation (E. Netzer, Masada I–VIII, insbesondere Masada III, 1991) den Nordpalast zu — der Hauptphase (so ICOMOS 2001) oder einer späteren, letzten Bauphase des Herodes? (2) Welche Höhenabstände der drei Nordpalast-Terrassen unter dem Plateau nennt die Endpublikation, und wie verhalten sie sich zu den im Entwurf genannten etwa 18–20 m und 30–35 m? (3) Wie verlief das Wassersystem im Einzelnen — welche Leitung aus welchem Tal speiste welche Zisternenreihe, wo lagen die Dämme, und sind die Bergin (2020) zugeschriebenen Leitungslängen von etwa 380 und 220 m belegt? (4) Belegt die NEAEHL (Supplementband, „Masada“) eine Verlegung des Wassertors in der Schlussphase und einen Kanal vom Wassertor zu einer Plateauzisterne? (5) Ist die Länge der Kasemattenmauer 1290 m (ICOMOS) oder rund 1400 m (Jewish Virtual Library), und wie erklärt sich die Differenz? (6) Ist Bergin, „Masada: Emphasizes Herod’s Evolving Style“ (Cultural and Religious Studies 8, 2020, 429–453), eine belastbare begutachtete Quelle, und welche Datierungsargumente vertritt sie? (7) Gibt es seit 2020 neue Grabungspublikationen oder Aufsätze, die die Phasengliederung oder Hirschfelds Bibliotheksdeutung des Rundbaus stützen, einschränken oder verwerfen?",
+  "why_now": "KUE-HIS-0003 ist seit 19.11.2026 Arbeitsfassung 0.2 und ausdrücklich nicht zur Veröffentlichung freigegeben. Die Review-Notiz verlangt die Prüfung an Masada I–VIII; die offenen Punkte zu Nordpalast-Datierung, Terrassenhöhen und Wasserführung sind der einzige verbleibende Block vor einer Freigabe. Das Dokument speist NOXIA/Chronomap-Inhalte, sodass eine ungeprüfte Datierung direkt in die Weltbildung weiterläuft.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Archäologische Endpublikationen zu Masada (Netzer, Masada I–VIII; NEAEHL Supplement) sowie ICOMOS-/UNESCO-Bewertung und neuere Fachaufsätze zur herodianischen Bauphasengliederung.",
+  "publication_route_hint": null,
+  "project_weight": 0.7,
+  "relevance_score": 0.79,
+  "scores": {
+    "project_relevance": 0.84,
+    "cross_project_reuse": 0.74,
+    "uncertainty": 0.86,
+    "evidence_potential": 0.72
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Masada ist in keinem bisherigen Research-Kandidaten Gegenstand. KUE-HIS-0001 prüft die frühe Vermessungsgeschichte (Si.427, Śulbasūtras, al-Bīrūnī), nicht herodianische Architektur; die offenen Punkte sind im Dokument selbst als [OFFEN] ausgewiesen und blockieren die Freigabe.",
+  "fingerprint": "8635cc2b979eece8"
+}
