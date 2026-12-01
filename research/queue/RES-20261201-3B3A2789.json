@@ -1,6 +1,6 @@
 {
   "id": "RES-20261201-3B3A2789",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-01T21:32:39+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -35,5 +35,7 @@
     "RES-20260902-A2A10C95"
   ],
   "novelty_reason": "Die frühere Magnetobiologie-Kandidatin RES-20260902-A2A10C95 prüft menschliche Magnetorezeption (Wang 2019, Kaub 2026) und die Magnetit-vs.-Radikalpaar-Transduktion. Der neue Bedarf betrifft statische Hypomagnetfelder in Drosophila, Planarien und Mäusen, die Signifikanz der Reed-et-al.-Wildtyp-Daten und die Replikationslage — andere Primärstudien, andere Messgrößen und eine andere Falsifizierbarkeitsfrage.",
-  "fingerprint": "3b3a27890ec13e37"
+  "fingerprint": "3b3a27890ec13e37",
+  "updated_at": "2026-12-01T22:23:23+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/344"
 }
