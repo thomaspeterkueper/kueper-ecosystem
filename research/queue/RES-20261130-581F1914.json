@@ -1,6 +1,6 @@
 {
   "id": "RES-20261130-581F1914",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-11-30T14:01:30+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -32,5 +32,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "No prior topic covers lunar regolith particle morphology, electrostatic charging or dust-mitigation performance. RES-20261105-F5B8BA2E is lunar navigation (horizon, star visibility, Apollo LRV, lunar GNSS), and RES-20260920-48E8412D is Martian perchlorate chemistry and regolith abundance. This gap adds the surface-engineering and charging evidence that neither prior item addresses.",
-  "fingerprint": "581f1914dca55352"
+  "fingerprint": "581f1914dca55352",
+  "updated_at": "2026-12-01T21:59:40+00:00",
+  "last_error": "candidate for science lacks a strong source type marker"
 }
