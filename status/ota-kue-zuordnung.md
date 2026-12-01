@@ -116,7 +116,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0093-2026-DE | Standard-Sirenen — Umgebungsbeschleunigung als systemat | HOFFENR |  | offen |
 | OTA-SCI-0094-2026-DE | Lokale Zustandsrekonstruktion und H0 — TRGB-Distanzleit | HOFFENR |  | offen |
 | OTA-SCI-0095-2026-DE | Galaktische zentrale Oberflächendichte — emergente Grav | HOFFENR |  | geprüft 2026-11-20 – Teile nach KUE (§1–4), AVI-Teil bleibt; EXT-OTA-KUE-20261120-002, Quellen/Kürzung OTA-REQ-20261120-002 – umgesetzt 2026-11-22 (v1.2, KUE-SCI-0215) |
-| OTA-SCI-0096-2026-DE | Magnetobiologie künstlicher Habitate — Hypomagnetfeld,  | HOFFENRT |  | geprüft 2026-11-30 – ganz nach KUE (kein Gegenstück; KUE-SCI-0170/0223 Querverweise), §7 KG/NOXIA bleibt als Brücke; Quellenprüfungspunkte geklärt (beide korrekt), Vornamen §3 falsch; EXT-OTA-KUE-20261130-002, OTA-REQ-20261130-003 (A sofort, A5 nach Volltext, B nach KUE-Merge) |
+| OTA-SCI-0096-2026-DE | Magnetobiologie künstlicher Habitate — Hypomagnetfeld,  | HOFFENRT | KUE-SCI-0234 | geprüft 2026-11-30 – ganz nach KUE (kein Gegenstück; KUE-SCI-0170/0223 Querverweise), §7 KG/NOXIA bleibt als Brücke; Quellenprüfungspunkte geklärt (beide korrekt), Vornamen §3 falsch; EXT-OTA-KUE-20261130-002, OTA-REQ-20261130-003 – KUE-SCI-0234 v0.1 gemergt 2026-12-01, A und B umgesetzt 2026-12-01 (v1.1 Brückendokument), A5 in OTA gegenstandslos, Wildtyp-Aussage Reed et al. in KUE-SCI-0234 offen |
 | OTA-SCI-0098-2026-DE | Orbitaler Quantentest des schwachen Äquivalenzprinzips  | R |  | offen |
 | OTA-SCI-0099-2026-DE | Ausschluss des generalisierten Károlyházy-Dekohärenzmod | NULLR |  | offen |
 | OTA-SCI-0100-2026-DE | Primordiale Gezeitenmomente in heutigen Galaxienspins — | NULLRT |  | offen |
