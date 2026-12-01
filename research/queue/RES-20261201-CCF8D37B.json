@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261201-CCF8D37B",
+  "status": "queued",
+  "created": "2026-12-01T22:01:36+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0044-2026-DE.md",
+  "source_ref": "acdbf22953fdc72b2f88828165128f3031d59fe0",
+  "source_blob_sha": "73e185083a105e52144b5a28c484ed0edcba4a41",
+  "document_signature": "OTA-SCI-0044-2026-DE",
+  "title": "Realwelt-Audit des JWST-Befunds in IRAS 07251-0248 (OTA-SCI-0044, v1.2): García-Bernete et al. (Nature Astronomy 2026), der 'erste extragalaktische CH3-Nachweis', das Kohlenwasserstoff-Inventar und der 160-km/s-Ausstrom",
+  "question": "Quellengestützter Audit der als [R] geführten Realgrundlage von OTA-SCI-0044-2026-DE (Abschnitt '1. Realgrundlage (Kurzfassung)'), gepinnt auf die im Workspace vorliegende v1.2 (Status AKTIV, Stand 2026-09-25; Frontmatter ['R','T']; Realteil laut Revisionsvermerk vom 2026-11-25 nach DOC:KUE:KUE-SCI-0218-2026-DE ausgelagert; review.next 2027-11-25). Das Dokument ist ein Brückendokument zur AVI-Übertragung in OTA-FND-0012-2026-DE und trägt seinen gesamten externen Gehalt auf einer einzigen namentlichen Publikation und mehreren starken Neuheitsbehauptungen. (1) Quellenverifikation: Prüfe, ob García-Bernete et al., Nature Astronomy 2026, in dieser Form existiert – Titel, vollständige Autorschaft, Journal, Band, Artikelnummer, DOI, Publikationsdatum, Peer-Review-Status – und ob die Arbeit tatsächlich JWST-Spektroskopie des Kerns von IRAS 07251−0248 (z ≈ 0,088) berichtet. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zur JWST-Astrochemie in ULIRGs (z. B. die García-Bernete-JWST/PAH-Arbeiten, IRAS-07251−0248-Literatur aus ISO/Spitzer-Ära), ohne sie stillschweigend zu substituieren. (2) CH3-Nachweis: Prüfe die zentrale Neuheit 'erstmals das reaktive Methyl-Radikal (CH3) außerhalb der Milchstraße' – welche Übergänge (Rovibrationsbanden), welches Instrument (MIRI/NIRSpec), Absorptions- oder Emissionsnachweis, welche Säulendichte und Unsicherheit werden berichtet, und ist 'erster extragalaktischer CH3-Nachweis' die Formulierung der Arbeit oder eine Zuspitzung? Berichte frühere extragalaktische CH3-Suchen/-Grenzen. (3) Molekül-Inventar: Prüfe Benzol (C6H6), Methan (CH4), Acetylen (C2H2), Diacetylen (C4H2), Triacetylen (C6H2) und Wassereis – welche Spezies sind spektroskopisch detektiert, welche nur über Banden identifiziert bzw. modelliert, und wie verhalten sich die abgeleiteten Häufigkeiten zu den im Dokument behaupteten 'gängige theoretische Modelle deutlich übertreffenden' Konzentrationen? (4) Kinematik und [T]-Deutung: Prüfe die Angabe eines Ausstroms von rund 160 km/s und die [T]-Deutung, die Moleküle seien Bruchstücke von Staubkörnern und PAH, die durch kosmische Strahlung zerlegt werden; welche konkurrierenden Erklärungen (Schock-Anregung, AGN-/PDR-Chemie, Strahlungsfeld) diskutiert die Arbeit, und ist 'Bruchstücke von Staub/PAH' als Autorendeutung oder als gesicherter Mechanismus zu führen? (5) Grenzziehung: Prüfe, ob die im Dokument gezogene Grenze 'Ein Lebensnachweis ist das nicht' sachlich trägt und ob die Übertragung in das AVI-Framework (OTA-FND-0012) ausschließlich als Werkentscheidung zu behandeln ist. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Existenz einer peer-reviewten JWST-Spektroskopie von IRAS 07251−0248; Nachweis kleiner Kohlenwasserstoffe in einem ULIRG-Kern; Rotverschiebung und Ausstromkinematik als Messgrößen), die zu '[R] Quelleninhalt, Nachweisgrenze und Bezugsgröße offen' abzuschwächen sind (der 'erste extragalaktische CH3-Nachweis', die konkreten Häufigkeitsvergleiche, '160 km/s'), die als [T] zu führen sind (kosmische-Strahlungs-Zerlegung von Staub/PAH als dominanter Bildungsweg) und die [OFFEN] bleiben müssen (Übertragbarkeit auf die AVI-Deutung). Stelle fest, dass kein kanonischer Häufigkeitswert, keine kanonische Ausstromgeschwindigkeit und kein kanonischer Chemiemechanismus in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die AVI-Übertragung in OTA-FND-0012 als Autorenentscheidung, die KG-Kandidatenclaim-Vergabe, die Anschlusslogik an OTA-SCI-0019/OTA-SCI-0030/OTA-SCI-0035 sowie alle NOXIA-/OTA-Balancing-Werte. NICHT erneut zu erheben: die bereits nach KUE-SCI-0218 ausgelagerte Langfassung als solche – sie ist nur als bestehende Grenze zu zitieren; hier geht es um die unabhängige Verifikation der OTA-Kurzfassungsbehauptungen.",
+  "why_now": "Das Dokument trägt eine sehr starke Neuheitsbehauptung ('erstmals CH3 außerhalb der Milchstraße') als [R] und speist über OTA-FND-0012 die AVI-Übertragung; die Primärkennung wurde in der OTA-Queue nie unabhängig geprüft. KUE-SCI-0218 verfolgt laut review.reason nur JWST-Folgearbeiten, nicht die bibliographische und faktische Verifikation der Ursprungsbehauptung. Da die Brücke AKTIV und kanonisch weitergetragen wird, ist eine Verifikation vor dem nächsten Prüftermin 2027-11-25 sinnvoll.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "real_world_anchor": "JWST-Spektroskopie des ULIRG-Kerns IRAS 07251-0248 (z ≈ 0.088); García-Bernete et al., Nature Astronomy 2026; Nachweis von CH3, Benzol, Methan, Acetylen, Di-/Triacetylen und Wassereis; Ausstromkinematik ~160 km/s.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.8,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.7,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Für OTA-SCI-0044 existiert bislang kein RES-Eintrag in der OTA-Research-Queue. Die verwandte KUE-SCI-0218-Langfassung ist als Auslagerungsziel geführt, prüft aber nicht die Ursprungsbehauptung (Bibliographie, 'erster CH3-Nachweis', Häufigkeitsvergleich); der Audit hat damit einen materiell neuen, noch nicht bearbeiteten Gegenstand.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 344,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "ccf8d37be92729f8"
+}
