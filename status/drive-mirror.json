@@ -40,9 +40,9 @@
     }
   },
   "lastSync": {
-    "kueper.com": "41e3ddd88fa61ea27911165723ed1906d15dbe9d",
-    "overtime-archive.org": "20f1a6397a282201ced4002ec7fa0d538f718cea",
-    "kueper-ecosystem/reviews": "d752c4fd3ead7e6e8a2f6d2567ca3b9a5258c718"
+    "kueper.com": "b6796f677ac3afc2cd8aba2f1af8892b8bde8a89",
+    "overtime-archive.org": "0043b399bf3621cd33357b0b764e89791eef81de",
+    "kueper-ecosystem/reviews": "4bf59ab28dfdae1ee26c8eecdcba93f6af0e5ef2"
   },
   "documents": {
     "kueper-ecosystem/reviews/2026-10-29-KUE-SCI-0004-2026-DE.md": {
@@ -701,9 +701,9 @@
       "syncedAt": "2026-11-18"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0185-2026-de.md": {
-      "fileId": "1J1E9gu2PECjqvNOYuZOWKm6iS6puU1vXl8w27y8vJxA",
-      "hash": "7ed02ae8369558fbf89ed395d7dd9a2ecbd6ad2b",
-      "syncedAt": "2026-11-07"
+      "fileId": "1kC7HPlHoICyem25Erwr-QfszZg0nyGoKzjedscP1Mzo",
+      "hash": "b1d0aba7a82e7749ab312fd6c2efd4929b65d9f2",
+      "syncedAt": "2026-12-02"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0186-2026-de.md": {
       "fileId": "1f3cG5xdlrZTwVUqv6qxS97w8pTylLaX9c3wHUz0ecIc",
@@ -731,9 +731,9 @@
       "syncedAt": "2026-11-20"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0191-2026-de.md": {
-      "fileId": "1-i0vGfUnE1p6n1Fc61xsCwQAuQRK1W9H_BYKxa32ZHw",
-      "hash": "5522fd3d1d5862b893cd6cf018ba488719b83f40",
-      "syncedAt": "2026-12-01"
+      "fileId": "1fMHeUPAVzU_HK-QhHZ-KuILNUbgJz7bwV-Jm4YzanGU",
+      "hash": "adc24661a2290f50a6a004ee3fa9a70b0920ac99",
+      "syncedAt": "2026-12-02"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0192-2026-de.md": {
       "fileId": "1mJcGxObZ3vcfHuop1O6Q1njEjtOZvag582e011SOXnE",
@@ -1396,9 +1396,9 @@
       "syncedAt": "2026-11-01"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0006-2026-DE.md": {
-      "fileId": "1xVNmLK4tTGdJUxxlED-5o8RmtvPZcw7mgXSSEMGb9Cc",
-      "hash": "07c244a7341297a3f65a937fde5a6261555b6c5c",
-      "syncedAt": "2026-11-01"
+      "fileId": "1ItWxMY5SBT1LM2YWTwInMi_WGBovdMSRGH9VpPTBtuc",
+      "hash": "c428f7e650cd05d6d376a761ec9f5ef7dc9b7ee1",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0007-2026-DE.md": {
       "fileId": "1ZKnWeC9UqDMuXgMJeibt89HjWWW4xyKP1UNKiGqoVVI",
@@ -1756,9 +1756,9 @@
       "syncedAt": "2026-12-01"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0026-2048-DE.md": {
-      "fileId": "1qbsktlDwPDvbPR1BczqG3PK5wkqJKy-bajU_hFLtKMA",
-      "hash": "4767c94f1d91d24263eeb079d4ac4886fc90a8ce",
-      "syncedAt": "2026-11-27"
+      "fileId": "1Hbo5ibG99u6UolmHf0QW9kNfsMuUDhLdCRGI72o2SF4",
+      "hash": "481be3921902dc77b4f6ee750e90df768c5fc6a4",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0027-2025-DE.md": {
       "fileId": "1PWKHJrFQgodzpmjxboWD425DXzkU-jPZ-G4MyfH9Csk",
@@ -1766,9 +1766,9 @@
       "syncedAt": "2026-12-01"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0028-2025-DE.md": {
-      "fileId": "1HB8n4p89ud04bPR73sB5fuH488TOHK2J7I6OigJ6h2Y",
-      "hash": "bdafe0ba62409ab1733d613c4788b979efaae57d",
-      "syncedAt": "2026-12-01"
+      "fileId": "1ZaKvuh79pHwNXu_4yN8A1Eonr36KyWpqBYAJuJw_aCg",
+      "hash": "b618169e42bf88dd71f877b240569754c19f8b3e",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0029-2025-DE.md": {
       "fileId": "14RuC9gsbcjdd45zpXHqm08_QU29kJ95bVMGPThrGPe8",
@@ -1781,9 +1781,9 @@
       "syncedAt": "2026-11-28"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0030-2090-DE.md": {
-      "fileId": "1hnAFrNMBaat3tVb2qMzv_060xskfoBhF-KaNrxK1rFo",
-      "hash": "81f5f9031545194a4e82f9136603bc98bfdc9eff",
-      "syncedAt": "2026-11-27"
+      "fileId": "1GmF4jNIlUiSwnMURNGEKoT-Y_FgFwBxbvbW5_kLWCik",
+      "hash": "1f64edd70e83b48166347681a1551d1031bae50a",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0031-2024-DE.md": {
       "fileId": "1-UoaRB9Cz50Y3tYgzzJVVvODmIi3bhhso4TMQL2FGFc",
@@ -1801,19 +1801,19 @@
       "syncedAt": "2026-11-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0035-2026-DE.md": {
-      "fileId": "1heuvjfa3-nNVIitH962pScVJxy_M3LiNheltWLsn9pY",
-      "hash": "90ddd3c49f001754b2a688c88af83bc3e3894ad3",
-      "syncedAt": "2026-11-02"
+      "fileId": "169-xcn_vd50UTm6Bq17lf9yPkmGHoubcXCzSHLg7jb4",
+      "hash": "c3a743eb4625d29d8c3ee7ade5cf332f0a2aa460",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0036-2026-DE.md": {
-      "fileId": "1Ci5wDqKdAIKkk40-_hxZm6PBpY36UkkFNIvviTl6cSs",
-      "hash": "006f4c3fd6170cbacd72b84f83ef4f3e0a447f42",
-      "syncedAt": "2026-11-02"
+      "fileId": "16egsFWYHa2eFc8fsYWo9RMQ4DHSy7aUgzl3KC8PI8tM",
+      "hash": "fa28a34bbe3a78a6dea396e0d4c60b375b679d0e",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0037-2026-DE.md": {
-      "fileId": "1-HeQwRKvwmlTYQBcsOQPJdgTzi8bzhTqyDb4nvdaE2c",
-      "hash": "a7290943eecf92d8cba57a41eeaa101200196e9d",
-      "syncedAt": "2026-11-02"
+      "fileId": "1DNex3H4O_55qxoPD282LKGjb62dcRoj26vVKeTyDJf0",
+      "hash": "37d2cf70e426acbe3a9bd85ea16444ac7db63b98",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0038-2026-EN.md": {
       "fileId": "1RwxnTrTUKIbAVMI4Jj-LZgnlJBCh7uNjiDC41paMBT8",
@@ -1831,9 +1831,9 @@
       "syncedAt": "2026-11-25"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0043-2026-DE.md": {
-      "fileId": "1ZxBUZZ-OutdpKrqxsTRfEv5tLxe0CNAZl6bWvjS5LH8",
-      "hash": "d07191b7784acadcc664872c7597ce01581484e7",
-      "syncedAt": "2026-11-02"
+      "fileId": "1HfUCQbxEpU5wRM5HOAM3IvuY9W4hDduCdXLaY4BXrzQ",
+      "hash": "18c3197e5257574fee19acc39675b7480885ca4e",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0044-2026-DE.md": {
       "fileId": "1tuwiMUknJRv8r-azWaWQor01l1o5pjL0wBoi-Cf_Ejw",
@@ -1841,9 +1841,9 @@
       "syncedAt": "2026-11-26"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0045-2026-DE.md": {
-      "fileId": "1XTm8fA_uuvDdH8NnoSI9Jg69hEpD0Y5-8ld3EE4f5Tc",
-      "hash": "e34db55efbeed0cae0a846ea2f2ed2386a6f10af",
-      "syncedAt": "2026-11-26"
+      "fileId": "1-tkGZYKCgrtw6qpJZPsCSTA7UhvjXWa36PYfOqseSCI",
+      "hash": "58a0774e6d8482da931de002c1d9d9367c25c669",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0046-2026-DE.md": {
       "fileId": "1LLZnKUdMPrvehWbX65ln5iGznSd3upvfDMJAv-mrfcw",
@@ -1976,9 +1976,9 @@
       "syncedAt": "2026-12-01"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0091-2026-DE.md": {
-      "fileId": "1L_S9ywyn7jG5wO9wMNZ-c_O6pJkgIxInZcuKtSQVLXA",
-      "hash": "0346e52dd113bb251c00fdbb9bed7b0099efab26",
-      "syncedAt": "2026-11-08"
+      "fileId": "1bvyrN8arzrJZc6CI5wHxdzxPPTJ2ViMSWOsJG4cctBo",
+      "hash": "e8823535f5ab96947a7244d7b2fbc5c20da38771",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0092-2026-DE.md": {
       "fileId": "1tFi5h6-FTlfBIFmkR4Zl-cfzGij4zLz4_0DPWfN5EIs",
@@ -2001,9 +2001,9 @@
       "syncedAt": "2026-11-23"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0096-2026-DE.md": {
-      "fileId": "14aRAqTq-LwjeP9X9Ko_JSbZrAoKX060MTE8ASM7L7IM",
-      "hash": "40724eaedb1f30c9536a6be2c01ca1aa500d9fe1",
-      "syncedAt": "2026-11-30"
+      "fileId": "1W4CjJ2vzPcsrf3g0FbhI7peDjtANau2ccIhsIWRRHzM",
+      "hash": "ca0435c2a6b35398e4a90e6afdf84102c9044a03",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0097-2026-DE.md": {
       "fileId": "1qzKB3iVKZkhVEm9WqFN_hL5bJ_oRlgMGamTlt55W31k",
@@ -2296,9 +2296,9 @@
       "syncedAt": "2026-11-04"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0084-2026-DE.md": {
-      "fileId": "19_0Om8SMxaBuRexpZLeNSwl9rGLYsAea7BSTwRucb8w",
-      "hash": "6cd5f3f1e5fa472b4889c7e7be6ef9ecc8ddcd6d",
-      "syncedAt": "2026-11-30"
+      "fileId": "19-6NfoCpEdKqPCzEgFr5-XPr_RF6qE7QG41zau6RLf8",
+      "hash": "69b838056d250f7df7b72508a84c2e4bbfc12de0",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0085-2026-DE.md": {
       "fileId": "1cC44IV2qaIgHzeobcBME84FxKSplZXz0rx6Knzazbg8",
@@ -2336,9 +2336,9 @@
       "syncedAt": "2026-11-04"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0091-2026-DE.md": {
-      "fileId": "1jUUS9YfCjnatSS3iKDhXB63TCYA8NLdYXaCuc0Rz8Gg",
-      "hash": "3a4003480e411c3a2c4708545eba42976bad8364",
-      "syncedAt": "2026-11-04"
+      "fileId": "1ujKvqEoqMjY9DdfM1g2cGvCFPHiVOFP-Q9WKePjmkGE",
+      "hash": "53f184d1bbb2539708f9b9145cd03f1713d8cb2b",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0092-2026-DE.md": {
       "fileId": "1uWKS_uyfv4dGp9sTg1V0KmXgM-3Hxrv05J089B3tM_Y",
@@ -2371,9 +2371,9 @@
       "syncedAt": "2026-11-04"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0098-2026-DE.md": {
-      "fileId": "1ZG3RnS15O_4UUX68yqE_aMQ3Kd6pkvJ2ncmShEJkHM4",
-      "hash": "ff66ef0a367e2829522ccefa4b3ee9bfbb0e7db6",
-      "syncedAt": "2026-11-04"
+      "fileId": "1BIJq46OhgjwHtNx-OM6zZcfrpMWAqRjrVUHXBdTf5qo",
+      "hash": "c338778a13d606665ee22a69d63e7c6d0b58ae1c",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0099-2026-DE.md": {
       "fileId": "1nff3gGN9oBmGviojWfrc2-wxH-MCyk9vvjc6hdreq_A",
@@ -2381,9 +2381,9 @@
       "syncedAt": "2026-11-05"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0100-2026-DE.md": {
-      "fileId": "13B-gFjSXq16nlrwfphB5CvHkuuIb-_n58exuLb4btP4",
-      "hash": "a502458e0465d546a358ef5dd2c4e55295554834",
-      "syncedAt": "2026-11-05"
+      "fileId": "1XEUjf5C0OtDLCharHFsCTlbGaca2IZK-8IsCwEo2b-I",
+      "hash": "485b89961316a2d13887a79e04ec8907fcd2578d",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0101-2026-DE.md": {
       "fileId": "1qVowfqgNz28dgfcVCuRVQbhN-J8dQcGiqMmbStxBuzc",
@@ -2411,9 +2411,9 @@
       "syncedAt": "2026-11-05"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0106-2026-DE.md": {
-      "fileId": "1vE9kY9NBDLb0F100AHEKPFGfypJz82v2fKyqQe3pkFU",
-      "hash": "193b9db754ebfa9b3fdcefb8a52e7e8fb926fc41",
-      "syncedAt": "2026-11-05"
+      "fileId": "1W8oucQ5eo3O_oe74PbWs-CKphwe71F9n7cwtXVZwKbs",
+      "hash": "d572ddd9142b75f0d2ec069f53a694fd22a3afe7",
+      "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0107-2026-DE.md": {
       "fileId": "1PwGbEmyzo8uh7j_y_BWLiqKdSj7qDIPkIUgsHLkVi6Q",
@@ -2879,6 +2879,36 @@
       "fileId": "1crgYxytPWDCETbcVkajeTtcI2BxSgorVfhSW89Jgxgs",
       "hash": "6847672cf8bc2d8ecbad2d890c71f1d56d751c2f",
       "syncedAt": "2026-12-01"
+    },
+    "kueper.com/src/content/kue/sci/kue-sci-0235-2026-de.md": {
+      "fileId": "1jA5rO2--9DD-RZT6qw53c2dOAjkTCs0bcnC1fa0p2Fw",
+      "hash": "4e3bbb669035e95e4a5f845423a8d33006acde18",
+      "syncedAt": "2026-12-02"
+    },
+    "kueper.com/src/content/kue/sci/kue-sci-0234-2026-de.md": {
+      "fileId": "1a_IE4P2n3HD3Kl4_b78pFkgKCrFzez-U0O7BxuKKPug",
+      "hash": "463c989095d6a500b303ba9e89abfbd6481f2ba1",
+      "syncedAt": "2026-12-02"
+    },
+    "kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0037-2026-DE.md": {
+      "fileId": "1_olo3PQOntE5HifFqNSi9vnQixSHt6S7sIKlEJXqpMw",
+      "hash": "8fbef57ce0afd881cd16b45081d85df2655fe026",
+      "syncedAt": "2026-12-02"
+    },
+    "kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0035-2026-DE.md": {
+      "fileId": "1QGGSdJ2jZr6B475YOONI6pvlPZ9rbryfQqWOTQYji0c",
+      "hash": "84ee879c8c34ada46ad70abf7e2164ceb9c63a67",
+      "syncedAt": "2026-12-02"
+    },
+    "kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0036-2026-DE.md": {
+      "fileId": "15uDDZRAxrOjUgovnzC21hs0k31CnC7Z0l1HDI3Qp-Vs",
+      "hash": "5b6939930e7272813d4664d873c90debd86c18cd",
+      "syncedAt": "2026-12-02"
+    },
+    "kueper-ecosystem/reviews/2026-12-02-OTA-SCI-0043-2026-DE.md": {
+      "fileId": "1b5MjGVcqeKvMDAgb0ZKd6eulhfLGyTtJSPbFb4P5q5E",
+      "hash": "96286822967a4812c745e67ac8dd5d3cd865ae84",
+      "syncedAt": "2026-12-02"
     }
   },
   "altbestand": {
