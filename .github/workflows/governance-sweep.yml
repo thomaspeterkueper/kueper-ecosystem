@@ -24,84 +24,41 @@ jobs:
 
       - name: Run governance sweep
         id: sweep
-        run: python3 tools/governance/sweep.py
+        # --rolling-task: genau eine rollierende Datei
+        # external-tasks/open/ECO-OPS-governance-sweep.md statt täglich
+        # EXT-ECO-ECO-<Datum>-001.md (ECO-OPS-20261028-sweep-dedup, Thomas 02.12.2026).
+        run: python3 tools/governance/sweep.py --rolling-task
 
-      - name: Commit updated report
+      - name: Commit report and rolling task
         run: |
           set -euo pipefail
           git config user.name "KUEPER Governance Sweep Bot"
           git config user.email "governance-sweep-bot@users.noreply.github.com"
-          git add status/governance-sweep.json status/governance-sweep.md
+          # Nur der Bericht und die eine rollierende Datei (auch ihr Umzug nach done/).
+          for f in status/governance-sweep.json status/governance-sweep.md \
+                   external-tasks/open/ECO-OPS-governance-sweep.md \
+                   external-tasks/done/ECO-OPS-governance-sweep.md; do
+            if [ -e "$f" ] || git ls-files --error-unmatch -- "$f" >/dev/null 2>&1; then
+              git add -A -- "$f"
+            fi
+          done
           if git diff --cached --quiet; then
-            echo "No change in report."
+            echo "No change in report or rolling task."
           else
             git commit -m "chore(governance-sweep): update report $(date -u +%Y-%m-%d)"
             git push
           fi
 
-      - name: File task for new findings
-        if: steps.sweep.outputs.has_new_findings == 'true'
+      # Heartbeat (ECO-OPS-20261028-heartbeats): ohne Secret wirkungslos.
+      - name: Heartbeat
+        if: always()
         env:
-          GH_TOKEN: ${{ secrets.KUEPER_BOT_TOKEN }}
+          HEARTBEAT_GOVERNANCE_SWEEP: ${{ secrets.HEARTBEAT_GOVERNANCE_SWEEP }}
+          JOB_STATUS: ${{ job.status }}
         run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import json, datetime, subprocess, pathlib
-
-          findings = json.loads(pathlib.Path(".governance-sweep-new-findings.json").read_text())
-          today = datetime.date.today().isoformat().replace("-", "")
-
-          lines = [
-              "---",
-              f"id: EXT-ECO-ECO-{today}-001",
-              "title: Governance-Sweep — neue Funde",
-              "status: open",
-              "source: ECO",
-              "target: ECO",
-              f"created: {datetime.date.today().isoformat()}",
-              "requested_by: T.P.K.",
-              "priority: low",
-              "affects: [ECO]",
-              "supersedes: []",
-              "---",
-              "",
-              f"# EXT-ECO-ECO-{today}-001 — Governance-Sweep: neue Funde",
-              "",
-              "## Anlass",
-              "",
-              "Automatischer täglicher Governance-Sweep (`tools/governance/sweep.py`, "
-              "ECO-ARC-0027/0034: reine Beobachtung, keine automatische Entscheidung) "
-              "hat neue, bisher nicht gemeldete Auffälligkeiten gefunden.",
-              "",
-              "## Gewünschte Änderung",
-              "",
-              "Punkte in `status/governance-sweep.md` prüfen und bei Bedarf entscheiden. "
-              "Neu seit dem letzten Lauf:",
-              "",
-          ]
-          for f in findings:
-              lines.append(f"- **[{f['severity']}] {f['category']}**: {f['message']}")
-          lines += [
-              "",
-              "## Begründung",
-              "",
-              "Der Sweep entscheidet nichts selbst (ECO-ARC-0027 §3: operational/domain/"
-              "fundamental-Grenze) — er macht nur sichtbar, was sonst unbemerkt bliebe.",
-              "",
-              "## Betroffene Repositories",
-              "",
-              "- `kueper-ecosystem` (und je nach Fund weitere, siehe Bericht)",
-              "",
-              "## Erwartetes Ergebnis",
-              "",
-              "Jeder gelistete Punkt ist geprüft und entweder behoben, bewusst zurückgestellt, "
-              "oder als Falschmeldung erkannt (dann bitte den Check in `tools/governance/"
-              "sweep.py` anpassen).",
-              "",
-          ]
-          path = pathlib.Path(f"external-tasks/open/EXT-ECO-ECO-{today}-001.md")
-          path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-          subprocess.run(["git", "add", str(path)], check=True)
-          subprocess.run(["git", "commit", "-m", f"chore(governance-sweep): file new-findings task {today}"], check=True)
-          subprocess.run(["git", "push"], check=True)
-          PY
+          [ -f tools/ops/heartbeat.sh ] || exit 0
+          case "$JOB_STATUS" in
+            success) bash tools/ops/heartbeat.sh HEARTBEAT_GOVERNANCE_SWEEP ;;
+            failure) bash tools/ops/heartbeat.sh HEARTBEAT_GOVERNANCE_SWEEP fail ;;
+            *) echo "heartbeat: Job $JOB_STATUS – kein Ping" ;;
+          esac

@@ -62,3 +62,25 @@ GH_TOKEN=<token> python3 tools/ops/weekly_health.py [--alert-file external-tasks
 
 Schreibt `status/health-weekly.md` und `status/health-weekly.json`; die
 Alert-Task wird überschrieben bzw. entfernt, sobald nichts mehr auffällt.
+
+Workflows seit 02.12.2026: `.github/workflows/weekly-health.yml` (montags
+05:17 UTC) und `.github/workflows/credential-health.yml` (täglich 05:41 UTC).
+
+`ops/heartbeat.sh` – Heartbeat-Ping aus Workflows; ohne Secret wirkungslos
+(`docs/operations/heartbeats.md`).
+
+`ops/enable-security.sh` – schaltet in den öffentlichen Repos Dependabot,
+Secret-Scanning mit Push-Schutz und CodeQL-Standard-Setup ein; `--dry-run`
+zeigt nur den Stand (ECO-OPS-20261028-security-baseline,
+`docs/operations/SECURITY_BASELINE.md`). Wird von Thomas ausgeführt.
+
+`ops/backup/` – Offsite-Sicherung, Restore-Drill und Git-Spiegel
+(ECO-OPS-20261028-offsite-backup, `docs/operations/RESTORE.md`), aufgerufen von
+`offsite-backup.yml`, `restore-drill.yml` und `git-mirror.yml`.
+
+## governance
+
+`governance/sweep.py` – täglicher Governance-Sweep. Mit `--rolling-task` pflegt
+er genau eine Sammel-Task `external-tasks/open/ECO-OPS-governance-sweep.md`
+und verschiebt sie nach `done/`, sobald keine Funde mehr bestehen
+(ECO-OPS-20261028-sweep-dedup).

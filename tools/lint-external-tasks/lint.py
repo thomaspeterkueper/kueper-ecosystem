@@ -9,6 +9,12 @@ Prueft eine kanonische External-Task-Datei:
   4. id im Frontmatter passt zum Dateinamen
   5. source != target
 
+Interne Betriebs-Tasks des Control Plane (``ECO-OPS-*.md``, Ergaenzung zu
+ECO-ARC-0006 vom 02.12.2026) folgen eigenen, schlankeren Regeln: Dateiname
+``ECO-OPS-<Kennung>.md``, id = Dateiname, Frontmatter mit id/title/status/
+created/requested_by, Sektionen ``## Anlass`` und ``## Gewünschte Änderung``;
+source/target entfallen (der Task bleibt im Control Plane).
+
 Nutzung:
   python3 tools/lint-external-tasks/lint.py <datei.md> [<datei2.md> ...]
   python3 tools/lint-external-tasks/lint.py --all <repo-root>
@@ -26,6 +32,11 @@ ID_RE = re.compile(
     r"^EXT-(ECO|KG|SSF|NOXIA|NXU|MISH|OMNI|AVI|CONTRA|ARCH|ENDIA|ZEREYA|DAVARU|FLHERM|RESETH|BW|ENG|KUE|OTA|TKD|PROD)-(ECO|KG|SSF|NOXIA|NXU|MISH|OMNI|AVI|CONTRA|ARCH|ENDIA|ZEREYA|DAVARU|FLHERM|RESETH|BW|ENG|KUE|OTA|TKD|PROD)-\d{8}-\d{3}$"
 )
 REQUIRED_FM = ["id", "status", "source", "target", "created", "requested_by"]
+
+# Interne Betriebs-Tasks des Control Plane (Ergaenzung zu ECO-ARC-0006, 02.12.2026)
+OPS_FILENAME_RE = re.compile(r"^ECO-OPS-[A-Za-z0-9][A-Za-z0-9-]*\.md$")
+OPS_REQUIRED_FM = ["id", "title", "status", "created", "requested_by"]
+OPS_REQUIRED_SECTIONS = ["## Anlass", "## Gewünschte Änderung"]
 STATUS = {"open", "done", "rejected", "parked"}
 PRIORITY = {"low", "medium", "high", "critical"}
 REQUIRED_SECTIONS = [
@@ -66,9 +77,47 @@ def parse_frontmatter(text):
     return fm, body
 
 
+def is_ops_task(name):
+    return name.startswith("ECO-OPS-")
+
+
+def lint_ops_file(path, name):
+    """Regeln fuer interne ECO-OPS-*-Tasks (ohne source/target)."""
+    errors = []
+    if not OPS_FILENAME_RE.match(name):
+        errors.append(f"Dateiname folgt nicht ECO-OPS-<Kennung>.md: {name}")
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    fm, body = parse_frontmatter(text)
+    if fm is None:
+        errors.append("Kein YAML-Frontmatter (--- ... ---) am Dateianfang.")
+        return errors
+    for k in OPS_REQUIRED_FM:
+        if k not in fm:
+            errors.append(f"Frontmatter-Pflichtfeld fehlt: {k}")
+    fid = fm.get("id", "")
+    if fid and fid != name[:-3]:
+        errors.append(f"id ({fid}) != Dateiname ({name[:-3]})")
+    if fm.get("status") not in STATUS:
+        errors.append(f"status ungueltig: {fm.get('status')}")
+    for key in ("source", "target"):
+        if key in fm and fm[key] not in CODES:
+            errors.append(f"{key} ungueltig: {fm[key]}")
+    if "priority" in fm and fm["priority"] not in PRIORITY:
+        errors.append(f"priority ungueltig: {fm['priority']}")
+    if "created" in fm and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(fm["created"])):
+        errors.append(f"created ist kein ISO-Datum: {fm['created']}")
+    for sec in OPS_REQUIRED_SECTIONS:
+        if sec not in body:
+            errors.append(f"Pflicht-Sektion fehlt: {sec}")
+    return errors
+
+
 def lint_file(path):
     errors = []
     name = os.path.basename(path)
+    if is_ops_task(name):
+        return lint_ops_file(path, name)
     if not FILENAME_RE.match(name):
         errors.append(f"Dateiname folgt nicht EXT-SOURCE-TARGET-YYYYMMDD-NNN.md: {name}")
 

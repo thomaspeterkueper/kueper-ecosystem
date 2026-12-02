@@ -1,0 +1,112 @@
+name: KUEPER Restore Drill
+
+# Monatlicher Wiederherstellungstest der Offsite-Sicherung
+# (ECO-OPS-20261028-offsite-backup, freigegeben von Thomas am 02.12.2026).
+# Prüft den jüngsten Stand in R2, spielt einen Dump in ein temporäres Postgres
+# im Runner ein und vergleicht Zeilenzahlen mit der Quelle. Ergebnis:
+# status/restore-drill.md. Ohne BACKUP_R2_*-Secrets übersprungen.
+# Optional BACKUP_AGE_DRILL_IDENTITY: privater Schlüssel eines eigenen
+# Drill-Empfängers (nicht der Offline-Hauptschlüssel); ohne ihn wird ein
+# frischer Dump mit denselben Parametern getestet.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "37 3 4 * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kueper-restore-drill
+  cancel-in-progress: false
+
+jobs:
+  drill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: drill
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      BACKUP_R2_ACCOUNT_ID: ${{ secrets.BACKUP_R2_ACCOUNT_ID }}
+      BACKUP_R2_ACCESS_KEY_ID: ${{ secrets.BACKUP_R2_ACCESS_KEY_ID }}
+      BACKUP_R2_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_R2_SECRET_ACCESS_KEY }}
+      BACKUP_R2_BUCKET: ${{ secrets.BACKUP_R2_BUCKET }}
+    steps:
+      - name: Check configuration
+        id: cfg
+        run: |
+          missing=""
+          for name in BACKUP_R2_ACCOUNT_ID BACKUP_R2_ACCESS_KEY_ID BACKUP_R2_SECRET_ACCESS_KEY BACKUP_R2_BUCKET; do
+            [ -n "${!name:-}" ] || missing="$missing $name"
+          done
+          if [ -n "$missing" ]; then
+            echo "Restore-Drill nicht konfiguriert – übersprungen (fehlt:$missing)."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout control plane
+        if: steps.cfg.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+
+      - name: Install pg tools 17, age and rclone
+        if: steps.cfg.outputs.enabled == 'true'
+        run: bash tools/ops/backup/install-tools.sh
+
+      - name: Run restore drill
+        id: drill
+        if: steps.cfg.outputs.enabled == 'true'
+        continue-on-error: true
+        env:
+          RESTORE_PG_URL: postgresql://postgres:drill@localhost:5432/postgres
+          BACKUP_DB_URL_NOXIA: ${{ secrets.BACKUP_DB_URL_NOXIA }}
+          BACKUP_DB_URL_KG: ${{ secrets.BACKUP_DB_URL_KG }}
+          BACKUP_DB_URL_SSF: ${{ secrets.BACKUP_DB_URL_SSF }}
+          BACKUP_AGE_DRILL_IDENTITY: ${{ secrets.BACKUP_AGE_DRILL_IDENTITY }}
+        run: bash tools/ops/backup/restore-drill.sh status/restore-drill.md
+
+      - name: Commit drill report
+        if: steps.cfg.outputs.enabled == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "KUEPER Restore Drill Bot"
+          git config user.email "restore-drill-bot@users.noreply.github.com"
+          [ -e status/restore-drill.md ] || exit 0
+          git add -- status/restore-drill.md
+          if git diff --cached --quiet; then
+            echo "Bericht unverändert."
+          else
+            git commit -m "chore(restore-drill): Bericht $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Fail on drill problem
+        if: steps.drill.outcome == 'failure'
+        run: |
+          echo "::error::Restore-Drill nicht bestanden – siehe status/restore-drill.md"
+          exit 1
+
+      - name: Heartbeat
+        if: always() && steps.cfg.outputs.enabled == 'true'
+        env:
+          HEARTBEAT_RESTORE_DRILL: ${{ secrets.HEARTBEAT_RESTORE_DRILL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -f tools/ops/heartbeat.sh ] || exit 0
+          case "$JOB_STATUS" in
+            success) bash tools/ops/heartbeat.sh HEARTBEAT_RESTORE_DRILL ;;
+            failure) bash tools/ops/heartbeat.sh HEARTBEAT_RESTORE_DRILL fail ;;
+            *) echo "heartbeat: Job $JOB_STATUS – kein Ping" ;;
+          esac

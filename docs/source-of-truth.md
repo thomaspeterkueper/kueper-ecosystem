@@ -38,6 +38,7 @@ Kein Repository darf fremde Domänen stillschweigend kanonisieren.
 | NOXIA-Unlocks und Gameplay-Anwendung | `noxiagame` |
 | Autorenwebsite und öffentliche Werkdarstellung | `thomas-kueper.de` |
 | Fiktionale Archiv- und Werkbezüge | `overtime-archive.org` |
+| Produktportfolio, Produktanforderungen, Produktreife und Produkt-IDs `PROD-NNNN` | `kueper-products` (ECO-ARC-0035, ECO-ARC-0040); Engineering↔Products-Grenze: `docs/architecture/KUEPER_PRODUCTS_ROUTING.md` |
 
 ## 4. Referenzieren ist erlaubt
 
@@ -98,3 +99,7 @@ Mögliche Rolle:
 - referenzierbar durch KG, SSF, NOXIA und KUE.
 
 Bis zur Entscheidung bleiben fachliche Grundlagen dort, wo sie ausdrücklich angelegt werden, ohne automatische systemweite Kanonisierung.
+
+## Revisionen
+
+- 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).

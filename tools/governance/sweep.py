@@ -21,7 +21,10 @@ A finding is only turned into an External Task in this repository's own
 inbox if its stable id was not already present in the previous run's
 report -- repeat sweeps of an unresolved issue do not spam new tasks.
 
-That escalation path is itself an EXT-ECO-ECO-<date>-001.md file in this
+Since 02.12.2026 (ECO-OPS-20261028-sweep-dedup) the escalation path is one
+rolling file, external-tasks/open/ECO-OPS-governance-sweep.md, which is
+updated in place (``--rolling-task``) and moved to done/ once the sweep has no
+findings left. Before that it was an EXT-ECO-ECO-<date>-001.md file in this
 repository's open/ inbox, so the sweep must not report its own escalation
 artifacts back to itself: each run would otherwise escalate the previous
 run's escalation (observed as a daily chain from 2026-09-24 to 2026-10-10).
@@ -50,6 +53,12 @@ REGISTRY_SCHEMA = ROOT / "schemas" / "project-registry.schema.json"
 DECISIONS = ROOT / "decisions"
 STATUS_JSON = ROOT / "status" / "governance-sweep.json"
 STATUS_MD = ROOT / "status" / "governance-sweep.md"
+ROLLING_TASK_ID = "ECO-OPS-governance-sweep"
+ROLLING_OPEN = ROOT / "external-tasks" / "open" / f"{ROLLING_TASK_ID}.md"
+ROLLING_DONE = ROOT / "external-tasks" / "done" / f"{ROLLING_TASK_ID}.md"
+FINDINGS_START = "<!-- sweep-findings:start -->"
+FINDINGS_END = "<!-- sweep-findings:end -->"
+SEVERITY_ORDER = {"error": 0, "warning": 1, "info": 2}
 CONTROL_PLANE_REPO = "thomaspeterkueper/kueper-ecosystem"
 API = "https://api.github.com"
 
@@ -334,6 +343,102 @@ def render_markdown(result: SweepResult) -> str:
     return "\n".join(lines) + "\n"
 
 
+# --------------------------------------------------------------------------
+# Rollierende Sammel-Task (ECO-OPS-20261028-sweep-dedup)
+# --------------------------------------------------------------------------
+
+def _first_seen(existing: str | None) -> dict[str, str]:
+    """Map finding id -> date first listed, read from an existing rolling file."""
+    seen: dict[str, str] = {}
+    if not existing:
+        return seen
+    for m in re.finditer(r"\(seit (\d{4}-\d{2}-\d{2})\).*<!-- id:([0-9a-f]+) -->", existing):
+        seen[m.group(2)] = m.group(1)
+    return seen
+
+
+def _findings_block(text: str | None) -> str | None:
+    if not text or FINDINGS_START not in text or FINDINGS_END not in text:
+        return None
+    return text.split(FINDINGS_START, 1)[1].split(FINDINGS_END, 1)[0].strip()
+
+
+def render_findings_block(findings: list[Finding], existing: str | None, today: str) -> str:
+    seen = _first_seen(existing)
+    ordered = sorted(findings, key=lambda f: (SEVERITY_ORDER.get(f.severity, 9), f.category, f.message))
+    return "\n".join(
+        f"- **[{f.severity}] {f.category}** (seit {seen.get(f.id, today)}): {f.message} <!-- id:{f.id} -->"
+        for f in ordered
+    )
+
+
+def render_rolling_task(block: str, created: str, today: str, status: str = "open") -> str:
+    lines = [
+        "---",
+        f"id: {ROLLING_TASK_ID}",
+        "title: Governance-Sweep – offene Funde (rollierend)",
+        f"status: {status}",
+        f"created: {created}",
+        "requested_by: tools/governance/sweep.py",
+        "priority: low",
+        "type: operations / governance",
+        "---",
+        "",
+        f"# {ROLLING_TASK_ID} – Governance-Sweep: offene Funde",
+        "",
+        "## Anlass",
+        "",
+        "Rollierende Sammel-Task des täglichen Governance-Sweeps (`tools/governance/sweep.py`, "
+        "ECO-ARC-0027/0034: reine Beobachtung, keine automatische Entscheidung). Sie wird bei "
+        "jedem Lauf aktualisiert statt neu angelegt und nach `external-tasks/done/` verschoben, "
+        "sobald der Sweep keine Funde mehr meldet (ECO-OPS-20261028-sweep-dedup).",
+        "",
+        f"Zuletzt geändert: {today}. Vollständiger Bericht: `status/governance-sweep.md`.",
+        "",
+        "## Gewünschte Änderung",
+        "",
+        "Jeden Punkt prüfen und beheben, bewusst zurückstellen oder als Falschmeldung "
+        "erkennen (dann den Check in `tools/governance/sweep.py` anpassen):",
+        "",
+        FINDINGS_START,
+        block,
+        FINDINGS_END,
+        "",
+        "## Erwartetes Ergebnis",
+        "",
+        "Der Sweep meldet keine Funde mehr; die Datei wandert dann von selbst nach `done/`.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def update_rolling_task(findings: list[Finding], today: str,
+                        open_path: Path = ROLLING_OPEN, done_path: Path = ROLLING_DONE) -> str:
+    """Pflegt genau eine rollierende Datei. Rückgabe: written | unchanged | closed | none."""
+    existing = open_path.read_text(encoding="utf-8") if open_path.exists() else None
+    if not findings:
+        if existing is None:
+            return "none"
+        created = re.search(r"^created:\s*(\S+)", existing, re.MULTILINE)
+        text = render_rolling_task(_findings_block(existing) or "", created.group(1) if created else today,
+                                   today, status="done")
+        text += f"\n## Erledigt\n\nStatus: done\nErledigt: {today} (Governance-Sweep: keine Funde mehr)\n"
+        done_path.parent.mkdir(parents=True, exist_ok=True)
+        done_path.write_text(text, encoding="utf-8")
+        open_path.unlink()
+        return "closed"
+    block = render_findings_block(findings, existing, today)
+    if existing is not None and _findings_block(existing) == block:
+        return "unchanged"
+    created = today
+    if existing:
+        m = re.search(r"^created:\s*(\S+)", existing, re.MULTILINE)
+        created = m.group(1) if m else today
+    open_path.parent.mkdir(parents=True, exist_ok=True)
+    open_path.write_text(render_rolling_task(block, created, today), encoding="utf-8")
+    return "written"
+
+
 def main() -> int:
     result = SweepResult(generated_at=datetime.now(timezone.utc).isoformat())
 
@@ -378,6 +483,9 @@ def main() -> int:
     STATUS_MD.write_text(render_markdown(result), encoding="utf-8")
 
     print(f"{len(result.findings)} Fund(e), davon {len(new_findings)} neu seit letztem Lauf.")
+    if "--rolling-task" in sys.argv[1:]:
+        state = update_rolling_task(result.findings, result.generated_at[:10])
+        print(f"Rollierende Task {ROLLING_TASK_ID}: {state}")
     for f in new_findings:
         print(f"  NEU [{f.severity}] {f.category}: {f.message}")
 

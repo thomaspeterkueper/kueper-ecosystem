@@ -1,0 +1,58 @@
+name: KUEPER Weekly Health Report
+
+# Wöchentlicher Gesundheitsbericht (ECO-OPS-20261028-weekly-health,
+# freigegeben von Thomas am 02.12.2026). Nur lesend gegenüber allen Repos;
+# geschrieben werden ausschließlich status/health-weekly.md,
+# status/health-weekly.json und die rollierende Alert-Task
+# external-tasks/open/ECO-OPS-health-alert.md. Task-Bus-Kennzahlen entfallen
+# (Thomas, 02.12.2026).
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "17 5 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kueper-weekly-health
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout control plane
+        uses: actions/checkout@v4
+
+      - name: Build weekly health report
+        env:
+          # Nur zum Lesen der übrigen Repos; fehlt das Secret, entfallen die
+          # GitHub-Kennzahlen und der Bericht weist sie als „nicht erhoben“ aus.
+          GH_TOKEN: ${{ secrets.KUEPER_BOT_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 tools/ops/weekly_health.py \
+            --out-md status/health-weekly.md \
+            --out-json status/health-weekly.json \
+            --alert-file external-tasks/open/ECO-OPS-health-alert.md
+
+      - name: Commit report and alert task
+        run: |
+          set -euo pipefail
+          git config user.name "KUEPER Weekly Health Bot"
+          git config user.email "weekly-health-bot@users.noreply.github.com"
+          for f in status/health-weekly.md status/health-weekly.json \
+                   external-tasks/open/ECO-OPS-health-alert.md; do
+            if [ -e "$f" ] || git ls-files --error-unmatch -- "$f" >/dev/null 2>&1; then
+              git add -A -- "$f"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No change in weekly health report."
+          else
+            git commit -m "chore(weekly-health): Bericht $(date -u +%Y-%m-%d)"
+            git push
+          fi

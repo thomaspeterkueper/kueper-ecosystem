@@ -1,7 +1,7 @@
 # Secrets-Inventur
 
 ```
-Stand:   13.11.2026 – erste Fassung (ECO-OPS-20261028-secret-health)
+Stand:   02.12.2026 – Heartbeat-, Backup- und Spiegel-Secrets ergänzt (Thomas-Entscheidung 02.12.2026); 13.11.2026 erste Fassung (ECO-OPS-20261028-secret-health)
 Pflege:  bei jedem neuen, umbenannten oder entfernten Secret
 ```
 
@@ -15,12 +15,30 @@ Felder „Ablauf“ und „Rechteumfang“ sind nur dort eingetragen, wo sie aus
 
 | Secret | Zweck | Nutzende Workflows (aktiv) | Nutzende Workflows (abgeschaltet) | Anbieter | Rechteumfang | Ablauf | Erneuert durch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `KUEPER_BOT_TOKEN` | Schreib-/Lesezugriff auf die registrierten Repos (Routing, Sweep, Audit, Branch-Hygiene) | `autonomous-loop.yml`, `governance-sweep.yml`, `branch-hygiene-dry-run.yml`, `ota-tech-object-audit.yml`, `scion-science-handoff-tests.yml`, `targeted-research.yml` | `agent-worker-v7.yml`, `canon-conflict-loop.yml`, `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml`, `pr-review-agent.yml` | GitHub (PAT) | offen – Thomas (fine-grained? welche Repos?) | offen – Thomas | Thomas |
+| `KUEPER_BOT_TOKEN` | Schreib-/Lesezugriff auf die registrierten Repos (Routing, Sweep, Audit, Branch-Hygiene, Gesundheitsbericht, Spiegel) | `autonomous-loop.yml`, `governance-sweep.yml`, `branch-hygiene-dry-run.yml`, `ota-tech-object-audit.yml`, `scion-science-handoff-tests.yml`, `targeted-research.yml`, `weekly-health.yml`, `credential-health.yml`, `git-mirror.yml` | `agent-worker-v7.yml`, `canon-conflict-loop.yml`, `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml`, `pr-review-agent.yml` | GitHub (PAT) | offen – Thomas (fine-grained? welche Repos?) | offen – Thomas | Thomas |
 | `KUEPER_WORKFLOW_TOKEN` | Workflow-Dispatch aus dem Agent Worker | – | `agent-worker-v7.yml` | GitHub (PAT) | offen – Thomas | offen – Thomas | Thomas |
 | `DEEPSEEK_API_KEY` | Sprachmodell-Aufrufe (Worker, Review, Recherche) | `targeted-research.yml` (manuell) | `agent-worker-v7.yml`, `canon-conflict-loop.yml`, `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml`, `pr-review-agent.yml` | DeepSeek | API-Schlüssel, Guthaben vorab | kein Ablauf, aber Guthaben (402 bei leerem Konto) | Thomas |
 | `AI_GATEWAY_API_KEY` | Vercel AI Gateway (Recherche mit Exa, `tools/research/agent-with-exa.mjs`) | `exa-gateway-smoke.yml`, `targeted-research.yml` | `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml` | Vercel | Gateway-Schlüssel, Guthaben vorab | kein Ablauf bekannt, aber Guthaben | Thomas |
 | `SUPABASE_URL` | Adresse des Task-Bus-Projekts (`ecosystem.*`) | `autonomous-loop.yml` | `agent-worker-v7.yml`, `pr-review-agent.yml` | Supabase | kein Geheimnis im engeren Sinn, aber als Secret geführt | – | – |
 | `SUPABASE_SECRET_KEY` | Server-Schlüssel für den Task-Bus | `autonomous-loop.yml` | `agent-worker-v7.yml`, `pr-review-agent.yml` | Supabase | volle Datenbankrechte (Secret Key umgeht RLS) | offen – Thomas | Thomas |
+
+`credential-health.yml` (seit 02.12.2026) liest außerdem `KUEPER_WORKFLOW_TOKEN`, `DEEPSEEK_API_KEY`, `AI_GATEWAY_API_KEY`, `SUPABASE_URL` und `SUPABASE_SECRET_KEY`, nur zur Prüfung.
+
+### Seit 02.12.2026 vorbereitet, noch nicht angelegt (Owner-Handlung)
+
+Alle folgenden Secrets sind optional: Fehlt eines, überspringt der Workflow den betreffenden Schritt ohne Fehler.
+
+| Secret | Zweck | Nutzende Workflows | Anbieter | Rechteumfang | Request |
+| --- | --- | --- | --- | --- | --- |
+| `HEARTBEAT_GOVERNANCE_SWEEP` | Heartbeat-URL | `governance-sweep.yml` | Heartbeat-Dienst | nur Ping | ECO-OPS-20261028-heartbeats |
+| `HEARTBEAT_AUTONOMOUS_LOOP` | Heartbeat-URL | `autonomous-loop.yml` | Heartbeat-Dienst | nur Ping | ECO-OPS-20261028-heartbeats |
+| `HEARTBEAT_OTA_AUDIT` | Heartbeat-URL | `ota-tech-object-audit.yml` | Heartbeat-Dienst | nur Ping | ECO-OPS-20261028-heartbeats |
+| `HEARTBEAT_OFFSITE_BACKUP`, `HEARTBEAT_RESTORE_DRILL`, `HEARTBEAT_GIT_MIRROR` | Heartbeat-URLs | `offsite-backup.yml`, `restore-drill.yml`, `git-mirror.yml` | Heartbeat-Dienst | nur Ping | ECO-OPS-20261028-offsite-backup |
+| `BACKUP_R2_ACCOUNT_ID`, `BACKUP_R2_ACCESS_KEY_ID`, `BACKUP_R2_SECRET_ACCESS_KEY`, `BACKUP_R2_BUCKET` | Ablage der Sicherungen | `offsite-backup.yml`, `restore-drill.yml` | Cloudflare R2 | Schreib-/Leserecht nur auf den Backup-Bucket | ECO-OPS-20261028-offsite-backup |
+| `BACKUP_AGE_RECIPIENT` | öffentliche(r) age-Schlüssel für die Verschlüsselung; der private Hauptschlüssel bleibt offline | `offsite-backup.yml` | – | kein Geheimnis im engeren Sinn | ECO-OPS-20261028-offsite-backup |
+| `BACKUP_AGE_DRILL_IDENTITY` | optional: privater Schlüssel eines eigenen Drill-Empfängers (sein öffentlicher Teil steht zusätzlich in `BACKUP_AGE_RECIPIENT`) | `restore-drill.yml` | – | entschlüsselt alle damit verschlüsselten Dumps | ECO-OPS-20261028-offsite-backup |
+| `BACKUP_DB_URL_NOXIA`, `BACKUP_DB_URL_KG`, `BACKUP_DB_URL_SSF` | Verbindung je Supabase-Projekt mit eigenem lesendem Backup-Nutzer | `offsite-backup.yml`, `restore-drill.yml` | Supabase | nur lesend | ECO-OPS-20261028-offsite-backup |
+| `MIRROR_REMOTE_URL` | Basis-URL des Spiegel-Hosts mit Push-Zugang | `git-mirror.yml` | Spiegel-Host (offen – Thomas) | Push auf die Spiegel-Repos | ECO-OPS-20261028-offsite-backup |
 
 Automatisch von GitHub gestellt und nicht zu pflegen: `GITHUB_TOKEN`.
 
@@ -40,7 +58,7 @@ Secrets der übrigen registrierten Repos (z. B. `noxiagame` mit Vercel- und Supa
 
 ## Prüfung
 
-`tools/ops/credential_health.py` prüft die Secrets der Control Plane ohne Werte auszugeben (Status, Ablaufdatum, Restguthaben) – siehe dort. Ein täglicher Workflow dafür ist noch nicht eingerichtet (ECO-OPS-20261028-secret-health, Rückfrage).
+`tools/ops/credential_health.py` prüft die Secrets der Control Plane ohne Werte auszugeben (Status, Ablaufdatum, Restguthaben) – siehe dort. Seit 02.12.2026 läuft es täglich über `.github/workflows/credential-health.yml`; bei einem Problem schlägt der Lauf fehl und pflegt `external-tasks/open/ECO-OPS-credential-alert.md`.
 
 ## Bekannte Altlasten
 

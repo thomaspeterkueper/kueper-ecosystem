@@ -1,0 +1,44 @@
+name: External Tasks Lint
+
+# Prüft bei Pull Requests die geänderten offenen und geparkten External Tasks
+# gegen ECO-ARC-0006 (inkl. Ergänzung für interne ECO-OPS-*-Tasks vom
+# 02.12.2026). Nur lesend. Archivierte Tasks in done/ und rejected/ werden
+# nicht geprüft – dort liegen Altformate, die ECO-ARC-0006 nicht rückwirkend
+# umschreibt. ECO-OPS-20261028-sweep-dedup, freigegeben von Thomas am 02.12.2026.
+
+on:
+  pull_request:
+    paths:
+      - "external-tasks/**"
+      - "tools/lint-external-tasks/**"
+      - ".github/workflows/external-tasks-lint.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Linter tests
+        run: python3 -m unittest tools/lint-external-tasks/test_lint.py
+
+      - name: Lint changed open and parked tasks
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          mapfile -t files < <(git diff --name-only --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA" -- \
+            'external-tasks/open/*.md' 'external-tasks/parked/*.md' | grep -v '/README\.md$' || true)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "Keine geänderten offenen oder geparkten Tasks."
+            exit 0
+          fi
+          python3 tools/lint-external-tasks/lint.py "${files[@]}"

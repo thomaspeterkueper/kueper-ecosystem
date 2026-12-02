@@ -106,3 +106,17 @@ jobs:
             ecosystem-outbox-cleanup-report.json
           if-no-files-found: ignore
           retention-days: 30
+
+      # Heartbeat (ECO-OPS-20261028-heartbeats): ohne Secret wirkungslos.
+      - name: Heartbeat
+        if: always()
+        env:
+          HEARTBEAT_AUTONOMOUS_LOOP: ${{ secrets.HEARTBEAT_AUTONOMOUS_LOOP }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -f tools/ops/heartbeat.sh ] || exit 0
+          case "$JOB_STATUS" in
+            success) bash tools/ops/heartbeat.sh HEARTBEAT_AUTONOMOUS_LOOP ;;
+            failure) bash tools/ops/heartbeat.sh HEARTBEAT_AUTONOMOUS_LOOP fail ;;
+            *) echo "heartbeat: Job $JOB_STATUS – kein Ping" ;;
+          esac
