@@ -1,6 +1,6 @@
 {
   "id": "RES-20261002-E2757B4E",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-02T09:54:20+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -32,5 +32,27 @@
   "novelty_reason": "Keine bisherige Recherche in dieser Projektreihe auditiert OTA-SCI-0101 oder das CHIME-21-cm-Programm; die vorhandenen Kosmologie-Audits betreffen SCI-0091 (DESI-Dunkle-Energie), SCI-0092 (FRB/Baryonen-Feedback) und SCI-0082/0086 (Archaeoastronomie bzw. Gravitationsbiologie) und ueberschneiden sich inhaltlich nicht mit 21-cm-Intensity-Mapping-Autokorrelation.",
   "fingerprint": "e2757b4ebf921a43",
   "updated_at": "2026-10-02T09:57:25+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/159"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/159",
+  "validated_at": "2026-12-02T00:17:50+00:00",
+  "validation_summary": "The current OTA-SCI-0101-2026-DE matches the candidate's quoted text. The candidate's source audit finds the CHIME citation layer real and numerically accurate (both ApJ DOIs; 94 nights; 608.2-707.8 MHz; z = 1.34-1.01; 0.4 < k < 1.5 h/Mpc; 12.4 sigma / 8.6 sigma / 9.1 sigma matching the journal version), so there is no fabricated-citation conflict. The concrete actions are epistemic and documentary: (1) the document presents 'an independent cosmological channel is established' (§2) and 'new independent standard-cosmology channel: yes' (§7) inside its declared [R] layer, although the primary paper states that foreground-filter mode loss currently prevents an H(z)/expansion-rate measurement and the 12.4 sigma result is a single collaboration's unreplicated statistic; (2) the §3 systematics list omits the leading CHIME pipeline systematics (signal loss/transfer function, polarization leakage, beam chromaticity/wedge, thermal-sky-noise covariance, delay-spectrum estimator choices); (3) the",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-005",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-006",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-007",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
