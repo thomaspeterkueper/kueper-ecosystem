@@ -1,8 +1,8 @@
 # Claude-Läufe und DeepSeek-Workflows im Hybridbetrieb
 
 ```
-Stand:   02.12.2026 – OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
-Version: 2.5.0
+Stand:   02.12.2026 – KUE-Regeln (Realkorrekturen kanonischer Dokumente, Drive-Altbestand, methodische Setzungen) und OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
+Version: 2.6.0
 ```
 
 Thomas, 13.11.2026:
@@ -44,6 +44,11 @@ Thomas, 13.11.2026:
 - **Modellrechnung:** Rechen-, Einheiten- und Zahlenfehler in Thomas' Modelldokumenten korrigiert Claude; Modellidee, Annahmen und Schlussfolgerungen bleiben. Ändert eine Korrektur eine Schlussfolgerung, wird das als `[OFFEN]` markiert.
 - **SABRE-Weltlinie:** Nach der realen Insolvenz von Reaction Engines (Oktober 2024) übernehmen in der OTA-Weltlinie UK und ESA Rechte und Team in ein staatliches Programm (`[F]` mit Kuratornote).
 - Weiterhin bei Thomas: Kanonfragen, die Handlung, Figuren oder Weltlogik ändern, und Modellaussagen (Inhalt, nicht Realteil) seiner Modelldokumente.
+
+**KUE-Grundsatzregeln** (Thomas, 02.12.2026):
+- **Realkorrekturen in kanonischen KUE-Dokumenten:** Korrekturen an Daten, Quellen und Markern aus Begutachtungen setzt Claude auch bei Status „Kanonisch“ selbst um (Versionssprung, Revisionsvermerk); die Freigabepflicht nach ECO-ARC-0037 §4 entfällt dafür. Bei Thomas' eigenen Modellen (AVI u. a.) und Methodendokumenten nur der Realteil; Modell- und Methodikentscheidungen bleiben bei Thomas.
+- **Drive-Altbestand in kueper.com:** Die OTA-Regel „Drive-Dokumente ohne GitHub-Gegenstück“ gilt entsprechend (Übernahme als Entwurf; Fassungsfragen nach der Regel vom 23.11.).
+- **Methodische Setzungen:** KUE-MTH-Dokumente bekommen einen eigenen Marker für methodische Setzungen statt `[R]`; MET bleibt Schemakategorie, MTH Signaturkürzel.
 
 **Living Legacy in `noxiagame`** (Thomas, 22.11.2026): „Living Legacy ist Bestandteil von noxiagame und über /erzaehlen erreichbar, es ist keine eigenständige Domain aktuell geplant.“ `noxiagame/next.config.ts` reicht `/erzaehlen` an das Vercel-Projekt `living-legacy` durch; der Fallback `living-legacy-thomas-projects-9bca900c.vercel.app` ist der automatische Vercel-Team-Alias und kein Fehler (am 23.11.2026 geprüft: `/erzaehlen` liefert HTTP 200). Nicht erneut nach einer eigenen Domain fragen und den Rewrite nicht als Befund behandeln. Anlass: `noxiagame` #866.
 
