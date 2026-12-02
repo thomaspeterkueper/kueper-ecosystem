@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261201-CA2EE4A9",
+  "status": "queued",
+  "created": "2026-12-01T21:32:37+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "src/content/kue/sci/kue-sci-0231-2026-de.md",
+  "source_ref": "b64129ab566b7802ee232b1f64c75a99046e3fae",
+  "source_blob_sha": "80128ee0324730023ce4aa1e2618cd0ed87bbeca",
+  "title": "KUE-SCI-0231: SO₂-Neurotoxizitätsstudien, Symonds-Kapitel und H₂S-Übersicht gegen Primärliteratur schließen",
+  "question": "Lassen sich die im Evidenzregister von KUE-SCI-0231 offen geführten Belege schließen? Konkret: (1) Existieren Yao et al. (2015, Environmental Research 137, 85–93), Yun et al. (2013, Chemosphere 93(10), 2426–2432) und die Arbeit „SO₂ inhalation causes synaptic injury in rat hippocampus via its derivatives in vivo“ in der zitierten Form, und welche Spezies, Konzentrationen, Expositionszeiten, Tierzahlen und Endpunkte berichten sie — stützen sie die im Dokument nur als [T] geführte Übertragung von SO₂-Derivaten auf neuronale Schäden? (2) Welche eingesetzten SO₂-Derivat-Konzentrationen und welchen Signifikanzbefund nennt Sang et al. (2011, Toxicological Sciences 124(2), 400–413) im Volltext? (3) Ist der als „Symonds et al.“ geführte Beitrag tatsächlich in Reviews in Mineralogy and Geochemistry Band 30 (2004?), Seiten 1–66 erschienen, und was sagt der nicht wörtlich geprüfte Mittelteil über das H₂S/SO₂-Verhältnis als Funktion von Temperatur und Sauerstofffugazität? (4) Welche begutachtete Übersichtsarbeit trägt die Aussage zu endogenem H₂S über Cystathionin-β-Synthase, Cystathionin-γ-Lyase und 3-Mercaptopyruvat-Sulfurtransferase? (5) Gibt es belastbare quantitative Quellen für pulsierende Entgasung an Fumarolen und Quellen? (6) Sind seit 2025 neue Human- oder Tierstudien zu niedrigen H₂S-Konzentrationen (0,05–5 ppm) oder zur SO₂-Neurotoxizität erschienen, die die im Dokument gezogene Grenze „Atemgift ≠ Gasotransmitter“ stützen oder verschieben?",
+  "why_now": "KUE-SCI-0231 steht seit 28.11.2026 als „Entwurf“; der Review-Grund nennt genau die drei nicht zugänglichen SO₂-Tierstudien und den ungeprüften Symonds-Mittelteil. Ohne deren Klärung kann das Dokument nicht über den Entwurfsstatus hinaus, und die zentrale Abgrenzung zwischen eingeatmetem Giftgas und endogenem Signalmolekül bleibt auf der SO₂-Seite nur teilweise belegt.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "T",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Peer-reviewte Toxikologie zu inhaliertem SO₂ und H₂S (Yao et al. 2015; Yun et al. 2013; Sang et al. 2011) sowie die bibliographische Identität und der Inhalt des Symonds-Kapitels in Reviews in Mineralogy and Geochemistry.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.84,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.72,
+    "uncertainty": 0.86,
+    "evidence_potential": 0.86
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Research-Kandidat behandelt Schwefelgase hydrothermaler Quellen, SO₂-Neurotoxizität oder die H₂S/SO₂-Gasotransmitter-Abgrenzung. Der thematisch nächste Kandidat (KUE-SCI-0200) betrifft Perm-Magnetostratigraphie und die end-Guadalupium-Biokrise, nicht Toxikologie.",
+  "fingerprint": "ca2ee4a9790bb9b2"
+}

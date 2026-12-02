@@ -1,6 +1,6 @@
 {
   "id": "RES-20260920-D8270DC5",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-09-20T09:21:55+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -40,5 +40,27 @@
   "novelty_reason": "New domain for the OTA discovery record: no prior topic addresses cosmological parameter inference, significance reporting or the observability limits of distance-redshift data. It is deliberately kept distinct from the companion source/fit-value audit of the same dossier by scope, not by rephrasing: that gap verifies bibliographic existence and numeric agreement with published datasets, whereas this gap audits the inferential framing (Bayes versus MAP versus ML), its robustness classification, and the theoretical claim that an SN distance dataset cannot by itself separate histories with equal present state. No prior ID is listed as related because none of the earlier requests touch cosmology.",
   "fingerprint": "d8270dc52a267cfd",
   "updated_at": "2026-09-20T09:39:00+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/141"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/141",
+  "validated_at": "2026-12-02T00:08:39+00:00",
+  "validation_summary": "Der Kandidat ist ein quellengestütztes Methodik-Audit der statistischen und Observabilitäts-Schicht von OTA-SCI-0091. Sein wichtigster Zahlenbefund - MAP 2,5 sigma (Unite v1) statt 3,3 sigma (v2, 9.9.2026) - ist im aktuellen Repository bereits umgesetzt: OTA-SCI-0091 v1.1 (2026-11-08) berichtigt den Wert und fasst den Realteil als 'frequentistisch 3,1-3,3 sigma' zusammen; die Dreiteilung 'schwach Bayes / MAP / ML' wird dort nicht mehr als DESI-Praxis gefuehrt. Der Quellenstand v2 ist zudem bereits durch den offenen Request EXT-KG-OTA-20261130-009 abgedeckt, daher keine Doppelaktion. Es verbleiben drei konkrete, nicht-kanonische Punkte: (1) In OTA-SCI-0091 7.2/8 ist der beobachtungsmethodische Kern (SN-Ia-Distanzen als historienintegrierte Observable; Nicht-Unterscheidbarkeit von Expansionsgeschichte und Mechanismus bei identischem H(z)) als entschiedene Methodik statt als [OFFEN] zu kennzeichnen und um die teils statistische, teils physische Natur der Grenze zu praezisieren; die AVI-/T",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261202-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261202-002",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }

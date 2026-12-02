@@ -1,8 +1,8 @@
 # Claude-Läufe und DeepSeek-Workflows im Hybridbetrieb
 
 ```
-Stand:   24.11.2026 – Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
-Version: 2.4.0
+Stand:   02.12.2026 – OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
+Version: 2.5.0
 ```
 
 Thomas, 13.11.2026:
@@ -33,6 +33,13 @@ Thomas, 13.11.2026:
 - Bestehende Requests dieser Art mit „wartet auf Thomas“ fallen ab sofort unter Lauf 1 (d); der Status wird beim Bearbeiten ersetzt.
 - Kanon- und Weltlogikfragen sind davon nicht berührt und warten weiter auf Thomas.
 - **Drive-Datei nach „_Kann weg“** (Thomas, 23.11.2026: „Ja das macht sinn“): Ist eine Drive-Fassung entschieden – übernommen oder als Variante mit Link vermerkt – und der Merge in GitHub erfolgt, verschiebt Claude die Drive-Datei im selben Lauf selbst nach „_Kann weg“ (Ordner-ID `drive.kannWeg` in `status/drive-mirror.json`) und trägt sie dort von `altbestand.onlyInDrive` nach `altbestand.checked` um (Status, Fundstelle, `movedTo`, Request). Dateien zu Requests, die noch auf Thomas warten, bleiben liegen. Nichts wird gelöscht.
+
+**OTA-Grundsatzregeln** (Thomas, 02.12.2026, auf die Frage nach 68 wartenden OTA-Requests). Sie ersetzen bei diesen Fallgruppen „Claude-Status: wartet auf Thomas“; der Status wird beim Bearbeiten ersetzt:
+- **Physik und Setzung:** Widerspricht eine fiktionale Setzung realer Physik (z. B. Vakuum-Sauger bei Mars-Druck, XRF als Mineralbestimmung, 12 Hz als hörbarer Ton, Gravimetrie-Personenverfolgung), korrigiert Claude sie minimal so, dass sie physikalisch trägt, wo das leicht geht. Berührt die Änderung Handlung oder Weltlogik, bleibt die Setzung wörtlich und wird als `[F]` mit kurzer Kuratornote zum realen Stand gekennzeichnet. Versionssprung und Revisionsvermerk mit Request-ID.
+- **Status-Kopf:** Bei Widerspruch zwischen Kopfzeile („Status: Kanonisch“) und Frontmatter (`status: AKTIV` o. ä.) gilt das Frontmatter; die Kopfzeile wird angeglichen.
+- **Kürzung eigener Modelldokumente:** Auch bei Thomas' Modelldokumenten (Omnizedenz, LOD, Polumkehr, χ-Feld u. a.) darf der realwissenschaftliche Teil nach ECO-ARC-0038 §3a auf eine Grundinformation mit Verweis auf das KUE-SCI-Gegenstück gekürzt werden. Modell, Argumentation und Bewertungen bleiben unangetastet.
+- **Drive-Dokumente ohne GitHub-Gegenstück:** Dokumente aus dem Drive-Altbestand, die auf GitHub ganz fehlen, werden mit Status ENTWURF ins Ziel-Repo übernommen. Bei Signaturkollision bekommt das Drive-Dokument die nächste freie Signatur; die alte steht im Revisionsvermerk mit Drive-Link. Danach wie bei „Drive-Datei nach _Kann weg“.
+- Weiterhin bei Thomas: Kanonfragen, die Handlung, Figuren oder Weltlogik ändern, und Modellaussagen (Inhalt, nicht Realteil) seiner Modelldokumente.
 
 **Living Legacy in `noxiagame`** (Thomas, 22.11.2026): „Living Legacy ist Bestandteil von noxiagame und über /erzaehlen erreichbar, es ist keine eigenständige Domain aktuell geplant.“ `noxiagame/next.config.ts` reicht `/erzaehlen` an das Vercel-Projekt `living-legacy` durch; der Fallback `living-legacy-thomas-projects-9bca900c.vercel.app` ist der automatische Vercel-Team-Alias und kein Fehler (am 23.11.2026 geprüft: `/erzaehlen` liefert HTTP 200). Nicht erneut nach einer eigenen Domain fragen und den Rewrite nicht als Befund behandeln. Anlass: `noxiagame` #866.
 

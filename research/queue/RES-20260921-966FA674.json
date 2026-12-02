@@ -1,6 +1,6 @@
 {
   "id": "RES-20260921-966FA674",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-09-21T09:06:27+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -35,5 +35,27 @@
   "novelty_reason": null,
   "fingerprint": "966fa67457415fa2",
   "updated_at": "2026-09-21T09:13:37+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/142"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/142",
+  "validated_at": "2026-12-02T00:13:22+00:00",
+  "validation_summary": "Der Kandidat prüft die [R]-Schicht von OTA-SCI-0060-2026-DE, bezieht sich aber auf die Fassung vor v1.1 (Revision 2026-11-13). Die meisten beanstandeten Punkte sind im aktuellen Stand bereits behoben: '19–24 nm', 'Faktor 10–100', die Orts-/Zell-Komposite, '34 Probanden'/'~50 µT', die Gleichsetzung mit Seh-/Hörsignaturen sowie die [R]-Einstufung von 'unbewusster Magnetfeldverarbeitung als sensorischer Input' sind nicht mehr enthalten bzw. auf [H] herabgestuft; Abschnitt II nennt den ausstehenden Replikationsnachweis. Es verbleiben drei konkrete Punkte: (1) Abschnitt V und die Frontmatter-Zusammenfassung behaupten 'Biogenes Magnetit … nachgewiesen [R]', obwohl die biogene Herkunft nach Maher 2016, Gilder 2018 und der Rezensionsliteratur 2025 offen ist und das Dokument in Abschnitt I selbst eine exogene Population nennt; (2) IV.1 führt den Alpha-ERD-Burst als 'hochsalienten Reiz [R]' (Kategorienfehler, zudem Widerspruch zur [T]-Zeile in Abschnitt V); (3) die Alpha-ERD-Zeile in Abschnitt V",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-003",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261202-004",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }

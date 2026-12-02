@@ -1,0 +1,41 @@
+{
+  "id": "RES-20261201-3B3A2789",
+  "status": "candidate-pr",
+  "created": "2026-12-01T21:32:39+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "src/content/kue/sci/kue-sci-0234-2026-de.md",
+  "source_ref": "b64129ab566b7802ee232b1f64c75a99046e3fae",
+  "source_blob_sha": "463c989095d6a500b303ba9e89abfbd6481f2ba1",
+  "title": "KUE-SCI-0234: Hypomagnetfeld-Befunde – Reed-et-al.-Volltext, Wildtyp-Signifikanz und Replikationslage klären",
+  "question": "Stimmen die im Dokument KUE-SCI-0234 nach Sekundärberichten wiedergegebenen Angaben mit den Primärarbeiten überein, und trägt die [R]-Einstufung? Konkret: (1) Berichtet Reed et al. (2026, Aging 18, 1316–1330, DOI 10.18632/aging.206424) tatsächlich ein Abschirmfeld von etwa 5 nT gegenüber 25–60 µT, die Untersuchung nur männlicher Fliegen, den Abschirmbeginn ab dem 20. Lebenstag, einen Lebensdauerzuwachs von etwa 20 % bei Pink1-Fliegen, eine erhöhte Complex-II-gestützte OXPHOS-Kapazität sowie Radikalmessungen mit NV-Zentren und TEMPOL? (2) Ist die Lebensdauerverkürzung der abgeschirmten Wildtyp-Fliegen im Volltext statistisch signifikant oder nicht, und welche Stichprobengrößen, Mehrfachvergleichskorrekturen und Respirometrie-Bedingungen nennt die Arbeit? (3) Gibt es seit September 2026 unabhängige Replikationen, Präregistrierungen oder methodische Kommentare zu Reed et al. sowie zu Rishabh et al. (2026, PNAS Nexus 5(5), pgag152) und Zhang et al. (2021, Nature Communications 12, 1174)? (4) Ist die im Dokument gezogene Grenze — „drei Arbeiten zeigen messbare Wirkungen [R], aber keine Humanrelevanz“ — angesichts der tatsächlichen Effektgrößen und der fehlenden Replikation haltbar, oder müsste die [R]-Einstufung für die Wildtyp-Aussage bzw. für die Verallgemeinerung auf „drei Studien“ abgesenkt werden? (5) Ergänzen oder korrigieren neuere Übersichten (2025–2026) die von Kaspranski, Binhi und Koshel (2025, Life 15(11), 1766) ausgewerteten 44 Humanstudien, insbesondere zu Feldstärken, Expositionsdauer und Reproduzierbarkeit?",
+  "why_now": "KUE-SCI-0234 ist am 01.12.2026 erschienen, stützt seinen zentralen [R]-Satz aber auf Presse- und Magazinberichte, weil der Volltext von Reed et al. 2026 am 30.11. und 01.12.2026 nicht abrufbar war; die Wildtyp-Lebensdauer wird von der Universitätsmitteilung und ausführlicheren Berichten widersprüchlich wiedergegeben. Der Sechsmonats-Review ist bereits gesetzt; die Primärprüfung ist jetzt am billigsten, bevor sich die Aussage in OTA-/SSF-Texte fortpflanzt.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "T",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Reed et al. 2026, Aging 18, 1316–1330 (DOI 10.18632/aging.206424), die Planarienarbeit Rishabh et al. 2026 (PNAS Nexus 5(5), pgag152) und Zhang et al. 2021 (Nature Communications 12, 1174) sowie die Replikations- und Kritiklage zu Hypomagnetfeld-Effekten.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.86,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.86
+  },
+  "related_research_ids": [
+    "RES-20260902-A2A10C95"
+  ],
+  "novelty_reason": "Die frühere Magnetobiologie-Kandidatin RES-20260902-A2A10C95 prüft menschliche Magnetorezeption (Wang 2019, Kaub 2026) und die Magnetit-vs.-Radikalpaar-Transduktion. Der neue Bedarf betrifft statische Hypomagnetfelder in Drosophila, Planarien und Mäusen, die Signifikanz der Reed-et-al.-Wildtyp-Daten und die Replikationslage — andere Primärstudien, andere Messgrößen und eine andere Falsifizierbarkeitsfrage.",
+  "fingerprint": "3b3a27890ec13e37",
+  "updated_at": "2026-12-01T22:23:23+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/344"
+}
