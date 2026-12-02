@@ -1,0 +1,31 @@
+# Vorlage aus kueper-ecosystem/docs/templates/security-baseline/
+# (ECO-OPS-20261028-security-baseline). Ziel im privaten Repo:
+# .github/dependabot.yml – Verteilung ist ein eigener Schritt.
+# Beim Verteilen nur die Ökosysteme behalten, die das Repo tatsächlich nutzt
+# (package.json → npm, requirements.txt/pyproject.toml → pip). Ein Eintrag
+# ohne passendes Manifest lässt Dependabot mit Fehler laufen.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5

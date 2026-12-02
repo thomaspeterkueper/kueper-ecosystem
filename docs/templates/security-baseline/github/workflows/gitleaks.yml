@@ -1,0 +1,30 @@
+# Vorlage aus kueper-ecosystem/docs/templates/security-baseline/
+# (ECO-OPS-20261028-security-baseline). Ziel im privaten Repo:
+# .github/workflows/gitleaks.yml – Verteilung ist ein eigener Schritt.
+# Sucht in den Commits eines Pull Requests nach eingecheckten Secrets.
+# gitleaks-action ist für Repos persönlicher Konten ohne Lizenzschlüssel
+# nutzbar; für Organisationen bräuchte sie GITLEAKS_LICENSE.
+name: gitleaks
+
+on:
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
