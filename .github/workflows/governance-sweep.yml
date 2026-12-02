@@ -105,3 +105,17 @@ jobs:
           subprocess.run(["git", "commit", "-m", f"chore(governance-sweep): file new-findings task {today}"], check=True)
           subprocess.run(["git", "push"], check=True)
           PY
+
+      # Heartbeat (ECO-OPS-20261028-heartbeats): ohne Secret wirkungslos.
+      - name: Heartbeat
+        if: always()
+        env:
+          HEARTBEAT_GOVERNANCE_SWEEP: ${{ secrets.HEARTBEAT_GOVERNANCE_SWEEP }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -f tools/ops/heartbeat.sh ] || exit 0
+          case "$JOB_STATUS" in
+            success) bash tools/ops/heartbeat.sh HEARTBEAT_GOVERNANCE_SWEEP ;;
+            failure) bash tools/ops/heartbeat.sh HEARTBEAT_GOVERNANCE_SWEEP fail ;;
+            *) echo "heartbeat: Job $JOB_STATUS – kein Ping" ;;
+          esac
