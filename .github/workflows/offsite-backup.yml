@@ -1,0 +1,81 @@
+name: KUEPER Offsite Backup
+
+# Externe, verschlüsselte Sicherung der drei Supabase-Datenbanken nach
+# Cloudflare R2 (ECO-OPS-20261028-offsite-backup, freigegeben von Thomas am
+# 02.12.2026). Ohne die BACKUP_R2_*-Secrets und BACKUP_AGE_RECIPIENT wird der
+# Lauf übersprungen (grün, ohne Wirkung); ein Projekt ohne BACKUP_DB_URL_* wird
+# einzeln übersprungen.
+#
+# Format: pg_dump --format=custom ohne Supabase-interne Schemas, verschlüsselt
+# mit age an den öffentlichen Schlüssel BACKUP_AGE_RECIPIENT (der private
+# Schlüssel bleibt offline). Zusätzlich ein Nur-Daten-Dump des Schemas `auth`
+# (Benutzerkonten), soweit der Backup-Nutzer ihn lesen darf.
+# Ablage: r2:<bucket>/db/<projekt>/{daily,weekly,monthly}/<datum>.<art>.dump.age
+# Aufbewahrung: 14 tägliche, 8 wöchentliche (sonntags), 12 monatliche (am 1.).
+# Storage-Buckets sind noch nicht enthalten (siehe Request, Restpunkte).
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "23 1 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kueper-offsite-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      BACKUP_R2_ACCOUNT_ID: ${{ secrets.BACKUP_R2_ACCOUNT_ID }}
+      BACKUP_R2_ACCESS_KEY_ID: ${{ secrets.BACKUP_R2_ACCESS_KEY_ID }}
+      BACKUP_R2_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_R2_SECRET_ACCESS_KEY }}
+      BACKUP_R2_BUCKET: ${{ secrets.BACKUP_R2_BUCKET }}
+      BACKUP_AGE_RECIPIENT: ${{ secrets.BACKUP_AGE_RECIPIENT }}
+    steps:
+      - name: Check configuration
+        id: cfg
+        run: |
+          missing=""
+          for name in BACKUP_R2_ACCOUNT_ID BACKUP_R2_ACCESS_KEY_ID BACKUP_R2_SECRET_ACCESS_KEY BACKUP_R2_BUCKET BACKUP_AGE_RECIPIENT; do
+            [ -n "${!name:-}" ] || missing="$missing $name"
+          done
+          if [ -n "$missing" ]; then
+            echo "Offsite-Backup nicht konfiguriert – übersprungen (fehlt:$missing)."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout control plane
+        if: steps.cfg.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+
+      - name: Install pg_dump 17, age and rclone
+        if: steps.cfg.outputs.enabled == 'true'
+        run: bash tools/ops/backup/install-tools.sh
+
+      - name: Dump, encrypt and upload
+        if: steps.cfg.outputs.enabled == 'true'
+        env:
+          BACKUP_DB_URL_NOXIA: ${{ secrets.BACKUP_DB_URL_NOXIA }}
+          BACKUP_DB_URL_KG: ${{ secrets.BACKUP_DB_URL_KG }}
+          BACKUP_DB_URL_SSF: ${{ secrets.BACKUP_DB_URL_SSF }}
+        run: bash tools/ops/backup/offsite-backup.sh
+
+      - name: Heartbeat
+        if: always() && steps.cfg.outputs.enabled == 'true'
+        env:
+          HEARTBEAT_OFFSITE_BACKUP: ${{ secrets.HEARTBEAT_OFFSITE_BACKUP }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -f tools/ops/heartbeat.sh ] || exit 0
+          case "$JOB_STATUS" in
+            success) bash tools/ops/heartbeat.sh HEARTBEAT_OFFSITE_BACKUP ;;
+            failure) bash tools/ops/heartbeat.sh HEARTBEAT_OFFSITE_BACKUP fail ;;
+            *) echo "heartbeat: Job $JOB_STATUS – kein Ping" ;;
+          esac
