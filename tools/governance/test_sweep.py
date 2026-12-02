@@ -119,5 +119,70 @@ class IsEcoAddressedTaskTests(unittest.TestCase):
         self.assertFalse(mod.is_eco_addressed_task("# Not a task file\n"))
 
 
+class RollingTaskTests(unittest.TestCase):
+    """ECO-OPS-20261028-sweep-dedup: genau eine rollierende Datei statt täglicher Duplikate."""
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        root = pathlib.Path(self.tmp.name)
+        self.open_path = root / "open" / "ECO-OPS-governance-sweep.md"
+        self.done_path = root / "done" / "ECO-OPS-governance-sweep.md"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_update(self, findings, today):
+        return mod.update_rolling_task(findings, today, self.open_path, self.done_path)
+
+    @staticmethod
+    def finding(fid, msg="Etwas fehlt.", severity="warning"):
+        return mod.Finding(fid, "governance_path_missing", severity, msg)
+
+    def test_no_findings_and_no_file_does_nothing(self):
+        self.assertEqual(self.run_update([], "2026-12-02"), "none")
+        self.assertFalse(self.open_path.exists())
+        self.assertFalse(self.done_path.exists())
+
+    def test_first_findings_create_one_file(self):
+        self.assertEqual(self.run_update([self.finding("aaa111")], "2026-12-02"), "written")
+        text = self.open_path.read_text(encoding="utf-8")
+        self.assertIn("id: ECO-OPS-governance-sweep", text)
+        self.assertIn("(seit 2026-12-02)", text)
+        self.assertIn("<!-- id:aaa111 -->", text)
+
+    def test_same_findings_next_day_leave_file_untouched(self):
+        self.run_update([self.finding("aaa111")], "2026-12-02")
+        before = self.open_path.read_text(encoding="utf-8")
+        self.assertEqual(self.run_update([self.finding("aaa111")], "2026-12-03"), "unchanged")
+        self.assertEqual(self.open_path.read_text(encoding="utf-8"), before)
+
+    def test_new_finding_updates_file_and_keeps_first_seen(self):
+        self.run_update([self.finding("aaa111")], "2026-12-02")
+        state = self.run_update([self.finding("aaa111"), self.finding("bbb222", "Neu.")], "2026-12-05")
+        self.assertEqual(state, "written")
+        text = self.open_path.read_text(encoding="utf-8")
+        self.assertIn("(seit 2026-12-02): Etwas fehlt. <!-- id:aaa111 -->", text)
+        self.assertIn("(seit 2026-12-05): Neu. <!-- id:bbb222 -->", text)
+        self.assertIn("created: 2026-12-02", text)
+        self.assertIn("Zuletzt geändert: 2026-12-05", text)
+
+    def test_empty_sweep_moves_file_to_done(self):
+        self.run_update([self.finding("aaa111")], "2026-12-02")
+        self.assertEqual(self.run_update([], "2026-12-09"), "closed")
+        self.assertFalse(self.open_path.exists())
+        text = self.done_path.read_text(encoding="utf-8")
+        self.assertIn("status: done", text)
+        self.assertIn("Erledigt: 2026-12-09", text)
+
+    def test_rolling_file_passes_external_task_linter(self):
+        lint_path = MODULE_PATH.parents[1] / "lint-external-tasks" / "lint.py"
+        lspec = importlib.util.spec_from_file_location("lint_external_tasks", lint_path)
+        lint = importlib.util.module_from_spec(lspec)
+        lspec.loader.exec_module(lint)
+        self.run_update([self.finding("aaa111")], "2026-12-02")
+        self.assertEqual(lint.lint_file(str(self.open_path)), [])
+
+
 if __name__ == "__main__":
     unittest.main()
