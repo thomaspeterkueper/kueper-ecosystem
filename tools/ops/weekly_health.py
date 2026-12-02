@@ -12,8 +12,8 @@ Vorwoche – nur lesend, nur stdlib:
    Top-3-Fehlergründe, Durchsatz je Woche, Anteil ``needs-review`` je
    Evidenzprofil.
 
-Der Task-Bus (Punkt 3 der Task) wird noch nicht erhoben – dafür fehlt eine
-freigegebene lesende RPC ohne Ledger-Details; der Bericht sagt das offen.
+Der Task-Bus (Punkt 3 der Task) wird nicht erhoben – Thomas hat Punkt 3 am
+02.12.2026 gestrichen (keine Kennzahlen-RPC); der Bericht sagt das offen.
 
     GH_TOKEN=… python3 tools/ops/weekly_health.py \
         [--root .] [--out-md status/health-weekly.md] [--out-json status/health-weekly.json] \
@@ -379,8 +379,8 @@ def render_markdown(snapshot: dict, previous: dict | None) -> str:
         out += [f"| {n} | {p['items']} | {p['needs_review']} | {p['share']:.0%} |"
                 for n, p in sorted(profiles, key=lambda x: -x[1]["share"])]
     out += ["", "## Task-Bus", "",
-            "Nicht erhoben – es gibt noch keine freigegebene lesende Kennzahlen-RPC ohne Ledger-Details "
-            "(siehe ECO-OPS-20261028-weekly-health).", ""]
+            "Entfällt – Thomas hat am 02.12.2026 entschieden, keine Kennzahlen-RPC für den Task-Bus "
+            "anzulegen (ECO-OPS-20261028-weekly-health, Punkt 3).", ""]
     return "\n".join(out)
 
 
@@ -397,9 +397,11 @@ def render_alert(snapshot: dict, today: str) -> str:
         "type: operations / continuous improvement\n"
         "---\n\n"
         f"# {ALERT_TASK_ID} — Gesundheitsbericht: Schwellwerte überschritten\n\n"
+        "## Anlass\n\n"
         f"Letzte Prüfung: {today}. Diese Datei wird bei jedem Lauf überschrieben und entfernt, "
         "sobald kein Schwellwert mehr überschritten ist. Details: `status/health-weekly.md`.\n\n"
-        "## Befund\n\n"
+        "## Gewünschte Änderung\n\n"
+        "Befunde prüfen und die genannte Maßnahme umsetzen oder begründet zurückstellen:\n\n"
         f"{rows}\n"
     )
 
