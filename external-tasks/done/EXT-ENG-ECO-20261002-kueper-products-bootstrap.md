@@ -1,7 +1,7 @@
 ---
 id: EXT-ENG-ECO-20261002-kueper-products-bootstrap
 title: Eigenständiges Projekt und Repository kueper-products etablieren
-status: parked
+status: done
 source: ENG
 target: ECO
 created: 2026-10-02
@@ -145,7 +145,7 @@ KUEPER Engineering PR #96 wurde nach dieser Entscheidung bereits so korrigiert, 
 
 ## Stand 13.11.2026 (Ökosystem-Kreislauf, Claude)
 
-Claude-Status: wartet auf Thomas
+Claude-Status: entschieden – Thomas-Entscheidung 02.12.2026
 
 Im Ecosystem bereits erfüllt:
 
@@ -161,3 +161,16 @@ Offen – Entscheidung: die eigene Produkt-ID-Konvention („durch ECO festzuleg
 1. Gibt es `thomaspeterkueper/kueper-products` schon? Wenn ja: bitte für die Claude-Läufe freigeben – dann werden die fehlenden Grundstrukturen dort als eigener Branch angelegt. Wenn nein: bitte selbst anlegen (leer genügt).
 2. Produkt-ID: Vorschlag `PROD-NNNN` (fortlaufend, ohne Familien-Kürzel im Kennzeichen; Familie und Skala Small/Advanced als Felder), festgehalten als Entscheidung ECO-ARC im Ecosystem. Antwort „ja“ genügt, sonst bitte das gewünschte Muster nennen.
 
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-02 (Claude, mit Thomas)
+
+Thomas, 02.12.2026: `thomaspeterkueper/kueper-products` existiert (privat) und ist für Claude-Läufe freigegeben; Produkt-ID `PROD-NNNN` „ja“.
+
+## Umgesetzt
+
+- Entscheidung `decisions/ECO-ARC-0040-2026-DE.md` (accepted): Produkt-IDs `PROD-NNNN`, bedeutungsfrei und fortlaufend; Familie, Track, Domäne und Status als Felder; Vergabe ab Status `concept`, nie Neuvergabe; Varianten `-V<n>`; Registry in `kueper-products/products/README.md`. Index in `decisions/README.md` ergänzt.
+- `docs/repository-roles.md` und `docs/source-of-truth.md`: Zeile `kueper-products` ergänzt.
+- `kueper-products`, Branch `claude/thomas-2026-12-02-e1` (nicht gemergt): vorhanden waren bereits README, PROJECT-BRIEF, `external-tasks/{open,done,rejected}`, Template `templates/product-candidate.md`, Small-Products-Backlogs (`opportunities/initial-small-products-backlog.md`, `everyday-reinvention-backlog*.md`) und das Research-to-Product-Backlog (`opportunities/retrospective-research-product-screening-2026-10-02.md`) – nichts davon ersetzt. Neu: `products/README.md` (ID-Registry, noch keine ID vergeben), READMEs für `families/`, `manufacturing/`, `costing/`, `compliance/`, `service/`, Domänen-Indizes `household/`, `workshop/`, `garden/`, `energy/`, `textiles/`, `robotics/` (verweisen auf die Dateien in `small-products/`), `docs/engineering-handoff.md` (Engineering↔Products-Übergaberegel); Template-Feld `Product ID: PROD-NNNN`.
+- Damit sind alle Punkte unter „Erwartetes Ergebnis“ abgedeckt, sobald der Products-Branch gemergt ist.
