@@ -1,6 +1,6 @@
 {
   "id": "RES-20261002-A8834923",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-02T09:54:21+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -33,5 +33,27 @@
   "novelty_reason": "Keine bisherige Recherche behandelt OTA-SCI-0100 oder Tidal-Torque-/Galaxienspin-Beobachtungen. Die Kosmologie-Vorarbeiten betreffen Dunkle Energie (SCI-0091), FRB-Feedback (SCI-0092), H0-Distanzleitern (SCI-0094 ist nicht Gegenstand frueherer Topics) — thematisch und quellenmaessig verschieden.",
   "fingerprint": "a8834923c1d04b93",
   "updated_at": "2026-10-02T09:59:59+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/160"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/160",
+  "validated_at": "2026-12-03T05:24:44+00:00",
+  "validation_summary": "Der Audit bestätigt die beiden in OTA-SCI-0100-2026-DE (v1.0, ENTWURF) zitierten Nature-Astronomy-Arbeiten: Sheng et al., 5. August 2026, DOI 10.1038/s41550-026-02948-w, und Kang, News & Views, DOI 10.1038/s41550-026-02979-3. Titel, Autorschaft, Journal, Stichprobe (781 zentrale Elliptische + 815 zentrale Spiralen, M_h >= 10^12 M_sun), Methodik (MaNGA-IFU + ELUCID) und der Referenzwert ~7 sigma sind im Kern korrekt wiedergegeben. Es gibt keinen materialen Widerspruch zur [R]-Schicht: §5 ist werktreu, die Studie ist ausdrücklich eine Ensemble-Korrelation und keine deterministische Einzelgalaxien-Rekonstruktion. Konkreter Handlungsbedarf sind (1) die verkürzende Angabe „ungefähr 7 sigma“, die die modellabhängige Spanne 7,0 / 6,3 / 5,9 sigma verdeckt, (2) die im offenen OTA-REQ-20261203-003 noch als unbestätigt geführte Kang-News-&-Views, deren Existenz und DOI der Candidate belegt, und (3) die fehlende inline-Kennzeichnung der [T]-Folgerungen in §3/§4 sowie der [H]/[OFFEN]-Aussagen in §8",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261203-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261203-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261203-003",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
