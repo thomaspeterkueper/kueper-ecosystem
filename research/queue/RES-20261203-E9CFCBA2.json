@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261203-E9CFCBA2",
+  "status": "queued",
+  "created": "2026-12-03T02:39:14+00:00",
+  "source_project": "zereya",
+  "source_repository": "thomaspeterkueper/zereya.de",
+  "source_path": "docs/rechtliche-baseline.md",
+  "source_ref": "76fa6e092f181010d9473c6b68c15b778127936c",
+  "source_blob_sha": "cbd13fc832f887792e307b6f95048ebfe9c63113",
+  "title": "BFSG-Pflichten beim Vertrieb über Drittplattformen: Wer ist Dienstleistungserbringer, und was verlangt § 18 BFSGV für E-Book-Dateien?",
+  "question": "Die Entscheidung vom 02.12.2026 verlegt den Vertrieb digitaler Ausgaben vollständig auf Drittplattformen. Offen ist die rechtliche Pflichtenzuordnung: Wer ist in dieser Konstellation Dienstleistungserbringer im Sinne des § 14 BFSG — der Plattformbetreiber, der Autor als Lieferant der Dateien oder beide —, und welche Informationspflichten nach Anlage 3 BFSG folgen daraus? Zu prüfen ist ferner, ob E-Books im Sinne des BFSG als Produkt oder als Dienstleistung einzuordnen sind und ob die Kleinstunternehmensausnahme des § 3 Abs. 3 BFSG auf sie Anwendung findet, sowie welche konkreten Pflichten die im Projekt genannte Vorschrift § 18 BFSGV für selbst gelieferte E-Book-Dateien tatsächlich begründet. Die im Dokument enthaltenen Aussagen sind dabei als Projektannahmen zu behandeln und gegen Primärrecht und amtliche Materialien zu prüfen, nicht als bereits belegte Rechtslage.",
+  "why_now": "`docs/rechtliche-baseline.md:87-92` und `:101` erklären den Drittplattform-Vertrieb ausdrücklich als im Research Candidate nicht abschließend bewertet; die Launch-Checkliste `:117` verlangt die Prüfung von § 14 BFSG und § 18 BFSGV vor dem Start.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "BFSG (§§ 1, 3, 14 und Anlage 3), BFSGV § 18, Richtlinie (EU) 2019/882 — Anwendungsbereich, Pflichtenzuordnung und Produkt-/Dienstleistungsabgrenzung",
+  "publication_route_hint": null,
+  "project_weight": 0.7,
+  "relevance_score": 0.85,
+  "scores": {
+    "project_relevance": 0.95,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.75,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [
+    "RES-20260919-43549FCF"
+  ],
+  "novelty_reason": "Der frühere Kandidat RES-20260919-43549FCF beantwortet nur, ob eine reine Informationsseite in den EAA/BFSG-Anwendungsbereich fällt, und lässt die Drittplattform-Konstellation laut Dokument ausdrücklich offen. Neu ist die Pflichtenzuordnung zwischen Plattformbetreiber und Autor bei selbst gelieferten E-Book-Dateien sowie die Reichweite von § 18 BFSGV und der Produkt-/Dienstleistungsabgrenzung.",
+  "fingerprint": "e9cfcba2abf17cb4"
+}
