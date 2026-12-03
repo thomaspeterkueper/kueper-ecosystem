@@ -43,6 +43,10 @@ Diese Inhalte bleiben in den jeweils zuständigen Repositories.
 | `thomas-kueper.de` | Autorenwebsite, Werke, Philosophie, öffentliche Autorendarstellung |
 | `overtime-archive.org` | Werkbezogene Real/Fiction-Exploration und fiktionale Anwendungsschicht |
 
+## Dokument-Reviews (KUE / OTA)
+
+**Verbindlicher Einstieg für neue Chats, Agenten und Reviewer:** [Dokument-Review – Mechanismus und Betriebsstatus](docs/operations/document-review-mechanism.md). Regeln: [ECO-ARC-0037](decisions/ECO-ARC-0037-2026-DE.md). Fälligkeiten stehen im Originaldokument (`review.next`), nicht in einzelnen ChatGPT-Automationen. Der zentrale automatische Fälligkeitsscanner ist gesondert nachzuweisen.
+
 ## Startdokumente
 
 - [`docs/system-map.md`](docs/system-map.md)
