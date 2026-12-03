@@ -1,6 +1,6 @@
 {
   "id": "RES-20261003-DB910392",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-03T09:17:37+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -34,5 +34,21 @@
   "novelty_reason": "No previous topic addressed rarefied-gas / photophoretic flight physics. Prior aeronomy-adjacent work concerned life-support consumables (RES-20260828-79092FF4) and launch-site range safety (RES-20260913-1E741E90); neither establishes photophoretic operating windows, areal-mass limits or cross-atmosphere transferability.",
   "fingerprint": "db910392bca727a9",
   "updated_at": "2026-10-03T09:27:48+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/178"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/178",
+  "validated_at": "2026-12-03T05:31:00+00:00",
+  "validation_summary": "The candidate is a real-science validation of the physics behind NOXIA's inactive photophoretic consumer. It confirms the consumer's core design: the six shared outputs are physically well-defined, kn_pore and kn_body are separate regime gates, vertical support and horizontal control are separate, and Venus/Titan must fail the same physics gate rather than a body boolean. It does not contradict NOXIA canon and does not justify a force-model change; the Engineering force layer remains MODEL_UNVALIDATED. It does justify two NOXIA follow-ups: grounding the still-unbound authority contract in the measured laboratory window (Kn about 0.3 force maximum, 10-30 Pa / 26.7 Pa at 750 W/m2, 1.2-1.6 g/m2 demonstrated areal mass, cm-scale payloads about 10 mg) and adding real planet-regime reference scenarios so the gate is tested against actual Mars/Venus/Titan atmospheres rather than only bodyId relabeling. The candidate also identifies a citation error in the upstream KG real-world anchor, which ",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261203-002",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261203-003",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    }
+  ]
 }
