@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261203-3C9D053E",
+  "status": "queued",
+  "created": "2026-12-03T02:39:16+00:00",
+  "source_project": "zereya",
+  "source_repository": "thomaspeterkueper/zereya.de",
+  "source_path": "docs/rechtliche-baseline.md",
+  "source_ref": "76fa6e092f181010d9473c6b68c15b778127936c",
+  "source_blob_sha": "cbd13fc832f887792e307b6f95048ebfe9c63113",
+  "title": "Barrierefreie E-Book-Dateien: EPUB Accessibility 1.1, EPUB 3.3 und ONIX-Metadaten als Lieferanforderung der Drittplattformen",
+  "question": "Welche technischen Konformitäts- und Metadatenanforderungen müssen die E-Book-Dateien der Zereya-Saga erfüllen, damit sie als barrierefrei gelten und von Drittplattformen angenommen werden? Zu klären sind EPUB 3.3 und EPUB Accessibility 1.1 (einschließlich der Abbildung auf WCAG 2.2), die Accessibility-Metadaten in ONIX 3.0, Pflicht- versus optionale Angaben, der Nachweis der Konformität sowie die Behandlung fester Layouts und grafischer Formate. Zusätzlich ist zu prüfen, wie diese Anforderungen mit der im Projekt genannten § 18 BFSGV und EN 301 549 zusammenhängen und ob die Annahmekriterien marktüblicher Plattformen über die Norm hinausgehen.",
+  "why_now": "Mit der Entscheidung vom 02.12.2026 werden digitale Ausgaben ausschließlich über Drittplattformen vertrieben; `docs/rechtliche-baseline.md:89` und `:117` verlangen die Prüfung der Anforderungen an selbst gelieferte E-Book-Dateien vor dem Start.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "W3C EPUB 3.3, W3C EPUB Accessibility 1.1, ONIX 3.0 Accessibility Metadata, EN 301 549 und § 18 BFSGV",
+  "publication_route_hint": null,
+  "project_weight": 0.7,
+  "relevance_score": 0.8125,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.65,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres Topic behandelt die technische Konformität und Metadaten barrierefreier E-Book-Dateien. Die bisherigen Accessibility-Themen betreffen den Webauftritt und den BFSG-Anwendungsbereich, nicht EPUB-/ONIX-Lieferanforderungen an die Buchdateien selbst.",
+  "fingerprint": "3c9d053e47a98298"
+}
