@@ -1,6 +1,6 @@
 {
   "id": "RES-20261003-5DD6D031",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-03T09:17:36+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -34,5 +34,15 @@
   "novelty_reason": "Not covered by any previous topic: prior astronomy work addressed real solar-system bodies and Hohmann travel (RES-20260828-BF7F1B4D) and launch-site/orbital-access criteria (RES-20260913-1E741E90). This gap concerns Galactic compact-binary astrophysics (accretion physics, gravitational-wave emission, LISA verification binaries, observability and safe standoff distances), which the earlier candidates do not touch.",
   "fingerprint": "5dd6d031c25b794c",
   "updated_at": "2026-10-03T09:23:16+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/177"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/177",
+  "validated_at": "2026-12-03T05:27:17+00:00",
+  "validation_summary": "Der Kandidat liefert eine wissenschaftlich tragfähige, extern belegte Synthese zu eRASSU J060839.5−704014 und ultracompact double-degenerate binaries. Die Kernzahlen sind geprüft und konsistent: f_GW = 2/P ≈ 5,35 mHz, Bahnseparierung a ≈ 7,8 × 10⁷ m, λ_GW ≈ 5,6 × 10⁷ km, Strahlungs-Standoff ≈ 0,63 AU bei 1 S☉ sowie ≈ 23 AU bei 1 W/m². Der Kandidat steht nicht im Widerspruch zum aktuellen NOXIA-Kanon; NOXIA enthält bislang keine ultracompact-binary-Forschungsorte. Zwei konkrete Punkte bleiben: (1) Die im Kandidaten ausdrücklich als in diesem Checkout vorhanden und konsistent bezeichnete Quelle docs/KG-0025-ULTRACOMPACT-WHITE-DWARF-BINARIES.md ist hier nicht vorhanden; die Kennung KG-0025 wird in NOXIA bereits für den Magnetobiologie-Knoten verwendet (docs/core/RESEARCH_KNOWLEDGE_UNLOCK_MAP.md:87). (2) Der offene Request EXT-KG-NOXIA-20260924 fragt genau nach dem Wissenschafts-/Worldbuilding-Vertrag, den der Kandidat liefert, einschließlich der physikalisch wichtigen Korrektur, dass Grav",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261203-001",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    }
+  ]
 }
