@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261203-76A09567",
+  "status": "queued",
+  "created": "2026-12-03T02:39:15+00:00",
+  "source_project": "zereya",
+  "source_repository": "thomaspeterkueper/zereya.de",
+  "source_path": "docs/rechtliche-baseline.md",
+  "source_ref": "76fa6e092f181010d9473c6b68c15b778127936c",
+  "source_blob_sha": "cbd13fc832f887792e307b6f95048ebfe9c63113",
+  "title": "EN 301 549 V4.1.1, Amtsblatt-Zitierung und WCAG-2.2-Abbildung: welcher Stand trägt die Konformitätsvermutung nach BFSG?",
+  "question": "Welche Fassung von EN 301 549 ist derzeit im Amtsblatt der Europäischen Union zitiert und begründet damit eine Konformitätsvermutung nach BFSG, bildet diese Fassung WCAG 2.2 AA ab, und wie sind die einschlägigen Klauseln für Webangebote und elektronische Dokumente zuzuordnen? Zu prüfen sind der Veröffentlichungs- und Zitierungsstand der im Dokument genannten EN 301 549 V4.1.1, Übergangsregelungen, das Verhältnis zu WCAG 2.1 AA und die Frage, ob die im Projekt selbst gesetzte Schwelle WCAG 2.2 AA über die Rechtsanforderung hinausgeht. Die im Dokument behauptete Nicht-Zitierung zum 28.11.2026 ist zu verifizieren, nicht zu übernehmen.",
+  "why_now": "`docs/rechtliche-baseline.md:104-105` markiert den Amtsblattstand von EN 301 549 V4.1.1 ausdrücklich als ungeprüft und verlangt die Prüfung vor dem Launch; die Barrierefreiheitsvorgabe `:63-68` stützt sich auf WCAG 2.2 AA.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "EN 301 549 (Fassungen und Amtsblatt-Zitierung), WCAG 2.2, BFSG-Konformitätsvermutung und Übergangsregeln",
+  "publication_route_hint": null,
+  "project_weight": 0.7,
+  "relevance_score": 0.8375,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [
+    "RES-20260919-43549FCF"
+  ],
+  "novelty_reason": "RES-20260919-43549FCF klärt den Anwendungsbereich, nicht den Stand und die Abbildung der harmonisierten Norm. Neu ist die konkrete Frage, welche EN-301-549-Fassung im Amtsblatt zitiert ist und ob sie WCAG 2.2 AA abbildet — genau der im Dokument als ungeprüft markierte Punkt, der über die Konformitätsvermutung entscheidet.",
+  "fingerprint": "76a09567317a41bb"
+}
