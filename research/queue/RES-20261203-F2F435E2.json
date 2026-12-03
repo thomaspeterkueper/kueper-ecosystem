@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261203-F2F435E2",
+  "status": "queued",
+  "created": "2026-12-03T03:17:13+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0041-2026-DE.md",
+  "source_ref": "c10af4244307148e0f0a75ec47a0852abe7f82fd",
+  "source_blob_sha": "b0c27be4ff86e84489864c2fb398bd5ca104052b",
+  "document_signature": "OTA-SCI-0041-2026-DE",
+  "title": "Realwelt-Audit der Yamamoto-et-al.-2026-Studie und der Zenodo-Geodynamo-Analyse in OTA-SCI-0041 (v1.1.4): die Eozän-Umpolungsdauern ~18/70 kyr gegen die eigene 30/68-kyr-Auswertung, RPI-VGP r = 0,629 und der 2,46:1-Asymmetriebefund",
+  "question": "Quellengestützter Audit der [R]- und [H/S]-Schicht von OTA-SCI-0041-2026-DE, gepinnt auf die im Workspace vorliegende v1.1.4 (Status AKTIV, Stand 2026-12-02; Frontmatter ['R','H','S'], im Text zusätzlich [T]). Das Dokument trägt seinen gesamten externen Gehalt auf einer namentlichen Publikation, einem Zenodo-Datensatz und einer eigenen, ausdrücklich als nicht begutachtet markierten Datenauswertung; die Review-Notiz vom 2026-11-27 verweist auf die frisch publizierte Studie und will Folgearbeiten abwarten. (1) Quellenverifikation: Prüfe, ob Yamamoto, Boulila, Takahashi & Lippert, „Extraordinarily long duration of Eocene geomagnetic polarity reversals“, Communications Earth & Environment (2026), DOI 10.1038/s43247-026-03205-8, online 20.01.2026, in dieser Form existiert – Titel, vollständige Autorschaft und Institutionen, Journal, Band/Artikelnummer, Publikationsdatum, Peer-Review-Status, Open-Access-Lizenz CC BY 4.0. Prüfe ferner den Zenodo-Datensatz DOI 10.5281/zenodo.13917223: enthält er tatsächlich sowohl die paläomagnetischen Quelldaten (IODP Expedition 342, Site U1408, Holes A+C) als auch den Geodynamo-Simulationscode (Fortran 90, MPI-parallel, 96 Module, Takahashi 2012)? Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zu langen eozänen Umpolungen, zur Geomagnetic Polarity Timescale und zu IODP Site U1408, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Paper-Werte: Prüfe die beiden „außergewöhnlich langen“ Umpolungen (~18 kyr und ~70 kyr), die Behauptung bis zu 7× länger als die übliche Dauer von rund 10 kyr, den mittleren Eozän-Bezug (~40 Ma), 348 Datenpunkte, die Zeitspanne 39,399–39,725 Ma (~326 kyr), das astronomisch kalibrierte Altersmodell (Boulila et al. 2018), 22 AF-Stufen (0–80 mT) und die doppelte RPI-Normalisierung (NRM-ARM + NRM-IRM). Trenne ausdrücklich: Aussagen des Papers vs. eigene Auswertung des Archivs. (3) Eigene Auswertung nachrechnen und auf Plausibilität prüfen: Die im Dokument als „[R, eigene Auswertung, nicht begutachtet]“ geführten Werte – Dauern 30 kyr und 68 kyr bei |VGP| ≤ 45°, RPI-Mittelwerte 1,565 / 1,083 / 0,637, minimaler RPI 0,178, Pearson r = 0,629 (p < 10⁻³⁵), Asymmetrie 2,46:1 (2,46°/Schritt gegen 1,00°/Schritt), sieben VGP-Vorzeichenwechsel – sind aus den beschriebenen Daten reproduzierbar und statistisch tragfähig? Erkläre die Diskrepanz Paper 18/70 kyr vs. Archiv 30/68 kyr (VGP-Schwellenwert?) und prüfe, ob ~1 kyr Abtastauflösung bei 22 AF-Stufen eine 68-kyr-Dauer mit der berichteten Präzision überhaupt stützt. (4) Epistemischer Status: Prüfe, ob die Korrektur vom 2026-12-02 (eigene Auswertung als nicht begutachtet statt ESTABLISHED) vollständig und konsistent umgesetzt ist und ob „ESTABLISHED“/„VERIFIED“ nur noch Paper-Aussagen bzw. die bloße Existenz des Zenodo-Pakets bezeichnet; die Existenz eines Codes belegt weder dessen Lauffähigkeit noch die Reproduktion der Simulationsbefunde. (5) Modell-Deutung: Prüfe die AVI-/Omnizedenz-Deutung (R(a)-Forcing, „strukturelle Kompatibilität“ des 2,46:1-Verhältnisses mit dem LOD-Reversal-Profil, skalenübergreifende R(a)-Kopplung, KRAN-Eigenwert) ausschließlich als [H]/[S]; das Dokument selbst räumt ein, dass Asymmetrie ein mathematisches Universale gedämpfter Schwingungen sein kann. Validiere die AVI-Ontologie nicht, sondern prüfe, ob die reale Literatur zu gedämpften Schwingungen und Geodynamo-Variabilität die Behauptung einer „quantitativen Vorhersage“ stützt oder untergräbt. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Existenz einer peer-reviewten Arbeit zu eozänen Umpolungsdauern; IODP-Site-U1408-Daten; Polumkehrungen sind real; Feldschwächung in Übergängen), die zu „[R] Quelleninhalt, Zahlen und Bezugsgröße offen“ abzuschwächen sind (18/70 kyr, 30/68 kyr, 348 Punkte, r = 0,629, 2,46:1, min. RPI 0,178, Altersmodell), die als [H]/[S] zu führen sind (R(a)-Kopplung, KRAN-Eigenmode, skalenübergreifende Universalität) und die [OFFEN] bleiben müssen (ob die Studie die AVI-Deutung überhaupt stützt). Stelle fest, dass keine kanonische Umpolungsdauer, kein kanonischer RPI-Wert, kein kanonischer Korrelationskoeffizient und kein kanonisches Asymmetrieverhältnis in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die AVI-/Omnizedenz-Theorieschicht als Postulat, die R(a)-Formalismen, die LOD-/IERS-Arbeit in OTA-OBS-0005 und OTA-SCI-0036 (nur als bestehende Grenze zu zitieren), die narrativen Rahmen und alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "Die Studie ist laut Review-Notiz vom 2026-11-27 frisch publiziert; das Dokument wurde am 2026-12-02 redaktionell auf „eigene, nicht begutachtete Auswertung“ umgestellt, ohne dass die bibliographische Kennung, der Zenodo-Datensatz und die Zahlen je extern geprüft wurden. Ein Audit schließt genau diese Lücke und entscheidet, welche Werte [R] bleiben.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "S"
+  ],
+  "real_world_anchor": "Yamamoto et al. (2026), Communications Earth & Environment, DOI 10.1038/s43247-026-03205-8, und Zenodo-DOI 10.5281/zenodo.13917223 (IODP Expedition 342, Site U1408: paläomagnetische Daten und Takahashi-Geodynamo-Code).",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.875,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres Research-Topic zu OTA-SCI-0041. Der nächstliegende LOD-Audit RES-20261107-34465AF9 betrifft OTA-OBS-0005 (IERS-LOD) und eine andere Evidenzbasis; hier geht es um die Yamamoto-Publikation, den Zenodo-Datensatz und die archivinterne Paläomagnetik-Auswertung.",
+  "workqueue_basis": {
+    "substance": "KURZ",
+    "words": 515,
+    "quality_flags": [
+      "GENERIC_TITLE",
+      "RELATION_GAP",
+      "NO_HEADINGS"
+    ]
+  },
+  "fingerprint": "f2f435e24df99835"
+}
