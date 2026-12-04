@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261204-967B232C",
+  "status": "queued",
+  "created": "2026-12-04T04:35:47+00:00",
+  "source_project": "omnizedenz",
+  "source_repository": "thomaspeterkueper/omnizedenz.org",
+  "source_path": "src/content/symbole/palya.md",
+  "source_ref": "5582c2c07a7876ce2b1b94af2bb47e87a6e65763",
+  "source_blob_sha": "61828299108cbd1fc91632c4b8141d9b0a20f873",
+  "title": "Was heißt „Stimmigkeit“? Palya zwischen Kohärenz, reflektiertem Gleichgewicht und diskursiver Rechtfertigung",
+  "question": "Die Palya-Seite bestimmt „Stimmigkeit“ als „multidimensionale Kohärenz einer Handlung“ und nennt als bekanntes Risiko: „Ohne belastbare Operationalisierung droht Beliebigkeit“; der Abgleich vom 15.11.2026 verlangt „Stimmigkeit als Prüfanlass“ und „keine Konsensfiktion“. Zu prüfen ist, welche epistemische und normative Struktur „Stimmigkeit“ tragen kann: Kohärentismus (BonJour, Davidson), reflektiertes Gleichgewicht (Rawls, Daniels), diskursive Rechtfertigung (Habermas, Apel), pragmatische Bewährung (Dewey, Putnam), moralischer Partikularismus (Dancy) oder ästhetische Passung. Ist Stimmigkeit ein Wahrheitskriterium, ein Rechtfertigungsverfahren, ein motivationaler Anlass oder eine normative Prüfprozedur? Wie verhindert man, dass Zustimmung der Anwesenden, Harmoniebedürfnis oder Macht als Stimmigkeit erscheinen? Welche Rolle spielen Perspektivenwechsel, Dissens, Evidenz und Folgenprüfung? Wo ist Palya eine eigenständige Form praktischer Urteilskraft, wo eine Umbenennung von Kohärenz oder Reflective Equilibrium, und welche Einwände (Zirkularität, Konsensfiktion, Relativismus, mangelnde Operationalisierbarkeit) treffen den Ansatz? Die Untersuchung soll Textbefund, philosophische Position, vergleichende Analogie und KUEPER-Systembehauptung trennen und die Omnizedenz nicht als empirisch bestätigt ausgeben.",
+  "why_now": "Palya ist ein Kernprinzip im Status [H] und wird derzeit in PR #12 geschärft; der projektinterne Abgleich nennt ausdrücklich die Gefahr der Beliebigkeit. Zudem verwendet die Fluide Hermeneutik „Stimmigkeit“ (Eko), sodass die ungeklärte Bedeutung projektübergreifend wirkt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "philosophy-comparative",
+  "claim_classes": [
+    "T",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Erkenntnistheoretischer Kohärentismus und Reflective Equilibrium (BonJour, Davidson, Rawls, Daniels); Diskurstheorie (Habermas, Apel); moralischer Partikularismus (Dancy).",
+  "publication_route_hint": null,
+  "project_weight": 0.65,
+  "relevance_score": 0.8925,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Auftrag behandelt Kohärenz, Reflective Equilibrium oder die epistemische Struktur von „Stimmigkeit“. 4B1B62FF prüft die metaethische Brücke, 9E0185A4 den Spielraumvergleich; Palya als Prüfverfahren bleibt dort unanalysiert.",
+  "fingerprint": "967b232cc0c582cf"
+}
