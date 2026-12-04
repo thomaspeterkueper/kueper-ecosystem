@@ -32,4 +32,24 @@ class MergeGateTests(unittest.TestCase):
   r=merge_gate.evaluate(POLICY,HEAD,status(),checks()); self.assertTrue(r["allowed"]); self.assertEqual(r["reason"],"all-required-checks-green"); self.assertEqual([x["id"] for x in r["details"]],["vercel","supabase-preview","supabase-migrations"])
  def test_status_payload_for_old_head_blocks(self):
   r=merge_gate.evaluate(POLICY,HEAD,status(sha="old-head"),checks()); self.assertFalse(r["allowed"]); self.assertEqual(r["reason"],"stale-status-head")
+ def _patched_run_json(self, check_error):
+  calls=[]
+  def fake(args):
+   calls.append(args)
+   if args[:3]==["gh","pr","view"]: return {"headRefOid":HEAD,"state":"OPEN"}
+   if args[-1].endswith("/status"): return status()
+   raise merge_gate.MergeGateError(check_error)
+  return fake
+ def test_check_runs_permission_denied_blocks_without_raising(self):
+  original=merge_gate._run_json
+  merge_gate._run_json=self._patched_run_json('command failed (1): {"message":"Resource not accessible by personal access token","status":"403"}gh: Resource not accessible by personal access token (HTTP 403)')
+  try: r=merge_gate.evaluate_pr("thomaspeterkueper/noxiagame","https://github.com/thomaspeterkueper/noxiagame/pull/1")
+  finally: merge_gate._run_json=original
+  self.assertFalse(r["allowed"]); self.assertEqual(r["reason"],"unreadable-check-payload"); self.assertEqual(r["head_sha"],HEAD)
+ def test_other_check_runs_errors_still_raise(self):
+  original=merge_gate._run_json
+  merge_gate._run_json=self._patched_run_json("command failed (1): HTTP 502 Bad Gateway")
+  try:
+   with self.assertRaises(merge_gate.MergeGateError): merge_gate.evaluate_pr("thomaspeterkueper/noxiagame","https://github.com/thomaspeterkueper/noxiagame/pull/1")
+  finally: merge_gate._run_json=original
 if __name__=="__main__": unittest.main()

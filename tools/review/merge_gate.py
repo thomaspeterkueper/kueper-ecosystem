@@ -57,6 +57,10 @@ def _run_json(args:list[str])->dict[str,Any]:
     try: return json.loads(cp.stdout or "{}")
     except json.JSONDecodeError as exc: raise MergeGateError("invalid JSON from GitHub") from exc
 
+def _is_permission_denied(message:str)->bool:
+    text=message.casefold()
+    return "http 403" in text or "resource not accessible" in text
+
 def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH)->dict[str,Any]:
     policy=load_policy(repository,policy_path)
     if policy is None: return {"allowed":True,"reason":"no-required-check-policy","details":[],"head_sha":None}
@@ -65,5 +69,11 @@ def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH
     head_sha=str(meta.get("headRefOid") or "").strip()
     if not head_sha: return {"allowed":False,"reason":"missing-current-head","details":[],"head_sha":None}
     status_payload=_run_json(["gh","api",f"repos/{repository}/commits/{head_sha}/status"])
-    check_payload=_run_json(["gh","api","-H","Accept: application/vnd.github+json",f"repos/{repository}/commits/{head_sha}/check-runs"])
+    try:
+        check_payload=_run_json(["gh","api","-H","Accept: application/vnd.github+json",f"repos/{repository}/commits/{head_sha}/check-runs"])
+    except MergeGateError as exc:
+        if not _is_permission_denied(str(exc)): raise
+        # Fail-closed, aber kein Absturz: Ein Token ohne Leserecht auf Check-Runs blockiert das Gate,
+        # statt den ganzen Review-Lauf mit REVIEW_ERROR rot zu machen. Owner-Handlung: Token-Rechte.
+        return {"allowed":False,"reason":"unreadable-check-payload","details":[{"error":"check-runs-permission-denied","repository":repository}],"head_sha":head_sha}
     result=evaluate(policy,head_sha,status_payload,check_payload); result["head_sha"]=head_sha; return result
