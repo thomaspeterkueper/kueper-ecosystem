@@ -1,6 +1,6 @@
 {
   "id": "RES-20261204-967B232C",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-04T04:35:47+00:00",
   "source_project": "omnizedenz",
   "source_repository": "thomaspeterkueper/omnizedenz.org",
@@ -32,5 +32,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Auftrag behandelt Kohärenz, Reflective Equilibrium oder die epistemische Struktur von „Stimmigkeit“. 4B1B62FF prüft die metaethische Brücke, 9E0185A4 den Spielraumvergleich; Palya als Prüfverfahren bleibt dort unanalysiert.",
-  "fingerprint": "967b232cc0c582cf"
+  "fingerprint": "967b232cc0c582cf",
+  "updated_at": "2026-12-04T05:23:14+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/355"
 }
