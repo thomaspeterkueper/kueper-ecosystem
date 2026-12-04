@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261204-D52043CD",
+  "status": "queued",
+  "created": "2026-12-04T04:35:46+00:00",
+  "source_project": "omnizedenz",
+  "source_repository": "thomaspeterkueper/omnizedenz.org",
+  "source_path": "src/pages/philosophie.astro",
+  "source_ref": "5582c2c07a7876ce2b1b94af2bb47e87a6e65763",
+  "source_blob_sha": "8789c4118c2f4e215c6ecbc284e28d9924971563",
+  "title": "Formation und Gemeinraum: Welche Sozialontologie trägt die „Grammatik des Werdens“?",
+  "question": "Die Philosophie-Seite definiert „Formation“ als „historisch stabilisiertes Muster relationaler Rückwirkungen“ und „Gemeinraum“ als Möglichkeitsraum, der aus relationalen Formationen hervorgeht und auf die Beteiligten zurückwirkt; der Kanonstand vom 24.09.2026 (§4, §6) macht beide Begriffe tragend. Zu prüfen ist, welche Sozialontologie diese Definition trägt: Searles institutionelle Tatsachen und Statusfunktionen, Bhaskars kritischer Realismus und strukturelle Kausalität, Bourdieus Feld und Habitus, Giddens' Strukturation, DeLandas Assemblage-Theorie, Latours Akteur-Netzwerk-Theorie, Elder-Vass' relationale Sozialontologie und Theorien kollektiver Intentionalität. Sind Formationen Entitäten, Muster, Dispositionen oder Prozesse? Wie werden sie individuiert, wie können sie wirken, ohne als Akteure zu gelten, und wie verhält sich „Gemeinraum“ zu Commons, öffentlichem Raum, Affordanzräumen und relationaler Raumtheorie (Massey)? Wo ist der Begriff eine eigenständige ontologische These, wo eine Umbenennung etablierter Konzepte, und welche Einwände (Kategorienfehler, Hypostasierung, unklare Grenzen, mangelnde Operationalisierung) treffen ihn? Die Untersuchung soll Textbefund, philosophische Position, vergleichende Analogie und KUEPER-Systembehauptung trennen und die Omnizedenz nicht als empirisch bestätigt ausgeben.",
+  "why_now": "Der Formationsbegriff steht auf der öffentlichen Philosophie-Seite und im Kanonstand vom 24.09.2026, soll „Umfassende Gedanken Band 1“ tragen und wird in Resonanzethik, NOXIA und Mishkenaz vorausgesetzt; eine sozialontologische Fundierung fehlt. Ohne sie bleibt unklar, ob „Formation“ mehr ist als ein Sammelname für Praktiken, Felder und Assemblagen.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "philosophy-comparative",
+  "claim_classes": [
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Sozialontologie und Praxistheorie (Searle, Bhaskar, Bourdieu, Giddens, DeLanda, Latour, Elder-Vass); relationale Raum- und Commons-Theorien.",
+  "publication_route_hint": null,
+  "project_weight": 0.65,
+  "relevance_score": 0.9125,
+  "scores": {
+    "project_relevance": 0.95,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Auftrag behandelt Sozialontologie, Praxistheorie oder den Formations-/Gemeinraumbegriff. 63706289 prüft die Mereologie des Teil-Ganze-Satzes, 827379B0 die Individuation von Welten; beide lassen die soziale Formation unberührt.",
+  "fingerprint": "d52043cdf18725e0"
+}
