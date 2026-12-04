@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-CD2164D1",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-04T09:54:24+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -36,5 +36,27 @@
   "novelty_reason": "Die frühere Teilgravitations-Recherche behandelt Empfängnis, Schwangerschaft, Geburt und frühkindliche Entwicklung als Frage der Gravitationsphysiologie. Sie beantwortet nicht die genetische Dimension: effektive Populationsgröße, Inzuchtdepression, Gründereffekte und Nutzen/Grenzen von Verwandtschaftsscreenings in teilweise geschlossenen Off-world-Populationen. Diese Dimension ist im Kanon explizit gesetzt und bleibt bisher ungeprüft.",
   "fingerprint": "cd2164d180c5236e",
   "updated_at": "2026-10-04T10:03:41+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/185"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/185",
+  "validated_at": "2026-12-04T06:13:54+00:00",
+  "validation_summary": "Der Kandidat stützt die Grundstruktur der kanonischen Setzung (präkonzeptionelles genetisches Screening als medizinischer Standard; Skalenlogik 'banal in großen Stationen, entscheidend in jungen kleinen Kolonien') und liefert die reale Anschlusslage zu Gründer-Effekt, Drift, Inzuchtdepression, effektiver Populationsgröße und Zuwanderung. Es entsteht kein materieller Widerspruch: Mars ~3.800/12.000 und Q1 ~3.000 liegen im wissenschaftlichen Debattenband und sind mit anhaltender Migration vertretbar; Ceres ~120 ist ohne explizite Begründung der kritischste Punkt, wird im Kanon aber bereits als zuwanderungsgetragene und nicht selbsttragende Siedlung geführt. Konkreter Handlungsbedarf: reale Evidenz von fiktiven Zahlen trennen, die Ceres-Begründung explizit machen und die Formulierung 'Verwandtschaftsprüfung' gegen den realen Standard (Träger-Screening plus genetische Beratung) abgrenzen.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261204-003",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261204-004",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261204-005",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    }
+  ]
 }
