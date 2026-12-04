@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261204-5F3FFA04",
+  "status": "queued",
+  "created": "2026-12-04T04:54:14+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0103-2026-DE.md",
+  "source_ref": "7ea8931fd387679ac4950bf8246e7b7d10ed94f6",
+  "source_blob_sha": "cefd93cf62a62cf5878796f2fe266c02641a00f8",
+  "document_signature": "OTA-TEC-0103-2026-DE",
+  "title": "Realwelt-Audit der Fahrzeug-Funktionsklassen und Mindest-Redundanz in OTA-TEC-0103 (v1.0): reale isolierte Fahrzeugflotten (McMurdo, South-Pole-Traverse, Polar-/Analogstationen) als Plausibilitätsanker statt einer kanonischen Flottengröße",
+  "question": "Quellengestützter Realwelt-Audit der Fahrzeug-Funktionsklassen und der Mindest-Redundanzlogik von OTA-TEC-0103-2026-DE ('Tharsis Hub — Oberflächenfahrzeug-Funktionsklassen', Abschnitte 'Kanonische Funktionsklassen [F/H]', 'Kombinationsentscheidung', 'Mindest-Redundanz für NOXIA-Ableitung' und 'Fehlerfälle'), gepinnt auf die im Workspace vorliegende v1.0 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']). Das Dossier legt sechs Funktionsklassen fest (druckbeaufschlagter Rettungs-/Personentransport, autonomer Frachttransport, Bau-/Erdbewegung, Wartung/Bergung, EVA-Unterstützung, leichte Inspektionsrobotik) und eine Redundanzregel, überlässt die konkrete Stückzahl aber dem NOXIA-Handoff. Die archivseitige Rohrecherche (research/mars-kolonie-497/teil-2-medical-werkstatt-fahrzeuge-wege-trassen.md, §8) hält ausdrücklich fest, dass keine belastbare Flottengrößen-/Redundanzformel gefunden wurde und eine gesonderte Recherche zu Antarktis-Fahrzeugflotten (McMurdo/South-Pole-Traverse) sinnvoll, aber nicht erfolgt ist. (1) Reale Analogflotten: Berichte Fahrzeugpark, Funktionsklassen, Ausfall-/Wartungsraten und Redundanzpraxis isolierter Stationen und Traversen — McMurdo-Station, South Pole Traverse, weitere Antarktis- und Arktisprogramme — sowie planetare Analogmissionen (z. B. Haughton-Mars, Mars-Analog-Rover-Kampagnen). (2) Funktionsklassen-Abgleich: Prüfe, ob die sechs OTA-Klassen realen Fahrzeugklassen entsprechen (bemannte Rettung/Personentransport, autonomer Fracht, Erdbewegung, Bergung/Wartung, EVA-Unterstützung, Inspektion) und welche Klassen real typischerweise kombiniert oder getrennt geführt werden. (3) Redundanz: Prüfe reale Redundanzphilosophien (Mindestanzahl, N+1, Verfügbarkeits-/Ausfallwahrscheinlichkeitsziele, 'single point of failure'-Regeln) für Rettung und Bergung in isolierten Umgebungen und ob das OTA-Prinzip 'Ausfall eines Fahrzeugs darf weder Rettung noch Fracht noch schwere Bergung beenden' durch reale Praxis gestützt wird oder nur plausibel ist. (4) Bemannte Fahrzeuge: Prüfe reale Druckrover-/Rettungsfahrzeug-Erfahrung (Mond-/Mars-Konzepte, Antarctic-Traverse-Habitate, U-Boot-Rettung als Analogie) für Rettung ohne funktionierendes Schadfahrzeug und EVA-unabhängige Bergung. (5) Grenze: Stelle ausdrücklich fest, dass konkrete Stückzahlen NOXIA-/Engineering-Werte bleiben und der Audit nur reale Klassen-, Redundanz- und Betriebsgrenzen liefert, nicht eine kanonische Flottengröße. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (isolierte Stationen betreiben mehrere spezialisierte Fahrzeugklassen; Bergung muss ohne das Schadfahrzeug möglich sein; Redundanz ist reale Betriebsanforderung), die zu '[R] Quelleninhalt und Bezugsgröße offen' abzuschwächen sind (jede implizite Klassen-/Stückzahlannahme), die [F] bleiben (die sechs Klassen als Werkarchitektur, konkrete Stückzahl) und die [OFFEN] bleiben müssen (Mindestflotte, Personal-/Wartungsquote). Stelle fest, dass keine kanonische Flottengröße, keine kanonische Kombinationsregel und keine kanonische Redundanzzahl in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die konkrete NOXIA-Stückzahl/Ownership, das Balancing, die Fahrweg-Topologie (OTA-TEC-0104, eigener Gegenstand) und die Rover-Einzelfahrzeug-Physik (OTA-TEC-0038/OTA-TEC-0015) — nur als bestehende Grenzen zitieren. NICHT erneut zu erheben: die Terramechanik/Regolith-Fahrwege (KUE-SCI-0180/OTA-TEC-0090) und die Mars-Staub-/EDS-Erkenntnisse aus Teil 2 — nur als bestehende Grenzen zitieren.",
+  "why_now": "OTA-TEC-0103 ist v1.0 ENTWURF und stützt seine sechs Funktionsklassen und die Redundanzregel bislang nur auf Plausibilität. Die archivseitige Rohrecherche verweist ausdrücklich auf eine noch nicht erfolgte Analogrecherche zu isolierten Fahrzeugflotten; diese ist der einzige realweltliche Träger der Redundanzlogik und sollte vor einer weiteren Tharsis-Phase-2-Ableitung geschlossen werden.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Reale Fahrzeugflotten und Redundanzpraxis isolierter Stationen und Traversen (McMurdo Station, South Pole Traverse, Arktisstationen, planetare Analogmissionen) einschließlich Funktionsklassen, Ausfall-/Wartungsraten und Single-Point-of-Failure-Regeln sowie Druckrover-/Rettungsfahrzeug-Erfahrung.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.76,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.75,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.7
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres OTA-Research-Topic zu OTA-TEC-0103; die archivseitige Rohrecherche markiert die Flotten-/Redundanzfrage ausdrücklich als ungedeckt. Semantisch verschieden von den Fahrweg-Audits (OTA-TEC-0104/KUE-SCI-0180, Terramechanik) und der Rover-Einzelfahrzeug-Physik (OTA-TEC-0015); hier geht es um Klassen- und Redundanzpraxis, nicht um Trassen oder Fahrzeugtechnik.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 191,
+    "quality_flags": [
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "5f3ffa0455a15ac5"
+}
