@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-03 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-04 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -46,6 +46,8 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0045-2026-DE | Die Λambda-Haplogruppe – mtDNA, piRNA, Frequenz-Sensitivität | RTSF | KUE-SCI-0175, KUE-SCI-0176 | geprüft 2026-11-26 (Zeile ergänzt) – KUE-Gegenstück vorhanden (KUE-SCI-0175/0176), mtDNA-Vererbung als Ergänzung nach KUE-SCI-0176, Λ-Setzung bleibt; Korrektur/Kürzung OTA-REQ-20261126-003 (C wartet auf Thomas), EXT-OTA-KUE-20261126-003 – A, B1, B2 umgesetzt 2026-12-01 (v1.4, KUE-SCI-0176 v0.3 §Va, EXT-KUE-OTA-20261127-004) |
 | OTA-TEC-0084-2026-DE | PELICAN Lunar Shuttle – Mond-Oberflächenzugangsfahrzeug (Zeile ergänzt) | RHTFOFFEN | KUE-SCI-0185, KUE-SCI-0182, KUE-SCI-0173 | geprüft 2026-11-30 – KUE-Gegenstück vorhanden (KUE-SCI-0185 Mondstaub, KUE-SCI-0182 Landearchitektur/Artemis-Stand); NOXIA-Fahrzeugdossier bleibt OTA; Quellen und Artemis-/HLS-Stand per OTA-REQ-20261130-004 (A sofort, B Kürzung nach KUE-Merge), Oberflächenpotentiale/Dotson 2025/EDS-TRL/Rev. F nach KUE per EXT-OTA-KUE-20261130-003; umgesetzt: A in OTA-TEC-0084 v1.3 (2026-12-01), B in v1.4 (2026-12-02, Request erledigt) |
 | OTA-SCI-0037-2026-DE | Vakuumresonanz – Wenn das Nichts zur Quelle wird (Zeile ergänzt) | RHTSW | KUE-SCI-0168 (Casimir: KUE-SCI-0012) | geprüft 2026-12-02 (Zeile ergänzt) – KUE-Gegenstück vorhanden (KUE-SCI-0168 v0.2), CMS-Details/RHIC-Ende nach KUE per EXT-OTA-KUE-20261202-003, Omnizedenz/Vakuum-Engineering/χ-Feld bleiben; Korrektur/Kürzung OTA-REQ-20261202-003 (A sofort, B Voraussetzung erfüllt, C wartet auf Thomas, u. a. Signaturkollision mit OTA-SCI-0036/0041) |
+| OTA-TEC-0085-2026-DE | RL-25-Triebwerksklasse — Hydrolox-Oberstufentriebwerk (Zeile ergänzt) | RHF | KUE-SCI-0179 | geprüft 2026-12-04 (nachgetragen) – KUE-Gegenstück vorhanden, Restart-/Reuse-/Engine-out-Präzedenzfälle fehlen dort (EXT-OTA-KUE-20261204-002); EUS-Anker überholt; Korrektur/Kürzung OTA-REQ-20261204-003 (A sofort, B nach KUE-SCI-0179 v0.3) |
+| OTA-TEC-0030-2091-DE | Molekulare Spektroskopie für Mars-Exploration (Zeile ergänzt) | FRT | KUE-SCI-0247 | geprüft 2026-12-04 (nachgetragen) – KUE-Gegenstück vorhanden (1.1 = KUE-SCI-0247), Extrapolation/Setzung bleibt; Korrektur/Kürzung OTA-REQ-20261204-004 (A/B sofort, C wartet auf Thomas) |
 
 ## A – Kandidaten für vollständigen Umzug
 
@@ -135,6 +137,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0118-2026-DE | Obsidian: Archäometrie — Provenienzanalyse, Hydratation | RTSF | 1.1–1.3, 2.1–2.3, 3.1–3.2, 3.3/3.4 je erster Absatz | geprüft 2026-11-25 – Teile nach KUE (gemeinsames KUE-Dokument Obsidian); EXT-OTA-KUE-20261125-001, Korrektur/Kürzung OTA-REQ-20261125-002 (A sofort, B nach KUE-Merge, C wartet auf Thomas) |
 | OTA-SCI-0119-2026-DE | Lodestone: Magnetit-Eisenstein — Natürlicher Permanentm | RTSF | I–IV.2, VI.1–6.2, VII.1–7.2 | geprüft 2026-11-25 – Teile nach KUE; EXT-OTA-KUE-20261125-002, Korrektur/Kürzung OTA-REQ-20261125-003 (A sofort, B nach KUE-Merge, C Sauerland-Träger wartet auf Thomas) |
 | OTA-SCI-0090-2026-DE | Utopia Planitia — Subsurface Ice and Settlement Potential | RHF | §2 Zhurong, §3 SHARAD-Untergrundeis | geprüft 2026-11-27 (nachgetragen) – Teile nach KUE (§2 → KUE-SCI-0202 vorhanden, §3 neu per EXT-OTA-KUE-20261127-003); NOXIA-Korridor bleibt; OTA-REQ-20261127-004 (A sofort, B nach KUE-Merge, C wartet auf Thomas) |
+| OTA-TEC-0034-2026-DE | Wasserextraktor Typ M — Regolith-Sublimationsanlage (Zeile ergänzt) | RHF | §3 Realanker (Eisvorkommen, Sublimation, Diffusion, Mikrowellenbelege), Energie-/Perchloratanker | geprüft 2026-12-04 (nachgetragen) – Teile nach KUE (kein KUE-Gegenstück), Typ M/Designbänder/NOXIA bleiben; EXT-OTA-KUE-20261204-001, danach Kürzung OTA-REQ-20261204-002 (A sofort) |
 
 ## T – Entscheidung Thomas (eigene Hypothesen)
 
@@ -158,6 +161,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 Geprüft 2026-11-01: OTA-BIO-0022-2026-DE, OTA-LSC-0001-2048-DE (bleiben OTA).
 
 Geprüft 2026-11-28 (nachgetragen, fehlten in der Inventur): OTA-SCI-0084-2163-EN – bleibt OTA (fiktiver Temenon-Fachartikel, Realteil nur als [R]-Referenzen); Folgestudien-Verweis direkt korrigiert, Referenzen per OTA-REQ-20261128-001 (A sofort). OTA-TEC-0087-2026-DE – bleibt OTA (NOXIA-Objektdossier; KUE-Gegenstück KUE-SCI-0173 für NRHO/Gateway-Programmstand/Kryotechnik vorhanden, nur Verweis); Programmstand und Quellen per OTA-REQ-20261128-002 (A/B sofort, C nach KUE-Merge), Messwert nach KUE per EXT-OTA-KUE-20261128-001.
+Geprüft 2026-12-04 (nachgetragen, fehlte in der Inventur): OTA-SCI-0085-2164-EN – bleibt OTA (fiktiver Temenon-Fachartikel, Folgestudie zu OTA-SCI-0084; Realteil nur [R]-Referenzen 3, 4, 9); Referenzen per OTA-REQ-20261204-001 (A sofort).
 
 Geprüft 2026-11-27 (nachgetragen, fehlte in der Inventur): OTA-SCI-0030-2090-DE – bleibt OTA (Kapitelübersicht, Realanker nur als Überschriften zum χ-Feld-/Λ-Modell); Metadaten direkt korrigiert, Quellen per OTA-REQ-20261127-002 (A/B sofort, C wartet auf Thomas). A/B umgesetzt 2026-12-02 (v1.3.1).
 
