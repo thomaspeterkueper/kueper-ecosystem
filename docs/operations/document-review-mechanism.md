@@ -1,10 +1,10 @@
 # Dokument-Review: Fälligkeiten, Zuständigkeiten und operative Prüfung
 
-**Stand:** 03.12.2026 · **Status:** verifizierter Architektur- und Implementierungsabgleich mit offener Ausführungslücke  
+**Stand:** 04.12.2026 · **Status:** verifiziert – Ausführung durch die geplante Claude-Aufgabe „KUE/OTA-Dokumente begutachten“, End-to-End-Lauf belegt (§4a); Fälligkeitslogik zusätzlich als lesender Scanner mit Tests (`tools/doc_review/due_scan.py`)  
 **Verbindliche Entscheidung:** [ECO-ARC-0037-2026-DE](../../decisions/ECO-ARC-0037-2026-DE.md)  
 **Nicht verwechseln mit:** PR-Review, OTA-Evidence-Sweep, OTA-Workqueue-Recherche oder Governance-Sweep.
 
-> **Für neue Chats und Agenten: zuerst diese Datei lesen.** Ein eigener ChatGPT-Termin pro Dokument/Fund ist ausdrücklich *nicht* die Architektur. Der Review-Termin gehört dem Dokument. Die automatisierte Fälligkeitsverarbeitung ist nach Prüfung des Repository-Codes **noch nicht als laufender End-to-End-Prozess nachgewiesen**. Architekturentscheidung ≠ Produktionsnachweis.
+> **Für neue Chats und Agenten: zuerst diese Datei lesen.** Ein eigener ChatGPT-Termin pro Dokument/Fund ist ausdrücklich *nicht* die Architektur. Der Review-Termin gehört dem Dokument. Die Fälligkeitsverarbeitung läuft **außerhalb der GitHub-Workflows** als geplante Claude-Aufgabe; am 04.12.2026 mit Aufruf, Logik und einem End-to-End-Lauf belegt (§4a). Der Stand vom 03.12.2026 in §4 hatte nur den Repository-Code geprüft.
 
 ## 1. Zuständigkeiten und Quellen der Wahrheit
 
@@ -65,6 +65,20 @@ review:
 
 **Abgrenzung:** `pr-review-agent.yml` prüft Code-PRs (nicht redaktionelle Dokument-Wiedervorlagen). `governance-sweep.yml` prüft Governance-Funde (nicht dokumentlokale Review-Termine). Der OTA-Evidence-Sweep sucht Forschungslücken und nutzt einen 30-Tage-**Cooldown**; dieser ist **kein** `review.next`-Scheduler. Bestehende Review-Berichte beweisen die Bearbeitung einzelner Akten, aber **nicht** das permanente automatische Einsammeln aller fälligen Dokumente.
 
+## 4a. Verifiziert am 04.12.2026 (EXT-ECO-ECO-20261203-001)
+
+**Aufruf:** geplante Claude-Aufgabe „KUE/OTA-Dokumente begutachten“ (Konto thomaspeterkueper, angelegt 28.10.2026, zuletzt geändert 06.11.2026), täglich 02:59 Uhr Europe/Berlin. Letzter Lauf vor der Prüfung: 04.12.2026, 01:59–02:16 UTC, erfolgreich. Pausieren oder ändern nur in den geplanten Aufgaben von Claude – kein GitHub-Workflow, kein zweiter Scheduler.
+
+**Fälligkeitslogik (aus dem Auftrag der Aufgabe):** ausgenommen OTA-Status `ARCHIVIERT`, `review.abgeschlossen: true` und `review.next` in der Zukunft. Reihenfolge: Dokumente mit neuem Drive-Eingangsmaterial, überfällige Wiedervorlagen in `reviews/` („Fällig: …“), Dokumente ohne `review`-Block mit schnell alternder Realgrundlage (KUE SCI/LSC/BIO/TEC/MET/OBS; OTA SCI/TEC/BIO/LSC mit Markern R/T), übrige ohne Block, dann ältestes `review.next`. Höchstens 4 Dokumente je Lauf. Doppel-Vergabe-Schutz: Remote-Branch `claude/review-<signatur>` jünger als 2 Tage oder vorhandener Prüfbericht in einem ungemergten Branch → überspringen. `abgeschlossen: true` setzt nur Thomas.
+
+**Lauf- und Ergebnisspuren:** Prüfberichte `reviews/YYYY-MM-DD-<signatur>.md` (Commits „Claude Prüfbericht …“ bzw. „Claude Begutachtung …“, täglich gegen 02:10–02:25 UTC seit 28.11.2026); Frontmatter-Fortschreibung im Original über `claude/review-<datum>` nach Thomas' Push-Regel; Bericht an Thomas je Lauf.
+
+**End-to-End-Beleg:** `OTA-TEC-0030-2091-DE` (bisher ohne `review`-Block, also fällig) → Prüfbericht [`reviews/2026-12-04-OTA-TEC-0030-2091-DE.md`](../../reviews/2026-12-04-OTA-TEC-0030-2091-DE.md) (Commit `70be799`) → Frontmatter in `overtime-archive.org` mit `review.last: 2026-12-04`, `next: 2027-12-04` (Commit `507ce2d`, 04.12.2026 02:10 UTC) → Folge-Request `OTA-REQ-20261204-004`. Beispiel Jericho/Thaniyah: `OTA-SCI-0010-2025-DE` steht unverändert auf `last 2026-12-01`, `next 2027-01-02` und ist bis dahin nicht fällig (nicht vorgezogen).
+
+**Nachprüfbare Fälligkeit:** `tools/doc_review/due_scan.py` bildet dieselben Regeln deterministisch ab (fehlender Block, ungültiges `next`, fällig, geplant, abgeschlossen, archiviert, „in Arbeit“ bei Prüfbericht nach `review.last`), Arbeitseinheit je Signatur und Fälligkeitsgeneration (`<signatur>@<next>`), Datumsgrenze Europe/Berlin. Nur lesend, keine eigene Planung; Tests: `python3 -m unittest tools/doc_review/test_due_scan.py`. Stand 04.12.2026: 275 fällige Einheiten (KUE 6 ohne Block, 106 geplant; OTA 269 ohne Block, 93 geplant, 5 archiviert) – der Erstdurchlauf dauert wie in ECO-ARC-0037 vorgesehen mehrere Monate.
+
+**Offen (bewusst nicht automatisiert):** Übergabe in den DeepSeek-Taskbus – die Begutachtung bleibt nach ECO-ARC-0037 ein Claude-Lauf. Die Abweichung „stabile Grundlagen bis 24 Monate“ im Auftrag der Aufgabe gegenüber der 12-Monats-Obergrenze in §2 klärt Thomas.
+
 ## 5. Offener Umsetzungs- und Abnahmeauftrag an den zentralen Betrieb
 
 Der Betreiber/Worker von `kueper-ecosystem` muss die bestehende dokumentbasierte Queue auf folgende Kriterien abgleichen bzw. ergänzen:
@@ -89,4 +103,4 @@ Der Betreiber/Worker von `kueper-ecosystem` muss die bestehende dokumentbasierte
 ## 7. Kurzantwort für einen neuen Chat
 
 **Frage:** „Wie funktionieren OTA/KUEPER-Dokument-Reviews?“  
-**Antwort:** Maßgeblich ist `ECO-ARC-0037`: Jeder Originaltext besitzt optional `review.last/next/reason/abgeschlossen`, fällige Texte werden zentral und in begrenzten Batches geprüft, mit datiertem Bericht in `kueper-ecosystem/reviews/` und aktualisiertem Dokumenttermin; bei Bedarf gehen Cross-Repo-Requests heraus. **Nicht** je Dokument eine Automation anlegen. Stand 03.12.2026: Metadaten und Regelwerk bestätigt, zentrale automatische Fälligkeitsermittlung und vollständiger End-to-End-Betrieb noch nicht belegt.
+**Antwort:** Maßgeblich ist `ECO-ARC-0037`: Jeder Originaltext besitzt optional `review.last/next/reason/abgeschlossen`, fällige Texte werden zentral und in begrenzten Batches geprüft, mit datiertem Bericht in `kueper-ecosystem/reviews/` und aktualisiertem Dokumenttermin; bei Bedarf gehen Cross-Repo-Requests heraus. **Nicht** je Dokument eine Automation anlegen. Stand 04.12.2026: läuft täglich als geplante Claude-Aufgabe „KUE/OTA-Dokumente begutachten“, End-to-End belegt (§4a); Fälligkeiten nachprüfbar mit `tools/doc_review/due_scan.py`.
