@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-AF8D72D7",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-04T10:40:24+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -39,5 +39,21 @@
   "novelty_reason": "Neues Themenfeld: Kein bisheriges OTA-Discovery-Thema behandelt Tiefen-Erd-Seismologie, LLSVP/ULVZ oder die Kern-Mantel-Grenze. Der Gap ist kein Follow-up, sondern die erste quellenkritische Verifikation dieses Dossiers.",
   "fingerprint": "af8d72d700c20ab0",
   "updated_at": "2026-10-04T10:44:44+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/186"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/186",
+  "validated_at": "2026-12-04T06:18:18+00:00",
+  "validation_summary": "Das Quellenaudit bestätigt alle elf zitierten Arbeiten und die meisten Zahlenwerte. Die aktuelle OTA-SCI-0043 (v1.4) hat die Befunde bereits weitgehend umgesetzt: Dannberg-Normalisierung, fehlende DOIs, EoC-Fundstelle, Rogers-Hauptresultat und Auslagerung des Realteils nach KUE-SCI-0249. Es verbleibt eine Präzisierung bei Dumont: 88 % gilt für die Seismizitätsserie (NSE), während der Abstract bis ~90 % über die drei Kurven nennt (LOD ~89 %, Brest ~90 %). Der im Audit nicht verifizierte Biggin-Mechanismussatz ist im aktuellen OTA-Dokument nicht mehr enthalten; seine Prüfung wäre im ausgelagerten Realteil KUE-SCI-0249 zu führen.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261204-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261204-002",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
