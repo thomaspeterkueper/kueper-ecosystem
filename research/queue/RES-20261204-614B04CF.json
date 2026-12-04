@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261204-614B04CF",
+  "status": "queued",
+  "created": "2026-12-04T04:54:14+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0101-2026-DE.md",
+  "source_ref": "7ea8931fd387679ac4950bf8246e7b7d10ed94f6",
+  "source_blob_sha": "e1367ddd34a317be8ff07b2f6ec697f4e57e2d8c",
+  "document_signature": "OTA-TEC-0101-2026-DE",
+  "title": "Realwelt-Audit der lokalen Fertigung, Ersatzteilbilanz und Metall-Feedstock-Kette in OTA-TEC-0101 (v1.0): ISS-Polymer-/Metall-AM, Regolith-AM und die offene Frage lokaler ISRU-Metallgewinnung vs. Erde-Import",
+  "question": "Quellengestützter Realwelt-Audit der Werkstatt-, Ersatzteil- und Fertigungsannahmen von OTA-TEC-0101-2026-DE ('Tharsis Hub — Werkstatt, Ersatzteile und lokale Fertigung', Abschnitte 'Kanonische OTA-Architektur [F/H]', 'Systemgrenze' und 'Fehlerfälle'), gepinnt auf die im Workspace vorliegende v1.0 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']). Das Dossier stützt seine Werkstattfähigkeit auf die [R]-Behauptung, Polymer-AM, konventionelle Bearbeitung, Fügen, Kabel-/Rohrarbeit und begrenzte Metall-AM seien plausible Funktionsklassen, und lässt die 'lokale Metall-Rohstoffkette' ausdrücklich [OFFEN]. Die archivseitige Rohrecherche (research/mars-kolonie-497/teil-2-medical-werkstatt-fahrzeuge-wege-trassen.md, importiert 2026-11-23, Quellenmarker entfernt) benennt genau diese Frage als 'bislang nicht recherchiert'. (1) Flugdemonstration: Prüfe den realen Stand der additiven Fertigung im Weltraum — ISS Additive Manufacturing Facility / Polymer-AM (Made In Space/Redwire), den ESA/Airbus-Metall-3D-Drucker im Columbus-Modul (Inbetriebnahme und Ergebnisse) und Selective Laser Melting als Metall-AM-Klasse — und trenne sauber flugdemonstriert, laborerprobt und rein studienhaft. (2) Mars-Kontext: Prüfe Metall-AM in marsähnlicher Atmosphäre (u. a. die im Rohmaterial genannte University-of-Arkansas-Studie) und stelle fest, ob dies etablierte Technik oder Forschungsgegenstand ist. (3) Ersatzteilbilanz: Verifiziere die Rohangaben '12.170 kg Ersatzteile an Bord der ISS' und 'ca. 450 kg Ausfall pro Jahr' (≈3,7 %) an Primärquellen, kläre Bezugsgröße und Zeitraum und ob daraus ein lokal zu fertigender Jahresanteil folgt. (4) Metall-Feedstock (Kernfrage): Prüfe, ob eine lokale Metall-Rohstoffkette auf Mars real demonstriert ist — ISRU-Metallgewinnung aus Regolith/Erz (Schmelzflusselektrolyse/Molten-Regolith-Electrolysis, carbothermische Reduktion, FFC-Cambridge-Prozess) samt Reifegrad — oder ob Metall-AM-Feedstock realistisch von der Erde importiert werden muss; welche Feedstock-Formen (Pulver/Draht) und Qualitäts-/Kontaminationsanforderungen gelten. (5) Regolith-AM: Prüfe Regolith als ISRU-Feedstock für Bauteile/Habitate (geopolymer-, schwefelbasiert, gesintert) als vom Metall-AM getrennten Strang und dessen realen Reifegrad. (6) Qualifikation: Prüfe die reale Qualifikations-/Zertifizierungsgrenze für sicherheitskritische, lokal gefertigte Flugteile (Fracture Control, NASA-STD-/ECSS-Anforderungen, Materialrückverfolgbarkeit), die das Dossier mit 'nur wenn Material, Prozess und Prüfung qualifiziert sind' adressiert. (7) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (AM ist im Weltraum demonstriert; Polymer-AM ist flugerprobt; Metall-AM ist in Erprobung; Regolith-AM ist Forschungsfeld), die zu '[R] Quelleninhalt, Reifegrad und Bezugsgröße offen' abzuschwächen sind (12.170 kg / 450 kg pro Jahr, 'begrenzte Metall-AM', jede Feedstock-Annahme), die [F] bleiben (zwei Werkstattzellen, Depottrennung) und die [OFFEN] bleiben müssen (lokale Metall-Rohstoffkette, Mars-Feedstock). Stelle fest, dass kein kanonischer AM-Reifegrad, keine kanonische Feedstock-Masse und keine kanonische Ersatzteilquote in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die zwei Werkstattzellen und die Depottrennung als Werkarchitektur, NOXIA-Produktionsboni/Rezepte/Kosten, die konkrete Maschinenauswahl sowie alle NOXIA-/OTA-Balancing-Werte. NICHT erneut zu erheben: die Medical-Center- und Fahrwege-Realanker aus Teil 2 (eigene Gegenstände) und die Radiator-Staubfrage aus OTA-TEC-0098 (RES-20261125-DB1792E5) — nur als bestehende Grenzen zitieren.",
+  "why_now": "OTA-TEC-0101 ist v1.0 ENTWURF und trägt seine Fertigungsfähigkeit auf einer nicht primärquellengestützten Drive-Rohrecherche (importiert 2026-11-23, Quellenmarker als '⟨Quelle nicht erhalten⟩' entfernt). Die dort explizit als unerforscht markierte Metall-Feedstock-Frage ist die letzte offene Abhängigkeit der Werkstatt-Architektur und blockiert eine belastbare [R]/[OFFEN]-Trennung; sie ist jetzt mit überschaubarem Aufwand gegen reale AM-/ISRU-Literatur auflösbar.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Additive Fertigung im Weltraum (ISS AMF Polymer-AM; ESA/Airbus-Metall-3D-Drucker im Columbus-Modul; Selective Laser Melting), Metall-AM in marsähnlicher Atmosphäre, ISS-Ersatzteilbedarfsdaten sowie Mars-ISRU-Metallgewinnung (Schmelzflusselektrolyse, carbothermische Reduktion, FFC-Cambridge) und Regolith-AM; Qualifikationsstandards für sicherheitskritische Flugteile.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.86,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres OTA-Research-Topic zu OTA-TEC-0101; die Metall-Feedstock-Kette ist in der archivseitigen Rohrecherche ausdrücklich als 'bislang nicht recherchiert' vermerkt, und kein prior Topic behandelt AM-Reifegrad, Ersatzteilquote oder ISRU-Metall für die Werkstatt. Semantisch verschieden von den ECLSS-/Nahrungs-/Radiator-Audits (TEC-0093/0100/0098).",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 192,
+    "quality_flags": [
+      "GENERIC_SUMMARY",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "614b04cf85b97998"
+}
