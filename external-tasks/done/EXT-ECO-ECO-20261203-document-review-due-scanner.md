@@ -1,7 +1,8 @@
 ---
 id: EXT-ECO-ECO-20261203-001
 title: Fälligkeitsscanner für dokumenteigene KUE/OTA-Reviews prüfen und gegebenenfalls anbinden
-status: open
+status: done
+Erledigt: 2026-12-04
 source: ECO
 target: ECO
 created: 2026-12-03
@@ -38,3 +39,15 @@ Die akzeptierte Entscheidung `decisions/ECO-ARC-0037-2026-DE.md` definiert dokum
 - `decisions/ECO-ARC-0037-2026-DE.md`
 - `docs/operations/document-review-mechanism.md`
 - `overtime-archive.org/external-tasks/open/OTA-REQ-20261202-jericho-thaniyah-monatsreview.md`
+
+## Abschluss
+
+Status: done  
+Erledigt: 2026-12-04  
+Umgesetzt: bestehenden Mechanismus bevorzugt und verifiziert – geplante Claude-Aufgabe „KUE/OTA-Dokumente begutachten“ (täglich 02:59 Europe/Berlin) mit Aufruf, Fälligkeitslogik, Spuren und End-to-End-Lauf dokumentiert in `docs/operations/document-review-mechanism.md` §4a; dazu lesender Fälligkeitsscanner `tools/doc_review/due_scan.py` mit 15 Tests (Claude-Lauf „Ökosystem-Kreislauf“).
+
+- End-to-End: `OTA-TEC-0030-2091-DE` ohne `review`-Block → Prüfbericht `reviews/2026-12-04-OTA-TEC-0030-2091-DE.md` (`70be799`) → Frontmatter `last 2026-12-04`/`next 2027-12-04` in `overtime-archive.org` (`507ce2d`) → Folge-Request `OTA-REQ-20261204-004`.
+- Jericho/Thaniyah (`OTA-SCI-0010-2025-DE`): `next 2027-01-02` unverändert, vom Scanner als nicht fällig geführt; Test deckt den Stichtag ab.
+- Tests: fällig/nicht fällig, fehlender Block, ungültige Metadaten, abgeschlossen, archiviert, Nullbefund, fehlgeschlagener Lauf (stabile Einheit), Doppel-Vergabe (Bericht nach `review.last`), doppelte Signatur, Reihenfolge, nur lesend.
+- Kein neuer Scheduler, keine Übergabe in den DeepSeek-Taskbus (Begutachtung bleibt Claude-Lauf nach ECO-ARC-0037), keine Änderung an Dokumenten.
+- Offen für Thomas: 24-Monats-Intervall „stabile Grundlagen“ im Auftrag der Aufgabe gegenüber 12-Monats-Obergrenze in der Betriebsanleitung §2.

@@ -19,6 +19,23 @@ Zustandswerte: `ok | warning | error | unknown | not_applicable`.
 Gesamtstatus: `healthy | degraded | critical | unknown`. Ein grüner Gesamtstatus
 wird nie aus fehlenden Daten abgeleitet.
 
+## doc_review
+
+`doc_review/due_scan.py` – Fälligkeitsscanner für dokumenteigene KUE/OTA-Reviews
+(ECO-ARC-0037, EXT-ECO-ECO-20261203-001). Liest das Frontmatter der KUE- und
+OTA-Dokumente und listet fällige Arbeitseinheiten (`<signatur>@<review.next>`):
+fehlender Block zuerst, dann ungültige Metadaten, dann ältestes `review.next`.
+Ausgenommen: `abgeschlossen: true`, OTA `ARCHIVIERT`, Dokumente mit Prüfbericht
+nach `review.last` (in Arbeit). Nur lesend, plant nichts ein – ausgeführt wird
+die Begutachtung von der geplanten Claude-Aufgabe
+(`docs/operations/document-review-mechanism.md` §4a).
+
+```bash
+python3 tools/doc_review/due_scan.py --kue ../kueper.com/src/content/kue \
+  --ota ../overtime-archive.org/src/content/documents --reviews reviews [--json] [--limit N]
+python3 -m unittest tools/doc_review/test_due_scan.py
+```
+
 ## lint-external-tasks
 
 `lint-external-tasks/lint.py` — Linter für das kanonische External-Task-Format
