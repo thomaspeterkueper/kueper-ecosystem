@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-9D79B665",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-04T09:54:22+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -34,5 +34,27 @@
   "novelty_reason": "Keine der bisherigen Recherchen behandelt Zeitmessung, Zeitnormung oder relativistische Uhrenkorrekturen. Die Frage ist an eine explizit offene Kanonfrage des Repos gekoppelt und daher kein rephrasing eines früheren Themas.",
   "fingerprint": "9d79b66585380ed6",
   "updated_at": "2026-10-04T09:58:26+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/184"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/184",
+  "validated_at": "2026-12-04T06:12:24+00:00",
+  "validation_summary": "Kein Konflikt: §14 in NXU-CHAR-TIRIN-KAL beschreibt bereits mehrere Zeitschichten und behauptet keine absolute Gleichzeitigkeit; die reale Normungslage stützt ausdrücklich ein geschichtetes Modell aus ziviler Verwaltungsskala, lokalen Eigenzeiten und körperbezogenen Koordinatenzeiten. Der Kandidat deckt aber eine konkrete Definitionslücke: §14 lässt offen, was die 'normierte Referenzzeit' technisch ist, und §17 Frage 12 fragt genau danach. Daraus folgen zwei NXU-Aktionen (Evidenz-/Architekturanreicherung sowie Prüfung der impliziten Echtzeit- und Ein-Skalen-Annahme) und ein review-gated KUE-SCI-Publikationsvorschlag. Entwurfsdokumente (CGPM 2026) und Preprints dürfen dabei nicht als verabschiedete Fakten kanonisiert werden.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261204-001",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261204-002",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261204-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
