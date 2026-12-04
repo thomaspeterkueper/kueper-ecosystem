@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261204-65F7CB5F",
+  "status": "queued",
+  "created": "2026-12-04T04:35:48+00:00",
+  "source_project": "omnizedenz",
+  "source_repository": "thomaspeterkueper/omnizedenz.org",
+  "source_path": "src/content/symbole/kora.md",
+  "source_ref": "5582c2c07a7876ce2b1b94af2bb47e87a6e65763",
+  "source_blob_sha": "2179c1c9ed5cd19ffa83c3e649d1aff945e647cd",
+  "title": "Heilung statt Strafe? Kora, Integration und die Belastbarkeit von Restorative Justice",
+  "question": "Die Kora-Seite behauptet: „Ziel ist Heilung, nicht Strafe – mit Berührungspunkten zur Restorative Justice“; der Abgleich vom 15.11.2026 warnt zugleich vor „Harmoniezwang“, „falscher Synthese“ und „Versöhnungspflicht“ und verlangt ein „geschütztes Nein“. Zu prüfen ist, was Restorative Justice in Theorie und Forschung tatsächlich beansprucht und leistet: Braithwaites reintegrative shaming, Christies Opferzentrierung, Zehrs relationale Gerechtigkeit und Lederachs Konflikttransformation; empirische Befunde zu Rückfälligkeit, Opferzufriedenheit, Verfahrensgerechtigkeit und Net-Widening; Einwände aus feministischer Kritik, Täterorientierung, Reviktimisierung, Zwang zur Versöhnung, Machtasymmetrie und schwerer Gewalt. Ist „Heilung statt Strafe“ eine zutreffende Beschreibung, eine normative Programmatik oder eine Vereinfachung? Lässt sich Kora als „dritte Option“ von Hegelianischer Aufhebung, agonistischer Demokratie (Mouffe), negativer Dialektik (Adorno) und christlicher Versöhnungstheologie unterscheiden? Welche Bedingungen müssen erfüllt sein, damit Integration nicht Fusion oder Versöhnungszwang wird, und wo muss die Resonanzethik von einem starken Heilungsanspruch auf ein bescheideneres Verfahrens- und Schutzmodell zurückgehen? Die Untersuchung soll Textbefund, philosophische Position, vergleichende Analogie und KUEPER-Systembehauptung trennen und die Omnizedenz nicht als empirisch bestätigt ausgeben.",
+  "why_now": "Kora ist ein Kernprinzip in der laufenden Symbolrevision (PR #12), und „Resonanzethik“ Band 4 plant ausdrücklich „Zurechnung und Restorative Justice“. Die publizierte Formel „Heilung statt Strafe“ ist stark genug, um an Theorie und empirischer Forschung geprüft zu werden, und berührt unmittelbar den Kora-Schatten der Fusion.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "philosophy-comparative",
+  "claim_classes": [
+    "T",
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Restorative-Justice-Theorie und empirische Kriminologie (Braithwaite, Christie, Zehr, Lederach); Forschung zu Rückfälligkeit, Opferzufriedenheit, Verfahrensgerechtigkeit und Net-Widening; feministische und rechtsstaatliche Kritik.",
+  "publication_route_hint": null,
+  "project_weight": 0.65,
+  "relevance_score": 0.85,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.75,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Auftrag behandelt Restorative Justice, Kora oder die Integration-/Versöhnungsfrage. 4B1B62FF prüft die normative Brücke, 9E0185A4 den Spielraumbegriff; das Konflikt- und Heilungsmodell ist dort nicht Thema.",
+  "fingerprint": "65f7cb5fac7b818d"
+}
