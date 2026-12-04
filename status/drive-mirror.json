@@ -40,9 +40,9 @@
     }
   },
   "lastSync": {
-    "kueper.com": "a31bfc7a4ac887eef2e5f7865723f251354819b5",
-    "overtime-archive.org": "c10af4244307148e0f0a75ec47a0852abe7f82fd",
-    "kueper-ecosystem/reviews": "efe894add2ac78398dea0ae11f5d88de7907dcd8"
+    "kueper.com": "279352c0fc796caeb17e3ffcc6d2ed7aa33b1366",
+    "overtime-archive.org": "7ea8931fd387679ac4950bf8246e7b7d10ed94f6",
+    "kueper-ecosystem/reviews": "49154d80685ac0600b9eabeea716df84fe9a7c65"
   },
   "documents": {
     "kueper-ecosystem/reviews/2026-10-29-KUE-SCI-0004-2026-DE.md": {
@@ -616,9 +616,9 @@
       "syncedAt": "2026-11-02"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0168-2026-de.md": {
-      "fileId": "1wr6OnEG1CEX0JzN3eaqDTXkBpGQzeQm-76_ZPfg9WDQ",
-      "hash": "5a52ee072819de1d9015ad91e5d005cc8dcfd375",
-      "syncedAt": "2026-11-15"
+      "fileId": "1MQYalvLR_LR4qt04ksAhMT3lVVYXgs6q_hXhBRK1pdI",
+      "hash": "582565259cc9e20e6a90782609c4fcb502033c4d",
+      "syncedAt": "2026-12-04"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0169-2026-de.md": {
       "fileId": "1UybphmgvhPWPqCNzIHhWkNl7OcWA9VR83HaHCZS-Nxs",
@@ -836,14 +836,14 @@
       "syncedAt": "2026-11-21"
     },
     "overtime-archive.org/src/content/documents/OTA-ART-0001-2087-DE.md": {
-      "fileId": "1sw2TR4yaJ3WsJCtQADSYOT7XBS1fF6fCXfD1cp7ucDc",
-      "hash": "70d93e9af74cc0fc092a53e1ae0e3e0337b2c0bd",
-      "syncedAt": "2026-10-30"
+      "fileId": "1kmnSVnS5yuC_UP9Q7EUmZf5c0nO8gKro34fnuFrViHc",
+      "hash": "f7de0eb562f112a80210a9644e3f194fb053b6cf",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0000-2025-DE.md": {
-      "fileId": "1WW6S-7MQ359EaxG2lHzIgk4J-f2uYS-M5ebsDJ8h3c0",
-      "hash": "8186259590117366c0b4b3b3744bdb5d9c571f49",
-      "syncedAt": "2026-10-30"
+      "fileId": "1z8Vi8vV4IS-X0Y1YHs7yx1Sai2KtCDNpzqQs0kjw-bA",
+      "hash": "c8c10aa80bd22c33433d80a1b214ee41f7ca1ddf",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0001-2025-DE.md": {
       "fileId": "187ZrZl3miCBljts_JBVUEs5tJq_qLcBF5Ta1EYUOOao",
@@ -871,9 +871,9 @@
       "syncedAt": "2026-11-24"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0007-2025-DE.md": {
-      "fileId": "1t1ij52DcMS00JyfJ6JSsJDsPn9_rRBeTj7Pq60YnYh4",
-      "hash": "71a9b9e2b0e86fc97861ec6c2075e51b2d9f110b",
-      "syncedAt": "2026-11-24"
+      "fileId": "1oZ2eCwZp1oj_79X1UzojzkfC9qChaHsHlB1fzjJue9c",
+      "hash": "bbe0f24050c5b9bd2bd9a58b7c119a8d76509dae",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0008-2025-DE.md": {
       "fileId": "124kENreQ4rzh6qR9j8EwincKj4nkyTCdjHDkWx4Fmig",
@@ -891,9 +891,9 @@
       "syncedAt": "2026-11-24"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0011-2091-DE.md": {
-      "fileId": "1OWbGmIrhPZXbmDxUo0vWw-A3iMnSYbnLKmO44gwQUa4",
-      "hash": "3505c506d811bb9eb48167013b14ece94398f097",
-      "syncedAt": "2026-10-30"
+      "fileId": "1IwClw1DYYvqsLv1Tt1tGyLF03zDdSUbXrzujpWbuU4k",
+      "hash": "da92370f7596c833c7080df7173583336a0a4eb3",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0012-2087-DE.md": {
       "fileId": "1OXq7hNdlQWcCAhVHv9W93OxwhKlSDULxkyw9zmJQ-MY",
@@ -901,9 +901,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0013-2089-DE.md": {
-      "fileId": "1VzJL5FkQJ8p0IYH7cNfQbUDdFqCIjLkJFjodEFdVBHs",
-      "hash": "ed38535eab4f4aa964cf8192339c1a301ceea926",
-      "syncedAt": "2026-10-30"
+      "fileId": "1FCkLtJ8ldldZMuHBcEq9RP4bOewczU8Q8AA20paAe50",
+      "hash": "cf421844993b042463a738f16d9be2677928491c",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0014-2092-DE.md": {
       "fileId": "1QbT-yFYzUNK8SdhIMSC4f7LKDEwQTl7T1K-1N26pbpw",
@@ -911,9 +911,9 @@
       "syncedAt": "2026-10-30"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0015-2091-DE.md": {
-      "fileId": "1rFr8PMgE1wr8KHJGp1xYi2VSLcgyvrSmfDDRINmK4iE",
-      "hash": "34dd4cc9ffeb9e47ad86f4293f34d254bdac547c",
-      "syncedAt": "2026-11-24"
+      "fileId": "1LRwJct1q6FvX_tKOV2cDSotC-AvwtEYHCA1uOyiCVTs",
+      "hash": "95a072bb13d8e1faeaedfee06f008534607447ec",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0016-2123-DE.md": {
       "fileId": "1JEFfGstAhQHSEa7r_mBDTF3imcbOQBl0cQiz3AHDE48",
@@ -921,9 +921,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0017-2026-DE.md": {
-      "fileId": "1rroDFpCFlfI3O3ex09vSgjLPDPW3GSfK5wWOq0XJzAg",
-      "hash": "052fd0daeffacf30f14724284ba606f0d400adc7",
-      "syncedAt": "2026-10-30"
+      "fileId": "15zzdmMRYFlpO4hl419lZFEb_0-UK-sIg2ZPaqLHp0aw",
+      "hash": "5aaa3fbfed5672e469565d71b05f85fd1755dc3f",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0018-2026-DE.md": {
       "fileId": "1tKRuFtBUvKYaFTA4BK9zz4lBjnzNku6O89k4oL2-JHU",
@@ -931,9 +931,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0019-2026-DE.md": {
-      "fileId": "1fLlw1myP8VvORWTKCTEtqnNJ7QtFcMiyOVQw8pC2eKM",
-      "hash": "155daa5bf7940160899149793ea51ed1d6bcde3a",
-      "syncedAt": "2026-10-30"
+      "fileId": "1IF-T5N_O6pCF3TBHTNhJ8QqA13TopTalV4vL9DmVM9s",
+      "hash": "455a286b2a237380314cd1fc6cd0950b80917764",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0020-2026-DE.md": {
       "fileId": "1Y4kNCUEHUVSK3VU2jkD4VOspcmsOwTdgJpQA7PaPTfE",
@@ -941,14 +941,14 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0022-2026-DE.md": {
-      "fileId": "1T_BjWikwW-jpbnmHX2opnG3IpZXoVzIk6jDD27MXpwA",
-      "hash": "02352ae6491c802efe327a8da4f0e8019d64a819",
-      "syncedAt": "2026-11-01"
+      "fileId": "1P0GYJfvySG7ggin_VXI9D6raZIYXbvtBYYOE_jXtL6A",
+      "hash": "d0c9e7b89efb20f3edbc9a8d9b3162e73f8bb156",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0023-2025-DE.md": {
-      "fileId": "1_eN5bNHj625hQ0pTihEhYDduXBw314Z6Xvod8YZWydQ",
-      "hash": "a2e67443191bac05b6d5d4b677f853bf5c6c46ab",
-      "syncedAt": "2026-11-21"
+      "fileId": "1BnPZQr3lbz4N_5irA_B_4AJ5HOFpJLYFlWs9Yqx7SK8",
+      "hash": "a254955efef549e768d4586324a43af20fd19991",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0024-2075-DE.md": {
       "fileId": "1ERosX1cSueFd-_fkscA5fA1VOiazmwAYmdfDSh2lSKs",
@@ -966,9 +966,9 @@
       "syncedAt": "2026-10-30"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0027-2026-DE.md": {
-      "fileId": "1Cniy_GxFz8cmW71sy18r42X_MJCJCjRhqC_5ScManyU",
-      "hash": "85a11f1dda242da83e189436a80cedf4f776c4d5",
-      "syncedAt": "2026-11-24"
+      "fileId": "1ZQ65cJ4bsFaWfhjEk25krwmX02oyvLTypD_oDG8nrSI",
+      "hash": "bd44e025708863cff54ad3ed7c2c7d70d7498462",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0028-2026-DE.md": {
       "fileId": "1Pomojsy-4n06csVnf0Pq0oefMcaBnUxoXl7J1vFSFDE",
@@ -1031,9 +1031,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-CUL-0002-60000BCE-DE.md": {
-      "fileId": "1zzjA_6mqY8xtE4drIcZcBC4-kshMihFig9-m0WkXSX4",
-      "hash": "9302a1b30c2cd78c859b0abf4536839993be8d31",
-      "syncedAt": "2026-10-30"
+      "fileId": "17rfSA0IkdHHV_kF6jEHcpoTsNzFDM95IsKg0L7KAW9E",
+      "hash": "699fb655b806246b97b80df39be40c1e2a67878a",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-CUL-0013-2147-EN.md": {
       "fileId": "1KhU3i3kgoKQOpG97wtfFCmYc3Or20l2nBBDquNjZlSk",
@@ -1041,14 +1041,14 @@
       "syncedAt": "2026-11-24"
     },
     "overtime-archive.org/src/content/documents/OTA-CUL-0013-MULTI-DE.md": {
-      "fileId": "1byuWHtH9EIL9MVeQz4Yok0iJy4mnByP8bMLhZ2lvj8s",
-      "hash": "43978a9fad8c6a956b45b681c26fca3f50b69e72",
-      "syncedAt": "2026-10-30"
+      "fileId": "15QvvSOc_PrIWnJAIffdMSzP1YQM52tdAqyv_qhwEc2s",
+      "hash": "3b6bec0515a61d010f2d0f7fd794c03691bf8ccd",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-CUL-0014-2152-DE.md": {
-      "fileId": "1HjvSTeKUG8FuWmb_uTckLyLyelMPTR5tJVufi82h8Qw",
-      "hash": "c7421b360a57f3df00e698f127350f12a58a1b1c",
-      "syncedAt": "2026-10-30"
+      "fileId": "1SIryhiSrO3H3p-mfcG-ZaAmwH-JO9rkao0_JlDgZGx4",
+      "hash": "0f4b3d2c9712dfd220241c2da57eecdc0edb51da",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-CUL-0015-MULTI-DE.md": {
       "fileId": "1VsUOzBRfdvz2hzq02iOdIreHBOT-cv43HigTlthDShU",
@@ -1086,9 +1086,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0005-2025-DE.md": {
-      "fileId": "1obYCaavfcQLcSv93UDBiXNsFY0musXwmKz62slbD6Cs",
-      "hash": "9e2e489f93c431e27cb961a92dbba9bff835faf7",
-      "syncedAt": "2026-10-30"
+      "fileId": "19qmgQEHmLUjh2dSHo6HaCPRdBPOhcwwlgfsyDwICOac",
+      "hash": "a99ac6a37fd86342aa4a11f6a3a9b122bf61bb53",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0006-2025-DE.md": {
       "fileId": "14tjHLOw57CGknX7F8CKKGygx--p0QJwvMK-2z_sN7TM",
@@ -1101,19 +1101,19 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0008-2025-DE.md": {
-      "fileId": "1X5eDzlHgH2abIUM_AEgQIJp5bGYgG55jG4epN9R3OsY",
-      "hash": "55893dc49dc68da3fb8e8ec80016833ab780ce01",
-      "syncedAt": "2026-10-30"
+      "fileId": "1HfuOikNEoE50HIf_ltwSx0b6VoiO25mtEP0o6bfk1wY",
+      "hash": "53c8342517027f05d17314e7c00f45384810b02a",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0009-2026-DE.md": {
-      "fileId": "1taWAViGNH1YCogoJJh-0l42kun0MV-9Q0gpjdyi9_CE",
-      "hash": "b3718dc40b6c1447925fac6d7020486b93f149f8",
-      "syncedAt": "2026-10-31"
+      "fileId": "1F7vr3oZXcYVWP3sLOg2CwSx_NWu0r5jsdAlfccNqfgk",
+      "hash": "91c4de319718c75e1914665b61e820aad8ab5e64",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0010-2026-DE.md": {
-      "fileId": "1SgLpTznut0sTL0uYxtv6JcgmlTrh7G0QGNg9pHJJKs0",
-      "hash": "7773ba233512771884d7fa06bb0fbc95a9cc5281",
-      "syncedAt": "2026-10-31"
+      "fileId": "1s-nv2RnESyZDtzvGOk39_ZQtRdoZDzNkSlPtw4I6mTY",
+      "hash": "c0022292436d03da969f81fa73b6806194257535",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0011-2026-DE.md": {
       "fileId": "1FImvCvWNDk_TZpjJ5ixJ9LA7ihxUJrkjBGj_JxGcqm4",
@@ -1176,9 +1176,9 @@
       "syncedAt": "2026-10-31"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0019-2025-DE.md": {
-      "fileId": "161czIpuY06X4aS1nY31-PSvrlKeMdCYevhjn_DP7efM",
-      "hash": "83ad129ed31cf4bbd053be56b33c15c2e202d3fa",
-      "syncedAt": "2026-11-25"
+      "fileId": "1R-4q0zf6ObYRWnd4sk1KXOCVrf1X76bpja9DBwwJIU8",
+      "hash": "6c4b11e91fbac2ef32f84f8137669befb34be953",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0021-2026-DE.md": {
       "fileId": "1WlDi0415p6NczuGYRkZwreacWvUj6oJUny-8meBkYfU",
@@ -1196,9 +1196,9 @@
       "syncedAt": "2026-10-31"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0024-2026-DE.md": {
-      "fileId": "12pHeeejF87BdQ9Pw4gBYOcRRPXbkWf13IbQ2R2lnYvQ",
-      "hash": "2871efbfc703cf6aba848d70be91b5937a4d4106",
-      "syncedAt": "2026-10-31"
+      "fileId": "1DnF6NND76npRXYXu2vjAeIisEcUvFJbWFVovH_qftOY",
+      "hash": "5b9f62d1923d13c6846f08610b20f52eec68ac1f",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0025-2026-DE.md": {
       "fileId": "1SWU8ZNIGrS0XsiUSR_YR3zGEVHEjyrjMwddatVWditk",
@@ -1226,9 +1226,9 @@
       "syncedAt": "2026-10-31"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0031-2026-DE.md": {
-      "fileId": "1QuIocW9K5cgBduop1LvLSor20GKYslnFSKAuIdzpB4Y",
-      "hash": "9974b6f0ea353fe5b7455bbe12b19f4d7640e92d",
-      "syncedAt": "2026-10-31"
+      "fileId": "1pnfCY9_sxZ2hb7IleT7sQnhmfnRC5WHbtRxtQThLe3Y",
+      "hash": "a6fd78c335afd6fce42eec6bf2677ef2d4c0b680",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-FND-0032-2026-DE.md": {
       "fileId": "1dhi2i6LMI-JG_5UPD12j9CjEMKb-OXCA-EnpvBd6wVg",
@@ -1341,9 +1341,9 @@
       "syncedAt": "2026-10-31"
     },
     "overtime-archive.org/src/content/documents/OTA-KOM-0002-2026-DE.md": {
-      "fileId": "1lkbTXe5YGBJkUfpf5hCP6sFyp5suHvH9JXOAhbmZYxw",
-      "hash": "6eafc877a11c008e3c2832a83437731a9e882020",
-      "syncedAt": "2026-11-30"
+      "fileId": "1gBQTquZSXwP6TFlbdYLkkKl-GUV79xHWKfaJD3sOlYM",
+      "hash": "174c10dcf9c2fc48b5503cf9740426caf7b6e530",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-KOM-0003-2026-DE.md": {
       "fileId": "1dkKlvWfT0Bcr55HdYhTBayeK7TIqJeKq6iY2qP5Uxc8",
@@ -1351,9 +1351,9 @@
       "syncedAt": "2026-10-31"
     },
     "overtime-archive.org/src/content/documents/OTA-LIM-0001-2196-DE.md": {
-      "fileId": "1cKjEsEFmtuhGHyHZRgIadLL3Rz_WFh0E2QM7HnN3gGA",
-      "hash": "25b90faa5c85f70e2481d516eb079fbff595f946",
-      "syncedAt": "2026-10-31"
+      "fileId": "14EtAADe_D1j_KEECFP4okze_R0S2tBf-CxyYMBSbwXw",
+      "hash": "4eaa23e4c4367c1cab2902be3710e2ae9366ce76",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-LIT-0001-2026-DE.md": {
       "fileId": "1E1J6oWv-LbH6-LSnsnkWtbEyM-I4lCMr_7nzb-mQiM8",
@@ -1376,9 +1376,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0001-2048-DE.md": {
-      "fileId": "1dSlXJ61wZtHd2qIbZiMPjVsJXBOtpc1ealBL-xLPrBI",
-      "hash": "34184c7e392879ad66178a03bbfe9088d4a3935c",
-      "syncedAt": "2026-11-01"
+      "fileId": "1_elP4fIdqm2OS7L4M4d2jvnCB8gnR2EU5EnZ-qUJ-SI",
+      "hash": "95921d900c3dde4991638bd737f701ac06de6639",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0002-2026-DE.md": {
       "fileId": "1Fnqofs-Om1JQkMl9beNXf-Y0cHvOIE8HqvH6pKhvhEA",
@@ -1386,14 +1386,14 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0003-2026-DE.md": {
-      "fileId": "1oDXvUdwjKj2Htb28SqTRMFWVv4CsRt6PlgOiknEICBk",
-      "hash": "ff1a60ff8e5d7c9f00fdeceee65418d8ac8130ac",
-      "syncedAt": "2026-11-18"
+      "fileId": "1Lhr62OrPG_pNZ9VYnEEEvb4mgYAJOMmFzEwNX2xVm9o",
+      "hash": "46541b81bdd3474f21d3b5c8fc99512eec33e9a1",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0004-2026-DE.md": {
-      "fileId": "1EFrCYcoCAtQ3AyW2JnjFXCbubZEbsLjqh18zMbDjCZE",
-      "hash": "72773194ad41c5f5f50987d5689327ab66351427",
-      "syncedAt": "2026-11-01"
+      "fileId": "1yvrbAuo2CNSXzcHm1S33JNStmxyxclWc8qsKS2A3A78",
+      "hash": "97cc40fac59ce944ac4e754ae35628cbfa186a5e",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0006-2026-DE.md": {
       "fileId": "1ItWxMY5SBT1LM2YWTwInMi_WGBovdMSRGH9VpPTBtuc",
@@ -1401,9 +1401,9 @@
       "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-LSC-0007-2026-DE.md": {
-      "fileId": "1ZKnWeC9UqDMuXgMJeibt89HjWWW4xyKP1UNKiGqoVVI",
-      "hash": "84ae81220434c5dc29534f2656626bcb1abd0a1e",
-      "syncedAt": "2026-11-01"
+      "fileId": "1M1fKFw_70Fdc1BBQK14_2Li4tMYbYvp1L64IUgaPJS0",
+      "hash": "62a690c5eafd957e1e79daca554ae501ef780c1d",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-META-0001-2026-DE.md": {
       "fileId": "1hzRWOJ9vqpx-68jJ1qzV88RTGyZDXpXUOCm9amFhgLo",
@@ -1491,9 +1491,9 @@
       "syncedAt": "2026-11-07"
     },
     "overtime-archive.org/src/content/documents/OTA-OBS-0001-2025-DE.md": {
-      "fileId": "1Ttk8lthMC8ucWdVq6F9gYqItcOx2w-gh5W5wNhins6E",
-      "hash": "55d94eca9807adf0ee4867b19c4abdc0aab30633",
-      "syncedAt": "2026-11-01"
+      "fileId": "1-u3walScAS1-S1wyJiicEO69Dml8hKpxDTiJ-yHurfQ",
+      "hash": "76911784034ba2337fd68d684ff838d874c304f7",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-OBS-0002-2026-DE.md": {
       "fileId": "1SCCXoAN1qMUooTW3iC7ZerCC3qwORaTB2ObxzYAUnl8",
@@ -1506,9 +1506,9 @@
       "syncedAt": "2026-11-01"
     },
     "overtime-archive.org/src/content/documents/OTA-OBS-0005-2026-DE.md": {
-      "fileId": "1ILh5LMJcczwftzvIxY7-moEKrjcjax5U7Cjtq_Chc4A",
-      "hash": "1f2c58d1a99bf8e6a50116cef79e53ecf73c0bd7",
-      "syncedAt": "2026-11-01"
+      "fileId": "1eZYRqAxlhsbaA4OCuIQC1pdPkOMveFMktluMQ-EGX34",
+      "hash": "a20c2dd06e7cbfa3042eb5048b8e010bbc6c6719",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-OBS-0006-2026-DE.md": {
       "fileId": "1-PooUUHf9GGpCT9HiyBuihAmmN2mT7ABfO0Dfmd9PEk",
@@ -1531,14 +1531,14 @@
       "syncedAt": "2026-11-01"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0001-2079-DE.md": {
-      "fileId": "19V65kApIV5n0wYavriPJ-DyBafIJcRXjGadP6v2ZXPI",
-      "hash": "2432d1b5295136df80f887f0766346ead6c088e8",
-      "syncedAt": "2026-12-01"
+      "fileId": "1_O43s06YWuXjzTEFd2lGYnhaSmOMieyVmMeMt-uFXy4",
+      "hash": "ec5d856a3af0f54bd06e49afed312eef9237cac9",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0002-2091-DE.md": {
-      "fileId": "1iigu9u3FMfCzHS31uvQmM7ngPv__MOMy8gn2noeVLeE",
-      "hash": "0a90c331f5c242eab3835112ca7560907a25bdef",
-      "syncedAt": "2026-11-26"
+      "fileId": "10Tl547qPqaFhvnaJ6VO5SWt6XTiGP2aXv6VKRHj-FgM",
+      "hash": "82be98a8c47649b4e3a1c3e760c5b1bd0927c3fd",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0003-2089-DE.md": {
       "fileId": "1KhGEWtXZ9EIvTTXbWhUqRx4nssq29mF8BeXnIFHG1_0",
@@ -1546,9 +1546,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0004-2075-DE.md": {
-      "fileId": "1tpGSbw_pzvOpbFCpFhO0AwPId2ROJ6ukJw2Hp1DQthg",
-      "hash": "738863d699bb10dbcddc66c8c87c8532f7dedd12",
-      "syncedAt": "2026-11-01"
+      "fileId": "1O7BT-UIoXUpkC2Rh88c12adOOj6f5LTpJ2ko-t_UADU",
+      "hash": "2135a0195c9ef96bf3d3612e70dd0c1b581db086",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0005-2090-DE.md": {
       "fileId": "1-89EmLDAz7lRCfV9K60pbMgJFy-w8J-YynQvLW6QFzs",
@@ -1556,9 +1556,9 @@
       "syncedAt": "2026-11-01"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0006-2025-DE.md": {
-      "fileId": "1lHjVuD-i7Jrkos5AF2Ta67ACiOilLllFQJ4DbY03xsM",
-      "hash": "570ccc0264f655c1bec3cac1a2a5a9de5a6e9023",
-      "syncedAt": "2026-11-01"
+      "fileId": "1uuBaN0FH3gv_GaKxPZ2rOInhDelLI-GJM8t-_aznYn0",
+      "hash": "8f387a96c4cb82047e435041f64910352f05502b",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-ORG-0007-2031-DE.md": {
       "fileId": "1J2nW4cUAVX0Z0rO0x7KC4EiwEvxWPvs5BitFqigWuX4",
@@ -1591,9 +1591,9 @@
       "syncedAt": "2026-11-01"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0016-2091-DE.md": {
-      "fileId": "1yuEEd8I4wv_oKYkKtT-4eAeHWLVIcozOEJKzAeRt4AI",
-      "hash": "d52e47bc27a7d7ba071736d177e911a8650a9cba",
-      "syncedAt": "2026-11-30"
+      "fileId": "1FirptnXPENZh4QBMZrsh8K9t6S8RddskJ7iBBF6YdSw",
+      "hash": "eb03ed0ccd26c2ea227531a5a3d1f18688469f9a",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0016-2160-EN.md": {
       "fileId": "1e19F5uLDu6iKyYHMlVwcRaODSNjUq3Jy5bmhbFytIcs",
@@ -1611,9 +1611,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0019-2091-DE.md": {
-      "fileId": "1p_LO_0D0aMG8Cph-hUnXmLoiEfWQdvoPbVmhzvdDZWs",
-      "hash": "00a7e28c45c2db889b0bfe64f4b6d6ee152e1acc",
-      "syncedAt": "2026-11-02"
+      "fileId": "1kHS-DOEMrO0VbpIbxBdofNvtzeC3ypx3vjzor8tTv-g",
+      "hash": "345aae453e5be70a77abfe242bd4f48701b7058b",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0020-2091-DE.md": {
       "fileId": "1CGKua6sSLCH2EqXEm6XDOdnSnZ-2AoLd4so8OwkUzxI",
@@ -1631,9 +1631,9 @@
       "syncedAt": "2026-11-02"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0023-2026-DE.md": {
-      "fileId": "1D1uNoDeNxv2cYSlo4nbPxnexGezzXzi_dHQ5ybCf8jg",
-      "hash": "eb7eafa10eb4e8f14702209048e7c133cf69e078",
-      "syncedAt": "2026-11-02"
+      "fileId": "1cdLwbMvL-CtFTNcP3DGoN6KX2ywF95DfXyHqUxsNgbU",
+      "hash": "eb4ac105dbe2866b04c3344206ea84b4d68f9cb0",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-RED-0024-2160-EN.md": {
       "fileId": "1DuS_YjkrpR5g57prEuNHFknWJU_qPzlKr0vRa-G8vmU",
@@ -1651,24 +1651,24 @@
       "syncedAt": "2026-11-23"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0007-2026-Cuancoa.md": {
-      "fileId": "1LXdxruERIXYsJw4h1Ebi0_Y8zxoXvLpm8RVNu1cBr8w",
-      "hash": "42122b8a1308f20e13df756f99d4b9197b04f9f1",
-      "syncedAt": "2026-11-24"
+      "fileId": "1W7qY8fSTKLB1SWHBxfdbbn-McxfRRLbBAxTKNlXNVsc",
+      "hash": "625efc1a5592e5c312109a514f90fa820ae5acb3",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0008-2096-DE.md": {
-      "fileId": "1DgYDkWCS4_uOD94BFLNqms2zDbQ4yqJHooljvT9X7Rg",
-      "hash": "4687bb84661e6d152eb3cb0753ab61119c27cd77",
-      "syncedAt": "2026-12-01"
+      "fileId": "1kYBavDj3Mt-A_jKtoZEWj_AQG441ANlbiR201oSXrhQ",
+      "hash": "0fb1dd915ce5387cee84dca427166b5a68c80d3e",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0009-2025-DE.md": {
-      "fileId": "125J9diXzj307jz0lakrzXjzGjOHzHnwdCpPSKsKk2r4",
-      "hash": "93001a797d183eca02e63d7a189fdb326fd2cc85",
-      "syncedAt": "2026-11-26"
+      "fileId": "1QD07LYv3b2Qcpx3QAsYvRid1iMdRFqy_rKDeDXcza_o",
+      "hash": "04a8f91483313fa0cad365068f799f96fff9b481",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0010-2025-DE.md": {
-      "fileId": "1C6bgT6xdJOw0erh9JTcJs2MtYPEr24QHkLu9tGxJ51c",
-      "hash": "fbd1a35bfbedc778c6900001f549d88b69d319c5",
-      "syncedAt": "2026-12-01"
+      "fileId": "1O7uTNZ7GNvVnm-i2J7Z6AIll2Afos2Q4VpLFVJwg2x4",
+      "hash": "e9000a654b63996f1e9b4b58ae1338aa1db67fb4",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0012-2188-DE.md": {
       "fileId": "1VfhxqbD2epkywC0bx5vyrmtje3mx2ZtmkHGSX6dNfh8",
@@ -1676,14 +1676,14 @@
       "syncedAt": "2026-11-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0013-2025-DE.md": {
-      "fileId": "1sn1tVt6bIC1eYLxT3MUUNYcQ3hBmP3mr3AnjURj6mjA",
-      "hash": "684c2bfaa33b312dda92c6497826092d16af07bb",
-      "syncedAt": "2026-11-30"
+      "fileId": "1LgUM96XDm3LAh92r-5A2fFdxziegCBKsZY1xBvM4tco",
+      "hash": "d7f6b2e6ca992ccdd7fab6e5770eadc1900fc751",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0014-2025-DE.md": {
-      "fileId": "1aBU1SL-7cqXhGnb2DicIcMLyhQTZLquWYBPfR9kGfF4",
-      "hash": "b2b92d2395e5e358175267e512a615414798737c",
-      "syncedAt": "2026-11-02"
+      "fileId": "1TSaSqMPAH4y57UbEQ03r3mtHx-Ls9hQjXogYPkDHb2U",
+      "hash": "2b61259176b1a449968002a50255453a0fa2e7fc",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0015-2025-DE.md": {
       "fileId": "18a-N2Bv3B7siBI48jj1_QpNYqm3v9cDJgrz3tHM4Jt4",
@@ -1691,9 +1691,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0016-2150-DE.md": {
-      "fileId": "1RVeVWJlXoWonXEWimz11c1BU3HFCaJyRehjJbkOrdZs",
-      "hash": "ff6cb56dd281c18037df91e1db8693d97d3c9181",
-      "syncedAt": "2026-11-02"
+      "fileId": "1aITMnFJI8_xcOdJZiLtgrDYXSlNrMkzNyBeKTN-EqZQ",
+      "hash": "a368dca1a88109a3af9fab56f8713e54f1239d7a",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0017-2025-DE.md": {
       "fileId": "1uXWPILCq3UmZg9MVGUDOqEjoCyMnwly57j8iN2MgpZ4",
@@ -1721,9 +1721,9 @@
       "syncedAt": "2026-11-20"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0022-2025-DE.md": {
-      "fileId": "1EUL4wekuo6BAJx48uuHz6WJj4fgw3xQ8nzDhpoGhsHg",
-      "hash": "ac9bf9f1c525173d80c47bf39b9f41b8d2548fc7",
-      "syncedAt": "2026-11-18"
+      "fileId": "1rqhkaSntG8vGlpJx05N33HhgbTSvcP34Lh4gRB03cdw",
+      "hash": "d69c6ad2d987c9156b920d7a620110a4921bb1c6",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0023-2025-DE.md": {
       "fileId": "16VzR602O4K6QPVFJWUIsn1Xx8TOfl1J86LEukbsuxbs",
@@ -1736,9 +1736,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0024-2026-EN.md": {
-      "fileId": "16bxMSLANo_K-D7Aplj3OfDVxvHWg2N9Km0hyB5uC4ko",
-      "hash": "cf2d3f681e0ed73307656c291bbb5d46873ba8a6",
-      "syncedAt": "2026-11-23"
+      "fileId": "1c6WCzcBU6H5Adw5HTEg_rGEzIpdXZLmMR_Xmw2st5_4",
+      "hash": "4792f56155bf049666977319f0661c52459ead7e",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0025-2091-DE.md": {
       "fileId": "1BEa_0ejaGaq9i1NssRg9ikccg6na4zYT-0Gqf9G4hNs",
@@ -1751,9 +1751,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0026-2026-DE.md": {
-      "fileId": "1iWK72NGHKTQ5LwD-3ht-lv2RpSQ92lX95D3EisJotFM",
-      "hash": "8434da23114f64b6ffeb1ac1a9cb096a9e1324cb",
-      "syncedAt": "2026-12-01"
+      "fileId": "1Y39SApwr0ziyb4V0t161-daRUl7OKTtOCUi9PkaeKrs",
+      "hash": "b941fe8993b0588681bb8a46051db3f753f603b3",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0026-2048-DE.md": {
       "fileId": "1XebK_Jq-tQc8IS5-VaY7EXgyR8KyBH2tNH06nOaWgTU",
@@ -1771,9 +1771,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0029-2025-DE.md": {
-      "fileId": "14RuC9gsbcjdd45zpXHqm08_QU29kJ95bVMGPThrGPe8",
-      "hash": "63f3e2980029297118b6890ac7eae8b5085c18e2",
-      "syncedAt": "2026-12-01"
+      "fileId": "12wuBkspdgjIChmeF4oi77ci7SzaD8ixbYe-wFQXEZuM",
+      "hash": "b7c697afd2167852e5e72febcc3b49f864a8028b",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0030-2025-DE.md": {
       "fileId": "1oaLnMAmxLFThvw7wfEwwPGUf2M1Hv8sF2iE7HJzZzQQ",
@@ -1781,14 +1781,14 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0030-2090-DE.md": {
-      "fileId": "1GmF4jNIlUiSwnMURNGEKoT-Y_FgFwBxbvbW5_kLWCik",
-      "hash": "1f64edd70e83b48166347681a1551d1031bae50a",
-      "syncedAt": "2026-12-02"
+      "fileId": "1FDuTUeWStHPwFoFfblE9ndYl5bjj8KI_wycNVCvvUa0",
+      "hash": "e91a8dbde98ed1f1394d5e0f8563be3508ccd9d6",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0031-2024-DE.md": {
-      "fileId": "1-UoaRB9Cz50Y3tYgzzJVVvODmIi3bhhso4TMQL2FGFc",
-      "hash": "355f424d78575084de3ffe1ec19bbcdaeac0f4c4",
-      "syncedAt": "2026-11-26"
+      "fileId": "1E9DnkUkdV4GeRexizqY_Mn5i83sKBIX_fHR1CaQGSLM",
+      "hash": "6f46cf4533b648f7facc7514eb3cffa348c1cb6a",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0032-2024-DE.md": {
       "fileId": "11cF__v1W0Bdo7Bxcm87zLp4ywjbVXXXPV-drUmNnnvw",
@@ -1796,14 +1796,14 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0034-2026-DE.md": {
-      "fileId": "1HgHK7Nvm5ImTnwlf1xYfhdcjTdav6unRxRFKhTf0w9Y",
-      "hash": "56783ac0279aa5c154fc868701ff99722650acfd",
-      "syncedAt": "2026-11-02"
+      "fileId": "12N_e5n4pUniJz0pHlh7y8G87vsLvzxSa3ND8vMSlCD0",
+      "hash": "1752a294022229d7f5d58c9865793576bbf9d077",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0035-2026-DE.md": {
-      "fileId": "1vYrEm-u0Oos0GPjW-CJOCx2ij0EOUVosw01tyCyWsr8",
-      "hash": "6bdda18408b8d7faa9a77dfde012a776c20df050",
-      "syncedAt": "2026-12-03"
+      "fileId": "17MUlfHnFcS8HphR5JCMJsiEq0g0DtlhBceFqIk7ro4Y",
+      "hash": "17d7ec07880907e8cd1c373d929c89966164f950",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0036-2026-DE.md": {
       "fileId": "1bnB15qPnGi5mqunqSzIqj10aH_ETGzZaIvTwbvkXLNI",
@@ -1816,9 +1816,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0038-2026-EN.md": {
-      "fileId": "1RwxnTrTUKIbAVMI4Jj-LZgnlJBCh7uNjiDC41paMBT8",
-      "hash": "802c826cfc688172affabf7ce0fde2812340cae2",
-      "syncedAt": "2026-11-30"
+      "fileId": "1bYdtCbrRCuopwJWkte2xpJpahRKBhzCYamjqS8NE6Sc",
+      "hash": "3131e07b46d98e03ec8b0be6f44e79a9a58555d8",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0041-2026-DE.md": {
       "fileId": "129GB6hBLrnfiKKKsj8jTQx4RYAxNkMjtWOy60bleZf4",
@@ -1831,19 +1831,19 @@
       "syncedAt": "2026-11-25"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0043-2026-DE.md": {
-      "fileId": "1HfUCQbxEpU5wRM5HOAM3IvuY9W4hDduCdXLaY4BXrzQ",
-      "hash": "18c3197e5257574fee19acc39675b7480885ca4e",
-      "syncedAt": "2026-12-02"
+      "fileId": "1q6Xv8qVpvUengPU2tov4y6DKSiCraiKQ9ZleocaIAj8",
+      "hash": "9ecbe5b7eba1bc1563e11df74e0e2d4c1c4fa6a5",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0044-2026-DE.md": {
-      "fileId": "1tuwiMUknJRv8r-azWaWQor01l1o5pjL0wBoi-Cf_Ejw",
-      "hash": "73e185083a105e52144b5a28c484ed0edcba4a41",
-      "syncedAt": "2026-11-26"
+      "fileId": "1RV3G8EYYoODFYiCXqEXxaGLJtI9FnnkT6UjyAbGjIMI",
+      "hash": "a63083a77e39d8741a3e4b57a17d547f4686ab8b",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0045-2026-DE.md": {
-      "fileId": "1-tkGZYKCgrtw6qpJZPsCSTA7UhvjXWa36PYfOqseSCI",
-      "hash": "58a0774e6d8482da931de002c1d9d9367c25c669",
-      "syncedAt": "2026-12-02"
+      "fileId": "16bKIBQ8GcohTi-1IUO3zJQwxrA6b5GMo7jni05Rz4IM",
+      "hash": "4ca54e5f10a949f8b7a69dd272fae5c42d46a186",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0046-2026-DE.md": {
       "fileId": "1LLZnKUdMPrvehWbX65ln5iGznSd3upvfDMJAv-mrfcw",
@@ -1876,24 +1876,24 @@
       "syncedAt": "2026-11-19"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0059-2026-DE.md": {
-      "fileId": "1XuAkajFxKBx8y8ehAwM8JED6TGe8UR69ZxUdJV5r4k0",
-      "hash": "3122d662e4366162fd6ffb174322176f0b21fece",
-      "syncedAt": "2026-11-30"
+      "fileId": "1DN_QLcS-T5X_hA9ktwRsCaUkxUHO6y7EjiOO09r_ooQ",
+      "hash": "6e07a10c2982cdc683889ef7afa426f6ac0f51c3",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0060-2026-DE.md": {
-      "fileId": "1LuCbQS-lfQldIW-Xt2dy79xVACx-ZsL4vNyoP0eUAT0",
-      "hash": "66ae55522c86ebabad3407e5a51ed028a6bad468",
-      "syncedAt": "2026-11-13"
+      "fileId": "1VolVAobgFMlYbo4aD0jxqYxEmw96VhWjYnsjPuG5CGU",
+      "hash": "9ba56632a4f87d798dd6d3651ad9636ae939191d",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0061-2026-DE.md": {
-      "fileId": "1H-qWHdCIHtF1Vb2rFVX_4jgcxkmWjBnkDXISfr7RPYY",
-      "hash": "8953d21c1438f81b2c8709751c57aad934eb7295",
-      "syncedAt": "2026-11-30"
+      "fileId": "1NhPy6-WyFx8RXuy1WYoKcfkblmV2m7BfaviKuyxCYU8",
+      "hash": "b3605410526206b393b91ac5d7aca77e047b1b30",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0062-2026-DE.md": {
-      "fileId": "14JtsdhCwCLkEevz71Pj_R8q3o-fpEQXZCS_zFADXVUg",
-      "hash": "44083602f1b71fdd73519ddc3f91ca9c815c78b8",
-      "syncedAt": "2026-11-17"
+      "fileId": "1RpfzM-smA_6x_M1XOJOdrdv6buUYs71zdHxw5p9LZzk",
+      "hash": "8d9badc979d5c7938ce246b55c0632cf885d91d1",
+      "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0063-2026-DE.md": {
       "fileId": "1SSY8Tw8NM_QZu37eZ3Ei_Zcx_8BaLBhB3tBgrgl6tSA",
@@ -8779,6 +8779,181 @@
         "status": "doppelt",
         "fundstelle": "overtime-archive.org/src/content/documents/OTA-NAR-0002-2025-DE.md (Sync-Stand = Stand fd0c62a, Text vollständig enthalten)",
         "checkedAt": "2026-12-03"
+      },
+      "153Ei-iZXboHApBHKf545C-o7TTBntHF9": {
+        "title": "OTA-SCI-0025-2091-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0025-2091-DE.md (Sync-Stand = Stand 55ff91f, byte-gleich mit Blob 83ceb878e5)",
+        "checkedAt": "2026-12-04"
+      },
+      "1kR6kspmD6oVPUe_ML-GXdWbhBQOJJS9q": {
+        "title": "OTA-FND-0009-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0009-2026-DE.md (Sync-Stand = Stand 6978e41, byte-gleich mit Blob 499293ae2a)",
+        "checkedAt": "2026-12-04"
+      },
+      "1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c": {
+        "title": "OTA-SCI-0026-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0026-2026-DE.md (Sync-Stand = Stand 5e0e1b5, byte-gleich mit Blob 69758dc8f8)",
+        "checkedAt": "2026-12-04"
+      },
+      "1jtHlyT6lxKwHP60Ixboa2xoPDZyy_Vux": {
+        "title": "OTA-FND-0010-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0010-2026-DE.md (Sync-Stand = Stand a408123, byte-gleich mit Blob bdd2fe643d)",
+        "checkedAt": "2026-12-04"
+      },
+      "1t4VhLPgJ4SWhWKD595fXzWTePRVpt66k": {
+        "title": "OTA-SCI-0009-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0009-2025-DE.md (Sync-Stand = Stand 5e0e1b5, byte-gleich mit Blob 9725ab6156)",
+        "checkedAt": "2026-12-04"
+      },
+      "1CCIRU6pcTK6fxZZj133_4JektazAKouU": {
+        "title": "OTA-TEC-0125-MULTI-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-TEC-0125-MULTI-DE.md (Sync-Stand = Stand eb75325, byte-gleich mit Blob b9f8f82280)",
+        "checkedAt": "2026-12-04"
+      },
+      "18ZJvWEWGHms9loY91rNY02XTMODXtgaw": {
+        "title": "OTA-META-0002-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-META-0002-2026-DE.md (Sync-Stand = Stand ff01fb7, byte-gleich mit Blob 2abc33856b)",
+        "checkedAt": "2026-12-04"
+      },
+      "174e5cgz05qOtYIkpDiqC6gDPtcb_AMm2": {
+        "title": "OTA-ORG-0007-2031-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-ORG-0007-2031-DE.md (Sync-Stand = Stand 46e0b78, byte-gleich mit Blob 00517e9795)",
+        "checkedAt": "2026-12-04"
+      },
+      "1xerawCFtBDawnoyxJfGyyMkSUswXaqzS": {
+        "title": "OTA-SCI-0089-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0089-2026-DE.md (Sync-Stand = Stand 387acab, byte-gleich mit Blob 05e9cdb72f)",
+        "checkedAt": "2026-12-04"
+      },
+      "1k8VLO8ee86zBWYOWbrTYij3OB_qttGTK": {
+        "title": "OTA-SCI-0088-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0088-2026-DE.md (Sync-Stand = Stand 9b9542e, byte-gleich mit Blob 75371d3dfb)",
+        "checkedAt": "2026-12-04"
+      },
+      "1IU4LU2xvKtfL4WROAAqJadgaxyD3NJOp": {
+        "title": "OTA-SCI-0015-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0015-2025-DE.md (Sync-Stand = Stand 1de6fb9, byte-gleich mit Blob 82fd7c4894)",
+        "checkedAt": "2026-12-04"
+      },
+      "12hKil4FJDudX5tPje_xf9QPLBW-W5Scp": {
+        "title": "OTA-SCI-0016-2150-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0016-2150-DE.md (Sync-Stand = Stand d51bf38, byte-gleich mit Blob 5980acf6bb)",
+        "checkedAt": "2026-12-04"
+      },
+      "1e0wnc2hs_2DyQmGbKOcRSfKjwsMZfsFZ": {
+        "title": "OTA-TEC-0085-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-TEC-0085-2026-DE.md (Sync-Stand = Stand 4332f73, byte-gleich mit Blob 5a36ed1d7f)",
+        "checkedAt": "2026-12-04"
+      },
+      "1b6qnUe8IyFufA3Cc4V3UtsIgIUvCOldM": {
+        "title": "OTA-SCI-0086-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0086-2026-DE.md (Sync-Stand = Stand 8e6075f, byte-gleich mit Blob 71b8648c21)",
+        "checkedAt": "2026-12-04"
+      },
+      "1jh9TlsKQ1SZfHz574IyOHR4vZoXVMnvD": {
+        "title": "OTA-SCI-0087-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0087-2026-DE.md (Sync-Stand = Stand adbe291, byte-gleich mit Blob 9c3c567ff0)",
+        "checkedAt": "2026-12-04"
+      },
+      "1kfHSZ99aidNZhs0DEMl4v98tZKniLvji": {
+        "title": "OTA-SCI-0024-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0024-2026-DE.md (Sync-Stand = Stand 894d41f, byte-gleich mit Blob f6d0147018)",
+        "checkedAt": "2026-12-04"
+      },
+      "1Iskr9ZcYamMiXAMgLxuLYGt5I498QGA3": {
+        "title": "OTA-SCI-0014-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0014-2025-DE.md (Sync-Stand = Stand 0c1728a, byte-gleich mit Blob 2d0a77b692)",
+        "checkedAt": "2026-12-04"
+      },
+      "1vVd9aCKdeT8u2VfZ17ncGw9oRRQaGPg_": {
+        "title": "OTA-SCI-0013-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0013-2025-DE.md (Sync-Stand = Stand c21537d, byte-gleich mit Blob 936404ecb4)",
+        "checkedAt": "2026-12-04"
+      },
+      "1bNrO6hRNc1MFGljIuKYDTEOJvRvW5p-i": {
+        "title": "OTA-SCI-0015-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0015-2025-DE.md (Sync-Stand = Stand 098cec9, byte-gleich mit Blob 4098ec1637)",
+        "checkedAt": "2026-12-04"
+      },
+      "1WYjsQqW7KL-ycYZDPax1O33LEydHKy5u": {
+        "title": "OTA-FND-0006-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0006-2025-DE.md (Sync-Stand = Stand e16334f, byte-gleich mit Blob 2e15582fd2)",
+        "checkedAt": "2026-12-04"
+      },
+      "1cQgrD_DgGSuc0Nv9SBkIM04w1yMHrH-F": {
+        "title": "OTA-FND-0005-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0005-2025-DE.md (Sync-Stand = Stand 5e0e1b5, byte-gleich mit Blob a353e78d40)",
+        "checkedAt": "2026-12-04"
+      },
+      "1dfqIGlGVdpUdBab-YzBP43Ji7Xhfv_c_": {
+        "title": "OTA-TEC-0018-2091-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-TEC-0018-2091-DE.md (Sync-Stand = Stand 2ab6c2c, byte-gleich mit Blob cf66d213fe)",
+        "checkedAt": "2026-12-04"
+      },
+      "10VqqAcVNwkC7Of82y6Pd0zs8klbUgCfJ": {
+        "title": "OTA-SCI-0021-2025-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0021-2025-DE.md (Sync-Stand = Stand 02cc029, byte-gleich mit Blob e4a7809aa0)",
+        "checkedAt": "2026-12-04"
+      },
+      "1vALPMxBtKzl3KGhogYPCu0H3f5rukfuD": {
+        "title": "OTA-KARTE-0002-Epochen-g-Profile-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-KARTE-0002-Epochen-g-Profile-DE.md (Sync-Stand = Stand b910e1e, byte-gleich mit Blob de767ad40c)",
+        "checkedAt": "2026-12-04"
+      },
+      "13iBE-SgifOwyxYZVy3NbH8EkY2pTQTYJ": {
+        "title": "OTA-SCI-0083-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0083-2026-DE.md (Sync-Stand = Stand 936780c, byte-gleich mit Blob c3bc6712b2)",
+        "checkedAt": "2026-12-04"
       }
     },
     "onlyInDrive": [
@@ -9407,8 +9582,8 @@
         "movedAt": "2026-11-02"
       }
     ],
-    "remainingUncheckedApprox": "_sync-history: rund 40 weitere Dateien auf Seite 3 (u. a. ORG-0007, BIO-0010, SCI-0009/0013–0016/0021/0024–0026/0047 2×/0048 2×/0083/0086/0087–0089, FND-0005/0006/0009/0010, TEC-0018/0082 2×/0085/0122/0125, LSC-0003 2×, META-0002, KARTE-0002, .zip PR53–PR57) und weitere Seiten (Seite 4 noch nicht gesichtet); Stand 2026-12-03",
-    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien.",
+    "remainingUncheckedApprox": "_sync-history/overtime-archive: mindestens rund 75 ungeprüfte .md aus Läufen vor 2026-09-19 (Seite 2 der Abfrage, siehe note 2026-12-04) und weitere Seiten; Stand 2026-12-04",
+    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien. | Stand 2026-12-04: 25 in _sync-history geprüft (Ordner 35456048418: SCI-0025/0026/0009, FND-0009/0010; ältere Läufe: TEC-0125, META-0002, ORG-0007, SCI-0089/0088/0015 2×/0016/0086/0087/0024/0014/0013/0021/0083, TEC-0085/0018, FND-0006/0005, KARTE-0002): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version, Stichproben per Inhaltsauszug bestätigt). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 268. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 26 geänderte + 52 neue Dateien. Neu: create_file mit base64Content-Dateiverweis (sha256:<hash>:<Pfad>) statt textContent – spart Kontext, funktioniert. Hinweis Teil B: Struktur ist _sync-history (1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1)/overtime-archive (1GVj-mUs0qnPXCmwUP1QCzaT1hFDO3ohM)/<Lauf-ID>/; Abfrage \"'1GVj…' in ancestors and title contains '.md' and modifiedTime < '2026-09-19T16:45:00Z'\" liefert ab Seite 2 100 Treffer pro Seite – Restliste laut dieser Abfrage noch rund 75 ungeprüfte .md (u. a. TEC-0122/0082 2×/0092–0097/0019 2×/0029/0021/0028/0038/0090/0100–0105, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×) plus weitere Seiten. Größenabgleich: git rev-list --all --objects, Blob gleichen Namens mit gleicher Byte-Größe.",
     "pendingMove": [
       {
         "fileId": "1m6d9G4n4Hq4LmclUNoE2WuDAJKXoNxdG",
@@ -10689,6 +10864,131 @@
         "newTitle": "[doppelt 2026-12-03] OTA-NAR-0002-2025-DE.md",
         "movedTo": "1dL_x91VoDbYyuCQKMeYbqWdblzKwMIqv",
         "grund": "Drive-Werkzeug: canMoveItemWithinDrive = false (2026-12-03)"
+      },
+      {
+        "fileId": "153Ei-iZXboHApBHKf545C-o7TTBntHF9",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0025-2091-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1kR6kspmD6oVPUe_ML-GXdWbhBQOJJS9q",
+        "newTitle": "[doppelt 2026-12-04] OTA-FND-0009-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0026-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1jtHlyT6lxKwHP60Ixboa2xoPDZyy_Vux",
+        "newTitle": "[doppelt 2026-12-04] OTA-FND-0010-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1t4VhLPgJ4SWhWKD595fXzWTePRVpt66k",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0009-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1CCIRU6pcTK6fxZZj133_4JektazAKouU",
+        "newTitle": "[doppelt 2026-12-04] OTA-TEC-0125-MULTI-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "18ZJvWEWGHms9loY91rNY02XTMODXtgaw",
+        "newTitle": "[doppelt 2026-12-04] OTA-META-0002-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "174e5cgz05qOtYIkpDiqC6gDPtcb_AMm2",
+        "newTitle": "[doppelt 2026-12-04] OTA-ORG-0007-2031-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1xerawCFtBDawnoyxJfGyyMkSUswXaqzS",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0089-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1k8VLO8ee86zBWYOWbrTYij3OB_qttGTK",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0088-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1IU4LU2xvKtfL4WROAAqJadgaxyD3NJOp",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0015-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "12hKil4FJDudX5tPje_xf9QPLBW-W5Scp",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0016-2150-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1e0wnc2hs_2DyQmGbKOcRSfKjwsMZfsFZ",
+        "newTitle": "[doppelt 2026-12-04] OTA-TEC-0085-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1b6qnUe8IyFufA3Cc4V3UtsIgIUvCOldM",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0086-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1jh9TlsKQ1SZfHz574IyOHR4vZoXVMnvD",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0087-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1kfHSZ99aidNZhs0DEMl4v98tZKniLvji",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0024-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1Iskr9ZcYamMiXAMgLxuLYGt5I498QGA3",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0014-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1vVd9aCKdeT8u2VfZ17ncGw9oRRQaGPg_",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0013-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1bNrO6hRNc1MFGljIuKYDTEOJvRvW5p-i",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0015-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1WYjsQqW7KL-ycYZDPax1O33LEydHKy5u",
+        "newTitle": "[doppelt 2026-12-04] OTA-FND-0006-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1cQgrD_DgGSuc0Nv9SBkIM04w1yMHrH-F",
+        "newTitle": "[doppelt 2026-12-04] OTA-FND-0005-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1dfqIGlGVdpUdBab-YzBP43Ji7Xhfv_c_",
+        "newTitle": "[doppelt 2026-12-04] OTA-TEC-0018-2091-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "10VqqAcVNwkC7Of82y6Pd0zs8klbUgCfJ",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0021-2025-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "1vALPMxBtKzl3KGhogYPCu0H3f5rukfuD",
+        "newTitle": "[doppelt 2026-12-04] OTA-KARTE-0002-Epochen-g-Profile-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
+      },
+      {
+        "fileId": "13iBE-SgifOwyxYZVy3NbH8EkY2pTQTYJ",
+        "newTitle": "[doppelt 2026-12-04] OTA-SCI-0083-2026-DE.md",
+        "grund": "canMoveItemWithinDrive = false (2026-12-04)"
       }
     ]
   },
