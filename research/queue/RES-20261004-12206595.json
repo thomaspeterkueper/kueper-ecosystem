@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-12206595",
-  "status": "candidate-pr",
+  "status": "validation-error",
   "created": "2026-10-04T10:40:25+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -41,5 +41,7 @@
   "novelty_reason": "Neues Themenfeld: Kein bisheriges OTA-Discovery-Thema behandelt Tiefen-Erd-Geophysik, LLSVP-/ULVZ-Ursprung oder Geodynamo. Der Gap prueft die offenen [H]/[OFFEN]-Fragen des Dossiers gegen die reale Literatur, ohne den werk-internen Ursprungs- oder Kopplungsanspruch zu validieren.",
   "fingerprint": "122065957cc28725",
   "updated_at": "2026-10-04T10:48:31+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/187"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/187",
+  "validated_at": "2026-12-05T14:33:20+00:00",
+  "validation_error": "Claude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: 398f21c6-7e53-41e9-99a8-c7d53aaee688)\n"
 }
