@@ -1,6 +1,6 @@
 {
   "id": "RES-20261003-3A897DEE",
-  "status": "candidate-pr",
+  "status": "validation-error",
   "created": "2026-10-03T09:17:38+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -33,5 +33,7 @@
   "novelty_reason": "No previous topic concerned cellular magnetobiology. Prior medicine-adjacent work covered human partial-gravity adaptation and reproduction (RES-20260913-CF5AF859) and life-support/habitability parameters (RES-20260828-79092FF4); neither addresses magnetic-field exposure effects on cellular endpoints, so this is a materially distinct evidence question.",
   "fingerprint": "3a897deeb594f6d1",
   "updated_at": "2026-10-05T10:40:25+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/194"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/194",
+  "validated_at": "2026-12-05T14:33:27+00:00",
+  "validation_error": "Ignoring 2 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects[\"/tmp/validate-RES-20261003-3A897DEE-hzmcy1bc\"].hasTrustDialogAccepted: true in /home/runner/.claude.json.\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: 844510d5-8ac1-4448-8b54-5ac3b1368e92)\n"
 }
