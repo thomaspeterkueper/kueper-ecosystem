@@ -2,7 +2,7 @@
 id: ECO-OPS-credential-alert
 title: Credential-Warnung – Secret ungültig, läuft ab oder Guthaben niedrig
 status: open
-created: 2026-12-04
+created: 2026-12-05
 requested_by: tools/ops/credential_health.py
 priority: high
 type: operations / credentials
@@ -12,12 +12,12 @@ type: operations / credentials
 
 ## Anlass
 
-Letzte Prüfung: 2026-12-04. Diese Datei wird bei jedem Lauf überschrieben, nicht neu angelegt.
+Letzte Prüfung: 2026-12-05. Diese Datei wird bei jedem Lauf überschrieben, nicht neu angelegt.
 
 | Secret | Status | Befund | Ablauf | Guthaben |
 | --- | --- | --- | --- | --- |
 | `KUEPER_WORKFLOW_TOKEN` | error | 401 – Token ungültig oder abgelaufen | – | – |
-| `DEEPSEEK_API_KEY` | low | Guthaben unter 2.00 | – | 0.60 USD |
+| `DEEPSEEK_API_KEY` | low | Konto meldet is_available=false | – | -0.00 USD |
 
 ## Gewünschte Änderung
 
