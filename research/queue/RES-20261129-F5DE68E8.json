@@ -1,6 +1,6 @@
 {
   "id": "RES-20261129-F5DE68E8",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-11-29T12:13:07+00:00",
   "source_project": "avi-modell",
   "source_repository": "thomaspeterkueper/avi-modell",
@@ -33,5 +33,7 @@
     "RES-20260916-0D488933"
   ],
   "novelty_reason": "Die frühere Recherche RES-20260916-0D488933 und der daraus entstandene Annex haben die Reduktion nur für die Standardimplementierungen bewiesen und die beiden nichtstandardisierten Zeilen ausdrücklich offen gelassen. Die neue Frage zielt genau auf diese materiell ungelöste Dimension: ob höhere Ordnung oder Nichtlokalität echte zusätzliche Anfangsdaten beziehungsweise Gedächtnisstruktur tragen und damit die Test-B-Schlussfolgerung des Annex umstoßen könnten. Das ist keine Umformulierung der Frameworksuche, sondern die Prüfung der einzigen verbliebenen Angriffsfläche des Klasse-A-Reduktionsgates.",
-  "fingerprint": "f5de68e8d81a42ae"
+  "fingerprint": "f5de68e8d81a42ae",
+  "updated_at": "2026-12-05T12:44:57+00:00",
+  "last_error": "agent-with-exa: Exa evidence failed: Failed after 3 attempts. Last error: Gateway request timed out: Cannot connect to API: Headers Timeout Error\n\n    This is a client-side timeout. To resolve this, increase your timeout configuration: https://vercel.com/docs/ai-gateway/capabilities/video-generation#extending-timeouts-for-node.js\nagent-with-exa: falling back to the existing research agent without Exa\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: f1da1f10-9d5e-4d9f-af0a-4509cbeaf819)\n"
 }
