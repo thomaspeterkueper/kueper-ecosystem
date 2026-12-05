@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-04 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-05 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -48,6 +48,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0037-2026-DE | Vakuumresonanz – Wenn das Nichts zur Quelle wird (Zeile ergänzt) | RHTSW | KUE-SCI-0168 (Casimir: KUE-SCI-0012) | geprüft 2026-12-02 (Zeile ergänzt) – KUE-Gegenstück vorhanden (KUE-SCI-0168 v0.2), CMS-Details/RHIC-Ende nach KUE per EXT-OTA-KUE-20261202-003, Omnizedenz/Vakuum-Engineering/χ-Feld bleiben; Korrektur/Kürzung OTA-REQ-20261202-003 erledigt 2026-12-04 (v1.3: Realteil II und CMS-Vergleich auf Verweis KUE-SCI-0168 gekürzt, Literatur/Metadaten korrigiert; C am 02.12. entschieden, Signaturkollision aufgelöst) |
 | OTA-TEC-0085-2026-DE | RL-25-Triebwerksklasse — Hydrolox-Oberstufentriebwerk (Zeile ergänzt) | RHF | KUE-SCI-0179 | geprüft 2026-12-04 (nachgetragen) – KUE-Gegenstück vorhanden, Restart-/Reuse-/Engine-out-Präzedenzfälle fehlen dort (EXT-OTA-KUE-20261204-002); EUS-Anker überholt; Korrektur/Kürzung OTA-REQ-20261204-003 (A sofort, B nach KUE-SCI-0179 v0.3) |
 | OTA-TEC-0030-2091-DE | Molekulare Spektroskopie für Mars-Exploration (Zeile ergänzt) | FRT | KUE-SCI-0247 | geprüft 2026-12-04 (nachgetragen) – KUE-Gegenstück vorhanden (1.1 = KUE-SCI-0247), Extrapolation/Setzung bleibt; Korrektur/Kürzung OTA-REQ-20261204-004 (A/B sofort, C wartet auf Thomas) |
+| OTA-TEC-0031-2150-DE | Vakuumresonanz-Synthese (VRS) (Zeile ergänzt) | FTS (Text: R+H+S+F) | KUE-SCI-0168 | geprüft 2026-12-05 (nachgetragen) – KUE-Gegenstück vorhanden für den STAR-Anker (KUE-SCI-0168 v0.3 vollständig, keine Abweichung nach KUE), übrige Realanker dienend, VRS/Omnizedenz bleiben; Korrektur OTA-REQ-20261205-004 (A sofort, B wartet auf Thomas) |
 
 ## A – Kandidaten für vollständigen Umzug
 
@@ -126,7 +127,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0101-2026-DE | CHIME-21-cm-Autokorrelation bei z ~ 1 — unabhängiger HI | NULLOFFENR |  | geprüft 2026-12-03 – bleibt OTA (Realteil schon minimal, AVI-P); Literatur OTA-REQ-20261203-002 |
 | OTA-SCI-0104-2026-DE | HS 0209+0832 – Kandidat eines Planeten zweiter Generati | IOFFENR | Beobachtungen [R] | offen |
 | OTA-TEC-0028-2025-DE | NANOSPIEGEL-METAMATERIAL-SYSTEME | FRST | II. [R] REALE GRUNDLAGEN (Stand 2025); IV. [T] THEORETISCH: EIGENZEIT-INFORMATIO | geprüft 2026-11-23 – Teile nach KUE (§II ENZ/Plasmonik/Laserschreiben/Tarnkappen, fehlerhaft und weitgehend unbelegt), Baumeister/AXIS und KN bleiben; EXT-OTA-KUE-20261123-002, OTA-REQ-20261123-002 (A umsetzbar, B wartet auf Thomas) – A und C umgesetzt 2026-11-27 (v1.2, Verweis KUE-SCI-0224) |
-| OTA-TEC-0028-2048-DE | Post-Dotierungs-Halbleitertechnologie — Geometrische un | FHRT | 1. [R] REAL — WISSENSCHAFTLICHE GRUNDLAGEN (2022–2026); 8.5 AVI-LOD-Index: Quant | offen |
+| OTA-TEC-0028-2048-DE | Post-Dotierungs-Halbleitertechnologie — Geometrische un | FHRT | 1. [R] REAL — WISSENSCHAFTLICHE GRUNDLAGEN (2022–2026); 8.5 AVI-LOD-Index: Quant | geprüft 2026-12-05 – Teile nach KUE (§1.1 Co₃Sn₂S₂-Helices, §1.2 Einmaterial-Diode; kein KUE-Gegenstück), AVI-Teil/2048er-Familie bleiben; EXT-OTA-KUE-20261205-001, danach Kürzung OTA-REQ-20261205-002 (A sofort, B nach KUE-Merge) |
 | OTA-TEC-0033-2026-DE | OTA-TEC-0033-2026-DE | FRST | TEIL I: SYSTEMARCHITEKTUR [R→T]; 1.2 Dosimetrie-Grundregel [R] | offen |
 | OTA-TEC-0108-2026-DE | Rohstoffgewinnungsanlage — Mine und Aufbereitungsvorstu | FHOFFENR | Physikalisch-technische Prinzipien [R] | offen |
 | OTA-TEC-0109-2026-DE | Solarfeld — Photovoltaische Energieerzeugung und Feldbe | FHOFFENR | Physikalisch-technische Prinzipien [R] | offen |
@@ -137,7 +138,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0118-2026-DE | Obsidian: Archäometrie — Provenienzanalyse, Hydratation | RTSF | 1.1–1.3, 2.1–2.3, 3.1–3.2, 3.3/3.4 je erster Absatz | geprüft 2026-11-25 – Teile nach KUE (gemeinsames KUE-Dokument Obsidian); EXT-OTA-KUE-20261125-001, Korrektur/Kürzung OTA-REQ-20261125-002 (A sofort, B nach KUE-Merge, C wartet auf Thomas) |
 | OTA-SCI-0119-2026-DE | Lodestone: Magnetit-Eisenstein — Natürlicher Permanentm | RTSF | I–IV.2, VI.1–6.2, VII.1–7.2 | geprüft 2026-11-25 – Teile nach KUE; EXT-OTA-KUE-20261125-002, Korrektur/Kürzung OTA-REQ-20261125-003 (A sofort, B nach KUE-Merge, C Sauerland-Träger wartet auf Thomas) |
 | OTA-SCI-0090-2026-DE | Utopia Planitia — Subsurface Ice and Settlement Potential | RHF | §2 Zhurong, §3 SHARAD-Untergrundeis | geprüft 2026-11-27 (nachgetragen) – Teile nach KUE (§2 → KUE-SCI-0202 vorhanden, §3 neu per EXT-OTA-KUE-20261127-003); NOXIA-Korridor bleibt; OTA-REQ-20261127-004 (A sofort, B nach KUE-Merge, C wartet auf Thomas) |
-| OTA-TEC-0034-2026-DE | Wasserextraktor Typ M — Regolith-Sublimationsanlage (Zeile ergänzt) | RHF | §3 Realanker (Eisvorkommen, Sublimation, Diffusion, Mikrowellenbelege), Energie-/Perchloratanker | geprüft 2026-12-04 (nachgetragen) – Teile nach KUE (kein KUE-Gegenstück), Typ M/Designbänder/NOXIA bleiben; EXT-OTA-KUE-20261204-001, danach Kürzung OTA-REQ-20261204-002 (A sofort) |
+| OTA-TEC-0034-2026-DE | Wasserextraktor Typ M — Regolith-Sublimationsanlage (Zeile ergänzt) | RHF | §3 Realanker (Eisvorkommen, Sublimation, Diffusion, Mikrowellenbelege), Energie-/Perchloratanker | geprüft 2026-12-04 (nachgetragen) – Teile nach KUE (kein KUE-Gegenstück), Typ M/Designbänder/NOXIA bleiben; EXT-OTA-KUE-20261204-001, danach Kürzung OTA-REQ-20261204-002 (A sofort) – A umgesetzt 2026-12-05 (v1.3.1), B wartet auf KUE-Merge |
 
 ## T – Entscheidung Thomas (eigene Hypothesen)
 
@@ -161,7 +162,8 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 Geprüft 2026-11-01: OTA-BIO-0022-2026-DE, OTA-LSC-0001-2048-DE (bleiben OTA).
 
 Geprüft 2026-11-28 (nachgetragen, fehlten in der Inventur): OTA-SCI-0084-2163-EN – bleibt OTA (fiktiver Temenon-Fachartikel, Realteil nur als [R]-Referenzen); Folgestudien-Verweis direkt korrigiert, Referenzen per OTA-REQ-20261128-001 (A sofort). OTA-TEC-0087-2026-DE – bleibt OTA (NOXIA-Objektdossier; KUE-Gegenstück KUE-SCI-0173 für NRHO/Gateway-Programmstand/Kryotechnik vorhanden, nur Verweis); Programmstand und Quellen per OTA-REQ-20261128-002 (A/B sofort, C nach KUE-Merge), Messwert nach KUE per EXT-OTA-KUE-20261128-001.
-Geprüft 2026-12-04 (nachgetragen, fehlte in der Inventur): OTA-SCI-0085-2164-EN – bleibt OTA (fiktiver Temenon-Fachartikel, Folgestudie zu OTA-SCI-0084; Realteil nur [R]-Referenzen 3, 4, 9); Referenzen per OTA-REQ-20261204-001 (A sofort).
+Geprüft 2026-12-04 (nachgetragen, fehlte in der Inventur): OTA-SCI-0085-2164-EN – bleibt OTA (fiktiver Temenon-Fachartikel, Folgestudie zu OTA-SCI-0084; Realteil nur [R]-Referenzen 3, 4, 9); Referenzen per OTA-REQ-20261204-001 (A sofort) – umgesetzt 2026-12-05.
+Geprüft 2026-12-05 (nachgetragen, fehlten in der Inventur): OTA-TEC-0090-2074-DE – bleibt OTA (Kaiwu-Reparaturfall, Realteil nur dienend); Quellen per OTA-REQ-20261205-001 (A sofort). OTA-TEC-0037-2026-DE – bleibt OTA (VEX-47, [R-Anker] nur zur Abgrenzung); Fundstellen per OTA-REQ-20261205-003 (A sofort).
 
 Geprüft 2026-11-27 (nachgetragen, fehlte in der Inventur): OTA-SCI-0030-2090-DE – bleibt OTA (Kapitelübersicht, Realanker nur als Überschriften zum χ-Feld-/Λ-Modell); Metadaten direkt korrigiert, Quellen per OTA-REQ-20261127-002 (A/B sofort, C wartet auf Thomas). A/B umgesetzt 2026-12-02 (v1.3.1).
 
