@@ -1,6 +1,6 @@
 {
   "id": "RES-20261127-AA74D08C",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-11-27T12:45:39+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -34,5 +34,7 @@
     "RES-20261124-1C20E1D9"
   ],
   "novelty_reason": "Der frühere Auftrag RES-20261124-1C20E1D9 prüft OTA-SCI-0105 (b→sμ⁺μ⁻: CMS-PAS-BPH-24-005, LHCb arXiv:2608.12215, C₉-Verschiebung, hadronische Unsicherheit). Der neue Gegenstand ist ein anderer Zerfallskanal (b→dμ⁺μ⁻ statt b→sμ⁺μ⁻), eine andere Observable (effektive B_s⁰-Lebensdauer) und eine andere statistische Behauptung (3,2 σ Einzelexperiment-Evidenz für ein Verzweigungsverhältnis, nicht C₉-Abweichung); zusätzlich ist die Existenz der zitierten CERN-Mitteilung selbst ungeprüft. Eine Antwort aus RES-20261124-1C20E1D9 deckt keinen dieser Punkte ab.",
-  "fingerprint": "aa74d08c79d5725e"
+  "fingerprint": "aa74d08c79d5725e",
+  "updated_at": "2026-12-05T12:29:45+00:00",
+  "last_error": "agent-with-exa: Exa evidence failed: Failed after 3 attempts. Last error: Gateway request timed out: Cannot connect to API: Headers Timeout Error\n\n    This is a client-side timeout. To resolve this, increase your timeout configuration: https://vercel.com/docs/ai-gateway/capabilities/video-generation#extending-timeouts-for-node.js\nagent-with-exa: falling back to the existing research agent without Exa\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: 5c13e9e2-1123-4aa9-881b-357337062fe3)\n"
 }
