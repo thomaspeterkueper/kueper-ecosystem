@@ -2,7 +2,7 @@
 id: ECO-OPS-credential-alert
 title: Credential-Warnung – Secret ungültig, läuft ab oder Guthaben niedrig
 status: open
-created: 2026-12-05
+created: 2026-12-06
 requested_by: tools/ops/credential_health.py
 priority: high
 type: operations / credentials
@@ -12,7 +12,7 @@ type: operations / credentials
 
 ## Anlass
 
-Letzte Prüfung: 2026-12-05. Diese Datei wird bei jedem Lauf überschrieben, nicht neu angelegt.
+Letzte Prüfung: 2026-12-06. Diese Datei wird bei jedem Lauf überschrieben, nicht neu angelegt.
 
 | Secret | Status | Befund | Ablauf | Guthaben |
 | --- | --- | --- | --- | --- |
