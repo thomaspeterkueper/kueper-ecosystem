@@ -25,6 +25,16 @@ MAX_DEPTH = int(os.environ.get("KUEPER_MAX_FOLLOWUP_DEPTH", "3"))
 MAX_ROUTES = int(os.environ.get("KUEPER_MAX_FOLLOWUPS", "10"))
 VALID_COST_POLICIES = {"immediate", "normal", "prefer_off_peak", "off_peak_only"}
 VALID_EFFORT = {"low", "medium", "high"}
+VALID_PRIORITIES = {"low", "medium", "high", "critical"}
+# Agenten und Claude-Läufe schreiben häufig "normal" (wie in External Tasks üblich);
+# der Task-Bus kennt nur low/medium/high/critical. Aliase werden vor der Prüfung
+# abgebildet, statt den Umschlag zu verwerfen.
+PRIORITY_ALIASES = {"normal": "medium"}
+
+
+def normalize_priority(raw: Any) -> str:
+    value = str(raw if raw is not None else "medium").strip().lower() or "medium"
+    return PRIORITY_ALIASES.get(value, value)
 
 
 def gh(token: str, method: str, path: str, body: dict[str, Any] | None = None) -> Any:
@@ -110,7 +120,7 @@ def validate(env: dict[str, Any], source_code: str, by_code: dict[str, dict[str,
     depth = env.get("depth", 1)
     if not isinstance(depth, int) or depth < 1 or depth > MAX_DEPTH:
         errors.append("depth-limit")
-    if env.get("priority", "medium") not in {"low", "medium", "high", "critical"}:
+    if normalize_priority(env.get("priority")) not in VALID_PRIORITIES:
         errors.append("invalid-priority")
     if env.get("cost_policy", "normal") not in VALID_COST_POLICIES:
         errors.append("invalid-cost-policy")
@@ -177,7 +187,7 @@ source: {source}
 target: {target}
 created: {today}
 requested_by: autonomous-project-loop
-priority: {env.get('priority', 'medium')}
+priority: {normalize_priority(env.get('priority'))}
 cost_policy: {cost_policy}
 estimated_effort: {estimated_effort}
 affects: [{affects_s}]

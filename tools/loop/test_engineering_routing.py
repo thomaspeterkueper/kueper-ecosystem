@@ -58,3 +58,22 @@ def test_affects_keeps_only_project_codes() -> None:
     }
     text = router.markdown(envelope, "EXT-NOXIA-ENG-20261115-001", "NOXIA", "ENG", "abc", "2026-11-15")
     assert "affects: [NOXIA, ENG]" in text
+
+
+def test_priority_normal_is_accepted_as_medium() -> None:
+    router = load_module(ROOT / "tools" / "loop" / "route_followups.py", "route_followups")
+    _, by_code = router.registry()
+    envelope = {
+        "target": "KUE",
+        "title": "Ergänzung anfordern",
+        "reason": "r",
+        "requested_change": "c",
+        "expected_result": "e",
+        "priority": "normal",
+    }
+    assert router.validate(envelope, "OTA", by_code) == []
+    assert router.normalize_priority("Normal") == "medium"
+    assert router.normalize_priority(None) == "medium"
+    assert "invalid-priority" in router.validate({**envelope, "priority": "urgent"}, "OTA", by_code)
+    text = router.markdown(envelope, "EXT-OTA-KUE-20261207-001", "OTA", "KUE", "abc", "2026-12-07")
+    assert "priority: medium" in text
