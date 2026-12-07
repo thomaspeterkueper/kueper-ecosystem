@@ -77,3 +77,54 @@ def test_priority_normal_is_accepted_as_medium() -> None:
     assert "invalid-priority" in router.validate({**envelope, "priority": "urgent"}, "OTA", by_code)
     text = router.markdown(envelope, "EXT-OTA-KUE-20261207-001", "OTA", "KUE", "abc", "2026-12-07")
     assert "priority: medium" in text
+
+
+def test_round_robin_interleaves_sources() -> None:
+    router = load_module(ROOT / "tools" / "loop" / "route_followups.py", "route_followups")
+    order = list(router.round_robin([["a1", "a2", "a3"], [], ["c1"], ["d1", "d2"]]))
+    assert order == [(0, "a1"), (2, "c1"), (3, "d1"), (0, "a2"), (3, "d2"), (0, "a3")]
+    assert list(router.round_robin([])) == []
+
+
+def test_large_backlog_does_not_starve_later_sources() -> None:
+    """A source with more envelopes than MAX_ROUTES must not block later sources."""
+    import io
+    import json as _json
+    from contextlib import redirect_stdout
+
+    router = load_module(ROOT / "tools" / "loop" / "route_followups.py", "route_followups")
+    by_id = {
+        "noxia": {"id": "noxia", "repository": "o/noxia"},
+        "ota": {"id": "ota", "repository": "o/ota"},
+    }
+    outboxes = {
+        "o/noxia": [{"type": "file", "name": f"n{i}.json", "path": f".kueper/outbox/n{i}.json"} for i in range(15)],
+        "o/ota": [{"type": "file", "name": "a.json", "path": ".kueper/outbox/a.json"}],
+    }
+    routed_sources: list[str] = []
+
+    router.registry = lambda: (by_id, {})
+    router.repo_default = lambda token, repo: "main"
+    router.list_dir = lambda token, repo, path, ref: outboxes[repo]
+    router.get_file = lambda token, repo, path, ref: {"content": ""}
+    router.decode = lambda payload: _json.dumps({"title": "t"})
+
+    def fake_route(token, source_project, env, by_code):
+        routed_sources.append(source_project["id"])
+        return {"result": "routed"}
+
+    router.route_envelope = fake_route
+    router.MAX_ROUTES = 3
+    import os as _os
+    old = _os.environ.get("KUEPER_BOT_TOKEN")
+    _os.environ["KUEPER_BOT_TOKEN"] = "x"
+    try:
+        with redirect_stdout(io.StringIO()) as out:
+            router.main()
+    finally:
+        if old is None:
+            _os.environ.pop("KUEPER_BOT_TOKEN", None)
+        else:
+            _os.environ["KUEPER_BOT_TOKEN"] = old
+    assert routed_sources == ["noxia", "ota", "noxia"]
+    assert _json.loads(out.getvalue())["routed"] == 3

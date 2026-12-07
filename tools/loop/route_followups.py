@@ -244,6 +244,24 @@ def route_envelope(token: str, source_project: dict[str, Any], env: dict[str, An
     return {"result": "routed", "id": ident, "target": target["repository"], "path": path, "fingerprint": fp}
 
 
+def round_robin(queues: list[list[Any]]):
+    """Yield items alternately from each queue until all are exhausted.
+
+    The routing cap (MAX_ROUTES) used to be consumed in registry order, so a
+    project with a large outbox backlog (e.g. noxiagame) starved every project
+    listed after it. Interleaving gives each source a turn per round.
+    """
+    positions = [0] * len(queues)
+    remaining = True
+    while remaining:
+        remaining = False
+        for idx, queue in enumerate(queues):
+            if positions[idx] < len(queue):
+                yield idx, queue[positions[idx]]
+                positions[idx] += 1
+                remaining = True
+
+
 def main() -> int:
     token = os.environ.get("KUEPER_BOT_TOKEN")
     if not token:
@@ -251,29 +269,35 @@ def main() -> int:
     by_id, by_code = registry()
     results = []
     routed = 0
+    sources: list[tuple[dict[str, Any], str]] = []
+    queues: list[list[dict[str, Any]]] = []
     for source_project in by_id.values():
-        if routed >= MAX_ROUTES:
-            break
         repo = source_project["repository"]
         branch = repo_default(token, repo)
-        for item in list_dir(token, repo, ".kueper/outbox", branch):
-            if routed >= MAX_ROUTES:
-                break
-            if item.get("type") != "file" or not item.get("name", "").endswith(".json"):
-                continue
-            payload = get_file(token, repo, item["path"], branch)
-            if not isinstance(payload, dict):
-                continue
-            try:
-                env = json.loads(decode(payload))
-            except Exception as exc:
-                results.append({"source": repo, "file": item["path"], "result": "invalid-json", "error": str(exc)})
-                continue
-            result = route_envelope(token, source_project, env, by_code)
-            result.update({"source": repo, "file": item["path"]})
-            results.append(result)
-            if result["result"] == "routed":
-                routed += 1
+        items = [
+            item for item in list_dir(token, repo, ".kueper/outbox", branch)
+            if item.get("type") == "file" and item.get("name", "").endswith(".json")
+        ]
+        sources.append((source_project, branch))
+        queues.append(items)
+    for idx, item in round_robin(queues):
+        if routed >= MAX_ROUTES:
+            break
+        source_project, branch = sources[idx]
+        repo = source_project["repository"]
+        payload = get_file(token, repo, item["path"], branch)
+        if not isinstance(payload, dict):
+            continue
+        try:
+            env = json.loads(decode(payload))
+        except Exception as exc:
+            results.append({"source": repo, "file": item["path"], "result": "invalid-json", "error": str(exc)})
+            continue
+        result = route_envelope(token, source_project, env, by_code)
+        result.update({"source": repo, "file": item["path"]})
+        results.append(result)
+        if result["result"] == "routed":
+            routed += 1
     print(json.dumps({"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "routed": routed, "results": results}, indent=2, ensure_ascii=False))
     return 0
 
