@@ -1,6 +1,6 @@
 {
   "id": "RES-20261203-E9CFCBA2",
-  "status": "needs-review",
+  "status": "candidate-pr",
   "created": "2026-12-03T02:39:14+00:00",
   "source_project": "zereya",
   "source_repository": "thomaspeterkueper/zereya.de",
@@ -34,6 +34,6 @@
   ],
   "novelty_reason": "Der frühere Kandidat RES-20260919-43549FCF beantwortet nur, ob eine reine Informationsseite in den EAA/BFSG-Anwendungsbereich fällt, und lässt die Drittplattform-Konstellation laut Dokument ausdrücklich offen. Neu ist die Pflichtenzuordnung zwischen Plattformbetreiber und Autor bei selbst gelieferten E-Book-Dateien sowie die Reichweite von § 18 BFSGV und der Produkt-/Dienstleistungsabgrenzung.",
   "fingerprint": "e9cfcba2abf17cb4",
-  "updated_at": "2026-12-06T12:27:44+00:00",
-  "last_error": "agent-with-exa: Exa evidence failed: Failed after 3 attempts. Last error: Gateway request timed out: Cannot connect to API: Headers Timeout Error\n\n    This is a client-side timeout. To resolve this, increase your timeout configuration: https://vercel.com/docs/ai-gateway/capabilities/video-generation#extending-timeouts-for-node.js\nagent-with-exa: falling back to the existing research agent without Exa\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: d85fd6f0-3203-47cc-b665-b0b8620b46f5)\n"
+  "updated_at": "2026-12-07T06:26:50+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/389"
 }
