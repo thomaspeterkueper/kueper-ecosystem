@@ -1,6 +1,6 @@
 {
   "id": "RES-20261204-65F7CB5F",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-12-04T04:35:48+00:00",
   "source_project": "omnizedenz",
   "source_repository": "thomaspeterkueper/omnizedenz.org",
@@ -33,5 +33,6 @@
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Auftrag behandelt Restorative Justice, Kora oder die Integration-/Versöhnungsfrage. 4B1B62FF prüft die normative Brücke, 9E0185A4 den Spielraumbegriff; das Konflikt- und Heilungsmodell ist dort nicht Thema.",
   "fingerprint": "65f7cb5fac7b818d",
-  "updated_at": "2026-12-07T06:26:50+00:00"
+  "updated_at": "2026-12-07T13:52:01+00:00",
+  "last_error": "agent-with-exa: attached Exa evidence packet (1 search call(s), 6 URL(s), escalated=false)\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: 568fcd36-a196-4c8c-8942-7b9f0b3a0599)\n"
 }
