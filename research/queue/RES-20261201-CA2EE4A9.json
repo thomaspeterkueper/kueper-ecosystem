@@ -1,6 +1,6 @@
 {
   "id": "RES-20261201-CA2EE4A9",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-01T21:32:37+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -34,5 +34,6 @@
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Research-Kandidat behandelt Schwefelgase hydrothermaler Quellen, SO₂-Neurotoxizität oder die H₂S/SO₂-Gasotransmitter-Abgrenzung. Der thematisch nächste Kandidat (KUE-SCI-0200) betrifft Perm-Magnetostratigraphie und die end-Guadalupium-Biokrise, nicht Toxikologie.",
   "fingerprint": "ca2ee4a9790bb9b2",
-  "updated_at": "2026-12-08T06:20:53+00:00"
+  "updated_at": "2026-12-08T14:56:39+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/393"
 }
