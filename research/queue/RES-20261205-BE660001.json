@@ -1,0 +1,30 @@
+{
+  "id": "RES-20261205-BE660001",
+  "status": "candidate-pr",
+  "created": "2026-12-05T01:45:12+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "src/content/kue/bio/KUE-BIO-BENNU-2026-DE.md",
+  "source_ref": "6a58319b5d94aa3d8f03c3d112563deed81798be",
+  "source_blob_sha": "f1a555d1a6de60406db1450af3c6cba552c2a697",
+  "title": "Bennu: natürliche abiotische Phosphorylierung",
+  "question": "Was belegen Hirakawa et al. (2026) über organische Phosphatester in den Bennu-Proben? Wie gut ist der vorgeschlagene natürliche Bildungsweg gestützt, und was folgt daraus nicht?",
+  "why_now": "Manuell angelegter Candidate zu kueper.com PR #38; Queue-Eintrag auf Entscheidung von Thomas am 08.12.2026 nachgetragen.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Hirakawa et al. 2026, Nature 660, 59–64: Methyl- und Ethylphosphat in OSIRIS-REx-Proben",
+  "publication_route_hint": null,
+  "related_research_ids": [],
+  "fingerprint": "be66000138b13e4a",
+  "updated_at": "2026-12-08T21:15:00+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/363"
+}
