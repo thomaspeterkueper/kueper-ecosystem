@@ -1,6 +1,6 @@
 {
   "id": "RES-20261204-D52043CD",
-  "status": "needs-review",
+  "status": "queued",
   "created": "2026-12-04T04:35:46+00:00",
   "source_project": "omnizedenz",
   "source_repository": "thomaspeterkueper/omnizedenz.org",
@@ -32,6 +32,5 @@
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Auftrag behandelt Sozialontologie, Praxistheorie oder den Formations-/Gemeinraumbegriff. 63706289 prüft die Mereologie des Teil-Ganze-Satzes, 827379B0 die Individuation von Welten; beide lassen die soziale Formation unberührt.",
   "fingerprint": "d52043cdf18725e0",
-  "updated_at": "2026-12-04T05:00:23+00:00",
-  "last_error": "candidate for philosophy-comparative lacks a strong source type marker"
+  "updated_at": "2026-12-04T05:00:23+00:00"
 }
