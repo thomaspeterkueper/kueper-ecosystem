@@ -1,7 +1,7 @@
 # Merge-Gate: Ersatzprüfung für „Supabase Preview: skipped“
 
 ```
-Stand:   08.12.2026 – Entwurf, gilt erst nach Freigabe durch Thomas (Merge des PR)
+Stand:   08.12.2026 – von Thomas freigegeben (#160)
 Gilt für: `noxiagame` (`registry/merge-gates.json`, Feld `schema_compat`)
 Code:    `tools/review/schema_compat.py`, Aufruf in `tools/review/merge_gate.py`
 ```
