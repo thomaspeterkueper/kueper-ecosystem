@@ -1,7 +1,7 @@
 ---
 id: ECO-OPS-credential-alert
 title: Credential-Warnung – Secret ungültig, läuft ab oder Guthaben niedrig
-status: open
+status: done
 created: 2026-12-07
 requested_by: tools/ops/credential_health.py
 priority: high
@@ -22,3 +22,9 @@ Letzte Prüfung: 2026-12-07. Diese Datei wird bei jedem Lauf überschrieben, nic
 ## Gewünschte Änderung
 
 Owner-Handlung: Secret im jeweiligen Anbieter-Konto erneuern oder Guthaben aufladen, dann in GitHub unter Settings → Secrets aktualisieren. Siehe `docs/operations/SECRETS_INVENTORY.md`.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-08 (Thomas: Workflow-Token erneuert, DeepSeek-Guthaben aufgeladen; Claude: geprüft)
+Umgesetzt: Credential-Check 48054199596 grün, alle fünf Secrets ok.

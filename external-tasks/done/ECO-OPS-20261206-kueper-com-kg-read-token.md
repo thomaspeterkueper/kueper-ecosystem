@@ -1,12 +1,11 @@
 ---
 id: ECO-OPS-20261206-kueper-com-kg-read-token
 title: kueper.com – Vercel-Builds scheitern seit 04.12.2026 an KUEPER_KG_READ_TOKEN (HTTP 401)
-status: open
+status: done
 created: 2026-12-06
 requested_by: Claude (Ökosystem-Kreislauf)
 priority: high
 type: operations / credentials
-Claude-Status: wartet auf Thomas
 ---
 
 # ECO-OPS-20261206 – kueper.com: Vercel-Build rot wegen KG-Lesetoken
@@ -31,3 +30,9 @@ Owner-Handlung: neues Fine-grained-Token mit `Contents: read` auf `thomaspeterku
 ## Erwartetes Ergebnis
 
 Vercel-Status auf `kueper.com/main` wieder grün; Seiten seit 04.12. (u. a. KUE-SCI-0249 v0.1.1) live.
+
+## Erledigt
+
+Status: done
+Erledigt: 2026-12-08 (Thomas: Token erneuert; Claude: geprüft)
+Umgesetzt: Produktions-Build `dpl_GjA8qRHN13vtcatGyBe2Vvxfj18d` von `kueper.com/main` (35a8ad6) erfolgreich.
