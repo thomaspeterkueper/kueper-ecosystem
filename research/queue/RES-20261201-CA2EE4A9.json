@@ -1,6 +1,6 @@
 {
   "id": "RES-20261201-CA2EE4A9",
-  "status": "needs-review",
+  "status": "queued",
   "created": "2026-12-01T21:32:37+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -34,6 +34,5 @@
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Research-Kandidat behandelt Schwefelgase hydrothermaler Quellen, SO₂-Neurotoxizität oder die H₂S/SO₂-Gasotransmitter-Abgrenzung. Der thematisch nächste Kandidat (KUE-SCI-0200) betrifft Perm-Magnetostratigraphie und die end-Guadalupium-Biokrise, nicht Toxikologie.",
   "fingerprint": "ca2ee4a9790bb9b2",
-  "updated_at": "2026-12-07T13:54:34+00:00",
-  "last_error": "agent-with-exa: attached Exa evidence packet (1 search call(s), 5 URL(s), escalated=false)\nClaude Code doesn't recognize the model \"deepseek-v4-flash\", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.\n[claude-code:unrecognized_model] {\"model\":\"deepseek-v4-flash\",\"query_source\":\"sdk\"}\nAPI Error: 402 Insufficient Balance (request_id: 90a32da3-ffcf-4341-9165-e2122a2a3ff7)\n"
+  "updated_at": "2026-12-08T06:20:53+00:00"
 }
