@@ -1,0 +1,48 @@
+{
+  "id": "RES-20261208-882E0A6D",
+  "status": "queued",
+  "created": "2026-12-08T15:01:28+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0104-2026-DE.md",
+  "source_ref": "acbbd4f1a422a0ff8d646ee95a29543c18adbaf1",
+  "source_blob_sha": "7812ff7c30c904db263bb941df16a3205e2c846f",
+  "document_signature": "OTA-TEC-0104-2026-DE",
+  "title": "Realwelt-Audit der Fahrweg-Topologie und Außenlogistik in OTA-TEC-0104 (v1.1): Netzredundanz, Rettungszugänglichkeit, Staubmanagement und Straßenklassen-Mix gegenüber polaren und planetaren Analogstationen",
+  "question": "Quellengestützter Audit der [R]/[H]-Schicht von OTA-TEC-0104-2026-DE ('Tharsis Hub — Fahrwege und Außenlogistik'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']), Abschnitte 'Kanonische OTA-Topologie', 'Präzisierung N-1', 'Bauklassen', 'Sicherheitsregeln', 'Staub', 'Wartung', 'Erweiterung' und 'NOXIA-Ableitungsgrenze'. Das Dossier ist das Phase-2-Dokument, das die Tharsis-Fahrwege ausdrücklich gegen die Utility-N-1-Architektur von OTA-TEC-0105 abgrenzt, und begründet seine gesamte Netzentscheidung nur als [F/H]. (1) Topologieprinzip: Prüfe die reale Praxis von Erschließungs- und Rettungsnetzen isolierter Stationen — Antarktis (McMurdo-Straßen-/Traversennetz, South Pole Traverse), arktische/planetare Analogstationen, Offshore-/Inselversorgung — und ob die OTA-Regel 'mindestens zwei der drei kritischen Außenrichtungen dürfen nicht über dieselbe einzige Engstelle erreichbar sein' in realer Resilienz-/N-1-Praxis eine Entsprechung hat oder eine plausible Werkheuristik bleibt. (2) Trennung Fahrweg vs. Mediennetz: Prüfe die Behauptung, ein Fahrweg-Tile sei kein Ersatz für Strom-/Wasser-N-1 und die Fahrwegstopologie dürfe deshalb wesentlich schlanker sein als ein doppelt ausgelegtes Mediennetz. Berichte reale Systemtrennungen und Resilienzphilosophien (N-1, Segregation, Common-Mode-Risiko) kritischer Infrastruktur und ob die OTA-Priorisierung (Rettungs-/Wartungs-/Frachtzugang statt vollständiger Medien-N-1) trägt. (3) Bauklassen und Regolith: Prüfe den Mix aus verdichteter Regolith-Piste für leichte Servicewege, befestigtem Hauptfahrweg für Rettung/Fracht und Schwerlastabschnitt für Bau-/Erdbewegung auf der NETZ-/KLASSEN-Ebene (welche Straßenklasse für welche Last-/Frequenzklasse, Bau- und Instandhaltungslogik). WICHTIG: Terramechanik, Regolith-Verdichtung und Sinter-/Stabilisierungsansätze sind bereits durch KUE-SCI-0180/OTA-TEC-0090 abgedeckt und NICHT erneut zu erheben — sie sind nur als bestehende Grenze zu zitieren. (4) Staub: Prüfe die Aussage, Geschwindigkeit, Oberflächenzustand und Routenführung müssten Staubeintrag in Schleusen, Radiatoren und empfindliche Anlagen minimieren, sowie die Trennung von Lande-/Frachtverkehr und normalem Habitatverkehr gegen reale Staub-/Erosions- und Emissionsminderungspraxis (unpaved roads, Mond-/Mars-Staub, Verkehrstrennung). (5) Wartung und Erweiterung: Prüfe Zustandsüberwachung, Regolithausgleich, Markierung, autonome Inspektion und die Regel 'keine ungenutzten Zukunftsstraßen' gegen reale Instandhaltungs- und Netzplanungspraxis. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (isolierte Stationen betreiben spezialisierte Fahrwege; Staub-/Erosionskontrolle ist eine reale Betriebsanforderung; alternative Rettungs-/Wartungszugänge sind reale Resilienzprinzipien), die zu '[R] Quelleninhalt und Bezugsgröße offen' abzuschwächen sind (jede implizite Netz-/Klassen-/Redundanzannahme), die [F/H] bleiben (innerer Ring plus drei Hauptkorridore, konkrete Tile-Routen) und die [OFFEN] bleiben müssen (Stückzahlen, Trassengeometrie, Instandhaltungsintervalle). Stelle fest, dass keine kanonische Netzgeometrie, keine kanonische Straßenklassenzahl und kein kanonischer Redundanzgrad in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die NOXIA-Tile-Routen und Balancingwerte, die Terramechanik/Regolith-Verdichtung (KUE-SCI-0180/OTA-TEC-0090), die Fahrzeug-Funktionsklassen (OTA-TEC-0103, RES-20261204-5F3FFA04) und die Utility-N-1-Architektur (OTA-TEC-0105) — diese sind nur als bestehende Grenzen zu zitieren.",
+  "why_now": "OTA-TEC-0104 ist das Phase-2-Dossier, das die Tharsis-Fahrwege-Topologie gegen die Medien-N-1-Architektur abgrenzt, und trägt seine gesamte Netz-, Rettungs- und Staubbegründung als [F/H]. Die Terramechanik ist über KUE-SCI-0180/OTA-TEC-0090 bereits rückgebunden, aber die Netz-/Rettungs-/Staubebene wurde nie gegen reale Analog- und Resilienzpraxis geprüft — genau diese Ebene trägt die NOXIA-Ableitung und die 'Fahrweg ist nicht Mediennetz'-Entscheidung.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H"
+  ],
+  "real_world_anchor": "Reale Erschließungs-, Rettungs- und Instandhaltungsnetze isolierter Stationen (Antarktis/McMurdo, South Pole Traverse, arktische und planetare Analogstationen), Verkehrs-/Staubmanagement auf unbefestigten Straßen sowie Resilienz-/N-1-Praxis kritischer Infrastruktur.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.75,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.6,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.7
+  },
+  "related_research_ids": [
+    "RES-20261204-5F3FFA04"
+  ],
+  "novelty_reason": "Kein bisheriger Research-Topic adressiert OTA-TEC-0104. Das verwandte Thema RES-20261204-5F3FFA04 (Fahrzeug-Funktionsklassen und Mindest-Redundanz) prüft Fahrzeugklassen, und KUE-SCI-0180/OTA-TEC-0090 deckt Terramechanik/Regolith-Verdichtung ab — nicht die Netz-Topologie, Rettungszugänglichkeit und das Staubmanagement der Außenlogistik, die hier der Gegenstand sind.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 324,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "882e0a6d1c2b9b84"
+}
