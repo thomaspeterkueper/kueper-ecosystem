@@ -4,10 +4,18 @@
 A project agent may write JSON request envelopes to `.kueper/outbox/`. This router
 validates the envelope against the ecosystem registry, applies recursion/deduplication
 limits, and creates a canonical External Task in the target repository.
+
+Known fingerprints and default branches are cached per repository for one run.
+Reading every External Task of a target once per envelope exhausted the GitHub
+API rate limit (Autonomous Loop failure 08.12.2026, run 48002646231). If the
+limit is hit anyway, routing stops and reports what it managed to route: an
+envelope stays in its outbox until the cleanup has found its fingerprint, so
+the next run continues with the rest.
 """
 from __future__ import annotations
 
 import datetime as dt
+import functools
 import hashlib
 import json
 import os
@@ -37,6 +45,17 @@ def normalize_priority(raw: Any) -> str:
     return PRIORITY_ALIASES.get(value, value)
 
 
+class RateLimited(RuntimeError):
+    """GitHub refused the request because a rate limit is exhausted."""
+
+
+def is_rate_limit(code: int, payload: str) -> bool:
+    if code not in (403, 429):
+        return False
+    lowered = payload.lower()
+    return "rate limit" in lowered or "abuse detection" in lowered
+
+
 def gh(token: str, method: str, path: str, body: dict[str, Any] | None = None) -> Any:
     data = None if body is None else json.dumps(body).encode()
     req = urllib.request.Request(API + path, data=data, method=method)
@@ -51,6 +70,8 @@ def gh(token: str, method: str, path: str, body: dict[str, Any] | None = None) -
             return json.loads(raw) if raw else None
     except urllib.error.HTTPError as exc:
         payload = exc.read().decode(errors="replace")
+        if is_rate_limit(exc.code, payload):
+            raise RateLimited(f"GitHub {method} {path}: HTTP {exc.code}: {payload}") from exc
         raise RuntimeError(f"GitHub {method} {path}: HTTP {exc.code}: {payload}") from exc
 
 
@@ -82,6 +103,8 @@ def get_file(token: str, repo: str, path: str, ref: str) -> dict[str, Any] | Non
     p = "/".join(urllib.parse.quote(x, safe="") for x in path.split("/"))
     try:
         return gh(token, "GET", f"/repos/{repo}/contents/{p}?ref={urllib.parse.quote(ref, safe='')}")
+    except RateLimited:
+        raise
     except RuntimeError as exc:
         if "HTTP 404" in str(exc):
             return None
@@ -93,6 +116,7 @@ def list_dir(token: str, repo: str, path: str, ref: str) -> list[dict[str, Any]]
     return x if isinstance(x, list) else []
 
 
+@functools.lru_cache(maxsize=None)
 def repo_default(token: str, repo: str) -> str:
     return gh(token, "GET", f"/repos/{repo}")["default_branch"]
 
@@ -130,13 +154,19 @@ def validate(env: dict[str, Any], source_code: str, by_code: dict[str, dict[str,
 
 
 def existing_fingerprints(token: str, target: dict[str, Any]) -> set[str]:
-    branch = repo_default(token, target["repository"])
+    """Fingerprints known in the target; the set is shared for the whole run."""
+    return _existing_fingerprints(token, target["repository"])
+
+
+@functools.lru_cache(maxsize=None)
+def _existing_fingerprints(token: str, repository: str) -> set[str]:
+    branch = repo_default(token, repository)
     found: set[str] = set()
     for state in ("open", "parked", "done"):
-        for item in list_dir(token, target["repository"], f"external-tasks/{state}", branch):
+        for item in list_dir(token, repository, f"external-tasks/{state}", branch):
             if item.get("type") != "file" or not item.get("name", "").endswith(".md"):
                 continue
-            payload = get_file(token, target["repository"], item["path"], branch)
+            payload = get_file(token, repository, item["path"], branch)
             if isinstance(payload, dict):
                 m = re.search(r"^routing_fingerprint:\s*['\"]?([0-9a-f]+)", decode(payload), re.M)
                 if m:
@@ -230,7 +260,8 @@ def route_envelope(token: str, source_project: dict[str, Any], env: dict[str, An
         return {"result": "rejected-envelope", "errors": errors}
     target = by_code[env["target"]]
     fp = fingerprint(source, target["code"], env["title"], env["requested_change"])
-    if fp in existing_fingerprints(token, target):
+    known = existing_fingerprints(token, target)
+    if fp in known:
         return {"result": "duplicate", "fingerprint": fp, "target": target["repository"]}
     today = dt.date.today().isoformat()
     ident, branch = next_id(token, source, target, today)
@@ -241,6 +272,7 @@ def route_envelope(token: str, source_project: dict[str, Any], env: dict[str, An
         "content": __import__("base64").b64encode(content.encode()).decode(),
         "branch": branch,
     })
+    known.add(fp)
     return {"result": "routed", "id": ident, "target": target["repository"], "path": path, "fingerprint": fp}
 
 
@@ -271,34 +303,41 @@ def main() -> int:
     routed = 0
     sources: list[tuple[dict[str, Any], str]] = []
     queues: list[list[dict[str, Any]]] = []
-    for source_project in by_id.values():
-        repo = source_project["repository"]
-        branch = repo_default(token, repo)
-        items = [
-            item for item in list_dir(token, repo, ".kueper/outbox", branch)
-            if item.get("type") == "file" and item.get("name", "").endswith(".json")
-        ]
-        sources.append((source_project, branch))
-        queues.append(items)
-    for idx, item in round_robin(queues):
-        if routed >= MAX_ROUTES:
-            break
-        source_project, branch = sources[idx]
-        repo = source_project["repository"]
-        payload = get_file(token, repo, item["path"], branch)
-        if not isinstance(payload, dict):
-            continue
-        try:
-            env = json.loads(decode(payload))
-        except Exception as exc:
-            results.append({"source": repo, "file": item["path"], "result": "invalid-json", "error": str(exc)})
-            continue
-        result = route_envelope(token, source_project, env, by_code)
-        result.update({"source": repo, "file": item["path"]})
-        results.append(result)
-        if result["result"] == "routed":
-            routed += 1
-    print(json.dumps({"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "routed": routed, "results": results}, indent=2, ensure_ascii=False))
+    stopped = None
+    try:
+        for source_project in by_id.values():
+            repo = source_project["repository"]
+            branch = repo_default(token, repo)
+            items = [
+                item for item in list_dir(token, repo, ".kueper/outbox", branch)
+                if item.get("type") == "file" and item.get("name", "").endswith(".json")
+            ]
+            sources.append((source_project, branch))
+            queues.append(items)
+        for idx, item in round_robin(queues):
+            if routed >= MAX_ROUTES:
+                break
+            source_project, branch = sources[idx]
+            repo = source_project["repository"]
+            payload = get_file(token, repo, item["path"], branch)
+            if not isinstance(payload, dict):
+                continue
+            try:
+                env = json.loads(decode(payload))
+            except Exception as exc:
+                results.append({"source": repo, "file": item["path"], "result": "invalid-json", "error": str(exc)})
+                continue
+            result = route_envelope(token, source_project, env, by_code)
+            result.update({"source": repo, "file": item["path"]})
+            results.append(result)
+            if result["result"] == "routed":
+                routed += 1
+    except RateLimited as exc:
+        stopped = {"reason": "rate-limit", "detail": str(exc)[:500]}
+    report = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "routed": routed, "results": results}
+    if stopped is not None:
+        report["stopped"] = stopped
+    print(json.dumps(report, indent=2, ensure_ascii=False))
     return 0
 
 
