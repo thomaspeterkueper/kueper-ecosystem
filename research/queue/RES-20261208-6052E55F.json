@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261208-6052E55F",
+  "status": "queued",
+  "created": "2026-12-08T14:42:22+00:00",
+  "source_project": "mishkenaz",
+  "source_repository": "thomaspeterkueper/mishkenaz.org",
+  "source_path": "src/pages/sprachgeschichte.astro",
+  "source_ref": "38754af0ed63503c33c2c85d0a2fa62a18df7aba",
+  "source_blob_sha": "6af0494dce5a3ebf0f36ceda432622fba8291255",
+  "title": "G6 Galut-Endia: Welche belegten Mechanismen digitaler Kommunikation tragen die Schicht ‚totaler Zugang und Verlust der Auswahl'?",
+  "question": "Welche Forschung zu computervermittelter Kommunikation, digitalem Sprachkontakt, Registerbildung und Online-Normierung kann die G6-Schicht 'Galut-Endia' (digitale Welt: 'totaler Zugang – und der Verlust der Auswahl durch Begrenzung'; offen: 'konkrete Medienregister, Normierung und Kontaktmechanismen') extern erden? Konkret zu prüfen: Welche dokumentierten Phänomene – orthographische Variation und Normierung in Online-Gemeinschaften, Emoji/Reaktionen als registerbildende Mittel, memetische Kürzung und Reanalyse, plattform- und algorithmusvermittelte Exposition, Kontakt mit globalem Englisch, Sprachwandel in Chats und Foren – sind belegt, und welche sind umstritten (etwa ob digitale Kommunikation Sprachwandel beschleunigt oder nur sichtbarer macht)? Welche Mechanismen lassen sich auf eine diasporische Kleingruppe übertragen, ohne ein 'digitales Register' als belegt auszugeben? Welche Statusangabe ist für G6 tragfähig – Design, Hypothese oder belegter Typus?",
+  "why_now": "G6 ist die einzige Galut-Schicht ohne historische Diaspora-Analogie; die Diaspora-Notiz vom 02.12.2026 sagt das ausdrücklich. Der MRSE/MCR-Abgleich vom 07.12.2026 und die offene NOXIA-Kopplung verlangen zugleich eine belastbare Vorstellung davon, wie digitale Register, Normierung und Kontakt funktionieren, bevor G6-Formen oder ein Forschungsadapter formuliert werden.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "conlang-scientific",
+  "claim_classes": [
+    "W",
+    "R",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Computer-mediated communication und Internetlinguistik: orthographische Variation, register- und gemeinschaftsbildende Normierung, memetische Kürzung, plattform-/algorithmusvermittelte Exposition, digitaler Sprachkontakt und Sprachwandel in Online-Interaktion.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.79,
+  "scores": {
+    "project_relevance": 0.78,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.76,
+    "evidence_potential": 0.82
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Kandidat behandelt computervermittelte Kommunikation, digitalen Sprachkontakt oder Online-Normierung. G6 wird in sprachgeschichte.astro als Erzählwelt- und Sprachwandel-Hypothese ohne historisches Vorbild geführt; die Frage nach belegten digitalen Mechanismen ist damit ein eigener, nicht rephrasierter Forschungsbedarf.",
+  "fingerprint": "6052e55fb57ae842"
+}
