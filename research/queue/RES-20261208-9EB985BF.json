@@ -1,0 +1,38 @@
+{
+  "id": "RES-20261208-9EB985BF",
+  "status": "queued",
+  "created": "2026-12-08T14:42:24+00:00",
+  "source_project": "mishkenaz",
+  "source_repository": "thomaspeterkueper/mishkenaz.org",
+  "source_path": "docs/abgleich/2026-12-02-indoarische-diaspora-reale-analogien.md",
+  "source_ref": "38754af0ed63503c33c2c85d0a2fa62a18df7aba",
+  "source_blob_sha": "d9e74ce88877d64f0670e7ea0a379f67f59907d2",
+  "title": "G1 Galut-Bri'ith: Ist ‚Formeln konservativer als Alltagsrede' ein belegter liturgischer Konservatismus?",
+  "question": "Welche soziolinguistische und historische Forschung stützt die in der Diaspora-Notiz vom 02.12.2026 für G1 behauptete Regel 'Formeln konservativer als Alltagsrede' – dass liturgische und rezitierte Überlieferung Lautformen über Generationen konserviert? Konkret zu prüfen: Welche dokumentierten Fälle zeigen einen messbaren Konservatismus liturgischer oder rezitierter Register (vedische Rezitation, Quranrezitation, hebräische Liturgie, Avesta, lateinische Kirchenaussprache, samaritanische Tradition), und welche Gegenbeispiele zeigen, dass auch liturgische Aussprache wandelt (historische Aussprachereformen, Revitalisierung, regionale Rezitationsschulen, Schriftaussprache)? Welche Mechanismen – mündliche Weitergabe, Kanonisierung, Aussprachenorm, Schriftbindung, Autoritätsstruktur – erklären Konservierung oder deren Grenzen? Lässt sich damit G1 als 'konservatives Register' plausibel machen, oder ist die Behauptung zu stark und als Design/Hypothese zu kennzeichnen? Welche Konsequenzen ergeben sich für die offene Frage nach Lautwandel und Überlieferungsketten an konkreten Wortpaaren?",
+  "why_now": "Der Diaspora-Abgleich vom 02.12.2026 stützt G1 auf die Behauptung 'Formeln konservativer als Alltagsrede', prüft sie aber nicht. G1 ist zugleich die Schicht, die das Motiv 'Man trägt Lieder' trägt und an G3 anschließt; die offene Frage 'Lautwandel und Überlieferungsketten an konkreten Wortpaaren' bleibt ohne diese Prüfung nicht beantwortbar.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "conlang-scientific",
+  "claim_classes": [
+    "R",
+    "W"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Soziolinguistik liturgischer Register und mündlicher Überlieferung: Konservatismus rezitierter Formen, Rezitationsnormen, Kanonisierung, Schriftbindung und die Grenzen der Konservierung in lebenden Traditionen.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.74,
+  "scores": {
+    "project_relevance": 0.76,
+    "cross_project_reuse": 0.62,
+    "uncertainty": 0.72,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [
+    "RES-20260828-4570466F"
+  ],
+  "novelty_reason": "RES-20260828-4570466F fragt allgemein, welche sprachlichen Merkmale unter Wandel persistent oder wandelanfällig sind. Hier geht es um den davon verschiedenen soziolinguistischen Mechanismus liturgischer Rezitation und mündlicher Überlieferung, der für G1 behauptet, aber nicht geprüft ist; die Frage zielt auf Register, Transmission und Gegenbeispiele, nicht auf eine Merkmalsliste.",
+  "fingerprint": "9eb985bfb475e25a"
+}
