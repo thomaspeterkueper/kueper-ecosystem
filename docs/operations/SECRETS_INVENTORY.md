@@ -1,7 +1,7 @@
 # Secrets-Inventur
 
 ```
-Stand:   02.12.2026 – Heartbeat-, Backup- und Spiegel-Secrets ergänzt (Thomas-Entscheidung 02.12.2026); 13.11.2026 erste Fassung (ECO-OPS-20261028-secret-health)
+Stand:   08.12.2026 – Zweck und Rechte von `KUEPER_WORKFLOW_TOKEN` korrigiert; 02.12.2026 – Heartbeat-, Backup- und Spiegel-Secrets ergänzt (Thomas-Entscheidung 02.12.2026); 13.11.2026 erste Fassung (ECO-OPS-20261028-secret-health)
 Pflege:  bei jedem neuen, umbenannten oder entfernten Secret
 ```
 
@@ -16,7 +16,7 @@ Felder „Ablauf“ und „Rechteumfang“ sind nur dort eingetragen, wo sie aus
 | Secret | Zweck | Nutzende Workflows (aktiv) | Nutzende Workflows (abgeschaltet) | Anbieter | Rechteumfang | Ablauf | Erneuert durch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `KUEPER_BOT_TOKEN` | Schreib-/Lesezugriff auf die registrierten Repos (Routing, Sweep, Audit, Branch-Hygiene, Gesundheitsbericht, Spiegel) | `autonomous-loop.yml`, `governance-sweep.yml`, `branch-hygiene-dry-run.yml`, `ota-tech-object-audit.yml`, `scion-science-handoff-tests.yml`, `targeted-research.yml`, `weekly-health.yml`, `credential-health.yml`, `git-mirror.yml` | `agent-worker-v7.yml`, `canon-conflict-loop.yml`, `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml`, `pr-review-agent.yml` | GitHub (PAT) | offen – Thomas (fine-grained? welche Repos?) | offen – Thomas | Thomas |
-| `KUEPER_WORKFLOW_TOKEN` | Workflow-Dispatch aus dem Agent Worker | – | `agent-worker-v7.yml` | GitHub (PAT) | offen – Thomas | offen – Thomas | Thomas |
+| `KUEPER_WORKFLOW_TOKEN` | Pushes des Agent Workers, die `.github/workflows/` ändern (`tools/worker/git_credentials.py`); ohne gültiges Token scheitern nur diese Änderungen | `agent-worker-v7.yml` | – | GitHub (PAT) | nötig: Contents: write und Workflows: write auf den Ziel-Repos; tatsächlicher Umfang offen – Thomas | offen – Thomas | Thomas |
 | `DEEPSEEK_API_KEY` | Sprachmodell-Aufrufe (Worker, Review, Recherche) | `targeted-research.yml` (manuell) | `agent-worker-v7.yml`, `canon-conflict-loop.yml`, `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml`, `pr-review-agent.yml` | DeepSeek | API-Schlüssel, Guthaben vorab | kein Ablauf, aber Guthaben (402 bei leerem Konto) | Thomas |
 | `AI_GATEWAY_API_KEY` | Vercel AI Gateway (Recherche mit Exa, `tools/research/agent-with-exa.mjs`) | `exa-gateway-smoke.yml`, `targeted-research.yml` | `knowledge-research-loop.yml`, `ota-evidence-sweep.yml`, `ota-workqueue-research.yml` | Vercel | Gateway-Schlüssel, Guthaben vorab | kein Ablauf bekannt, aber Guthaben | Thomas |
 | `SUPABASE_URL` | Adresse des Task-Bus-Projekts (`ecosystem.*`) | `autonomous-loop.yml` | `agent-worker-v7.yml`, `pr-review-agent.yml` | Supabase | kein Geheimnis im engeren Sinn, aber als Secret geführt | – | – |
@@ -63,5 +63,4 @@ Secrets der übrigen registrierten Repos (z. B. `noxiagame` mit Vercel- und Supa
 ## Bekannte Altlasten
 
 - `DEEPSEEK_API_KEY` und `SUPABASE_*` werden nach der Ablösung durch Claude-Läufe nur noch von `targeted-research.yml` bzw. `autonomous-loop.yml` gebraucht. Werden diese Workflows ebenfalls umgestellt, können die Secrets gelöscht werden.
-- `KUEPER_WORKFLOW_TOKEN` hat seit Abschaltung von `agent-worker-v7.yml` keinen aktiven Nutzer.
 - `OPENAI_API_KEY` (`tools/loop/orchestrate.py`) ist in keinem Workflow verdrahtet.
