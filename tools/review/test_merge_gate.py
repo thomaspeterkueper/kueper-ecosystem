@@ -52,4 +52,115 @@ class MergeGateTests(unittest.TestCase):
   try:
    with self.assertRaises(merge_gate.MergeGateError): merge_gate.evaluate_pr("thomaspeterkueper/noxiagame","https://github.com/thomaspeterkueper/noxiagame/pull/1")
   finally: merge_gate._run_json=original
-if __name__=="__main__": unittest.main()
+
+
+SKIP_POLICY = {"mode": "fail-closed", "required": [
+    POLICY["required"][0],
+    {**POLICY["required"][1], "skipped_fallback": "schema-compat"},
+    {**POLICY["required"][2], "skipped_fallback": "schema-compat"},
+]}
+
+
+class SkippedFallbackTests(unittest.TestCase):
+    def run_gate(self, conclusion, problems, policy=SKIP_POLICY, summary=""):
+        calls = []
+        fallback = None if problems is None else lambda: calls.append(1) or problems
+        result = merge_gate.evaluate(policy, HEAD, status(), checks(conclusion, summary=summary), fallback)
+        return result, len(calls)
+
+    def test_skipped_passes_only_with_clean_fallback_run_once(self):
+        result, calls = self.run_gate("skipped", [])
+        self.assertTrue(result["allowed"])
+        self.assertEqual(calls, 1)
+
+    def test_skipped_blocks_with_findings_or_without_fallback(self):
+        self.assertFalse(self.run_gate("skipped", ["Tabelle fehlt: x"])[0]["allowed"])
+        self.assertFalse(self.run_gate("skipped", None)[0]["allowed"])
+        self.assertFalse(self.run_gate("skipped", [], policy=POLICY)[0]["allowed"])
+
+    def test_fallback_never_replaces_failure_or_neutral(self):
+        for conclusion in ("failure", "neutral", "cancelled", "timed_out"):
+            result, calls = self.run_gate(conclusion, [])
+            self.assertFalse(result["allowed"])
+            self.assertEqual(calls, 0)
+
+    def test_error_output_still_blocks_a_skipped_check(self):
+        self.assertFalse(self.run_gate("skipped", [], summary="error: migration")[0]["allowed"])
+
+    def test_unreadable_repository_is_a_finding(self):
+        original = merge_gate._git
+        merge_gate._git = lambda *a: (_ for _ in ()).throw(merge_gate.MergeGateError("git fetch failed (128)"))
+        try:
+            problems = merge_gate.schema_compat_problems("o/r", HEAD, "main", {"blocked_paths": ["supabase/"], "migrations_dir": "m"})
+        finally:
+            merge_gate._git = original
+        self.assertEqual(len(problems), 1)
+        self.assertTrue(merge_gate.schema_compat_problems("o/r", HEAD, "main", {}))
+
+
+SQL = ["""
+CREATE TABLE IF NOT EXISTS "public"."people" ("id" "uuid" NOT NULL, "name" "text" DEFAULT 'a;b, c', home uuid, old_col int, check(id is not null));
+create table public.places (id uuid primary key, label text, meta jsonb);
+ALTER TABLE ONLY "public"."people" ADD CONSTRAINT "people_home_fkey" FOREIGN KEY ("home") REFERENCES "public"."places"("id");
+create table other.secret (id uuid);
+create view public.v_people as select id from public.people;
+CREATE OR REPLACE FUNCTION public.pay(p_id uuid, p_amount numeric(10,2), p_note text DEFAULT NULL) RETURNS void LANGUAGE sql AS $$ create table public.fake (id int); $$;
+create function public.gone(a int) returns int language sql as $f$ select 1 $f$;
+""", """
+alter table people add column if not exists age int, drop column old_col; -- drop table people;
+alter table public.places rename column label to title;
+drop function if exists public.gone(int);
+do $$ begin alter table public.places drop column meta; create table public.maybe (id int); end $$;
+"""]
+
+
+class SchemaCompatTests(unittest.TestCase):
+    schema = merge_gate.schema_compat.parse_schema(SQL)
+
+    def problems(self, new, old="", path="lib/a.ts"):
+        return merge_gate.schema_compat.check_changes(self.schema, [(path, old, new)], ["supabase/", ".github/"])
+
+    def test_schema_follows_migrations(self):
+        self.assertEqual(self.schema.tables["people"], {"id", "name", "home", "age"})
+        self.assertEqual(self.schema.tables["places"], {"id", "title"})
+        self.assertIsNone(self.schema.tables["v_people"])
+        for name in ("secret", "fake", "maybe"):
+            self.assertNotIn(name, self.schema.tables)
+        self.assertFalse(self.schema.functions["gone"])
+
+    def test_known_reads_and_calls_pass(self):
+        for code in (
+            "const x = await db.from('people').select('id, n:name, places(title)').eq('age', 3).order('name', { ascending: true }).limit(1).maybeSingle()",
+            "db\n  .from('people') // Kommentar mit 'Zeichen\n  .select('id, home:places!people_home_fkey(id)')",
+            "db.rpc('pay', { p_id: id, p_amount })",
+            "Array.from('abc'); Buffer.from('x'); el.classList.contains('open')",
+        ):
+            self.assertEqual(self.problems(code), [], code)
+
+    def test_missing_or_unclear_access_blocks(self):
+        for code in (
+            "db.from('nope').select('id')", "db.from('people').select('old_col')", "db.from('people').select('*').eq('nope', 1)",
+            "db.from('places').select('id, people!wrong(id)')", "db.from('v_people').select('id')", "db.from(table).select('*')",
+            "db.from('people').select(COLUMNS)", "db.from('people').select(`id, ${extra}`)", "db.from('people').or('age.eq.1')",
+            "db.rpc('gone', { a: 1 })", "db.rpc('pay', { p_id: 1 })", "db.rpc('pay', { p_id: 1, p_amount: 2, nope: 3 })", "db.rpc('pay', args)",
+            "db.from('people').insert({ name })", "db.from('people').delete().eq('id', 1)", "query = query.eq('age', 1)",
+            "db.schema('other').from('secret').select('*')", "db.storage.from('people').list()", "fetch(url + '/rest/v1/people')",
+        ):
+            self.assertTrue(self.problems(code), code)
+
+    def test_existing_access_is_not_reported_but_changed_inputs_are(self):
+        old = "const row = { name }\nconst COLS = 'id'\ndb.from('people').insert(row)\ndb.from('people').select(COLS)"
+        self.assertEqual(self.problems("// neu\n" + old, old), [])
+        self.assertTrue(self.problems(old.replace("{ name }", "{ name, nope: 1 }"), old))
+        self.assertTrue(self.problems(old.replace("'id'", "'id, nope'"), old))
+
+    def test_protected_paths_and_scripts_block_docs_and_tests_do_not(self):
+        for path in ("supabase/tests/a.txt", ".github/workflows/a.yml", "docs/x.sql"):
+            self.assertTrue(self.problems("", path=path), path)
+        self.assertTrue(self.problems("SUPABASE_URL", path="scripts/a.py"))
+        for path in ("docs/a.md", "lib/a.test.ts"):
+            self.assertEqual(self.problems("db.from('nope')", path=path), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

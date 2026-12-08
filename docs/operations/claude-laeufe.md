@@ -27,6 +27,8 @@ Thomas, 13.11.2026:
 
 **Branch-Präfix in `noxiagame`** (Thomas, 17.11.2026): `noxiagame/vercel.json` schaltet seit #774 Vercel-Deployments für `claude/*` ab, das Merge-Gate in `registry/merge-gates.json` verlangt aber fail-closed einen Vercel-Status. Claude-Läufe verwenden in `noxiagame` deshalb `fix/claude-<task-id>` statt `claude/<task-id>`; `vercel.json` und `merge-gates.json` bleiben unverändert. Anlass: #803/#789 blockiert, als #816/#817 gemergt.
 
+**Merge-Gate in `noxiagame`** (gilt ab Merge dieser Regel): Meldet `Supabase Preview` `skipped`, entscheidet `python3 tools/review/merge_gate.py thomaspeterkueper/noxiagame <PR>`. Bei `"allowed": true` und ohne eigene Bedenken darf der Lauf mergen, mit dem geprüften Head-SHA; sonst wie bisher Befund im PR, `kueper-hold` und „Claude-Status: wartet auf Thomas“. Regeln und Grenzen: `docs/operations/merge-gate-schema-compat.md`.
+
 **Drive-Fassungen selbst entscheiden** (Thomas, 23.11.2026, auf die Frage, warum so viel auf ihn wartet): Requests aus der Drive-Sortierung („Altbestand – … nur in Google Drive“ und ähnliche), die nur fragen, welche Fassung gilt, entscheidet Claude selbst und setzt bei ihnen kein „Claude-Status: wartet auf Thomas“ mehr:
 - Ist die Drive-Fassung neuer und als Korrektur oder Weiterentwicklung erkennbar (höhere Version, Korrekturvermerk, späteres Änderungsdatum bei gleichem Gegenstand), wird sie in das Ziel-Repo übernommen – mit Versionssprung und Revisionsvermerk, der die Drive-Quelle nennt.
 - Im Zweifel (älter, widersprüchlich, Gegenstand verschieden, Kanon- oder Weltlogikänderung) bleibt die GitHub-Fassung gültig; die Drive-Fassung wird im Dokument oder im Request als Variante mit Link vermerkt, der Request ist damit erledigt.
