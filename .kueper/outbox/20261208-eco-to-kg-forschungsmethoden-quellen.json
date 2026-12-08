@@ -1,0 +1,14 @@
+{
+  "target": "KG",
+  "title": "Forschungsmethoden-Konzepte (PR #391): Quellenlinks durch Seiten ersetzen, die die Definitionen tragen",
+  "reason": "Recherche-Prüfung 08.12.2026: Fünf der sechs neuen L1-Konzepte verweisen auf Seiten, die den Begriff nicht definieren. eda.nc3rs.org.uk/about (experimentelle-einheit, kontrollgruppe, experiment-nullbefund) beschreibt nur das Werkzeug; arriveguidelines.org/arrive-guidelines (experiment-replikation) ist eine Übersicht, auch das dortige Glossar führt keinen Eintrag zu Replikation; bf3r.de/forschung (modellorganismus) beschreibt 3R-Forschung. Die EU-Richtlinie bei forschung-3r war nicht abrufbar und ist ungeprüft. Die Beschreibungen selbst wurden nicht als falsch befunden.",
+  "requested_change": "In entities/concepts/experimentelle-einheit.yaml als source https://eda.nc3rs.org.uk/index.php/experimental-design-unit eintragen (am 08.12.2026 gelesen, definiert die Einheit als unabhängig von allen anderen einer Intervention unterzogen). Für kontrollgruppe, experiment-nullbefund, experiment-replikation und modellorganismus je eine Quelle suchen und öffnen, die die Beschreibung trägt; sonst als quellenoffen kennzeichnen. Keine IDs oder Status ändern.",
+  "expected_result": "Jedes der fünf Konzepte verweist auf eine Seite, die seine Beschreibung tatsächlich stützt, oder ist als quellenoffen gekennzeichnet.",
+  "priority": "low",
+  "parent_task": "kueper-knowledge-graph#391",
+  "depth": 1,
+  "affects": [
+    "KG",
+    "SSF"
+  ]
+}
