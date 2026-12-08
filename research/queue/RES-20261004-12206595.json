@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-12206595",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-04T10:40:25+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -41,5 +41,15 @@
   "novelty_reason": "Neues Themenfeld: Kein bisheriges OTA-Discovery-Thema behandelt Tiefen-Erd-Geophysik, LLSVP-/ULVZ-Ursprung oder Geodynamo. Der Gap prueft die offenen [H]/[OFFEN]-Fragen des Dossiers gegen die reale Literatur, ohne den werk-internen Ursprungs- oder Kopplungsanspruch zu validieren.",
   "fingerprint": "122065957cc28725",
   "updated_at": "2026-10-04T10:48:31+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/187"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/187",
+  "validated_at": "2026-12-08T16:59:32+00:00",
+  "validation_summary": "Der Candidate ist ein dritter Quellenaudit der OTA-SCI-0043-Wissenschaftsschicht und prüft die Fassung v1.1. Der aktuelle Repo-Stand ist v1.5: Die zentralen v1.1-Korrekturen (Rogers/Biggin-Trennung, BECMO/BMO als [H/T], ULVZ- und Dichte-Claims, Wang/Klemperer-EOC, unvalidierter SAA-Testfall) sind bereits umgesetzt; der werkneutrale Realteil liegt seit v1.4 in KUE-SCI-0249-2026-DE. Es gibt keinen Widerspruch zur aktuellen OTA-Fassung, und keine kanonische Ursprungs-, SAA- oder Geodynamo-Aussage ist zu ändern. Konkreter Handlungsbedarf besteht nur für den ausgelagerten Realteil: Der Audit liefert zwei Präzisierungen, die in KUE-SCI-0249 noch fehlen können – die einheiten- und methodenabhängige Ferroperiklas-Bilanz (Deng ~6–10 wt% vs. Vilella <6 vol%) und die ULVZ-Ursachenkonkurrenz (Teilschmelze δVs/δVp ≈ 3:1 vs. eisenreiche Chemie ≈ 1:1).",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261208-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
