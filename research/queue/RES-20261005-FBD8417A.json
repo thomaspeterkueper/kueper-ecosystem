@@ -1,6 +1,6 @@
 {
   "id": "RES-20261005-FBD8417A",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-05T10:35:29+00:00",
   "source_project": "mishkenaz",
   "source_repository": "thomaspeterkueper/mishkenaz.org",
@@ -39,5 +39,15 @@
   "novelty_reason": "RES-20260915-0CD0C163 prüft die zwölf Urgesten nur auf die phonologische Formseite (Segmentinventar, Silbenkanon, Urgeste→Laut), nicht auf die Bedeutungskopplung; RES-20260822-721DDB2D behandelt die gestische Sprachursprungshypothese (Pantomime, Home Sign, Nicaraguanische Gebärdensprache), also die Herkunft von Sprache aus Gestik, nicht lautsymbolische Form-Bedeutungs-Ikonizität im gesprochenen Wort. Die Frage, welche der Urgeste→Bedeutungs-Zuordnungen durch Lautsymbolik-Forschung gedeckt sind, ist damit ein neuer, eigenständiger Prüfstrang.",
   "fingerprint": "fbd8417acf7b8066",
   "updated_at": "2026-10-05T10:46:05+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/195"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/195",
+  "validated_at": "2026-12-08T17:05:13+00:00",
+  "validation_summary": "Der Kandidat bestätigt ausdrücklich die bestehende Kennzeichnung in src/pages/proto-mishkenaz.astro: Die artikulatorische Beschreibung ist reale Phonetik, die Zuordnung der zwölf Urgesten zu Bedeutungsrichtungen ist eine Gestaltungshypothese und kein Nachweis universaler Lautbedeutung. Ein Konflikt mit dem Kanon besteht daher nicht; die Seite ist bereits epistemisch korrekt gerahmt. Der konkrete Mehrwert liegt in einer differenzierten externen Evidenzlage, die die Seite noch nicht führt: Ah und Oh sind über Vokal-Größen-Symbolik, Ma über Nasal/Stillen (mit Einschränkung), Pa über Oralplosiv/Vater und Il über /l/↔Bewegung (sprachspezifisch) nur teilweise gestützt; Om, Auv, Avi und Bi sind rein kanonisch; Sa, Ku und Ta sind zur Evidenz orthogonal bzw. gegenläufig. Zusätzlich korrigiert der Kandidat die naive Gleichung /m/↔Mutter (Kinbank: /n/, /ŋ/→Mutter, /p/, /t/→Vater; /m/ nicht mutterspezifisch). Die bestehende Statusspalte mischt Modellstatus und empirische Stützung; eine getrennte E",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-MISH-20261208-001",
+      "target": "mishkenaz",
+      "repository": "thomaspeterkueper/mishkenaz.org"
+    }
+  ]
 }
