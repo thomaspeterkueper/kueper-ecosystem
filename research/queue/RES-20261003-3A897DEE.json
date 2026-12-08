@@ -1,6 +1,6 @@
 {
   "id": "RES-20261003-3A897DEE",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-03T09:17:38+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -33,5 +33,27 @@
   "novelty_reason": "No previous topic concerned cellular magnetobiology. Prior medicine-adjacent work covered human partial-gravity adaptation and reproduction (RES-20260913-CF5AF859) and life-support/habitability parameters (RES-20260828-79092FF4); neither addresses magnetic-field exposure effects on cellular endpoints, so this is a materially distinct evidence question.",
   "fingerprint": "3a897deeb594f6d1",
   "updated_at": "2026-10-05T10:40:25+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/194"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/194",
+  "validated_at": "2026-12-08T17:03:31+00:00",
+  "validation_summary": "Research Candidate RES-20261003-3A897DEE was checked against the current noxia state. Assessment: no conflict. The magnetobiology slice already runs at confidence 0.35 / status 'testing' (lib/game/cognition/runtime.ts:94-95) and the unlock scope and docs explicitly limit it to laboratory endpoints with no human, therapeutic or habitat claim; the candidate confirms this calibration is conservative rather than too low, and Reed et al. 2026 is a direct peer-reviewed match for the 45 uT -> 5 nT / superoxide / Complex-II design used in the fixtures (runtime.test.ts:40-43). Three actionable gaps remain: (1) the slice's only evidenceRef, OTA-SCI-0096-2026-DE, is absent from the repository and not externally verifiable, yet docs claim it is preserved provenance; (2) the single mitochondrial_respiration and superoxide_proxy endpoints hide a direction-inconsistent literature; (3) assessResearchEvidence's support>=2 'replicated' status is game-internal, and the model's DC-scalar field omits the s",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261208-001",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261208-002",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261208-003",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    }
+  ]
 }
