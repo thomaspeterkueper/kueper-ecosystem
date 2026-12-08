@@ -1,6 +1,6 @@
 {
   "id": "RES-20261125-E5D945DC",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-25T13:13:52+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -31,5 +31,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Topic behandelt Ceres als planetaren Körper: RES-20260914-3AD6CB18 prüft Teilgravitationsbiologie, RES-20261029-598703D4 Strahlenschutz, RES-20261029-9BDD2E8E Marsgeologie, RES-20261010-2E3C4B95 Dvārakā. Neu ist die Frage nach realer Ceres-Eisgeologie, Volatilzugänglichkeit, Regolithgeotechnik und ISRU als Grundlage der Piazzi-Lights-Architektur.",
-  "fingerprint": "e5d945dc5854469f"
+  "fingerprint": "e5d945dc5854469f",
+  "updated_at": "2026-12-08T15:08:15+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/394"
 }
