@@ -1,0 +1,40 @@
+{
+  "id": "RES-20261208-BCE82D25",
+  "status": "queued",
+  "created": "2026-12-08T14:42:21+00:00",
+  "source_project": "mishkenaz",
+  "source_repository": "thomaspeterkueper/mishkenaz.org",
+  "source_path": "src/pages/sprachgeschichte.astro",
+  "source_ref": "38754af0ed63503c33c2c85d0a2fa62a18df7aba",
+  "source_blob_sha": "6af0494dce5a3ebf0f36ceda432622fba8291255",
+  "title": "G2/G3-Lautregeln aus Anhang D: Sind -om → [ɔn], -il → [eːl], -ath → [aχ] und Mira → Mhira phonetisch belegt oder nur gesetzt?",
+  "question": "Welche dokumentierten Lautwandelprozesse, phonetischen Mechanismen und typologischen Parallelen können die vier in Buchanhang D gesetzten G2/G3-Varianten stützen, präzisieren oder widerlegen – G2 -om → -ôn, G3 -om → [ɔn], -il → [eːl], -ath → [aχ] und Mira → Mhira? Konkret zu prüfen: (a) Ist der Übergang eines finalen Nasals zu [n] bzw. eine Nasalierung mit [n]-Auslaut (-om → [ɔn], -ôn) ein belegter regularer oder kontaktinduzierter Prozess, und worin unterscheiden sich -ôn und [ɔn] phonetisch? (b) Ist l-Vokalisierung, Diphthongierung oder Silbenumbau von -il zu [eːl] in keltischen Kontaktsprachen oder allgemein belegt, und welche Rolle spielen Silbenstruktur, Betonung und Wortposition? (c) Ist der Wandel eines dentalen Frikativs [θ] zu einem velaren/uvularen Frikativ [χ] (-ath → [aχ], sofern 'th' als [θ] zu lesen ist) typologisch belegt, selten oder unattestiert, und welche realen Parallelen oder Gegenbeispiele gibt es in semitischen, keltischen oder anderen Sprachen? (d) Ist Mira → Mhira als initiale Nasalierung, Präaspiration, Schreibkonvention oder Kontaktphänomen zu analysieren? Welche der vier Regeln sind als Design zu kennzeichnen, welche als typologisch gestützt, und welche Gegenbeispiele schwächen sie? Welche IPA-Präzisierung ist vor einer Audiofassung tragfähig?",
+  "why_now": "Die Phonologie-Papiere vom 16.11. und 02.12.2026 haben R1-Silbenbau, Sandhi und Betonung als Hypothesen formuliert und die Realisierung der Galut-Schichten ausdrücklich offen gelassen. sprachgeschichte.astro nennt die Anhang-D-Varianten 'Ausgangspunkte für die Prüfung', verlangt 'präzisere IPA-Zuordnung und Gegenbeispiele' und verschiebt eine Audiofassung, bis die Lautwerte definiert sind. Die vier Regeln sind damit der nächste konkrete Prüfschritt (MISH-PHON-A10-01/02) und blockieren die geplante Vertonung.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "conlang-scientific",
+  "claim_classes": [
+    "W",
+    "R-Anker",
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Phonetik und Typologie belegter Lautwandel: Vokalnasalierung und Denasalisierung, l-Vokalisierung/Diphthongierung, koronal→dorsal Frikativverschiebung, initiale Nasalierung/Präaspiration sowie kontaktinduzierter Wandel; Parallelen und Gegenbeispiele aus keltischen, romanischen, slawischen und semitischen Sprachen.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.83,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.66,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.88
+  },
+  "related_research_ids": [
+    "RES-20260828-4570466F",
+    "RES-20260915-0CD0C163"
+  ],
+  "novelty_reason": "Die bisherigen Kandidaten behandeln das R1-Inventar (RES-20260915-0CD0C163) und allgemeine Wandelmechanismen (RES-20260828-4570466F). Keiner prüft die vier im Buchanhang D genannten G2/G3-Regeln auf lautliche Plausibilität, belegte Parallelen und Gegenbeispiele; genau diese Regelprüfung entscheidet, ob die Formen als Design, Hypothese oder typologisch gestützt ausgewiesen werden und ob eine IPA-/Audiofassung überhaupt möglich ist.",
+  "fingerprint": "bce82d256ba270f5"
+}
