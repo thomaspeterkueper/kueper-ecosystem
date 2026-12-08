@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261208-AA1B0B67",
+  "status": "queued",
+  "created": "2026-12-08T15:01:28+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0108-2026-DE.md",
+  "source_ref": "acbbd4f1a422a0ff8d646ee95a29543c18adbaf1",
+  "source_blob_sha": "4566d7300474c51a8819bc3c3bccacf67ebbc823",
+  "document_signature": "OTA-TEC-0108-2026-DE",
+  "title": "Realwelt-Audit der Rohstoffgewinnungs- und Aufbereitungsvorstufe in OTA-TEC-0108 (v1.0): reale Abbau-, Förder- und Zerkleinerungsverfahren, spezifischer Energiebedarf, Staub-/Werkzeugverschleiß und ISRU-Grenzen",
+  "question": "Quellengestützter Audit der [R]- und [H]-Schicht von OTA-TEC-0108-2026-DE ('Rohstoffgewinnungsanlage — Mine und Aufbereitungsvorstufe'), gepinnt auf die im Workspace vorliegende v1.0 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']), Abschnitte 'Physikalisch-technische Prinzipien [R]', 'Hauptkomponenten', 'Stoff-, Energie- und Informationsflüsse', 'Betriebsgrößen', 'Fehlerfälle und Redundanz' und 'Varianten'. Das Dossier beschreibt eine technologieübergreifende technische Klasse; seine [R]-Schicht besteht aus unbelegten Verfahrens- und Nebenwirkungsaussagen, und alle Betriebsgrößen sind [OFFEN]. (1) Unit Operations: Prüfe die [R]-Aussage, Gewinnung beruhe je nach Material auf Bohren, Schneiden, Fräsen, Reißen, Lösen, Sprengen oder thermisch/mechanisch unterstütztem Abtrag, gegen reale Bergbau-/Abbauverfahren und deren Einsatzbereiche (Hartgestein vs. Lockergestein, kontinuierlich vs. zyklisch). (2) Aufbereitungsvorstufe: Prüfe Primärförderung, Grobzerkleinerung und Siebung gegen reale Förder- und Zerkleinerungstechnik; berichte reale spezifische Energiebedarfe (z. B. Bond-Work-Index, kWh/t) und Durchsatz-/Kornbandgrenzen als Größenordnungen, ohne kanonische Werte zu setzen. (3) Nebenwirkungen: Prüfe 'Staub, Abrieb, Vibration, Wärme und Werkzeugverschleiß sind inhärente Nebenwirkungen' gegen reale Emissions-, Verschleiß- und Arbeitsschutzliteratur; welche Staub-/Verschleißpfade dominieren und welche Gegenmaßnahmen sind belegt. (4) Planetare/ISRU-Grenze: Prüfe, was an realer Mond-/Mars-ISRU-Excavation und -Comminution demonstriert ist (NASA/JPL-Regolith-Excavator, lunare Bau-/Abbaustudien) und was nur terrestrische Analogie ist; trenne klar terrestrische Bergbaupraxis von planetarer ISRU. AUSGESCHLOSSEN und nicht erneut zu erheben: die Metall-/Feedstock-Gewinnung aus Regolith/Erz und die lokale Fertigung (OTA-TEC-0101, RES-20261204-614B04CF) sowie die Wasser-/Eis-Extraktion (RES-20261011-3AE8B95C, RES-20261011-FCA2165B) — nur als bestehende Grenzen zitieren. (5) Redundanz/Segmentierung: Prüfe die Forderung, Blockaden, Werkzeugbruch, Förderausfall und Instabilität des Abbaubereichs segmentierbar zu halten, gegen reale Zuverlässigkeits-/Instandhaltungspraxis in kontinuierlichen Abbau- und Aufbereitungsanlagen. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Abbau nutzt mechanische/thermische Löseverfahren; Zerkleinerung und Siebung sind reale Aufbereitungsschritte; Staub, Abrieb und Werkzeugverschleiß sind reale Nebenwirkungen), die zu '[R] Quelleninhalt, Verfahrenseignung und Bezugsgröße offen' abzuschwächen sind (jede implizite Eignungs-/Energieannahme), die [F/H] bleiben (die NOXIA-Anlagenklasse, konkrete Durchsätze) und die [OFFEN] bleiben müssen (Durchsatz, Kornband, spezifischer Energiebedarf, Werkzeugstandzeit, Förderdistanz). Stelle fest, dass keine kanonischen Betriebsgrößen, kein kanonischer Energiebedarf und keine kanonische Werkzeuglebensdauer in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: NOXIA-Kosten, Bauzeit, Produktionsmengen und Balancing; die Eisbohrung als Spezialisierung; Metall-Feedstock/Regolith-AM (OTA-TEC-0101) und Wasser-/Eis-Extraktion.",
+  "why_now": "OTA-TEC-0108 ist eine generische technische Objektklasse mit konkreten [R]-Verfahrensaussagen, aber vollständig [OFFEN]en Betriebsgrößen und ohne jede externe Verifikation. Eine reale Verortung der Abbau-/Zerkleinerungs-Unit-Operations samt Energie-, Staub- und Verschleißgrenzen würde die [R]-Ebene belastbar machen und die [OFFEN]-Punkte sauber von terrestrischer Analogie und planetarer ISRU trennen, ohne NOXIA-Balancing zu berühren.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H"
+  ],
+  "real_world_anchor": "Reale Bergbau-/Abbauverfahren (Bohren, Schneiden, Sprengen, mechanischer Abtrag), Förder- und Zerkleinerungstechnik samt spezifischem Energiebedarf (Bond-Work-Index), Staub-/Verschleiß-/Arbeitsschutzliteratur sowie demonstrierte Mond-/Mars-ISRU-Excavation.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.675,
+  "scores": {
+    "project_relevance": 0.65,
+    "cross_project_reuse": 0.65,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.6
+  },
+  "related_research_ids": [
+    "RES-20261204-614B04CF"
+  ],
+  "novelty_reason": "Kein bisheriger Research-Topic adressiert OTA-TEC-0108. RES-20261204-614B04CF (OTA-TEC-0101) prüft lokale Fertigung, Ersatzteile und die Metall-Feedstock-/ISRU-Metallgewinnung; hier geht es um die vorgelagerten Abbau-, Förder- und Zerkleinerungsverfahren samt Energie-, Staub- und Verschleißgrenzen, nicht um die Metallgewinnung oder Fertigung.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 227,
+    "quality_flags": [
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "aa1b0b6722c337f9"
+}
