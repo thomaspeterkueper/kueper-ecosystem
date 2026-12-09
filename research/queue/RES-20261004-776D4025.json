@@ -1,6 +1,6 @@
 {
   "id": "RES-20261004-776D4025",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-04T09:54:23+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -33,5 +33,27 @@
   "novelty_reason": "Die frühere Mars-Recherche (RES-20260829-862AA763) betrifft Untergrundgeologie, Vergrabungstiefe und Lavatunnel-Eis, nicht Orbitaldynamik. Keine bisherige Recherche behandelt Bahnmechanik, Stationkeeping oder Transfergeometrie des Quadratur-Netzes.",
   "fingerprint": "776d40254b22bd93",
   "updated_at": "2026-10-06T10:37:19+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/199"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/199",
+  "validated_at": "2026-12-09T19:14:25+00:00",
+  "validation_summary": "Der Kandidat stützt die physische Kernaussage von NXU-MARS-QUADRATURE-NETWORK §1: Die Quadraturphasen +90/+180/+270° sind keine Librationszentren der 1:1-Resonanz; nur L4/L5 (±60°) sind stabil, L3 (180°) ist ein instabiler Sattel, 90/270° sind überhaupt keine Gleichgewichte. Das Netz muss daher aktiv gepflegt werden, wie der Kanon bereits sagt; ein materieller Widerspruch besteht nicht. Der Kandidat liefert zugleich quantitative Randbedingungen (Phasendrift proportional zu δa, SRP-dominantes Stationkeeping im Bereich einiger bis einiger Zehner m/s pro Jahr bzw. grob 0,1–1,5 km/s über 30–50 Jahre; Vier-Knoten-Abdeckung ~1,17 AU; Inter-Knoten-Phasing 0,2–2 km/s) und einen designrelevanten Gegenbefund: Das studierte Mars-Konjunktions-Relay-Optimum liegt bei L4/L5, nicht bei ±90°. Daraus folgen eine Enrichment-Aktion zum offenen Stationkeeping-Gate (Q1 §18.1), eine Verifikationsaktion zur Relay-Rolle (Q1 §18.8 / Netzwerk §8.8) und eine Enrichment-Aktion zu Abdeckungs- und Transfergrenzen f",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261209-001",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261209-002",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261209-003",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    }
+  ]
 }
