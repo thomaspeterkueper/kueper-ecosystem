@@ -102,6 +102,7 @@ Betroffene Repositories: ...
 - [ECO-ARC-0038-2026-DE – Zuordnung realwissenschaftlicher Inhalte zwischen OTA und kueper.com](./ECO-ARC-0038-2026-DE.md) – `accepted`
 - [ECO-ARC-0039-2026-DE — Google Drive als Exchange- und Workshop-Fläche, nicht als Source of Truth](./ECO-ARC-0039-2026-DE.md) — `accepted`
 - [ECO-ARC-0040-2026-DE – Produkt-Identitäten in KUEPER Products: PROD-NNNN](./ECO-ARC-0040-2026-DE.md) – `accepted`
+- [ECO-ARC-0041-2026-DE – Registrierung KUEPER Research, Rolle research-coordination und Code KRES](./ECO-ARC-0041-2026-DE.md) – `accepted`
 
 ## Erste mögliche Entscheidungen
 

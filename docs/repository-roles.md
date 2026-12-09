@@ -21,6 +21,7 @@ Ziel ist, Überschneidungen zu vermeiden und klar festzuhalten, welches Reposito
 | `thomas-kueper.de` | Autoren- und Werkplattform | Autor, Werke, öffentliche Projektseiten, Philosophie | systemweite Governance, KG-Exporte |
 | `overtime-archive.org` | werkbezogene Real/Fiction-Schicht | fiktionale Anwendung, Werkarchive, Real/Fiction-Brücken | kanonische wissenschaftliche Grundlagen |
 | `kueper-products` | Produktentwicklung (Productization, Code `PROD`) | Produktentdeckung, Portfolio, Zielnutzer, Anforderungen, Familien, Varianten, Kosten, Service, Compliance-Planung, Produktreife, Produkt-IDs `PROD-NNNN` (ECO-ARC-0035, ECO-ARC-0040) | Engineering-Berechnungen und technische Baselines, wissenschaftliche Grundlagen, Kanon, Gameplay |
+| `kueper-research` | Forschungskoordination (Code `KRES`, ECO-ARC-0041) | Forschungsportfolio, Inventar, Querverbindungen, Dubletten, Lücken, Review- und Freigabevorbereitung, Institute/Lehrstühle (Konzept) | Entitäten/IDs (KG), wissenschaftliche Grundlagen (KUE), Fachforschung der Fachrepos, Research Queue, operative Tasks |
 
 ## 3. Grundsatz: Kein Repository besitzt fremde Domänen
 
@@ -155,3 +156,4 @@ Stattdessen wird im Ziel-Repository eine Markdown-Anforderung unter `external-ta
 ## Revisionen
 
 - 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).
+- 09.12.2026: Zeile `kueper-research` ergänzt (EXT-KUE-ECO-20261209-001, ECO-ARC-0041).

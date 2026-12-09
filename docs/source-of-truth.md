@@ -39,6 +39,7 @@ Kein Repository darf fremde Domänen stillschweigend kanonisieren.
 | Autorenwebsite und öffentliche Werkdarstellung | `thomas-kueper.de` |
 | Fiktionale Archiv- und Werkbezüge | `overtime-archive.org` |
 | Produktportfolio, Produktanforderungen, Produktreife und Produkt-IDs `PROD-NNNN` | `kueper-products` (ECO-ARC-0035, ECO-ARC-0040); Engineering↔Products-Grenze: `docs/architecture/KUEPER_PRODUCTS_ROUTING.md` |
+| Forschungsportfolio, Forschungsinventar, Review- und Freigabevorbereitung (Koordination, keine fachliche Wahrheit) | `kueper-research` (ECO-ARC-0041); Inhalte bleiben in KG, KUE und den Fachrepos |
 
 ## 4. Referenzieren ist erlaubt
 
@@ -103,3 +104,4 @@ Bis zur Entscheidung bleiben fachliche Grundlagen dort, wo sie ausdrücklich ang
 ## Revisionen
 
 - 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).
+- 09.12.2026: Zeile `kueper-research` ergänzt (EXT-KUE-ECO-20261209-001, ECO-ARC-0041).
