@@ -103,6 +103,7 @@ Betroffene Repositories: ...
 - [ECO-ARC-0039-2026-DE — Google Drive als Exchange- und Workshop-Fläche, nicht als Source of Truth](./ECO-ARC-0039-2026-DE.md) — `accepted`
 - [ECO-ARC-0040-2026-DE – Produkt-Identitäten in KUEPER Products: PROD-NNNN](./ECO-ARC-0040-2026-DE.md) – `accepted`
 - [ECO-ARC-0041-2026-DE – Registrierung KUEPER Research, Rolle research-coordination und Code KRES](./ECO-ARC-0041-2026-DE.md) – `accepted`
+- [ECO-ARC-0042-2026-DE – Registrierung Resonanzlinguistik (RESLING) und Chronoglyphik (CHG), Rolle research](./ECO-ARC-0042-2026-DE.md) – `accepted`
 
 ## Erste mögliche Entscheidungen
 

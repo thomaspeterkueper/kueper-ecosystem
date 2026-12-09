@@ -61,6 +61,8 @@ Die konkrete Übertragung erfolgt anschließend mit den im Ecosystem verfügbare
 | Omnizedenz | `omnizedenz.org` | OMNI |
 | Fluíde Hermeneutik | `fluide-hermeneutics.org` | FLHERM |
 | Resonanz-Ethik | `resonanceethics.org` | RESETH |
+| Resonanzlinguistik (Forschung) | `resonanz-linguistik` | RESLING |
+| Chronoglyphik (Forschung) | `chronoglyphik` | CHG |
 | Kontrakomologie | `contracomology` | CONTRA |
 | Wissenschaftliche Veröffentlichungs-/Grundlagenebene | `kueper.com` | KUE |
 
