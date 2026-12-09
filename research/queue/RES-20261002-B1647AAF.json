@@ -1,6 +1,6 @@
 {
   "id": "RES-20261002-B1647AAF",
-  "status": "candidate-pr",
+  "status": "validated-no-action",
   "created": "2026-10-02T09:54:22+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -37,5 +37,7 @@
   "novelty_reason": "Das fruehere Topic RES-20260921-966FA674 auditiert die menschliche Magnetorezeption und den Alpha-ERD-Einzelbefund in OTA-SCI-0060. OTA-SCI-0096 betrifft dagegen die zellulaere Hypomagnetfeld-/ROS-/Mitochondrien-Ebene in Drosophila und Planarien mit zwei voellig anderen Primaerquellen (Aging 2026; PNAS Nexus 2026); die Schnittmenge beschraenkt sich auf das allgemeine Magnetobiologie-Thema, die konkreten Claims und Quellen sind verschieden.",
   "fingerprint": "b1647aafe98acbeb",
   "updated_at": "2026-10-06T10:31:36+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/198"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/198",
+  "validated_at": "2026-12-09T19:12:34+00:00",
+  "validation_summary": "The candidate is a bibliographic and evidence audit of OTA-SCI-0096-2026-DE (Reed et al., Aging 2026; Rishabh et al., PNAS Nexus 2026). Its two concrete OTA recommendations are already implemented in the current repository. (1) The author-name error is fixed: OTA-REQ-20261130-003 A1 corrected 'Jelena Vučković'/'Hamidreza Zadeh-Haghighi' to 'Jana Vučković'/'Hadi Zadeh-Haghighi' in v1.0.1 (2026-12-01); the current document contains no author first names at all. (2) The requested [R] softening is moot: v1.1 (2026-12-01) moved the entire real part (§2–§5, §9) to KUE-SCI-0234-2026-DE, leaving only a hedged Kurzfassung in OTA with no phenotype percentages, no direction-of-effect claim, and no hard [R] phenotype statements. The remaining unresolved issue the candidate raises — Reed wild-type lifespan significance, cohort dependence and primary-text access — is already tracked in the document's review schedule ('Volltextklärung der Wildtyp-Aussage steht aus; strittiges Feld') and is explicitly"
 }
