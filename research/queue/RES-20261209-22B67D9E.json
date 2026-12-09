@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261209-22B67D9E",
+  "status": "queued",
+  "created": "2026-12-09T17:30:00+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0107-2026-DE.md",
+  "source_ref": "982e2b91020c0c6a306ce81a345e5bf356caeed2",
+  "source_blob_sha": "1f059310b6ec56fdf89b1a411d5e6eb761e936aa",
+  "document_signature": "OTA-SCI-0107-2026-DE",
+  "title": "Realwelt-Audit des STAR-Befunds zu nichtmonotonen transversalen Impulskorrelationen in OTA-SCI-0107 (v1.1): die ~5σ-Behauptung, die 1/√N_part-Skalierungsbrechung, die Primärpublikation (arXiv:2604.06434 / PRL 137, 132301) und der offene QCD-Kritischer-Punkt-Befund",
+  "question": "Quellengestützter Audit der als [R]/[I]/[OFFEN] geführten Realgrundlage von OTA-SCI-0107-2026-DE (Abschnitt 'Realgrundlage (Kurzfassung)' und 'Wiedervorlage'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','I','OFFEN']; review.last 2026-11-11, review.next 2027-05-11; Git-Revision 982e2b91020c0c6a306ce81a345e5bf356caeed2). Das Dokument behauptet, STAR habe in Fixed-Target-Kollisionen von Goldkernen bei √s_NN = 3,0–7,7 GeV (Beam Energy Scan II) nichtmonotone transversale Impulskorrelationen in zentralen Stößen gemessen und gebe dafür etwa 5σ an; ein QCD-Kritischer-Punkt sei damit nicht nachgewiesen. Der abgeschlossene OTA-REQ-20261111-002 hat den Realteil nach KUE-SCI-0195 ausgelagert und hält ausdrücklich fest, dass sich die Zeitschriftenangabe (PRL 137, 132301; DOI 10.1103/2xsn-rgx3) am 2026-11-11 nicht unabhängig bestätigen ließ, weil arXiv:2604.06434 keinen Journal-Ref trug; fehlende Angaben wurden an EXT-OTA-KUE-20261111-001 verwiesen. (1) Bibliographische Verifikation: Prüfe, ob die STAR-Kollaborationsarbeit arXiv:2604.06434 (eingereicht 07.04.2026) inzwischen als 'Physical Review Letters' 137, 132301 (2026), DOI 10.1103/2xsn-rgx3, peer-reviewt publiziert ist – Titel, vollständige Autorschaft, Journal, Band, Artikelnummer, DOI, Publikationsdatum. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen STAR-BES-II-Fluktuations-/Korrelationsarbeiten, ohne sie stillschweigend zu substituieren. (2) Messinhalt: Verifiziere die Aussage, die pT-Korrelationen geladener Teilchen in zentralen Stößen verliefen nicht glatt mit der Kollisionsenergie. Kläre, welche Observable konkret verwendet wird (skalierter pT-Korrelator, Brechung der 1/√N_part-Skalierung, höhere Momente), über welche Energien und Zentralitäten, mit welcher Systematik und welchem Datensatz. Prüfe, worauf sich die 'etwa 5σ' beziehen – lokale oder globale Signifikanz, Look-elsewhere-Effekt, Deviation von einer Skalierung oder Modellvergleich – und ob die im OTA-Review vermerkten Vergleichswerte (Transportmodelle etwa 2σ, mittelzentrale Daten etwa 1,4σ) im Artikel so stehen. (3) Interpretation: Prüfe, ob 'ein kritischer Punkt ist damit nicht nachgewiesen' werktreu ist. Berichte, welche nichtkritischen Erklärungen (Anfangsgeometrie, Baryonenstopping, Erhaltungssätze, Volumenfluktuationen, Akzeptanz, Detektoreffekte) die Nichtmonotonie erzeugen können und ob die Kollaboration oder unabhängige Theoriearbeiten den Befund als Evidenz für oder gegen einen kritischen Punkt führen. Trenne Messung [R] strikt von Deutung [I]/[OFFEN]. (4) Reproduktion und Rezeption: Suche nach unabhängigen BES-II-Analysen, weiteren STAR-Observablen und theoretischen Reanalysen; berichte, ob die Nichtmonotonie bestätigt, abgeschwächt oder bestritten wird, und welchen Status die BES-II-Datensätze haben. (5) Korrektur: Benenne jede OTA-Formulierung, die nach der Prüfung abzuschwächen ist (z. B. wenn die 5σ nur für einen bestimmten Korrelator oder eine bestimmte Zentralität gelten), und bestätige oder korrigiere den Satz 'ein kritischer Punkt ist damit nicht nachgewiesen'. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (STAR hat pT-Korrelationen bei BES-II-Energien gemessen; ein nichtmonotoner Trend wird berichtet; ein kritischer Punkt ist nicht etabliert), die zu '[R] Quelleninhalt, Signifikanz und Bezugsgröße offen' abzuschwächen sind (die ~5σ, der Energiebereich 3,0–7,7 GeV, 'zentrale Stöße') und die [I]/[OFFEN] bleiben müssen (kritischer Punkt, nichtkritische Alternativen); stelle fest, dass keine kanonische Signifikanz, kein kanonischer Energiebereich und keine kanonische Kritischer-Punkt-Aussage in den Kanon, in AVI-P oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die AVI-P-Bewertung T1–T4 und der Omnizedenz-Satz als Autorenentscheidung; die bereits nach KUE-SCI-0195 ausgelagerte Befund-/Literaturinventur (EXT-OTA-KUE-20261111-001) nur als bestehende Grenze zitieren und nicht erneut erheben; OTA-SCI-0106 (Gold über die Skalen) und OTA-SCI-0105 (b→sμμ) nur als bestehende Grenzen zitieren.",
+  "why_now": "Das Dokument ist wegen des schnell bewegten BES-II-Feldes auf 2027-05-11 zur Wiedervorlage terminiert; der OTA-Reviewvermerk vom 2026-11-11 konnte die Zeitschriftenangabe nicht bestätigen und verweist die fehlenden Angaben an ein offenes KUE-Paket. Die unabhängige Prüfung der ~5σ-Behauptung, der Skalierungsbrechung und der Kritischer-Punkt-Grenze verhindert, dass die Brücke eine unverifizierte Signifikanz und einen ungeprüften Journal-Ref weiterführt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "real_world_anchor": "STAR-BES-II-Fixed-Target-Au+Au-Daten bei √s_NN = 3,0–7,7 GeV; die Primärarbeit arXiv:2604.06434 bzw. Physical Review Letters 137, 132301 (2026), DOI 10.1103/2xsn-rgx3; der skalierte pT-Korrelator und die 1/√N_part-Skalierung.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.75,
+  "scores": {
+    "project_relevance": 0.75,
+    "cross_project_reuse": 0.65,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.8
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres OTA-Forschungsthema zu OTA-SCI-0107 oder zu den STAR-BES-II-Impulskorrelationen. Der abgeschlossene OTA-REQ-20261111-002 ist eine Realteil-Verlagerung nach KUE-SCI-0195, die die Zeitschriftenangabe nicht bestätigen konnte und die fehlenden Angaben an EXT-OTA-KUE-20261111-001 verwies; die unabhängige Verifikation der ~5σ-Behauptung, der 1/√N_part-Skalierungsbrechung und der Kritischer-Punkt-Grenze ist eine materiell neue Dimension. OTA-SCI-0105 (b→sμμ) und OTA-SCI-0106 (Gold über die Skalen) sind andere Gegenstände; KUE-SCI-0195 wird nur als bestehende Grenze zitiert.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 209,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "22b67d9e18519007"
+}
