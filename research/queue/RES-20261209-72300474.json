@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261209-72300474",
+  "status": "queued",
+  "created": "2026-12-09T17:02:25+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0106-2026-DE.md",
+  "source_ref": "982e2b91020c0c6a306ce81a345e5bf356caeed2",
+  "source_blob_sha": "d572ddd9142b75f0d2ec069f53a694fd22a3afe7",
+  "title": "Realwelt-Audit der Black-Start- und autonomen ECLSS-Fähigkeit in OTA-TEC-0106 (v1.1): Antarktisstationen (Concordia, McMurdo, South Pole) und NASA Earth Independent Operations als reale Anker für degradierten Betrieb versus kolonieweiten Kaltstart",
+  "question": "Quellengestützter Audit der [H]/[OFFEN]- und [R]-Schicht von OTA-TEC-0106-2026-DE (Abschnitt 'Zeitkritische Funktionen'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']; Git-Revision 982e2b91020c0c6a306ce81a345e5bf356caeed2; Revisionsvermerk v1.1 vom 2026-12-02 nach EXT-KG-OTA-20261130-006). Das Dossier trennt korrekt: Druck-/Brandisolation und Pumpen-/Ventilsteuerung sind [R]-Mitigationen mit Menschen in der Schleife; Black Start aus vollständig entenergiertem Zustand und kolonieweit autonome ECLSS-Regelung sind [H]/[OFFEN] und für Habitate nicht belegt. Als nächsten realen Anker nennt es die Antarktisstation Concordia (Notstromanlage, trennbare Module, Brennstoffvorrat, Evakuierungsübung) – ausdrücklich degradierter Betrieb mit Menschen in der Schleife, kein kolonieweiter Black Start. NASA führe autonome ECLSS-Anomalieantwort im Rahmen von Earth Independent Operations als offenen Technologieposten (Stand 2026); der KG-Request nennt eine Zeit-bis-Wirkung < 8 h und eine PDR-Injektion um 2027 für ein Habitationselement um 2039. (1) Antarktis-Praxis verifizieren: Prüfe für Concordia (Dôme C), McMurdo, South Pole, Neumayer III und Halley die dokumentierte Energiearchitektur (Diesel, Solar/Wind, Batterien, Lastabwurf), Kaltstart- und Inselbetriebsprozeduren, Notstrom-/Brennstoffreserven, ECLSS-/Wasser-/Lüftungsautomatisierung, Winterbesetzung und Übungen. Trenne sauber: kurzer Netzausfall, degradierter Modus, Inselbetrieb, Wiederanlauf eines Subsystems und vollständiger Black Start der gesamten Station. Melde, was tatsächlich belegt ist und was nur plausibel ist. (2) Autonomiegrad quantifizieren: Welche Funktionen laufen real automatisch, welche erfordern Personal vor Ort, welche Alarm- und Reaktionszeiten sind dokumentiert? Was bedeutet 'time-to-effect < 8 h' in den NASA-EIO-Dokumenten konkret, und für welche Funktionen gilt es? (3) NASA Earth Independent Operations prüfen: Verifiziere den offenen Technologieposten 'autonome ECLSS-Anomalieantwort', den genannten PDR-/Habitation-Zeithorizont, den TRL und die Anforderungen (Sensorik, Fehlerdiagnose, Rekonfiguration, menschliche Freigabe). Nenne die nächstliegenden realen NASA-/Moon-to-Mars-Dokumente, ohne sie stillschweigend zu substituieren. (4) Analogiegrenzen: Antarktisstationen haben Erdrettung, Nachschub im Südsommer und keine Mars-Kommunikationslatenz; benenne, welche Teile der Redundanz-, Personal- und Prozedurenpraxis übertragbar sind und welche nicht. (5) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Insel-/degradierter Betrieb mit Menschen in der Schleife ist real; Notstrom, Lastabwurf und trennbare Module sind reale Resilienzprinzipien; Subsystem-Automatisierung existiert), die zu '[R] Quelleninhalt, Autonomiegrad und Bezugsgröße offen' abzuschwächen sind (jede Aussage über vollautonomen Wiederanlauf oder kolonieweite Regelung), die [H] bleiben (kolonieweiter Black Start, autonome ECLSS-Anomalieantwort im Habitatmaßstab) und die [OFFEN] bleiben müssen (Mars-spezifische Kaltstartzeit, erforderliche Sensorik/Redundanz, Personalquote). Stelle fest, dass kein kanonischer Autonomiegrad, keine kanonische Black-Start-Zeit und keine kanonische Personalquote in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die 2/3/2-Topologie, die zwei Kontrollknoten und drei Oberflächen-Relays als [F]-Setzung, die NOXIA-Werte, das DSN-Separationsprinzip (bereits [R]) und die [F]-Welttechnik 'Black Start funktioniert' (nicht streichen, nur vom Realanker trennen); OTA-TEC-0094-2026-DE (Energieauslegung 6–10 MWh) nur als bestehende Grenze zitieren.",
+  "why_now": "OTA-TEC-0106 v1.1 wurde am 2026-12-02 ausdrücklich auf [H]/[OFFEN] zurückgestuft, weil der KG-Research-Candidate RES-20260920-E760DC70 die pauschale Autonomiebehauptung nicht stützt; der genannte reale Anker Concordia und der NASA-EIO-Posten sind aber nur benannt, nicht quellengestützt ausgewertet. Die Aussage trägt die gesamte resiliente Kommunikations-/Systemkontrollarchitektur von Tharsis Hub und wird von ENG/NOXIA weiterverwendet.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Betriebs- und Energiedokumentation antarktischer Stationen (Concordia, McMurdo, South Pole, Neumayer III, Halley) zu Notstrom, Inselbetrieb, Lastabwurf und Winterbetrieb; NASA Earth Independent Operations / Moon-to-Mars Technologieposten zur autonomen ECLSS-Anomalieantwort.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.815,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.78,
+    "evidence_potential": 0.78
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Research-Topic dieses Projekts behandelt Black Start, autonome ECLSS-Regelung, Antarktis-Energiearchitektur oder NASA Earth Independent Operations; die vorhandenen Technik-Topics betreffen Fahrwege, Fahrzeuge, Fertigung, Rohstoffgewinnung, Strahlung und Rotation.",
+  "fingerprint": "723004745725c796"
+}
