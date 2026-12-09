@@ -1,6 +1,6 @@
 {
   "id": "RES-20261203-76A09567",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-03T02:39:15+00:00",
   "source_project": "zereya",
   "source_repository": "thomaspeterkueper/zereya.de",
@@ -33,5 +33,7 @@
     "RES-20260919-43549FCF"
   ],
   "novelty_reason": "RES-20260919-43549FCF klärt den Anwendungsbereich, nicht den Stand und die Abbildung der harmonisierten Norm. Neu ist die konkrete Frage, welche EN-301-549-Fassung im Amtsblatt zitiert ist und ob sie WCAG 2.2 AA abbildet — genau der im Dokument als ungeprüft markierte Punkt, der über die Konformitätsvermutung entscheidet.",
-  "fingerprint": "76a09567317a41bb"
+  "fingerprint": "76a09567317a41bb",
+  "updated_at": "2026-12-09T17:25:24+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/405"
 }
