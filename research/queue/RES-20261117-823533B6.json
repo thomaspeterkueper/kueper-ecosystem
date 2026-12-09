@@ -1,6 +1,6 @@
 {
   "id": "RES-20261117-823533B6",
-  "status": "candidate-pr",
+  "status": "closed-unmerged",
   "created": "2026-11-17T15:04:37+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -44,6 +44,14 @@
     ]
   },
   "fingerprint": "823533b6ad8430e2",
-  "updated_at": "2026-11-17T15:20:54+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/310"
+  "updated_at": "2026-12-10T00:00:00+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/310",
+  "closed_unmerged": {
+    "pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/310",
+    "closed_at": "2026-12-08T22:21:33Z",
+    "reason": "duplicate",
+    "duplicate_of": "RES-20260919-D820B5A7",
+    "decided_by": "Thomas (PR-Kommentar 08.12.2026)",
+    "request": "EXT-KRES-ECO-20261209-001"
+  }
 }

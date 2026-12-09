@@ -1,6 +1,6 @@
 {
   "id": "RES-20260828-FND0030P",
-  "status": "candidate-pr",
+  "status": "closed-unmerged",
   "created": "2026-08-28T22:16:10+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -36,6 +36,13 @@
   "related_research_ids": [],
   "novelty_reason": "Production validation that external research checks only the real premises and constraints of T/H/S layers without validating NOXIA F/W canon.",
   "fingerprint": "pilot-ota-fnd-0030",
-  "updated_at": "2026-08-28T22:38:19+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/27"
+  "updated_at": "2026-12-10T00:00:00+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/27",
+  "closed_unmerged": {
+    "pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/27",
+    "closed_at": "2026-08-29T06:12:29Z",
+    "reason": "superseded",
+    "superseded_by": "RES-20260829-FND0030R",
+    "request": "EXT-KRES-ECO-20261209-001"
+  }
 }

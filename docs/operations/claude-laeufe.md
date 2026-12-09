@@ -1,8 +1,8 @@
 # Claude-Läufe und DeepSeek-Workflows im Hybridbetrieb
 
 ```
-Stand:   02.12.2026 – KUE-Regeln (Realkorrekturen kanonischer Dokumente, Drive-Altbestand, methodische Setzungen) und OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
-Version: 2.6.0
+Stand:   10.12.2026 – Lauf 3: ohne Merge geschlossene Candidate-PRs (EXT-KRES-ECO-20261209-001); 02.12.2026 – KUE-Regeln (Realkorrekturen kanonischer Dokumente, Drive-Altbestand, methodische Setzungen) und OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
+Version: 2.6.1
 ```
 
 Thomas, 13.11.2026:
@@ -90,6 +90,7 @@ Candidates bleiben auch nach dem Merge **non-canonical** – der Merge legt sie 
 3. **Rote Checks:** Ist ein Check rot, prüfen, ob er auch auf `main` zur selben Zeit rot war (geerbter Fehler) – dann die KG-Prüfungen lokal auf `main` + Candidate ausführen; bei Grün wie `merge` behandeln.
 4. **Stichprobe** (höchstens 5 je Lauf): von den zu mergenden Candidates je eine wissenschaftliche Quelle (DOI, arXiv, Verlag) selbst öffnen; erfundene Kennungen → `hold` und Rückfrage.
 5. **Merge** nach Thomas' Regel: alle `merge`-PRs auf einem eigenen Branch `claude/kg-candidates-<datum>` mit je einem Merge-Commit „Merge pull request #N …“ zusammenführen, KG-Prüfungen (`scripts/check_source_of_truth.py`, Unittests, `scripts.check_evidence_exports`) ausführen, bei Grün `main` vorspulen (kein Force-Push). GitHub markiert die PRs dann als gemergt. Nur PRs, die älter als 12 Std. sind – Lauf 2 soll neue Candidates vorher prüfen können.
+   **Ohne Merge geschlossene Candidate-PRs** (EXT-KRES-ECO-20261209-001): Die Liste der geschlossenen, nicht gemergten `research/res-…`-PRs zusätzlich als `--closed-prs <closed.json>` übergeben. Die Triage meldet unter `stale_queue` Queue-Einträge, die noch auf `candidate-pr` stehen; der Lauf setzt sie auf `closed-unmerged` und hält im Feld `closed_unmerged` PR, Schließdatum und Grund fest (`duplicate` mit `duplicate_of`, `superseded` mit `superseded_by` oder `rejected`). Sonst bleiben sie dauerhaft als offene Reviews stehen.
 6. **Rückfragen:** Was der Lauf nicht selbst klären kann, bekommt einen PR-Kommentar mit „Claude-Status: wartet auf Thomas“ und einer konkreten Frage – insbesondere Kanon- und Philosophiefragen, unklare Profile, abweichende Queue-Einträge. Queue-Einträge mit `needs-review` (Gate-Fehler) einordnen: behebbar → neu einreihen; Profil- oder Policyfrage → Rückfrage. PRs mit `close` schließen, mit Hinweis auf den Candidate auf `main`.
 7. **Bericht** nur bei Merges oder Rückfragen: höchstens 6 Zeilen.
 
