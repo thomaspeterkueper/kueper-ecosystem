@@ -1,6 +1,6 @@
 {
   "id": "RES-20261007-D6D8ABE3",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-07T10:22:39+00:00",
   "source_project": "avi-modell",
   "source_repository": "thomaspeterkueper/avi-modell",
@@ -33,5 +33,21 @@
   "novelty_reason": "Keine der früheren Recherchen behandelt die kosmische Doppelbrechung, CB-1 oder CMB-Polarisationssystematiken. Die früheren Topics betreffen Gravitationsreferenzkanäle, vakuumenergetische ΔH²-Modelle, die S_i-Sensitivitätsmatrix und historienabhängige Zustandsbeschreibungen — alle ohne Bezug zu TB/EB-Paritätskorrelationen, Winkelkalibration oder einem χ→β-Transferkernel.",
   "fingerprint": "d6d8abe366d32056",
   "updated_at": "2026-10-07T10:26:53+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/205"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/205",
+  "validated_at": "2026-12-09T19:16:00+00:00",
+  "validation_summary": "Der Kandidat bestätigt die korrekte Wiedergabe des Quelldokuments und liefert zugleich den publikationsreifen realwissenschaftlichen Unterbau für die vier offenen CB-1-Arbeitspakete: eine Datenmatrix der Planck-PR4/NPIPE-, ACT-DR6-, WMAP-, SPTpol/SPT-3G-, POLARBEAR-, BICEP/Keck- und SPIDER-Ergebnisse, einen Graphen methodischer vs. echter Datenunabhängigkeit, ein fünfteiliges QFT+GR/ΛCDM-Nullmodell-Register und die etablierten pseudoskalar–Photon-Transferrelationen. Er widerspricht dem AVI-Kanon nicht: β = 0.37 ± 0.12° bleibt bedingter Anker und ist ausdrücklich keine unabhängige Datenbestätigung; eine AVI-spezifische Kopplung F(ξ,Φ,W;θ) ist nicht publiziert und bleibt Postulat. Die Aktionen sind daher (1) enrichment — die publizierten Inhalte als externe Referenz in CB-1B0/C/D/E aufnehmen — und (2) verification — die Planck-vs-ACT-Tension (>3σ), die map-space-Null-Kompatibilität und das Fehlen eines unabhängigen absoluten β-Ankers vor jeder weiteren CB-1-Nutzung explizit festhalten. C",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-AVI-20261209-001",
+      "target": "avi-modell",
+      "repository": "thomaspeterkueper/avi-modell"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-AVI-20261209-002",
+      "target": "avi-modell",
+      "repository": "thomaspeterkueper/avi-modell"
+    }
+  ]
 }
