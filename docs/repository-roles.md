@@ -22,6 +22,8 @@ Ziel ist, Überschneidungen zu vermeiden und klar festzuhalten, welches Reposito
 | `overtime-archive.org` | werkbezogene Real/Fiction-Schicht | fiktionale Anwendung, Werkarchive, Real/Fiction-Brücken | kanonische wissenschaftliche Grundlagen |
 | `kueper-products` | Produktentwicklung (Productization, Code `PROD`) | Produktentdeckung, Portfolio, Zielnutzer, Anforderungen, Familien, Varianten, Kosten, Service, Compliance-Planung, Produktreife, Produkt-IDs `PROD-NNNN` (ECO-ARC-0035, ECO-ARC-0040) | Engineering-Berechnungen und technische Baselines, wissenschaftliche Grundlagen, Kanon, Gameplay |
 | `kueper-research` | Forschungskoordination (Code `KRES`, ECO-ARC-0041) | Forschungsportfolio, Inventar, Querverbindungen, Dubletten, Lücken, Review- und Freigabevorbereitung, Institute/Lehrstühle (Konzept) | Entitäten/IDs (KG), wissenschaftliche Grundlagen (KUE), Fachforschung der Fachrepos, Research Queue, operative Tasks |
+| `resonanz-linguistik` | Fachforschung Resonanzlinguistik (Code `RESLING`, ECO-ARC-0042) | Quellenregister, Theorie, Modelle und Experimente zu Bedeutungsbildung und Kommunikation | Symbolbedeutungen (OMNI), IDs/Relationen (KG), wissenschaftliche Grundlagen (KUE) |
+| `chronoglyphik` | Fachforschung Chronoglyphik (Code `CHG`, ECO-ARC-0042) | Quellenabgleich, Grammatikforschung, Modelle, synthetische Experimente, Visualisierung zu Chronoglyphen/ChronoMorph | dokumentierte Symbolbedeutungen (OMNI), Vokabular-Freigaben (KG), Produktionsentscheidungen in NOXIA |
 
 ## 3. Grundsatz: Kein Repository besitzt fremde Domänen
 
@@ -157,3 +159,4 @@ Stattdessen wird im Ziel-Repository eine Markdown-Anforderung unter `external-ta
 
 - 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).
 - 09.12.2026: Zeile `kueper-research` ergänzt (EXT-KUE-ECO-20261209-001, ECO-ARC-0041).
+- 09.12.2026: Zeilen `resonanz-linguistik` und `chronoglyphik` ergänzt (EXT-OMNI-ECO-20261208-001, ECO-ARC-0042).
