@@ -1,6 +1,6 @@
 {
   "id": "RES-20261209-6597A15F",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-09T17:02:23+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -32,5 +32,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein bisheriger Research-Topic dieses Projekts behandelt Pflanzenproduktion, Anbaufläche pro Person, Lichtbedarf oder den Widerspruch zwischen OTA-TEC-0100 und OTA-SCI-0112; die Liste enthält nur Technik-, Fahrweg-, Fahrzeug-, Fertigungs-, Strahlungs-, Rotations- und astrophysikalische Themen.",
-  "fingerprint": "6597a15f52b588be"
+  "fingerprint": "6597a15f52b588be",
+  "updated_at": "2026-12-09T17:17:48+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/404"
 }
