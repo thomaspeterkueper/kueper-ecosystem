@@ -6,6 +6,9 @@ The script does not call GitHub and holds no secrets. It reads
   * the research queue of this repository,
   * a JSON list of open PRs (number, head_ref, head_sha, draft, checks_ok, mergeable),
 and decides per PR: ``merge``, ``hold`` (with reasons) or ``close`` (superseded).
+With ``--closed-prs`` (JSON list of PRs closed without merge: number, head_ref) it also
+lists queue entries still in ``candidate-pr`` whose PR was closed unmerged
+(``stale_queue``); the caller sets them to ``closed-unmerged`` with the reason.
 Merging itself is done by the caller (Claude run "KG-Merge und Rückfragen").
 
 Candidates stay non-canonical after merge: merging only moves them into the KG
@@ -133,12 +136,36 @@ def triage_pr(pr: dict[str, Any], kg: Path, queue_dir: Path, base: str, on_main:
     return out
 
 
+def stale_queue_entries(queue_dir: Path, closed_prs: list[dict[str, Any]], on_main: set[str]) -> list[dict[str, Any]]:
+    """Queue entries in ``candidate-pr`` whose candidate PR was closed without merge.
+
+    No other run picks these up: the validator skips unmerged candidates and the
+    triage only sees open PRs (EXT-KRES-ECO-20261209-001).
+    """
+    closed = {int(p["number"]): p for p in closed_prs if not p.get("merged")}
+    out: list[dict[str, Any]] = []
+    for qf in sorted(queue_dir.glob("*.json")):
+        item = json.loads(qf.read_text(encoding="utf-8"))
+        if item.get("status") != "candidate-pr":
+            continue
+        m = re.search(r"/pull/(\d+)$", item.get("candidate_pr") or "")
+        if not m or int(m.group(1)) not in closed:
+            continue
+        rid = item.get("id") or qf.stem
+        if rid in on_main:
+            continue
+        out.append({"id": rid, "pr": int(m.group(1)), "head_ref": closed[int(m.group(1))].get("head_ref"),
+                    "proposed_status": "closed-unmerged"})
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kg", required=True, type=Path, help="local clone of kueper-knowledge-graph")
     ap.add_argument("--prs", required=True, type=Path, help="JSON list of open PRs")
     ap.add_argument("--queue", type=Path, default=ROOT / "research/queue")
     ap.add_argument("--base", default="origin/main")
+    ap.add_argument("--closed-prs", type=Path, help="JSON list of research PRs closed without merge")
     a = ap.parse_args(argv)
     prs = json.loads(a.prs.read_text(encoding="utf-8"))
     prs = [p for p in prs if str(p.get("head_ref", "")).startswith("research/")]
@@ -152,7 +179,10 @@ def main(argv: list[str] | None = None) -> int:
     summary: dict[str, int] = {}
     for r in results:
         summary[r["decision"]] = summary.get(r["decision"], 0) + 1
-    json.dump({"summary": summary, "results": results}, sys.stdout, indent=2, ensure_ascii=False)
+    report: dict[str, Any] = {"summary": summary, "results": results}
+    if a.closed_prs:
+        report["stale_queue"] = stale_queue_entries(a.queue, json.loads(a.closed_prs.read_text(encoding="utf-8")), on_main)
+    json.dump(report, sys.stdout, indent=2, ensure_ascii=False)
     print()
     return 0
 

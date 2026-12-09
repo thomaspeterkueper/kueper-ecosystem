@@ -119,6 +119,22 @@ def test_triage() -> None:
         assert TRIAGE.check_text(GOOD.replace("TODO", "") + "| a | TBD |\n", {"evidence_profile": "ota-archive-evidence"}) == []
 
 
+def test_stale_queue_closed_unmerged() -> None:
+    with tempfile.TemporaryDirectory() as t:
+        qdir = Path(t)
+        queue_entry(qdir, "RES-CLOSED", 10)
+        queue_entry(qdir, "RES-OPEN", 11)
+        queue_entry(qdir, "RES-DONE", 12, status="closed-unmerged")
+        queue_entry(qdir, "RES-ONMAIN", 13)
+        closed = [{"number": 10, "head_ref": "research/res-closed"},
+                  {"number": 12, "head_ref": "research/res-done"},
+                  {"number": 13, "head_ref": "research/res-onmain"},
+                  {"number": 11, "head_ref": "research/res-open", "merged": True}]
+        stale = TRIAGE.stale_queue_entries(qdir, closed, {"RES-ONMAIN"})
+        assert [s["id"] for s in stale] == ["RES-CLOSED"], stale
+        assert stale[0]["proposed_status"] == "closed-unmerged"
+
+
 def test_canon_conflict_skips_unmerged() -> None:
     files = [{"type": "file", "name": f"{rid}.json", "path": f"research/queue/{rid}.json"}
              for rid in ("RES-A-OLD-UNMERGED", "RES-B-MERGED", "RES-C-MERGED")]
@@ -144,6 +160,7 @@ def test_canon_conflict_skips_unmerged() -> None:
 
 def main() -> int:
     test_triage()
+    test_stale_queue_closed_unmerged()
     test_canon_conflict_skips_unmerged()
     print("candidate triage tests: ok")
     return 0
