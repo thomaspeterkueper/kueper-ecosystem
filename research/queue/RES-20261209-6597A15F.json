@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261209-6597A15F",
+  "status": "queued",
+  "created": "2026-12-09T17:02:23+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0100-2026-DE.md",
+  "source_ref": "982e2b91020c0c6a306ce81a345e5bf356caeed2",
+  "source_blob_sha": "485b89961316a2d13887a79e04ec8907fcd2578d",
+  "title": "Realwelt-Audit der Anbauflächen-, Licht- und EnergieKennzahlen für Pflanzenproduktion in OTA-TEC-0100 (v1.3) und Abgleich mit OTA-SCI-0112: 50–65 m²/Person versus 40–50 m²/Person, O₂- versus Kalorienbasis",
+  "question": "Quellengestützter Audit der [R]- und [R/I]-Schicht der Pflanzenproduktions-Kennzahlen von OTA-TEC-0100-2026-DE (Abschnitt 'Begründung der Verschiebung'), gepinnt auf die im Workspace vorliegende v1.3 (Status ENTWURF; Frontmatter ['R','H','F','W','OFFEN']; Git-Revision 982e2b91020c0c6a306ce81a345e5bf356caeed2; Revisionsvermerk v1.3 vom 2026-12-01). Das Dossier begründet die Verschiebung des Pflanzenmoduls in die Ausbauphase mit dem [R]-Satz, Pflanzenbau zur Kaloriendeckung brauche nach NASA-Angaben etwa 50–65 m² Anbaufläche je Person (NASA/TM-20250001897, Space Crop Considerations for Human Exploration, 2024; BVAD Rev 2, Tab. 4-92). Zugleich führt das Brückendokument OTA-SCI-0112-2026-DE v1.1 in seinen NOXIA-Kalibrierwerten 'etwa 20–25 m² Crop-Fläche/Person für O₂' und 'etwa 40–50 m²/Person für O₂ + Nahrung in optimierten BLSS-Studien' [R/I]. Der Index docs/research/OTA-EVIDENCE-LIVING-INFRASTRUCTURE-2026-11.md stellt ausdrücklich fest, dass ein eigenständiges OTA- oder KUE-Dokument zu Pflanzenbau in Habitaten (Hydroponik, Gewächshaus, Lichtbedarf je Fläche, Ertragsdaten aus Analogstationen) fehlt. (1) NASA-Basis verifizieren: Prüfe NASA/TM-20250001897 und NASA BVAD Rev 2 (Ewert, Chen & Powell 2022) einschließlich Tab. 4-92 und der zugehörigen Annahmen. Welche Bezugsgröße liegt den 50–65 m²/Person zugrunde – essbare Biomasse, Kalorien, O₂-Produktion oder Gesamtanbau? Welche Diät, welcher Kulturpflanzenmix, welche Lichtannahmen (natürlich versus künstlich, LED-Effizienz, PPFD/DLI, Photoperiode), welche Anbaufläche (Growing Area versus Gesamtfläche inklusive Service) und welche Ernte-/Verlustfaktoren? Berichte Werte, Einheiten, Spannen und Unsicherheiten, nicht einen kanonischen Punktwert. (2) Widerspruch 40–50 versus 50–65 auflösen: Kläre, ob die OTA-SCI-0112-Zahlen eine ältere, anders skalierte oder anders bezogene Schätzung sind, ob sie sich auf O₂ plus Nahrung, nur O₂ oder nur Nahrung beziehen und ob die Formulierung 'optimierte BLSS-Studien' durch eine benennbare Studie gedeckt ist. Rechne die Flächen pro Person und Tag auf eine gemeinsame Bezugsgröße um. (3) Licht- und Energiebedarf: Prüfe die Aussage, Artificial Lighting und Thermal Control könnten dominante Lasten sein, gegen reale BLSS-/Gewächshausdaten (elektrische Energie je kg essbarer Biomasse, je Person und Tag, Licht- versus Kühl-/Thermallast, Wirkungsgrade). Trenne Labor-/Analogdaten von Mars-Extrapolationen. (4) Geschlossene Versuchsanlagen: Prüfe die Angabe 'Lunar Palace 365: rund 73 % Nahrungsregeneration bei 98,2 % Systemschließung (Fu et al. 2025, Acta Astronautica)' am Original sowie die Vergleichbarkeit mit MELiSSA, BIOS-3 und Biosphere 2 (erreichte Anbaufläche pro Person, Nahrungsregeneration, Dauer, Crewgröße). (5) Mars-Grenze: Benenne nur Randbedingungen (Schwerkraft, Strahlung, Perchlorat, Tag-/Nachtzyklus, Staub, Druckhabitat), keine kanonischen Mars-Werte. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Pflanzenproduktion braucht Licht und Fläche; ISS/BLSS-Studien zeigen geschlossene Stoffkreisläufe nur teilweise; Anbaufläche pro Person ist eine reale Planungsgröße), die zu '[R] Quelleninhalt, Bezugsgröße und Spanne offen' abzuschwächen sind (die konkreten 50–65 m²/Person, die 20–25 und 40–50 m²/Person, jede Aussage über 'optimierte' Studien), die als [T] zu führen sind (Übertragung auf Mars, Systemoptimierung, Energiekopplung) und die [OFFEN] bleiben müssen (Mars-spezifischer Flächen-, Licht- und Energiebedarf; Crew-Zeit; Ersatzteil- und Wasserkopplung). Stelle fest, dass keine kanonische Anbaufläche, kein kanonischer Lichtbedarf und kein kanonischer Energieverbrauch in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die 27-t-/35–41-t-Nahrungsmassebilanz und ihre BVAD-Basis (bereits in v1.2 geklärt), die Werkentscheidung 'kein Pflanzenmodul im Minimum-Viable-Startbestand' [W/F], die NOXIA-Produktionsraten, Unlocks und Kosten, die konkrete Beleuchtungs- oder Gewächshaushardware sowie KUE-SCI-0208-2026-DE als solches (nur als bestehende Grenze zitieren).",
+  "why_now": "OTA-TEC-0100 v1.3 wurde am 2026-12-01 mit dem neuen [R]-Satz zu 50–65 m²/Person aktualisiert, ohne dass die älteren 20–25/40–50-m²-Werte in OTA-SCI-0112 v1.1 abgeglichen wurden; der Living-Infrastructure-Index vom 27.11.2026 markiert Pflanzenbau/Flächenerträge ausdrücklich als 'nicht gefunden'. Der Widerspruch steht damit in zwei Dokumenten, die NOXIA und ENG als Referenz nutzen.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "NASA BVAD Rev 2 (Tab. 4-92) und NASA/TM-20250001897 zur Anbaufläche je Person; reale BLSS-/Gewächshausdaten zu Licht-, Wasser- und Energiebedarf; Lunar Palace 365 (Fu et al. 2025), MELiSSA, BIOS-3 und Biosphere 2 als geschlossene Versuchsanlagen.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.86,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.72,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein bisheriger Research-Topic dieses Projekts behandelt Pflanzenproduktion, Anbaufläche pro Person, Lichtbedarf oder den Widerspruch zwischen OTA-TEC-0100 und OTA-SCI-0112; die Liste enthält nur Technik-, Fahrweg-, Fahrzeug-, Fertigungs-, Strahlungs-, Rotations- und astrophysikalische Themen.",
+  "fingerprint": "6597a15f52b588be"
+}
