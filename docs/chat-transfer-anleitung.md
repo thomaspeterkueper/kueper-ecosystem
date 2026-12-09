@@ -70,6 +70,7 @@ Die konkrete Übertragung erfolgt anschließend mit den im Ecosystem verfügbare
 |---|---|---|
 | Governance, Standards, Registry, Orchestrierung | `kueper-ecosystem` | ECO |
 | Wissens-/Identitätsgraph, Mappings | `kueper-knowledge-graph` | KG |
+| Forschungskoordination und -portfolio | `kueper-research` | KRES |
 | Gemeinsames Archivschema | `kueper-archive-schema` | — |
 | Autoren-Website | `thomas-kueper.de` | TKD |
 

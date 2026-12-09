@@ -82,7 +82,7 @@ def codes() -> dict[str, str]:
         "avi-modell": "AVI", "contracomology": "CONTRA", "kueper-archive-schema": "ARCH",
         "endia": "ENDIA", "zereya": "ZEREYA", "davaru": "DAVARU",
         "fluide-hermeneutik": "FLHERM", "resonanz-ethik": "RESETH",
-        "kueper-com": "KUE", "ota": "OTA", "products": "PROD",
+        "kueper-com": "KUE", "ota": "OTA", "products": "PROD", "research": "KRES",
         "thomas-kueper-de": "TKD",
     }
 

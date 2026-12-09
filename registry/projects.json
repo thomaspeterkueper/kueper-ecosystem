@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/project-registry.schema.json",
   "schema_version": "1.0.0",
-  "updated_at": "2026-10-06",
+  "updated_at": "2026-12-09",
   "projects": [
     {
       "id": "ecosystem",
@@ -919,6 +919,44 @@
       ],
       "notes": "Source of Truth fuer Produktentdeckung, Produktportfolio, Zielnutzer, Use Cases, Produktanforderungen, Produktfamilien, Gebrauchstauglichkeit, Varianten, Produkt-BOM/Assembly-Konzept, Sourcing, Zielkosten, Service, Verpackung, Compliance-Planung und Produktreife. Product-Potential-Gate: wissenschaftliche Relevanz allein reicht nicht; Routing erfolgt bei plausiblem Nutzeneffekt/Problem, Engineering-Capability ohne Produktschicht, realweltlichem NOXIA-Analogon oder sinnvoll materialisierbarem SSF-Demonstrator. GitHub bleibt Produktindex/Entscheidungsschicht; grosse Arbeitsartefakte koennen referenziert in Google Drive liegen.",
       "code": "PROD"
+    },
+    {
+      "id": "research",
+      "name": "KUEPER Research",
+      "repository": "thomaspeterkueper/kueper-research",
+      "provider": "github",
+      "enabled": true,
+      "role": "research-coordination",
+      "code": "KRES",
+      "production_url": null,
+      "health_url": null,
+      "version_source": {
+        "strategy": "none",
+        "candidates": []
+      },
+      "governance": {
+        "required_paths": [
+          "README.md",
+          "external-tasks/open",
+          "external-tasks/done",
+          "external-tasks/rejected"
+        ]
+      },
+      "integrations": [
+        {
+          "target": "knowledge-graph",
+          "required": true
+        },
+        {
+          "target": "ecosystem",
+          "required": true
+        },
+        {
+          "target": "kueper-com",
+          "required": false
+        }
+      ],
+      "notes": "Zentrale Forschungsportfolio- und Koordinationsschicht (privat): Inventar, Querverbindungen, Reviews und Freigabevorbereitung über alle Projekte. Kein zweiter Wissensgraph und keine fachliche Source of Truth – Entitäten/IDs bleiben in KG, Grundlagen in KUE, Fachinhalte in den Fachrepos. Registrierung ist keine Inhaltsfreigabe; Transfers an NOXIA, SSF oder Öffentlichkeit nur nach ausdrücklicher Owner-Freigabe (kueper-research/docs/RELEASE-POLICY.md). Code KRES. Siehe ECO-ARC-0041."
     }
   ]
 }
