@@ -1,7 +1,9 @@
 # Governance-Sweep — Bericht
 
-Erzeugt: 2026-12-08T18:07:31.011875+00:00
+Erzeugt: 2026-12-09T20:40:35.651658+00:00
 
-**0 Fund(e)** — 0 error, 0 warning, 0 info
+**1 Fund(e)** — 0 error, 0 warning, 1 info
 
-Keine Auffälligkeiten.
+## task_addressed_to_eco (1)
+- **[info]** Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-001.md
+
