@@ -1,6 +1,6 @@
 {
   "id": "RES-20261210-886CBAF5",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-10T18:35:11+00:00",
   "source_project": "products",
   "source_repository": "thomaspeterkueper/kueper-products",
@@ -31,5 +31,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Not a rephrasing of RES-20261116-EA7C03FA: that candidate compares backend/fabric data-model standards (SOSA/SSN, O&M, PROV, STAC, Sparkplug, Ditto/EdgeX, Kafka) for a multi-node fusion fabric. This gap is about the single-node local access layer and mobile-OS constraints that decide whether the claimed no-account/open-export differentiator exists at all. It is also distinct from RES-20261116-9F2F79BA, which measures RF range/link margin rather than protocol/profile capability or platform policy.",
-  "fingerprint": "886cbaf513877354"
+  "fingerprint": "886cbaf513877354",
+  "updated_at": "2026-12-10T18:45:09+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/416"
 }
