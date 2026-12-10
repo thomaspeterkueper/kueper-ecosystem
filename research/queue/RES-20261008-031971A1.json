@@ -1,6 +1,6 @@
 {
   "id": "RES-20261008-031971A1",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-08T10:42:33+00:00",
   "source_project": "contracomology",
   "source_repository": "thomaspeterkueper/contracomology",
@@ -35,5 +35,15 @@
   "novelty_reason": "Keine früheren Forschungsthemen für dieses Projekt vorhanden. Der Beitrag ist neu, weil die Behauptung im Repository bisher keinerlei philosophische Situierung hat; die Recherche soll die vorhandenen Positionen und die verschiedenen Sinnvarianten von 'Zeit erzeugen' vergleichend herausarbeiten und so KUEPER-System-Claim, philosophische Position und empirisch prüfbare Teilaussage trennen.",
   "fingerprint": "031971a1126577c4",
   "updated_at": "2026-10-08T10:54:27+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/210"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/210",
+  "validated_at": "2026-12-10T21:08:11+00:00",
+  "validation_summary": "Der Kandidat rekonstruiert den Leitsatz „Musik ist nicht in der Zeit. Musik erzeugt Zeit.“ als philosophische These. Tragfähig ist er nur in einer werk-ontologischen/phänomenologischen bzw. ästhetisch-symbolischen Lesart (Zuckerkandl, Langer, Brelet, Clifton; partiell Ingarden); als physikalisch-kausale Zeitschöpfung ist er falsch, und die universale Formulierung ist stärker als jede belegte Autorposition. Das Repo führt den Satz unqualifiziert als Hero-Lead, als Lektion 01 und im „Zeitformen“-Lead; die Abgrenzungssektion mildert das, benennt aber keine Lesart. Ein materieller Kanonwiderspruch liegt nicht vor (Werk-/Kunstthese), daher keine Conflict-Action. Handlungsbedarf: die vorhandene kanonische Einordnung (KD:KON:N1: „Werk-Theorie; kein empirischer Befund und nicht peer-reviewed“) an der öffentlichen Formulierung sichtbar machen und den Status des konkreten Thesis-Records klären.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261210-001",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    }
+  ]
 }
