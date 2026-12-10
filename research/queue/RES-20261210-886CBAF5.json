@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261210-886CBAF5",
+  "status": "queued",
+  "created": "2026-12-10T18:35:11+00:00",
+  "source_project": "products",
+  "source_repository": "thomaspeterkueper/kueper-products",
+  "source_path": "small-products/mininode-environment-sensor.md",
+  "source_ref": "93ad84511a851e4b897563b7184c3c6e777c6ff3",
+  "source_blob_sha": "ff15f6f379d8063e6188c507286a3aff47ee5255",
+  "title": "Is account-free BLE local access and open export a real MiniNode differentiator or already commodity?",
+  "question": "Which existing standards and platform constraints — Bluetooth LE GATT profiles and LE Secure Connections, the Matter/Thread local-control model, Android/iOS background BLE and local-file access policies, and open time-series export formats — determine whether a battery-powered MiniNode can actually deliver account-free local discovery, pairing, history readout and open data export across common phones and PCs, and where is the claimed differentiator (local-first, no cloud, data sovereignty, family interoperability) already covered by commodity loggers or by the platform itself rather than by a KUEPER-specific design?",
+  "why_now": "MiniNode is the only active product candidate, and the 2026-10-18 Engineering handoff makes the differentiation hypothesis — local-first, no account, no cloud, open export, interoperable family — the gate from P0 to P2. The product file still lists that differentiation as an open question. Before P2 local-sync work and any pricing/positioning decision, the team needs to know whether the proposed advantage is real or already provided by commodity loggers and the phone/PC platform.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "H",
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Bluetooth SIG LE GATT/LE Secure Connections specifications; Matter/Thread local-control model; Android and iOS background BLE, local-network and file-access policies; open time-series export formats used by commodity data loggers.",
+  "publication_route_hint": null,
+  "project_weight": 0.9,
+  "relevance_score": 0.845,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Not a rephrasing of RES-20261116-EA7C03FA: that candidate compares backend/fabric data-model standards (SOSA/SSN, O&M, PROV, STAC, Sparkplug, Ditto/EdgeX, Kafka) for a multi-node fusion fabric. This gap is about the single-node local access layer and mobile-OS constraints that decide whether the claimed no-account/open-export differentiator exists at all. It is also distinct from RES-20261116-9F2F79BA, which measures RF range/link margin rather than protocol/profile capability or platform policy.",
+  "fingerprint": "886cbaf513877354"
+}
