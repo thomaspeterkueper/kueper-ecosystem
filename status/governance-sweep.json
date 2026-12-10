@@ -1,19 +1,43 @@
 {
-  "generated_at": "2026-12-09T20:40:35.651658+00:00",
+  "generated_at": "2026-12-10T22:27:24.275752+00:00",
   "findings": [
     {
-      "id": "cac21a257713",
+      "id": "1e303d7b5231",
       "category": "task_addressed_to_eco",
       "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-001.md"
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-002.md"
+    },
+    {
+      "id": "76b3be692769",
+      "category": "task_addressed_to_eco",
+      "severity": "info",
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261210-001.md"
+    },
+    {
+      "id": "98a35a11b5ef",
+      "category": "task_addressed_to_eco",
+      "severity": "info",
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261210-002.md"
     }
   ],
   "new_since_last_run": [
     {
-      "id": "cac21a257713",
+      "id": "1e303d7b5231",
       "category": "task_addressed_to_eco",
       "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-001.md"
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-002.md"
+    },
+    {
+      "id": "76b3be692769",
+      "category": "task_addressed_to_eco",
+      "severity": "info",
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261210-001.md"
+    },
+    {
+      "id": "98a35a11b5ef",
+      "category": "task_addressed_to_eco",
+      "severity": "info",
+      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261210-002.md"
     }
   ]
 }
