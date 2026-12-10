@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261210-7CA0400D",
+  "status": "queued",
+  "created": "2026-12-10T19:01:13+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0126-2026-DE.md",
+  "source_ref": "fc2e44f25ece1c0592d59d8922780744b5f20f0c",
+  "source_blob_sha": "ef4ef9c20faa158b55eb60664e3b7807486d814f",
+  "document_signature": "OTA-SCI-0126-2026-DE",
+  "title": "Realwelt-Audit der Mykologie- und Regolith-Anker in OTA-SCI-0126 (v0.1): die drei DOIs 10.3389/fspas.2026.1784533, 10.3389/fmicb.2022.877625 und 10.1128/aem.02065-25, die Cladosporium-sphaerospermum-Strahlungsmessung und der unbestätigte Sauerland-Kaiserling",
+  "question": "Quellengestützter Audit der als [R]/[R/H] geführten Realanker von OTA-SCI-0126-2026-DE ('Realanker und Reife'), gepinnt auf die im Workspace vorliegende v0.1 (Status ENTWURF; Frontmatter ['R','H','OFFEN']; review.last 2026-12-10, review.next 2027-06-10; Konsolidierung OTA-REQ-20261210-003 ausstehend). Das Dokument trägt seine gesamte externe Schicht auf drei DOI-Verweisen und einer regionalen Fundmeldung. (1) Bibliographische Verifikation: Prüfe, ob (a) der Review DOI 10.3389/fspas.2026.1784533 (Regolith-basierte Landwirtschaft, Nährstoffmobilisierung, Bioremediation; Frontiers) und (b) DOI 10.3389/fmicb.2022.877625 (ISS-Experiment mit Cladosporium sphaerospermum, Wachstum und Strahlungsmessung) sowie (c) DOI 10.1128/aem.02065-25 (Überleben ausgewählter Reinraumisolate unter simulierten Weltraum-/Marsstressoren, Applied and Environmental Microbiology) in dieser Form existieren – Titel, vollständige Autorschaft, Journal, Band/Artikelnummer, Publikationsdatum, Peer-Review-Status, Open-Access-Status. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zu Pilzen auf Regolith-Simulanten, Mykorrhiza/Bioremediation und Pilz-Strahlungsschutz, ohne sie stillschweigend zu substituieren. (2) Cladosporium-Behauptung: Kläre, was das ISS-Experiment tatsächlich gemessen hat – Wachstum unter Weltraumbedingungen, Melaninbildung, Strahlendosisreduktion hinter Biomasse, Kontrollexperimente – mit welcher Schichtdicke, welchem Detektor und welcher extrapolierten Schutzwirkung. Prüfe, ob das OTA 'keine validierte großskalige Abschirmung gegen das gesamte Weltraumstrahlungsfeld' und 'Melanin ist keine unbegrenzte Energiequelle' werktreu aus der Arbeit ableitet oder ob es deren Befund überzeichnet bzw. unterschätzt. (3) Regolith-Review: Prüfe, ob der Review tatsächlich Simulantenversuche von Freilandnachweisen trennt, welche Nährstoff-/Salz-/Perchlorat-/Wasserhalte-Befunde er berichtet und ob die OTA-Aussage 'Regolith ist kein fertiger Boden' sowie die Liste (Salze, Perchlorate, Metalle, Körnung, Wasserhaltevermögen) gedeckt ist. Berichte, was zur Pilz-/Mykorrhiza-Besiedlung von Regolith-Simulanten real demonstriert ist und was nur plausibel. (4) Reinraum-Isolate: Kläre, welche Isolate, welche Stressoren (UV, Perchlorat, Trockenheit, Druck, Temperatur), welcher Endpunkt (Überleben vs. Wachstum vs. Sporulation) und welche Schlussfolgerung; prüfe, ob 'nicht nachhaltige offene Marsbesiedlung' eine Aussage der Arbeit oder eine OTA-Extrapolation ist. (5) Sauerland-Kaiserling: Prüfe die gemeldete regionale Beobachtung von Amanita caesarea (Kaiserling) im Sauerland gegen Pilzkartierungs-Datenbanken (u. a. DGfM/Fundkarten, Landesdaten), die Ökologie-/Klimaansprüche der Art in Deutschland (thermophile Eichen-/Buchenwälder warmtrockener Lagen) und ob der Fundort ökologisch und arealgeographisch plausibel ist. Das OTA führt den Fall ausdrücklich als unbestätigt; prüfe, ob eine dokumentierte Fundstelle existiert und melde ausdrücklich, wenn keine vorliegt. Trenne strikt 'Art existiert in Deutschland' von 'Fund im Sauerland belegt'. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Pilze zersetzen organisches Substrat und mobilisieren Nährstoffe; Mykorrhizafunktionen sind artspezifisch; Regolith ist kein fertiger Boden; ISS-Experimente mit Pilzen sind real), die zu '[R] Quelleninhalt, Maßstab und Bezugsgröße offen' abzuschwächen sind (die konkrete Strahlungsschutzwirkung, jede Regolith-Eignungsaussage, die Reinraum-Überlebensaussage, der Sauerland-Fund), die als [H] zu führen sind (Myzelverbundmaterialien für nichtkritische Anwendungen; Speisepilze als Biomassequelle) und die [OFFEN] bleiben müssen (großskalige Abschirmung; offene Freisetzung; Eignung von Mars-Regolith). Stelle fest, dass kein kanonischer Strahlungsschutzwert, keine kanonische Substratbilanz und kein kanonischer Fundort in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die E0–E5-Ecopoiesis-Stufen und der Betriebsvertrag als Werkmodell, die Anschlüsse an OTA-TEC-0100/0038/0093/0095/0132/0126 als Autorenentscheidung, Planetary-Protection-Freigaben sowie alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "Das Dossier wurde am 2026-12-10 mit ausstehender KUE-Konsolidierung (OTA-REQ-20261210-003) angelegt. Drei der vier Realanker sind konkrete DOI-Verweise, die nie unabhängig geprüft wurden; insbesondere die Cladosporium-Strahlungsbehauptung und der als unbestätigt geführte Sauerland-Kaiserling entscheiden, ob die [R]-Schicht des Dokuments trägt oder auf '[R] Quelleninhalt offen' zurückgestuft werden muss.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Drei peer-reviewte Artikel (Frontiers-Regolith-Review 2026; Frontiers in Microbiology 2022, DOI 10.3389/fmicb.2022.877625; Applied and Environmental Microbiology 2025, DOI 10.1128/aem.02065-25) zu Pilzen auf Regolith, ISS-Cladosporium-Strahlungsexperiment und Reinraum-Isolat-Überleben sowie die reale Fundlage von Amanita caesarea in Deutschland.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.86,
+  "scores": {
+    "project_relevance": 0.86,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [
+    "RES-20261209-6597A15F"
+  ],
+  "novelty_reason": "RES-20261209-6597A15F prüft Anbaufläche, Licht- und Energiebedarf für Pflanzenproduktion in OTA-TEC-0100/OTA-SCI-0112; dieser Audit ist davon getrennt und neu: Pilz-/Mykorrhiza-Substratentwicklung, Perchlorat-/Salzaufbereitung, ISS-Strahlungsschutz durch Cladosporium und die Amanita-caesarea-Fundlage wurden in keinem früheren Topic erhoben. OTA-SCI-0126 selbst ist in der Prior-Liste nicht enthalten.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 326,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "7ca0400db44dcbad"
+}
