@@ -1,6 +1,6 @@
 {
   "id": "RES-20261008-8E2F5C8A",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-08T10:42:35+00:00",
   "source_project": "contracomology",
   "source_repository": "thomaspeterkueper/contracomology",
@@ -35,5 +35,15 @@
   "novelty_reason": "Keine früheren Forschungsthemen vorhanden. Die Recherche adressiert eine bislang offene Dimension: nicht die illustrierende Werkbeschreibung, sondern den Status der 'bidirektionalen Zeitarchitektur' im Vergleich zu bereits vollständig ausgearbeiteten hermeneutischen und narratologischen Modellen rückwirkender Sinnkonstitution.",
   "fingerprint": "8e2f5c8a1c6a6a3a",
   "updated_at": "2026-10-08T11:00:29+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/211"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/211",
+  "validated_at": "2026-12-10T21:10:12+00:00",
+  "validation_summary": "Der Kandidat vergleicht die kontrakomologische These der Rückwirkung bzw. bidirektionalen Zeitarchitektur (Lektion 04) mit hermeneutischer, phänomenologischer und narratologischer Theorie. Ergebnis: Die verstehensbezogene Lesart (das Ende verändert, wie der Anfang verstanden wird) ist breit belegt und verteidigungsfähig (Gadamer, Ricoeur, Kermode, Jauß, Freud/Laplanche); bidirektionale Zeit ist jedoch kein eigenständiges Phänomen, und eine physikalisch-ontologische Lesart ist nicht gestützt. Die Werkbeispiele (Beethoven op. 27/2, Chopin op. 52, Coltrane A Love Supreme) tragen rezeptive Rückbezüge, keine Umkehr der Werkzeit. Drei Zuordnungen sind zu präzisieren: Husserls Retention ist Mikrozeit, nicht narrative Retroaktion; Kermode ist Literatur-, nicht Musiktheorie; cumulative form stammt von Burkholder/Hepokoski. Daraus folgen eine Klärungsaufgabe für CONTRA und eine Einordnungs-/Vertiefungsaufgabe für den KG; eine Publikation müsste review-gated bleiben.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261210-002",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    }
+  ]
 }
