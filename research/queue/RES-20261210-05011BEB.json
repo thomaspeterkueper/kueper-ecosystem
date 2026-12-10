@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261210-05011BEB",
+  "status": "queued",
+  "created": "2026-12-10T19:01:13+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0125-2026-DE.md",
+  "source_ref": "fc2e44f25ece1c0592d59d8922780744b5f20f0c",
+  "source_blob_sha": "e045501b4e7c216fd415acb841bf7506cbe9f979",
+  "document_signature": "OTA-SCI-0125-2026-DE",
+  "title": "Realwelt-Audit der Gondwana-Supergebirgs- und Zirkon-Provenienzbehauptung in OTA-SCI-0125 (v0.1): EPSL 695, 120330 (2026), die Comms-Earth-Env-Begleitstudie s43247-026-04024-7, U-Pb-/Spurenelement-/O-Hf-Daten und die Kausalbehauptung Sauerstoffanstieg/Kambrische Explosion",
+  "question": "Quellengestützter Audit der als [R] geführten Realanker von OTA-SCI-0125-2026-DE ('Forschungsanker und Grenzen'), gepinnt auf die im Workspace vorliegende v0.1 (Status ENTWURF; Frontmatter ['R','H','OFFEN']; review.last 2026-12-10, review.next 2027-06-10; Konsolidierung OTA-REQ-20261210-002 ausstehend). Das Dokument trägt seinen gesamten externen Gehalt auf zwei namentlich verlinkten Arbeiten und leitet daraus die Trennung 'Messung vs. Herkunftsinferenz vs. Gebirgsrekonstruktion' ab. (1) Bibliographische Verifikation: Prüfe, ob die Arbeit „Do Himalayan-style mountains lie under the Antarctic ice: Implication for the Gondwana Supermountains, the rise of oxygen and the Cambrian explosion?“, Earth and Planetary Science Letters 695, 120330 (2026), unter der angegebenen PII S0012821X26005108 tatsächlich existiert – vollständige Autorschaft, Institutionen, Band, Artikelnummer, DOI, Publikationsdatum, Peer-Review- und Open-Access-Status. Prüfe ebenso die ergänzende Studie https://www.nature.com/articles/s43247-026-04024-7 (Communications Earth & Environment) bibliographisch und ob sie tatsächlich U-Pb-Alter, Spurenelemente und O-Hf-Isotope aus glazial erodierten Sedimenten nutzt. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zu antarktischen detritischen Zirkonen, Gondwana-Orogenese und Zirkon-Provenienz, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Messinhalt: Kläre, welche Proben (Sektor Ostantarktikas, glaziale Sedimente, Moränen, Bohrkerne), welche Zirkon-Populationen (U-Pb-Altersgruppen, Hf-Isotopie, Spurenelemente, Ti-in-Zirkon-Thermometrie) und welche Datierung tatsächlich berichtet werden; prüfe, ob die Arbeit 'Himalaya-artige' Mächtigkeit/Krümmung belegt oder aus der Zirkon-Signatur nur auf eine bedeutende Orogenese schließt. Ist 'Gondwana Supermountains' ein Begriff, den die Arbeit selbst führt, oder eine Zuschreibung des OTA? (3) Kausal- und Titelbehauptung: Prüfe, ob der Titel 'rise of oxygen and the Cambrian explosion' als Messbefund, als Arbeitshypothese oder als Autoreninterpretation zu lesen ist; berichte, was die Arbeit zur Nährstoffzufuhr, Verwitterung, Sauerstoff und tierischer Diversifizierung tatsächlich argumentiert und ob unabhängige Proxies (C-Isotope, Fe-Spezies, redoxsensitive Spurenelemente, Fossilien) gestützt werden. Prüfe ausdrücklich, ob die OTA-Abgrenzung 'keine direkte Messung damaliger Gebirgshöhe, globaler Nährstoffflüsse oder Kausalität der kambrischen Radiation' werktreu ist. (4) Zirkon-Vorbehalte: Prüfe, ob die im Dossier genannten Abhängigkeiten (Quellgestein, Erhaltung, Transport, Sampling, Gewichtung) dem Stand der Provenienzanalyse entsprechen und von den Autoren selbst benannt werden; welche Rolle spielen Zirkon-Recycling, Sediment-Recycling, Korngrößenfraktionierung und Sortierung? (5) Rezeption und Aktualität: Der Revisionsvermerk nennt die Hypothese 'neu, noch kaum rezipiert'; prüfe Zitierungen, Kommentare, Gegenbefunde und Folgearbeiten und ob die Gondwana-Supergebirgs-/Sauerstoff-Kopplung als etabliert, umstritten oder spekulativ gilt. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Existenz detritischer Zirkon-Datensätze; Zirkon-U-Pb-Alter sind reale Messgrößen; Tektonik/Verwitterung/Nährstoffe sind real gekoppelte Prozesse), die zu '[R] Quelleninhalt, Herkunftsinferenz und Bezugsgröße offen' abzuschwächen sind (die konkrete Alters-/Isotopenzuordnung, 'bedeutende Gondwana-Orogenese', jede Sauerstoff-/Kambrium-Kausalaussage), die [H] bleiben müssen (Gebirgsrekonstruktion, Nährstoff-Kausalität, Alternativeszenarien) und die [OFFEN] bleiben müssen (Höhe, globale Nährstoffflüsse, Kausalität). Stelle fest, dass keine kanonische Orogenese-Höhe, kein kanonischer Sauerstoffwert und keine kanonische Kausalaussage in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die NOXIA/SSF-Zustandsliste und die Lernmodul-Kandidaten als Autorenentscheidung, die vorgeschlagenen Übergangsraten als Werkmodell sowie OTA-SCI-0126 als eigener Prüfgegenstand (nur als bestehende Grenze zitieren).",
+  "why_now": "Das Dokument wurde am 2026-12-10 mit offener KUE-Konsolidierung (OTA-REQ-20261210-002) angelegt und trägt zwei erst 2026 erschienene, bislang nicht unabhängig geprüfte Primärarbeiten. Die gesamte [R]/[H]-Trennung des Dossiers hängt an der Frage, ob die EPSL-Arbeit Messung und Kausalthese so trennt wie das OTA behauptet; eine externe Verifikation entscheidet, ob der Dokumenttext als Realanker trägt oder auf '[R] Quelleninhalt offen' zurückgestuft werden muss.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Peer-reviewte Artikel in Earth and Planetary Science Letters 695, 120330 (2026) und Communications Earth & Environment (s43247-026-04024-7) über antarktische detritische Zirkone, Gondwana-Orogenese und die Kopplung an Sauerstoffanstieg/kambrische Radiation.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.83,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.72,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.86
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer OTA-Research-Topic behandelt OTA-SCI-0125 oder die beiden Gondwana-Zirkon-Arbeiten. Anders als die bereits auditierten TEC-/SCI-Dossiers ist hier kein Realteil nach KUE ausgelagert; die bibliographische und inhaltliche Prüfung der EPSL-/Comms-Earth-Env-Arbeiten ist vollständig neu.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 271,
+    "quality_flags": [
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "05011beb3021b939"
+}
