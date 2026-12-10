@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261210-9C767087",
+  "status": "queued",
+  "created": "2026-12-10T18:35:13+00:00",
+  "source_project": "products",
+  "source_repository": "thomaspeterkueper/kueper-products",
+  "source_path": "prototypes/gen0-mininode-environment-sensor.md",
+  "source_ref": "93ad84511a851e4b897563b7184c3c6e777c6ff3",
+  "source_blob_sha": "8e44d95b433fb22fe6cd505e2a66abe5ee1f5a08",
+  "title": "Evidence basis for a multi-year 'no data loss' and timestamp-trust claim in the MiniNode local record",
+  "question": "What do JEDEC/vendor flash retention and endurance qualification data, power-fail studies of embedded filesystems (LittleFS/SPIFFS/FAT), and quartz RTC drift/aging measurements establish about the achievable integrity of a timestamped local ring buffer in a 2×AA no-cloud logger at cold/humid field temperatures, and what test basis — accelerated retention, repeated power-cut cycling, temperature cycling, independent time reference, and a defined 'data gap' (missing sample vs. corrupt record vs. clock jump) — would make a multi-year no-data-loss claim defensible rather than an extrapolation from a 72-hour bench run?",
+  "why_now": "The P0 gate requires 72 h without unexplained data gaps or uncontrolled resets, and the device is positioned for multi-year no-cloud deployment with local ring-buffer history. The repository's Integrity-of-Observation rule requires each observation's provenance and uncertainty to be defensible, but there is no evidence basis for flash retention, power-fail atomicity or clock trust beyond a short bench run.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "H",
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "JEDEC JESD47/JESD22 and vendor flash retention/endurance qualification data; power-fail behaviour of LittleFS/SPIFFS/FAT; quartz RTC drift, aging and temperature data (NIST/industry timekeeping sources).",
+  "publication_route_hint": null,
+  "project_weight": 0.9,
+  "relevance_score": 0.8325,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.78,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Distinct from RES-20261116-9E55F11F (alkaline-cell capacity/self-discharge) and RES-20261128-F6F2B41B (SHT40 drift/calibration): those address the power source and measurement accuracy, not whether the stored observation record survives power loss, flash wear/retention and clock drift. It is also distinct from RES-20261116-EA7C03FA, which compares metadata/provenance standards, not physical data-retention qualification or timestamp trust.",
+  "fingerprint": "9c767087a5bb6699"
+}
