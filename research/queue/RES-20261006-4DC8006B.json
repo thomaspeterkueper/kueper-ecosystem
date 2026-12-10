@@ -1,6 +1,6 @@
 {
   "id": "RES-20261006-4DC8006B",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-06T10:27:23+00:00",
   "source_project": "omnizedenz",
   "source_repository": "thomaspeterkueper/omnizedenz.org",
@@ -34,5 +34,27 @@
   "novelty_reason": "Kein früherer Kandidat betrifft Interpretationsmethodik. Die Zeit-/Blockzeit-Frage und die (fehlerhafte) Pantheismus/Panentheismus-Frage behandeln metaphysische Klassifikation, nicht Hermeneutik; die Phaistos-Frage betrifft ausschließlich den realen archäologischen Unterbau. Die Klärung, ob „fluide Hermeneutik“ eine eigenständige Methode ist, ist im Repo als offen markiert und von keinem vorherigen Kandidaten beantwortet.",
   "fingerprint": "4dc8006b4d600979",
   "updated_at": "2026-10-07T10:31:26+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/206"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/206",
+  "validated_at": "2026-12-10T21:06:46+00:00",
+  "validation_summary": "Der Kandidat vergleicht die im Kanonstand vom 15.09.2026 (§6–§8) formulierte 'fluide Hermeneutik' mit etablierten Interpretationstheorien. Befund: Der Terminus ist kein etablierter Fachbegriff; die inhaltlichen Bestandteile sind weitgehend bei Gadamer, Ricoeur, Eco, Iser, Jauss, Hirsch und Betti wiederzufinden. Als projektspezifisch gelten vor allem das Vier-Ebenen-Protokoll, die Redaktionsregel §8 und die methodische Selbstbindung gegen Bestätigungszirkel. Der neuere Kanonstand vom 24.09.2026 revidiert die metaphysische Notwendigkeit des Werdens, aber nicht die hermeneutischen §§6–§8; die Prüfung betrifft daher die fortgeltenden hermeneutischen Aussagen. Die ontologische 'Symmetrie' ist als Modellprämisse zulässig und kein Kanonkonflikt. Drei konkrete Handlungen: die Lücke des Kriteriums der 'strukturellen Beziehung' schließen, Herkunft/Terminologie/Eigenanteil transparent machen und die unadressierte Spannung zu Gadamer entscheiden.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OMNI-20261210-001",
+      "target": "omnizedenz",
+      "repository": "thomaspeterkueper/omnizedenz.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OMNI-20261210-002",
+      "target": "omnizedenz",
+      "repository": "thomaspeterkueper/omnizedenz.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-FLHERM-20261210-001",
+      "target": "fluide-hermeneutik",
+      "repository": "thomaspeterkueper/fluide-hermeneutics.org"
+    }
+  ]
 }
