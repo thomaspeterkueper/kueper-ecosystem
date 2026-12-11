@@ -1,6 +1,6 @@
 {
   "id": "RES-20261010-5681C221",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-10T09:58:38+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -34,5 +34,21 @@
   "novelty_reason": "Keine der bisherigen Topics berührt Bodenbiologie, Perchlorat-Bioremediation oder pilzbasierte Ökopoiese. Die früheren Mars-Topics betrafen Geologie/Reservoir (RES-20260829-862AA763) und Teilgravitation (RES-20260914-3AD6CB18), nicht die lebende Substrat-Infrastruktur. Der Gap ist ein direkt offener TODO dieses Repos.",
   "fingerprint": "5681c221c75d19d9",
   "updated_at": "2026-10-10T10:01:53+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/214"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/214",
+  "validated_at": "2026-12-11T22:19:20+00:00",
+  "validation_summary": "Der Kandidat ist realwissenschaftlich belastbar und für die offenen NXU-Arbeiten zu Fungi/Mars-Siedlung, Living Infrastructure und Siedlungsentwicklung unmittelbar anschlussfähig, aber kein Kanonbeleg. Kern: Perchlorat (0,4–0,6 wt% im Marsboden, pH ≈ 7,7) macht ungewaschenen Regolith pflanzenuntauglich; Standard-Simulanten wie MGS-1 schließen Perchlorat/Nitrat bewusst aus, sind phosphorarm und stark alkalisch (pH > 9); P limitiert Cyanobakterien auf perchloratfreiem MGS-1; Pilztoleranz in Brines belegt keine feldskalige Detoxifikation fester Matrix; AMF sind obligat biotroph; Myzel-Biokomposite sind nicht/semi-strukturell. Das stützt die bestehende Rahmung 'kein Ein-Organismus-Boden' und 'keine Pflicht-Sukzession' und schärft sie quantitativ. Ein materieller Widerspruch zu aktuellem Kanon besteht nicht: NXU-MARS-RACE-2050-2091 §8 nennt lokale Kalorienproduktion und Regolith-Bau, ohne Rohregolith als Ackerboden zu behaupten. Die Evidenz sollte als eigene Schicht dokumentiert und von den",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261211-001",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NXU-20261211-002",
+      "target": "noxia-universe",
+      "repository": "thomaspeterkueper/noxia-universe"
+    }
+  ]
 }
