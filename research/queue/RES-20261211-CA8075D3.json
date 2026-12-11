@@ -1,0 +1,39 @@
+{
+  "id": "RES-20261211-CA8075D3",
+  "status": "queued",
+  "created": "2026-12-11T19:52:33+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/state-completeness-manifest-v0.1.md",
+  "source_ref": "2132f396138715539ab98a58240fd0d38f7407e2",
+  "source_blob_sha": "96b1f7c1e9033493cc64139705ed95138a5ecd0d",
+  "title": "Operationale Kriterien für die vier Audit-Status des State-Completeness-Manifests (MATCHED, JOINTLY_MARGINALIZED, PROVEN_IRRELEVANT, UNRESOLVED)",
+  "question": "Welche etablierten Verfahren — strukturelle und praktische Identifizierbarkeit, Observability-/Gramian-Analyse, globale Sensitivitätsanalyse (Sobol-Indizes, aktive Unterräume), Profile-Likelihood/Fisher-Information, Äquivalenz- und Nichtunterlegenheitstests (TOST, ROPE, Bayes-Faktoren für Gleichheit) sowie Invariant-Causal-Prediction- und Residual-Unabhängigkeitstests — können die vier Audit-Status aus §7 des State-Completeness-Manifests operationalisieren, mit welchen Annahmen, Schwellenwerten und Fehlermodi, und lässt sich 'PROVEN_IRRELEVANT_FOR_TESTED_DYNAMICS' für ein nichtlineares, hochdimensionales Ω überhaupt zertifizieren? Welche minimalen Präregistrierungs-, Sensitivitäts- und Fehlerratenangaben sind nötig, damit 'kein UNRESOLVED' nicht bloß eine Checklisten-Behauptung bleibt?",
+  "why_now": "Das Manifest ist die verbindliche Vorbedingung für jeden Strong-History-/Closure-Test. Die ersten beiden End-to-End-Läufe (SCM-QFT-GLOBAL-001, SCM-HYST-001) sind Negativkontrollen; der dritte (OBS-08) wird den posterior-prädiktiven Pfad P(Ω|D,M) prüfen. Core Formalization v0.2 führt Ω_A ≡_std Ω_B ein, legt aber kein Entscheidungsverfahren für die vier Audit-Status fest. Ohne dieses bleibt die zentrale Vorbedingung des Strong History Tests eine Prosa-Checkliste, und 'MATCHED' wie 'PROVEN_IRRELEVANT' sind nicht falsifizierbar.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Methodenliteratur zu struktureller/praktischer Identifizierbarkeit, globaler Sensitivitätsanalyse, Äquivalenztestung und kausaler Invarianz",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.85,
+  "relevance_score": 0.825,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.75,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [
+    "RES-20261017-941F9332",
+    "RES-20261017-9CA4DC6E"
+  ],
+  "novelty_reason": "RES-20261017-941F9332 fragt nach der eichinvarianten Definition von Ω_A ≡_std Ω_B über verschiedene Historien; RES-20261017-9CA4DC6E kalibriert die Nullverteilung und Entscheidungsregel einer Closure-Statistik Δ_cl. Keiner der beiden liefert operationale Kriterien für die vier Audit-Status pro Ω-Komponente oder für die Zertifizierung von 'PROVEN_IRRELEVANT'/'JOINTLY_MARGINALIZED' unter endlicher, hochdimensionaler Rekonstruktion. Der neue Kandidat adressiert die logisch vorgelagerte Frage der Zustandsprüfung, ohne die ≡_std-Definition oder die Δ_cl-Kalibrierung zu wiederholen.",
+  "fingerprint": "ca8075d311c8fa87"
+}
