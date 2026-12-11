@@ -105,6 +105,7 @@ Betroffene Repositories: ...
 - [ECO-ARC-0041-2026-DE – Registrierung KUEPER Research, Rolle research-coordination und Code KRES](./ECO-ARC-0041-2026-DE.md) – `accepted`
 - [ECO-ARC-0042-2026-DE – Registrierung Resonanzlinguistik (RESLING) und Chronoglyphik (CHG), Rolle research](./ECO-ARC-0042-2026-DE.md) – `accepted`
 - [ECO-ARC-0043-2026-DE – Geschützte interne Forschungsübersicht /internal/research](./ECO-ARC-0043-2026-DE.md) – `accepted`
+- [ECO-ARC-0044-2026-DE – Owner-Einträge mit Passkey-Signatur auf /internal/research](./ECO-ARC-0044-2026-DE.md) – `accepted`
 
 ## Erste mögliche Entscheidungen
 

@@ -13,6 +13,7 @@ import {
   type Decision,
   type Escalation,
 } from "./research-parse";
+import OwnerPanel, { type OwnerData, type Prefill } from "./OwnerPanel";
 
 type RequestRow = {
   id: string;
@@ -43,7 +44,7 @@ type ApiResponse = {
   decisions: Decision[];
   backlog: BacklogItem[];
   report: { name: string; text: string | null } | null;
-};
+} & OwnerData;
 
 const TOKEN_KEY = "kres-research-token";
 
@@ -103,6 +104,11 @@ export default function ResearchOverviewPage() {
   const [data, setData] = useState<ApiResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [prefill, setPrefill] = useState<Prefill>(null);
+  const answer = (title: string, refs: string) => {
+    setPrefill({ title, refs });
+    setTimeout(() => document.getElementById("eintragen")?.scrollIntoView({ behavior: "smooth" }), 50);
+  };
 
   useEffect(() => {
     const saved = typeof window !== "undefined" ? sessionStorage.getItem(TOKEN_KEY) : null;
@@ -175,7 +181,7 @@ export default function ResearchOverviewPage() {
   return (
     <main style={styles.page}>
       <header style={{ textAlign: "center", marginBottom: "1.6rem" }}>
-        <div style={styles.eyebrow}>Küper Ecosystem · Internal · Forschungskoordination v0.1</div>
+        <div style={styles.eyebrow}>Küper Ecosystem · Internal · Forschungskoordination v0.2</div>
         <h1 style={styles.h1}>KUEPER Research</h1>
         <p style={styles.sub}>
           {data ? <>Stand {formatBerlin(data.generated_at)} · nächster Koordinatorlauf {nextRunLabel(now)} · Antragsliste vom {formatBerlin(data.requests_updated_at)}</> : loading ? "Lade …" : ""}
@@ -198,17 +204,39 @@ export default function ResearchOverviewPage() {
           <Section title="Wartet auf dich" count={data.waiting_prs.length + waitingRequests.length}>
             {data.waiting_prs.length === 0 && waitingRequests.length === 0 && <p style={styles.muted}>Nichts offen.</p>}
             {data.waiting_prs.map((p) => (
-              <a key={p.url} href={p.url} target="_blank" rel="noreferrer" style={styles.card}>
+              <div key={p.url} style={styles.card}>
                 <div style={styles.cardMeta}>PR · {p.repo.split("/").pop()} #{p.number}{p.draft ? " · Entwurf" : ""} · seit {formatBerlin(p.created_at)}</div>
-                <div style={styles.cardTitle}>{p.title}</div>
-              </a>
+                <a href={p.url} target="_blank" rel="noreferrer" style={{ ...styles.cardTitle, display: "block", textDecoration: "none" }}>{p.title}</a>
+                <button type="button" style={styles.answer} onClick={() => answer(p.title, `${p.repo.split("/").pop()} PR #${p.number}`)}>Entscheidung eintragen</button>
+              </div>
             ))}
             {waitingRequests.map(({ r }) => (
-              <a key={r.id} href={r.url ?? undefined} target="_blank" rel="noreferrer" style={styles.card}>
+              <div key={r.id} style={styles.card}>
                 <div style={styles.cardMeta}>Antrag geparkt · {r.id} · {r.target}</div>
-                <div style={styles.cardTitle}>{r.title}</div>
+                <a href={r.url ?? undefined} target="_blank" rel="noreferrer" style={{ ...styles.cardTitle, display: "block", textDecoration: "none" }}>{r.title}</a>
                 {r.notes && <div style={styles.cardText}><Md text={r.notes} /></div>}
-              </a>
+                <button type="button" style={styles.answer} onClick={() => answer(`Antwort zu ${r.id}`, r.id)}>Antwort eintragen</button>
+              </div>
+            ))}
+          </Section>
+
+          <section id="eintragen" style={styles.section}>
+            <h2 style={styles.h2}>Eintragen</h2>
+            <OwnerPanel data={data} token={token} reload={() => token && load(token)} prefill={prefill} />
+          </section>
+
+          <Section title="Freigaben" count={data.releases.effective.length}>
+            {data.releases.effective.length === 0 && <p style={styles.muted}>Noch keine Freigabeanträge. Ohne Datensatz gilt: keine Freigabe.</p>}
+            {data.releases.effective.map((e) => (
+              <div key={e.request_ids.join("|")} style={{ ...styles.row, borderLeftColor: e.status === "erteilt" ? "#7fae7f" : e.status === "beantragt" ? "#cba25f" : "#687385", marginBottom: "0.5rem" }}>
+                <div style={styles.rowHead}>
+                  <span style={styles.badge}>{e.target}</span>
+                  <span style={styles.badge}>{e.purpose}</span>
+                  <span style={{ ...styles.badge, background: "#1b2430" }}>{e.status}</span>
+                  <span style={styles.rowAge}>{e.decision_id ?? e.request_ids[e.request_ids.length - 1]}</span>
+                </div>
+                <div style={styles.rowTitle}>{e.artifact} <span style={styles.muted}>@ {e.hash.slice(0, 12)}</span></div>
+              </div>
             ))}
           </Section>
 
@@ -315,4 +343,5 @@ const styles: Record<string, CSSProperties> = {
   backlogRow: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.6rem", padding: "0.35rem 0", borderTop: "1px solid #151d28", fontSize: "0.8rem" },
   backlogId: { fontFamily: "Lato, sans-serif", fontWeight: 700, color: "#cba25f", width: 34 },
   backlogState: { fontFamily: "Lato, sans-serif", fontSize: "0.7rem", color: "#9aa3b2" },
+  answer: { marginTop: "0.5rem", background: "#111925", border: "1px solid #cba25f", color: "#cba25f", padding: "0.3rem 0.7rem", borderRadius: "2px", fontFamily: "Lato, sans-serif", fontSize: "0.7rem", cursor: "pointer" },
 };
