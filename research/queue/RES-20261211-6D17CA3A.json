@@ -1,0 +1,34 @@
+{
+  "id": "RES-20261211-6D17CA3A",
+  "status": "queued",
+  "created": "2026-12-11T19:52:36+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/avi-noxia-executable-interface-v0.1.md",
+  "source_ref": "2132f396138715539ab98a58240fd0d38f7407e2",
+  "source_blob_sha": "ed491c76f52e413b2791d7ee0b4a7132acd877e7",
+  "title": "Maschinenlesbare Experiment-/Provenienzstandards für den AVI→NOXIA-Interface-Vertrag",
+  "question": "Welche etablierten maschinenlesbaren Experiment-, Provenienz- und Evidenzstatus-Standards — etwa RO-Crate, W3C PROV/PROV-OWL, IVOA Provenance, signac, MLflow, OpenLineage, FAIR-Metadaten und Croissant — können die Felder des AVI→NOXIA-Interface-Vertrags abbilden (Hypothese/Modell-ID und Version, Baseline, Priors, Anfangs-/Randbedingungen, numerische Methode/Auflösung, Seed, vorhergesagte Observable, Pass-/Fail-Kriterien, Modellklasse BASELINE/AVI-CANDIDATE/PHENOMENOLOGICAL/FICTIONAL, Evidenzgrenze), ohne Weltzustand, simulierte Beobachtung, Agentenüberzeugung und empirische Evidenz zu vermischen? Welche Referenzimplementierungen und Cross-Projekt-Handoff-Muster existieren, und wo sind die Standards für diesen Anwendungsfall zu grob oder ungeeignet?",
+  "why_now": "Der Interface-Vertrag nennt als nächsten Implementierungsschritt explizit ein maschinenlesbares Experiment-Manifest. Der Ökosystem-Handoff AVI→NOXIA→Knowledge Graph verlangt, dass Modellklasse, Provenienz und Evidenzstatus maschinenlesbar und über Projekte hinweg wiederverwendbar bleiben. Ohne Standardwahl entstehen ad-hoc-Formate, die die State-Completeness- und Evidenzfelder nicht tragen können.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "RO-Crate, W3C PROV, IVOA Provenance, signac, MLflow, OpenLineage, FAIR-/Croissant-Metadatenstandards",
+  "publication_route_hint": null,
+  "project_weight": 0.85,
+  "relevance_score": 0.7875,
+  "scores": {
+    "project_relevance": 0.7,
+    "cross_project_reuse": 0.95,
+    "uncertainty": 0.6,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Kandidat betrifft Experiment-/Provenienz-Metadatenstandards oder den AVI→NOXIA-Handoff. Die bisherigen Kandidaten sind empirisch, statistisch oder theoretisch; dieser Kandidat adressiert die technische Interoperabilität und Wiederverwendbarkeit der Evidenz- und Zustandsfelder.",
+  "fingerprint": "6d17ca3aa144b075"
+}
