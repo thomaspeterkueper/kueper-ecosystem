@@ -1,6 +1,6 @@
 {
   "id": "RES-20261118-E60FEFA7",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-18T12:00:17+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -31,5 +31,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "This is not the caramelization question: the caramel audit concerns thermal degradation of sugars, while this asks about protein denaturation, hydrolytic cleavage of collagen to gelatin, and physical gelation in meat. The red-wine audit touches protein denaturation only as a stain-setting mechanism on textiles, not collagen kinetics or meat tenderness. No prior candidate resolves these thresholds.",
-  "fingerprint": "e60fefa757cf4d49"
+  "fingerprint": "e60fefa757cf4d49",
+  "updated_at": "2026-12-11T20:09:37+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/424"
 }
