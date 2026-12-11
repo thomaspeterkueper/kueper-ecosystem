@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261211-B3A815CA",
+  "status": "queued",
+  "created": "2026-12-11T19:52:35+00:00",
+  "source_project": "avi-modell",
+  "source_repository": "thomaspeterkueper/avi-modell",
+  "source_path": "docs/qft-response-gate-v0.1.md",
+  "source_ref": "2132f396138715539ab98a58240fd0d38f7407e2",
+  "source_blob_sha": "e93c44dc96e06ca8ef256e485e58687ed63dfed4",
+  "title": "Belastbarkeit und Größenordnung der QFT-Referenz 'globaler Kontext → lokale Detektorresponse'",
+  "question": "Welche peer-reviewten Rechnungen und Experimente belegen, dass globale Topologie, Randbedingungen oder kompakte Identifikationen die lokale Unruh-DeWitt-Übergangsrate ändern, während lokale klassische Geometrie, Detektormikrophysik, Trajektorie und Schaltfunktion identisch sind? Welche Größenordnung hat der Effekt für realistische Detektorparameter, und tragen die im QFT Response Gate zitierten Arbeiten (Langlois 2006; Chiou 2016; Smith & Mann 2016; Cong et al. 2020; Wilkinson & Louko 2025; Kajuri & Siddh 2026, Preprint) die Behauptung tatsächlich? Welche No-Go-, Backreaction-, Zustandspräparations- und Mikrokausalitätsvorbehalte verkleinern den QFT+GR-Nullmodellraum, und bleibt nach deren Berücksichtigung ein nicht-zirkulärer Residualraum für eine AVI-spezifische Response?",
+  "why_now": "SCM-QFT-GLOBAL-001 verwendet den globalen QFT-Kontext als ersten End-to-End-Negativkontrolllauf des State-Completeness-Manifests. O2/global-context ist auf HOLD, aber das Nullmodell muss quantitativ belastbar sein, bevor irgendein Residualclaim geprüft wird. Das Gate stützt sich auf mehrere nicht unabhängig verifizierte Zitate und einen ausdrücklich nicht peer-reviewten Preprint; die Größenordnung des Effekts und die Idealvoraussetzung 'lokale klassische Geometrie identisch' sind im Repo nicht dokumentiert.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "avi-theoretical-cosmology",
+  "claim_classes": [
+    "R",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Unruh-DeWitt-Detektorresponse in topologisch nichttrivialen/kompakten Raumzeiten; Casimir- und Randbedingungseffekte",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.85,
+  "relevance_score": 0.7125,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.5,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Kandidat prüft die QFT-Detektorresponse-Literatur, ihre Größenordnung oder die Idealvoraussetzung lokaler Geometriegleichheit. Die bisherigen Kandidaten betreffen Operatorselektion, Markov-Embedding, Historienzustände und kosmologische Datenprodukte, nicht den global-zu-lokal-Nullkanal des QFT Response Gate.",
+  "fingerprint": "b3a815caa508c770"
+}
