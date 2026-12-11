@@ -37,6 +37,13 @@ class GithubTests(unittest.TestCase):
         self.assertEqual(ch.evaluate_github("T", 401, None, NOW, 14).status, ch.ERROR)
         self.assertEqual(ch.evaluate_github("T", 403, None, NOW, 14).status, ch.ERROR)
 
+    def test_403_names_the_checked_repository(self):
+        r = ch.evaluate_github("T", 403, None, NOW, 14,
+                               repo="thomaspeterkueper/kueper-knowledge-graph")
+        self.assertEqual(r.status, ch.ERROR)
+        self.assertIn("kueper-knowledge-graph", r.detail)
+        self.assertNotIn("kueper-ecosystem", r.detail)
+
     def test_no_answer_is_unknown_not_ok(self):
         self.assertEqual(ch.evaluate_github("T", None, None, NOW, 14).status, ch.UNKNOWN)
 
@@ -85,6 +92,25 @@ class RunAndAlertTests(unittest.TestCase):
         req.assert_not_called()
         self.assertTrue(all(r.status == ch.MISSING for r in results))
         self.assertFalse(ch.has_problem(results))
+        self.assertIn("KUEPER_KG_READ_TOKEN", {r.name for r in results})
+
+    def test_kg_read_token_is_checked_against_the_kg_repository(self):
+        calls = []
+
+        def fake(url, headers, timeout=20):
+            calls.append((url, headers))
+            return 200, {}, b""
+
+        with mock.patch.object(ch, "_request", side_effect=fake):
+            results = ch.run_checks({"KUEPER_KG_READ_TOKEN": "ghp_KGGEHEIM"}, NOW)
+
+        kg = [r for r in results if r.name == "KUEPER_KG_READ_TOKEN"]
+        self.assertEqual(len(kg), 1)
+        self.assertEqual(kg[0].status, ch.OK)
+        self.assertEqual([url for url, _ in calls],
+                         ["https://api.github.com/repos/thomaspeterkueper/kueper-knowledge-graph"])
+        self.assertEqual(calls[0][1]["Authorization"], "Bearer ghp_KGGEHEIM")
+        self.assertNotIn("ghp_KGGEHEIM", repr(results))
 
     def test_secret_values_never_in_output_or_alert(self):
         secret = "ghp_SUPERGEHEIM123"
