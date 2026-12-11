@@ -14,7 +14,7 @@
     "en",
     "de"
   ],
-  "evidence_profile": "science",
+  "evidence_profile": "standards-technical",
   "claim_classes": [
     "R"
   ],
@@ -31,5 +31,6 @@
   },
   "related_research_ids": [],
   "novelty_reason": "No previous topic addresses regulatory conformity. The nearest, RES-20261116-EA7C03FA, compares data-model standards for a distributed fabric, not EU product law or the test evidence needed for CE marking. This gap is the missing compliance baseline for the only active hardware candidate.",
-  "fingerprint": "deb951364b36e8ab"
+  "fingerprint": "deb951364b36e8ab",
+  "evidence_profile_note": "Lauf 2 (Claude, 11.12.2026): von science auf standards-technical umgestellt – die Frage zielt auf EU-Richtlinien und harmonisierte Normen (EN 300 328, EN 301 489, EN 62479/EN 50663, EN IEC 63000), die im Profil science nicht als starke Quelle zählen (vgl. RES-20261116-EA7C03FA)."
 }
