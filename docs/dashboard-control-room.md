@@ -37,7 +37,7 @@ Die Trace-API läuft ausschließlich serverseitig. Für den Zugriff auf die Cont
 
 ## Interne Forschungsübersicht
 
-`/internal/research` (ECO-ARC-0043) zeigt für Thomas, was in der Forschungskoordination auf ihn wartet: offene PRs mit „wartet auf Thomas“, geparkte KRES-Anträge, alle KRES-Anträge mit live abgelesenem Status und Eskalationsstufe, den letzten Laufbericht, den Backlog und das Entscheidungsprotokoll aus `kueper-research`. Die Ansicht ist nur lesend; Zugang über den internen Zugangscode (`INTERNAL_ACCESS_TOKEN`) wie bei der Universe-Timeline, GitHub-Zugriff nur serverseitig.
+`/internal/research` (ECO-ARC-0043) zeigt für Thomas, was in der Forschungskoordination auf ihn wartet: offene PRs mit „wartet auf Thomas“, geparkte KRES-Anträge, alle KRES-Anträge mit live abgelesenem Status und Eskalationsstufe, den letzten Laufbericht, den Backlog und das Entscheidungsprotokoll aus `kueper-research`. Zugang über den internen Zugangscode (`INTERNAL_ACCESS_TOKEN`) wie bei der Universe-Timeline, GitHub-Zugriff nur serverseitig. Seit ECO-ARC-0044 kann Thomas dort Entscheidungen, Freigabeanträge, Freigaben und Widerrufe eintragen; gültig sind Owner-Einträge nur mit seiner Passkey-Signatur (Prüfregeln: `kueper-research/docs/RELEASE-REGISTER.md` §6).
 
 ## Weitere Ausbaustufen
 

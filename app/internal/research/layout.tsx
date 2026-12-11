@@ -26,7 +26,7 @@ export default function ResearchLayout({ children }: { children: ReactNode }) {
           textAlign: 'center',
         }}
       >
-        Nur lesende Ansicht · Quelle kueper-research und Zielrepos · keine Freigaben über diese Seite
+        Intern · Quelle kueper-research und Zielrepos · Entscheidungen und Freigaben gelten nur mit Passkey-Signatur von Thomas
       </div>
       {children}
     </>

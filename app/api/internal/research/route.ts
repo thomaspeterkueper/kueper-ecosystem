@@ -4,6 +4,8 @@ import {
   parseBacklog,
   parseDecisions,
 } from "../../../internal/research/research-parse";
+import { effectiveReleases, type ReleaseRequest } from "../../../internal/research/owner-shared";
+import { verifyOwnerEvidence, type OwnerKey } from "./owner-verify";
 
 // Server-only. Interne Forschungsübersicht (ECO-ARC-0043).
 // Consumer, keine Source of Truth: liest research/requests.json, docs/DECISIONS.md,
@@ -121,6 +123,54 @@ export async function GET(req: NextRequest) {
     };
   });
 
+  // Owner-Schlüssel und Freigaberegister (ECO-ARC-0044).
+  const readDir = async (dir: string): Promise<Json[]> => {
+    const r = await gh(`/repos/${KRES}/contents/${dir}`, token);
+    if (r.status !== 200 || !Array.isArray(r.data)) return [];
+    const files = r.data.filter((f: Json) => String(f.name).endsWith(".json"));
+    const out = await Promise.all(files.map((f: Json) => fileText(KRES, `${dir}/${f.name}`, token)));
+    return out.flatMap((x) => {
+      if (!x.text) return [];
+      try {
+        return [JSON.parse(x.text)];
+      } catch {
+        warnings.push(`${dir}: ungültiges JSON`);
+        return [];
+      }
+    });
+  };
+  const keysFile = await fileText(KRES, "research/releases/owner-keys.json", token);
+  let ownerKeys: OwnerKey[] = [];
+  if (keysFile.text) {
+    try {
+      ownerKeys = JSON.parse(keysFile.text).keys ?? [];
+    } catch {
+      warnings.push("owner-keys.json ist kein gültiges JSON.");
+    }
+  }
+  const [relRequests, relDecisions, relRevocations, ownerDecisions] = await Promise.all([
+    readDir("research/releases/requests"),
+    readDir("research/releases/decisions"),
+    readDir("research/releases/revocations"),
+    readDir("research/decisions"),
+  ]);
+  const check = (rec: Json) => {
+    const v = verifyOwnerEvidence(rec?.signed_payload, rec?.owner_evidence, ownerKeys);
+    return v.ok ? { valid: true, key_id: v.key.key_id } : { valid: false, reason: v.reason };
+  };
+  const decisionsChecked = relDecisions.map((d) => ({ ...d, check: check(d) }));
+  const revocationsChecked = relRevocations.map((d) => ({ ...d, check: check(d) }));
+  const ownerDecisionsChecked = ownerDecisions.map((d) => ({ id: d.id, title: d?.signed_payload?.title, check: check(d) }));
+  for (const d of [...decisionsChecked, ...revocationsChecked, ...ownerDecisionsChecked]) {
+    if (!d.check.valid) warnings.push(`${d.id}: Signatur ungültig (${(d.check as Json).reason}) – zählt nicht.`);
+  }
+  const releases = effectiveReleases(
+    relRequests as ReleaseRequest[],
+    decisionsChecked.filter((d) => d.check.valid),
+    revocationsChecked.filter((d) => d.check.valid),
+    new Date()
+  );
+
   // Jüngster Laufbericht.
   let report: { name: string; text: string | null } | null = null;
   if (reportsDir.status === 200 && Array.isArray(reportsDir.data)) {
@@ -146,7 +196,7 @@ export async function GET(req: NextRequest) {
     generated_at: new Date().toISOString(),
     source: KRES,
     canonical: false,
-    note: "Ansicht aus kueper-research und den Zielrepos. Keine eigene Datenhaltung, keine Freigaben.",
+    note: "Ansicht aus kueper-research und den Zielrepos. Keine eigene Datenhaltung; Owner-Einträge gelten nur mit gültiger Passkey-Signatur.",
     warnings,
     requests_updated_at: requestsUpdated,
     requests: requestsOut,
@@ -154,5 +204,13 @@ export async function GET(req: NextRequest) {
     decisions: decisionsFile.text ? parseDecisions(decisionsFile.text) : [],
     backlog: backlogFile.text ? parseBacklog(backlogFile.text) : [],
     report,
+    owner_keys: ownerKeys.map((k) => ({ key_id: k.key_id, label: k.label, status: k.status, credential_id: k.credential_id, rp_id: k.rp_id, origin: k.origin, added_at: k.added_at, confirmed_by: k.confirmed_by ?? null })),
+    releases: {
+      requests: relRequests,
+      decisions: decisionsChecked,
+      revocations: revocationsChecked,
+      effective: releases,
+    },
+    owner_decisions: ownerDecisionsChecked,
   });
 }
