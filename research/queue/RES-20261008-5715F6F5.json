@@ -1,6 +1,6 @@
 {
   "id": "RES-20261008-5715F6F5",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-08T10:42:34+00:00",
   "source_project": "contracomology",
   "source_repository": "thomaspeterkueper/contracomology",
@@ -35,5 +35,21 @@
   "novelty_reason": "Keine früheren Forschungsthemen vorhanden. Die Frage zielt nicht auf eine bloße Bestätigung der Taxonomie, sondern auf die bislang in keiner Datei beantwortete Abgrenzung: Welche Zeitformen sind Neuschöpfungen, welche sind Übersetzungen vorhandener Begriffe, und welche impliziten musikontologischen Annahmen trägt die Zuordnung von Werken zu Zeitformen.",
   "fingerprint": "5715f6f5e0dfcc34",
   "updated_at": "2026-10-09T10:46:58+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/212"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/212",
+  "validated_at": "2026-12-11T22:12:20+00:00",
+  "validation_summary": "Der Kandidat vergleicht die neun kontrakomologischen Zeitformen mit etablierten Typologien musikalischer Temporalität (Kramer, Stockhausen, Cage, Eco, Adorno, Brelet, Berger, Carter, Reich, Husserl). Ergebnis: Sechs Formen sind weitgehend Duplikationen bestehender Kategorien; eigenständig sind nur die Resonanzzeit, die volitionale 'Aufrecht erhaltene Gegenwart' und die rezeptionsseitige Fassung struktureller Gleichzeitigkeit (Carter). Die starke These, die Begriffe entstünden 'aus dem Hören der Werke – nicht aus einer Theorie', ist theorielastig und in dieser Form nicht haltbar; zudem steht 'Kontrakomologie klassifiziert nicht zuerst' in Spannung zur faktischen Neun-Formen-Taxonomie, die in den Lektionen 03/06 und der Systemmatrix vorausgesetzt wird. Kein harter Widerspruch, aber konkreter Attributions- und Klärungsbedarf im Zeitformen-Systemtext und in der Didaktik. Eine KUE-SCI-Publikation ist nur mit expliziter Zuordnung, Isolation der drei Beiträge und methodologischer Selbstqualif",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261211-001",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261211-002",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    }
+  ]
 }
