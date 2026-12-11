@@ -35,6 +35,10 @@ Der Trace ist rein beobachtend und führt keine zweite State Machine ein.
 
 Die Trace-API läuft ausschließlich serverseitig. Für den Zugriff auf die Control-Plane wird `SUPABASE_SERVICE_ROLE_KEY` oder alternativ `SUPABASE_SECRET_KEY` als Server-Environment-Variable verwendet. Der Schlüssel darf niemals als `NEXT_PUBLIC_*` exponiert werden. Fehlt die Konfiguration, bleibt das Dashboard funktionsfähig und zeigt für die Trace-Seite einen klaren GitHub-only-Fallback.
 
+## Interne Forschungsübersicht
+
+`/internal/research` (ECO-ARC-0043) zeigt für Thomas, was in der Forschungskoordination auf ihn wartet: offene PRs mit „wartet auf Thomas“, geparkte KRES-Anträge, alle KRES-Anträge mit live abgelesenem Status und Eskalationsstufe, den letzten Laufbericht, den Backlog und das Entscheidungsprotokoll aus `kueper-research`. Die Ansicht ist nur lesend; Zugang über den internen Zugangscode (`INTERNAL_ACCESS_TOKEN`) wie bei der Universe-Timeline, GitHub-Zugriff nur serverseitig.
+
 ## Weitere Ausbaustufen
 
 Später können Scheduler-Runs, Provider-/Modell-Routing, Merge-Gates und detaillierte Review-Ereignisse ergänzt werden. Auch diese Erweiterungen sollen vorhandene operative Daten visualisieren und keine parallele Request-Logik etablieren.
