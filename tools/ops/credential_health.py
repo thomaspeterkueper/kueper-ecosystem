@@ -9,6 +9,9 @@ niemals Werte. Nur stdlib.
 
 Umgebungsvariablen (fehlende werden als ``missing`` gemeldet, nicht als Fehler):
     KUEPER_BOT_TOKEN, KUEPER_WORKFLOW_TOKEN   GitHub-PATs
+    KUEPER_KG_READ_TOKEN                      GitHub-PAT für kueper-knowledge-graph;
+                                              liegt in Vercel (kueper.com), der
+                                              GitHub-Spiegel hier ist optional
     DEEPSEEK_API_KEY                          DeepSeek
     AI_GATEWAY_API_KEY                        Vercel AI Gateway
     SUPABASE_URL + SUPABASE_SECRET_KEY        Supabase
@@ -74,13 +77,14 @@ def parse_github_expiration(header: str | None) -> datetime | None:
 
 
 def evaluate_github(name: str, status_code: int | None, expiration_header: str | None,
-                    now: datetime, warn_days: int) -> Result:
+                    now: datetime, warn_days: int,
+                    repo: str = "kueper-ecosystem") -> Result:
     if status_code is None:
         return Result(name, UNKNOWN, "keine Antwort von GitHub")
     if status_code == 401:
         return Result(name, ERROR, "401 – Token ungültig oder abgelaufen")
     if status_code == 403:
-        return Result(name, ERROR, "403 – Token ohne Zugriff auf kueper-ecosystem")
+        return Result(name, ERROR, f"403 – Token ohne Zugriff auf {repo}")
     if status_code != 200:
         return Result(name, UNKNOWN, f"HTTP {status_code}")
     expires = parse_github_expiration(expiration_header)
@@ -216,20 +220,33 @@ def _header(headers: dict[str, str], key: str) -> str | None:
     return None
 
 
+def _github_repo_result(name: str, token: str | None, repo: str, now: datetime,
+                        warn_days: int, missing_detail: str = "nicht gesetzt") -> Result:
+    if not token:
+        return Result(name, MISSING, missing_detail)
+    status, headers, _ = _request(
+        f"https://api.github.com/repos/{repo}",
+        {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+    )
+    return evaluate_github(name, status,
+                           _header(headers, "github-authentication-token-expiration"),
+                           now, warn_days, repo=repo)
+
+
 def run_checks(env: dict[str, str], now: datetime) -> list[Result]:
     warn_days = int(env.get("KUEPER_CREDENTIAL_WARN_DAYS", "14"))
     results: list[Result] = []
 
     for name in ("KUEPER_BOT_TOKEN", "KUEPER_WORKFLOW_TOKEN"):
-        token = env.get(name)
-        if not token:
-            results.append(Result(name, MISSING, "nicht gesetzt"))
-            continue
-        status, headers, _ = _request(
-            "https://api.github.com/repos/thomaspeterkueper/kueper-ecosystem",
-            {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
-        )
-        results.append(evaluate_github(name, status, _header(headers, "github-authentication-token-expiration"), now, warn_days))
+        results.append(_github_repo_result(
+            name, env.get(name), "thomaspeterkueper/kueper-ecosystem", now, warn_days))
+
+    # Vercel-Secret für den kueper.com-Build; als GitHub-Secret optional gespiegelt,
+    # damit ein ablaufendes Token vor dem nächsten roten Deployment auffällt.
+    results.append(_github_repo_result(
+        "KUEPER_KG_READ_TOKEN", env.get("KUEPER_KG_READ_TOKEN"),
+        "thomaspeterkueper/kueper-knowledge-graph", now, warn_days,
+        missing_detail="nicht gesetzt (Vercel-Secret kueper.com; GitHub-Spiegel optional)"))
 
     key = env.get("DEEPSEEK_API_KEY")
     if key:
