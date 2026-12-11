@@ -7538,7 +7538,8 @@
         "title": "OTA-FND-0010-CORRECTIONS-v1.1.md",
         "folder": "OTA (alt, bis Okt. 2026)/FND",
         "status": "nurDrive",
-        "checkedAt": "2026-11-24"
+        "checkedAt": "2026-11-24",
+        "beschreibung": "Änderungsprotokoll (09.01.2026) zu einem „OTA-FND-0010-2025-DE“ über Sehnsucht (Scheibe/Baltes, sechs Kernmerkmale). Ein solches Dokument gibt es auf GitHub nicht (FND-0010 ist dort „Das χ-Feld als Präkursor-Theorie“). Im Zweifel liegen gelassen, kein Request – Thomas klärt, wo das Sehnsucht-Dokument liegt."
       },
       "1PxTg9YjhN4t4LS1yMOdk3FABpO5BpkM5": {
         "title": "OTA-FND-0017-NACHTRAG-2026-DE.md",
@@ -7673,13 +7674,15 @@
         "title": "LIES MICH – Liv Dawn heißt jetzt Liv Mhira (2026-11-20).md",
         "folder": "OTA (alt, bis Okt. 2026)/FND",
         "status": "hinweis",
-        "checkedAt": "2026-11-25"
+        "checkedAt": "2026-11-25",
+        "beschreibung": "Hinweisdatei von Thomas für den Drive-Ordner (Umbenennung Liv Dawn → Liv Mhira); maßgeblich in OTA-BIO-0023 v1.2. Bleibt liegen, kein Request."
       },
       "1D-leyym8dFC5zSnBlH-kK0N01yDeNdz6": {
         "title": "OTA-TEC-0002-2095-DE-framework.docx",
         "folder": "OTA (alt, bis Okt. 2026)/TEC",
         "status": "nurDrive",
-        "checkedAt": "2026-11-25"
+        "checkedAt": "2026-11-25",
+        "beschreibung": "Gerüst FPD-Handbuch (Frequency-Plasma-Deposition, v3.1 Framework), Kapitel fast nur Platzhalter; echter Inhalt nur KN-0.1/0.2 und Referenzliste. Kein Gegenstück; als Gerüst kein Request – Thomas entscheidet."
       },
       "1EPcLxhH3rJlMIcLIrjpEjZzVKnFpT3Bo": {
         "title": "OTA-TEC-0026-2091-DE-v1.1-FINAL.docx",
@@ -7703,19 +7706,22 @@
         "title": "OTA-TEC-0025-2091-DE-v2.1.docx",
         "folder": "OTA (alt, bis Okt. 2026)/TEC",
         "status": "imZweifel",
-        "checkedAt": "2026-11-25"
+        "checkedAt": "2026-11-25",
+        "beschreibung": "Bis auf Namenskorrektur „Kaelen Voss → Kaelen Asa Shiro“ (bewusst nicht übernommen, EXT-ECO-OTA-20261104-001) vollständig auf GitHub (v2.0)."
       },
       "14cO6_n3QBprwDztypSuppPta0_bgXoSw": {
         "title": "OTA-TEC-0025-2091-DE-v2.1 (1).docx",
         "folder": "OTA (alt, bis Okt. 2026)/TEC",
         "status": "imZweifel",
-        "checkedAt": "2026-11-25"
+        "checkedAt": "2026-11-25",
+        "beschreibung": "Kopie von OTA-TEC-0025-2091-DE-v2.1.docx; siehe dort."
       },
       "1AwPEYdwAWUeKPlU7I_lSLG4_cBmLVkff": {
         "title": "OTA-TEC-0023-2089-DE-v1_1.docx",
         "folder": "OTA (alt, bis Okt. 2026)/TEC",
         "status": "imZweifel",
-        "checkedAt": "2026-11-25"
+        "checkedAt": "2026-11-25",
+        "beschreibung": "Fassungen auseinandergelaufen: nur hier 802 m → 864 m mit Noctis-Resonanz 864 Hz, Kammer-Typentabelle, 12 Relaisstationen, 72-Hz-Tabelle, KN-3.1; im Repo 802/864 m gemischt – Thomas entscheidet die kanonischen Werte (ca. 60–65 % Abdeckung)."
       },
       "1iIchomtMBjVW1ddHPJH6XWT-K2riKPvJ": {
         "title": "OTA-TEC-0019-2091-DE.docx",
@@ -7882,7 +7888,8 @@
         "title": "LIES MICH – Liv Dawn heißt jetzt Liv Mhira (2026-11-20).md",
         "folder": "OTA (alt, bis Okt. 2026)/CUL",
         "status": "hinweis",
-        "checkedAt": "2026-11-26"
+        "checkedAt": "2026-11-26",
+        "beschreibung": "Zweite Hinweisdatei von Thomas (wie 1boiIKbE… in FND): Umbenennung Liv Dawn → Liv Mhira. Bleibt liegen, kein Request."
       },
       "1SLwNgkCHV82Qjh1gBfPm-NC4zZIBRi_G": {
         "title": "OTA-TEC-0001-2196-DE (2).docx",
@@ -8058,13 +8065,17 @@
         "title": "kue-sci-0195-2026-de.md",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
-        "checkedAt": "2026-11-27"
+        "checkedAt": "2026-11-27",
+        "beschreibung": "Essay-Arbeitsfassung 0.2 (17.10.2026) „Gold – ein Element, viele Geschichten“; GitHub KUE-SCI-0195 ist inzwischen v0.5 mit anderem Titel und Inhalt, Essaytext nirgends auf GitHub.",
+        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261127-001.md"
       },
       "1C4no13_Kdju1w_LaCORml02q4SvX83Sv": {
         "title": "kue-sci-0195-2026-de.md",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
-        "checkedAt": "2026-11-27"
+        "checkedAt": "2026-11-27",
+        "beschreibung": "Vorstufe 0.1 desselben Gold-Essays (in 0.2 aufgegangen); nicht auf GitHub.",
+        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261127-001.md"
       },
       "1mHBTwcaE9VIAd33CqhsYGVAiFOL8SDsY": {
         "title": "OTA-SCI-0106-2026-DE.md",
@@ -8470,35 +8481,40 @@
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
         "fundstelle": "bleibt in Drive (Aufbewahrungsregel artifact-retention.md)",
-        "checkedAt": "2026-12-01"
+        "checkedAt": "2026-12-01",
+        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #130, Stand 52bf7cb/Merge 18df6bd; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-3.md)"
       },
       "1m_FeFTtUcFGN-db6XnN9YEw4P_Yr3EGk": {
         "title": "2026-09-25_PR129_epistemic-quality-after-encoding-batch-2.zip",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
         "fundstelle": "bleibt in Drive (Aufbewahrungsregel artifact-retention.md)",
-        "checkedAt": "2026-12-01"
+        "checkedAt": "2026-12-01",
+        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. Enthält nur epistemic-quality.generated.json (CI-Artefakt ota-epistemic-quality nach PR #129, Stand d184e4f/Merge 986c809, generatedAt 25.09.2026: 297 Dokumente, Epistemik-Kennzahlen je Dokument). Diese Datei wurde nie committet (in keiner Repo-Historie); nur reproduzierbar aus Commit d184e4f via scripts/analyze-epistemic-metadata.mjs. Laut docs/artifact-retention.md ist Drive bewusst das Langzeitarchiv für solche Meilenstein-Snapshots."
       },
       "1wE95Mx3kh82UzEQKbeQ14LwgDjG2EJFc": {
         "title": "2026-09-25_PR129_archive-quality-after-encoding-batch-2.zip",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
         "fundstelle": "bleibt in Drive (Aufbewahrungsregel artifact-retention.md)",
-        "checkedAt": "2026-12-01"
+        "checkedAt": "2026-12-01",
+        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #129, Stand d184e4f/Merge 986c809; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-2.md)"
       },
       "1f_l6_bzfBCLemymgTK68yk_176nYHSv0": {
         "title": "2026-09-25_PR128_epistemic-quality-after-encoding-batch-1.zip",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
         "fundstelle": "bleibt in Drive (Aufbewahrungsregel artifact-retention.md)",
-        "checkedAt": "2026-12-01"
+        "checkedAt": "2026-12-01",
+        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. Enthält nur epistemic-quality.generated.json (CI-Artefakt ota-epistemic-quality nach PR #128, Stand 7e39b06/Merge e195282, generatedAt 25.09.2026: 297 Dokumente, Epistemik-Kennzahlen je Dokument). Diese Datei wurde nie committet (in keiner Repo-Historie); nur reproduzierbar aus Commit 7e39b06 via scripts/analyze-epistemic-metadata.mjs. Laut docs/artifact-retention.md ist Drive bewusst das Langzeitarchiv für solche Meilenstein-Snapshots."
       },
       "1i9u0Q0Pg2ZqgtfuzOOg3dBpX33t_dPPl": {
         "title": "2026-09-25_PR128_archive-quality-after-encoding-batch-1.zip",
         "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
         "status": "nurDrive",
         "fundstelle": "bleibt in Drive (Aufbewahrungsregel artifact-retention.md)",
-        "checkedAt": "2026-12-01"
+        "checkedAt": "2026-12-01",
+        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #128, Stand 7e39b06/Merge e195282; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-1.md)"
       },
       "1yBT2lgAzOrOHgYQohzaZPTgHf6aFpXkw": {
         "title": "OTA-SCI-0034-2026-DE.md",
@@ -10364,218 +10380,390 @@
         "status": "doppelt",
         "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0047-2026-DE.md (Dateigröße byte-gleich mit Blob e667b3dd9d)",
         "checkedAt": "2026-12-11"
+      },
+      "19ZqS7RPHM-6nWn2GIxg04vjb_UHq7p2w": {
+        "title": "KUE-GEO-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0243-2026-de.md (KUE-SCI-0243-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1pJDWp3l0ALpQxtrxSdSs-2mNJgRBbzwd": {
+        "title": "KUE-MAT-0002-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0240-2026-de.md (KUE-SCI-0240-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "13Jxj0pXn40fLXS9x6ytqQPjonxDvlbOG": {
+        "title": "KUE-PHY-0002-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0239-2026-de.md (KUE-SCI-0239-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1hESDBp_rnedQsZLkp7Kp-39TQp9TAauO": {
+        "title": "KUE-HIS-0002-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/his/kue-his-0006-2026-de.md (KUE-HIS-0006-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1aDOW7Ei7JS7txhTu7wF6lc9kS-NHM5s5": {
+        "title": "KUE-PHY-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0238-2026-de.md (KUE-SCI-0238-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1cOhA8mAggAIHiTn_U2CbbeCeHRa2shk-": {
+        "title": "KUE-HIS-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/his/kue-his-0007-2026-de.md (KUE-HIS-0007-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1e43ZUMPGZKFjm3sxd-LtGLxaeMbHMDVg": {
+        "title": "KUE-MAT-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0237-2026-de.md (KUE-SCI-0237-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1yBYOTYacF-cxyzF2VXVIY6vYuTp1kO_1": {
+        "title": "KUE-CHE-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0244-2026-de.md (KUE-SCI-0244-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1aHoqSceuElKK-UrjxH_zvDIFA14EpIri": {
+        "title": "KUE-AST-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0241-2026-de.md (KUE-SCI-0241-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1bMXz0DNvDM61Aw_68oWR6l_3wL1pas-K": {
+        "title": "KUE-BIO-0001-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0245-2026-de.md (KUE-SCI-0245-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1hUnllpcRAFZ3CtAYCvJQNAlPuIDyh2SW": {
+        "title": "KUE-AST-0002-2026-DE.md",
+        "folder": "files (alt, KUE-Kopien Juni 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0242-2026-de.md (KUE-SCI-0242-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1fYNyRWLis9QX8aWmDVDF_igMjvVy5iyo": {
+        "title": "KUE-MAT-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0237-2026-de.md (KUE-SCI-0237-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1qMom8V96Nj0Io3-WrOa7g3QVEY-RQAMX": {
+        "title": "KUE-PHY-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0238-2026-de.md (KUE-SCI-0238-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "14g1aP6x7nSzNRICEvc3m0rcyh87v38tO": {
+        "title": "KUE-PHY-0002-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0239-2026-de.md (KUE-SCI-0239-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1IWb3beykYl7UtE0Ubby9kLyqwvL-P3qP": {
+        "title": "KUE-MAT-0002-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0240-2026-de.md (KUE-SCI-0240-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1-zbHEeSMFKrSzjJjy5H2hMZexA5ZsS8V": {
+        "title": "KUE-AST-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0241-2026-de.md (KUE-SCI-0241-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1jIJ3e-9O6ABYXddqS1her6G_azAiomq1": {
+        "title": "KUE-AST-0002-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0242-2026-de.md (KUE-SCI-0242-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "16zZ6X6wvrAcqhXPLGlpJE4pmv1ZG-88p": {
+        "title": "KUE-HIS-0002-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/his/kue-his-0006-2026-de.md (KUE-HIS-0006-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1p02qJuzsFg7eoZ0XyOUsiHOUfF8DI6SL": {
+        "title": "KUE-HIS-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/his/kue-his-0007-2026-de.md (KUE-HIS-0007-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1BZ5S5szn59E5Jke1MtTloioJN6bnLD6a": {
+        "title": "KUE-GEO-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0243-2026-de.md (KUE-SCI-0243-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1MlLePGRPljZGy2sHDh5Hn1K_dMEbUKTS": {
+        "title": "KUE-CHE-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0244-2026-de.md (KUE-SCI-0244-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1JoXsrQgdzmsRTS-PPtCdGfPmqB3kjrt3": {
+        "title": "KUE-BIO-0001-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0245-2026-de.md (KUE-SCI-0245-2026-DE, Entwurf)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261029-001.md",
+        "entscheidung": "Drive-Fassung als Entwurf in GitHub übernommen (KUE-Grundsatzregel „Drive-Altbestand in kueper.com“, 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1EqPdzcjj-ZdZLt0Fn1KPcEXRsBg5iqJ4": {
+        "title": "OTA_TEC_INSTANZSCHEMA_v1_0.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/docs/ota-tec-instance-schema.md (Repo-Fassung 1.0.1)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261029-001.md",
+        "entscheidung": "Drive-Fassung in GitHub übernommen (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "12StEuDx5KbyDpWp9qz-8tf38uGDY-rYw": {
+        "title": "OTA_TEC_OBJEKT_DOSSIER_SCHEMA_v1_5_FREEZE.md",
+        "folder": "OTA (alt, bis Okt. 2026)",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/docs/ota-tec-object-dossier-schema-v1.5.md (Repo-Fassung 1.5.1)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261030-001.md",
+        "entscheidung": "Drive-Fassung in GitHub übernommen (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1IIu0PFoulmccP0eDaWsPAxUxzVIh48kd": {
+        "title": "KUE-SCI-0183-2026-DE.md",
+        "folder": "OTA (alt, bis Okt. 2026)/KUE",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0216-2026-de.md (KUE-SCI-0216-2026-DE v1.2, neue Signatur wegen Kollision mit KUE-SCI-0183)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261030-001.md",
+        "entscheidung": "Drive-Fassungen v1.0/v1.1 in GitHub übernommen (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1kl84_K8HO_SFRnmlkUoEMNFLA3WYUKZz": {
+        "title": "KUE-SCI-0183-2026-DE-v1_1.md",
+        "folder": "OTA (alt, bis Okt. 2026)/KUE",
+        "status": "übernommen",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0216-2026-de.md (KUE-SCI-0216-2026-DE v1.2, neue Signatur wegen Kollision mit KUE-SCI-0183)",
+        "checkedAt": "2026-12-11",
+        "request": "kueper.com/external-tasks/done/EXT-ECO-KUE-20261030-001.md",
+        "entscheidung": "Drive-Fassungen v1.0/v1.1 in GitHub übernommen (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1X9VmXBDVfJ_v19B6pY3_LQpAjXxB6CHJ": {
+        "title": "OTA-KARTE-0003-Baumeister-Netzwerk.md",
+        "folder": "OTA (alt, bis Okt. 2026)/KARTE",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-KARTE-0003-Baumeister-Netzwerk-DE.md (am 31.10.2026 repariert, keine Mojibake-Folgen mehr)",
+        "checkedAt": "2026-12-11",
+        "entscheidung": "Reparaturvorlage nicht mehr nötig; inhaltlich doppelt",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1v0V_W8k92l6a0IKyX40DukqlXf8OInnk": {
+        "title": "OTA-KARTE-0001-Gehirn-Epochen (1).md",
+        "folder": "OTA (alt, bis Okt. 2026)/KARTE",
+        "status": "doppelt",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-KARTE-0001-Gehirn-Epochen.md (am 31.10.2026 repariert, keine Mojibake-Folgen mehr)",
+        "checkedAt": "2026-12-11",
+        "entscheidung": "Reparaturvorlage nicht mehr nötig; inhaltlich doppelt",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1j6pz7icXIh_4axu-ARonD6EQDPk2St-R": {
+        "title": "OTA-RED-0018-2091-DE (1).docx",
+        "folder": "OTA (alt, bis Okt. 2026)/RED",
+        "status": "variante",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-RED-0020-2091-DE.md, Abschnitt II (Testprotokoll); OTA-RED-0018-2091-DE.md auf GitHub ist ein anderes Dokument",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261103-002.md",
+        "entscheidung": "GitHub-Fassung gültig; Drive-Entwurf als frühe Variante mit Link vermerkt (Drive-Regel 23.11.2026)",
+        "hinweis": "Das GitHub-Dokument OTA-RED-0018-2091-DE.md ist inhaltlich ein anderes ('STUFE-OMEGA – Auditive Kontamination', Grenzwert 21.500 Hz). Das 72-Hz-Testprotokoll steht auf GitHub in OTA-RED-0020-2091-DE.md, Abschnitt II, aber mit abweichender Skala (Stufen nach Reaktion auf 72 Hz statt nach Hörgrenze). Wahrscheinlich ein überholter früher Entwurf mit abweichendem Kanon; die Hz-Stufentabelle und die Unit-7-Meldung gibt es so auf GitHub nicht.",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1fGvqHzkb7ADTvwxIz_taBi3QVWzOmgjj": {
+        "title": "OTA-RED-0017-2091-DE (1).docx",
+        "folder": "OTA (alt, bis Okt. 2026)/RED",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-RED-0017-2091-DE.md (v1.1, Zahlenkorrektur übernommen)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261103-002.md",
+        "entscheidung": "Drive-Fassung in GitHub übernommen (Drive-Regel 23.11.2026)",
+        "hinweis": "Auf GitHub (overtime-archive.org/src/content/documents/OTA-RED-0017-2091-DE.md) liegt nur die ältere v1.0 mit den verworfenen Zahlen (150 → 146; 42/58/46). Die Fälle A–D und die Musteranalyse sind gleich. Dafür hat GitHub v1.0 Inhalte, die in Drive v1.1 fehlen (KN-01-Zusatz zu Vater Marek, KN-02, andere Verwandte Dokumente). Nicht mehr Inhalt, aber die Kanonkorrektur v1.1 fehlt auf GitHub. Vor dem Löschen sollte sie nach GitHub übernommen werden.",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1qdPOz8PIjsKPJyaq_i8fGSyW1RwfEirP": {
+        "title": "OTA-FND-0022-2026-DE-v1_0.md",
+        "folder": "OTA (alt, bis Okt. 2026)/FND",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0028-2026-DE.md (Formelbibliothek aus Drive-v2.1, ältere Fassung darin enthalten)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261107-001.md",
+        "entscheidung": "ältere Drive-Fassung in der übernommenen Fassung enthalten (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1Y7X5lJV_6JVabGMLrnNZzCX7EJCCKbQz": {
+        "title": "OTA-FND-0022-2026-DE-v2_0.md",
+        "folder": "OTA (alt, bis Okt. 2026)/FND",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0028-2026-DE.md (Formelbibliothek aus Drive-v2.1, ältere Fassung darin enthalten)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261107-001.md",
+        "entscheidung": "ältere Drive-Fassung in der übernommenen Fassung enthalten (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1bnVWwDsnDGGd6kSuxXOfU_xNM7-2AbLX": {
+        "title": "OTA-FND-0022-2026-DE-v2_0_1.md",
+        "folder": "OTA (alt, bis Okt. 2026)/FND",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0028-2026-DE.md (Formelbibliothek aus Drive-v2.1, ältere Fassung darin enthalten)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261107-001.md",
+        "entscheidung": "ältere Drive-Fassung in der übernommenen Fassung enthalten (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1X95h5yJQGwFJAAOfdprSHOQJcauiOQ7y": {
+        "title": "OTA-FND-0025-2026-DE-v1_0.md",
+        "folder": "OTA (alt, bis Okt. 2026)/FND",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0036-2026-DE.md (aus Drive-v1.1, v1.0 darin enthalten)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261107-001.md",
+        "entscheidung": "ältere Drive-Fassung in der übernommenen Fassung enthalten (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1MHZE0uMFhGtvQQjLDL-6V7yWXz9CyfIo": {
+        "title": "OTA-FND-0026-2026-DE-v1_0.md",
+        "folder": "OTA (alt, bis Okt. 2026)/FND",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-FND-0037-2026-DE.md (aus Drive-v1.1, v1.0 darin enthalten)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261107-001.md",
+        "entscheidung": "ältere Drive-Fassung in der übernommenen Fassung enthalten (Drive-Regel 23.11.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1oXkMicRHwSlUcwEStq0IpDwJIJ2L1TqX": {
+        "title": "OTA-SCI-0045-2026-DE-v1_1 (1).docx",
+        "folder": "OTA (alt, bis Okt. 2026)/SCI",
+        "status": "übernommen",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0045-2026-DE.md (v1.6, Hana-Ra-Änderungen eingearbeitet)",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261108-001.md",
+        "entscheidung": "Drive-Fassung in GitHub übernommen (Thomas-Entscheidung 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1l7LcondS21o9OOwyqJc3Kz9T5Xx72mIP": {
+        "title": "OTA-SCI-0045-2026-DE-v1_1.docx",
+        "folder": "OTA (alt, bis Okt. 2026)/SCI",
+        "status": "variante",
+        "fundstelle": "overtime-archive.org/src/content/documents/OTA-SCI-0045-2026-DE.md (v1.6); Zwischenfassung, Teilmenge derselben Änderung, nur historisch",
+        "checkedAt": "2026-12-11",
+        "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261108-001.md",
+        "entscheidung": "nicht übernommen, in der übernommenen Fassung enthalten (Thomas-Entscheidung 02.12.2026)",
+        "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
       }
     },
     "onlyInDrive": [
-      {
-        "fileId": "19ZqS7RPHM-6nWn2GIxg04vjb_UHq7p2w",
-        "title": "KUE-GEO-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Atmosphären – Erde, Mars, Venus im Vergleich: Foundation Node v1.0 (24.06.2026): Vergleich der Atmosphären von Erde, Mars, Venus inkl. Mars-Terraforming-Konzepte.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1pJDWp3l0ALpQxtrxSdSs-2mNJgRBbzwd",
-        "title": "KUE-MAT-0002-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Orbitalmechanik – Grundlagen der Himmelsmechanik: Foundation Node v1.0: Zweikörperproblem, Keplerelemente, Δv/Tsiolkovsky, Hohmann, Lagrange-Punkte, Flyby, Störungen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "13Jxj0pXn40fLXS9x6ytqQPjonxDvlbOG",
-        "title": "KUE-PHY-0002-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Gravitation – von Newton zu Einstein: Foundation Node v1.0: Newtonsche Gravitation, Kepler, ART, Zeitdilatation/GPS, Skalen, offene Fragen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1hESDBp_rnedQsZLkp7Kp-39TQp9TAauO",
-        "title": "KUE-HIS-0002-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Frühe Zivilisationen – Entstehung, Strukturen, Kollaps: Überblick v1.0: Neolithische Revolution, frühe Stadtstaaten, Spätbronzezeit-Kollaps, Achsenzeit, Rom bis 500 CE.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1aDOW7Ei7JS7txhTu7wF6lc9kS-NHM5s5",
-        "title": "KUE-PHY-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Energie – Grundlagen und Erhaltungsprinzipien: Foundation Node v1.0: Energieformen, Erhaltungssatz, Noether, Wirkungsgrade, E=mc², Energieskalen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1cOhA8mAggAIHiTn_U2CbbeCeHRa2shk-",
-        "title": "KUE-HIS-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Geschichte der Naturwissenschaften – Überblick: Überblick v1.0: Wissenschaftsgeschichte von ionischer Naturphilosophie bis Molekularbiologie.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1e43ZUMPGZKFjm3sxd-LtGLxaeMbHMDVg",
-        "title": "KUE-MAT-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Vektoren und lineare Algebra – Grundlagen: Foundation Node v1.0: Vektoren, Skalar-/Kreuzprodukt, Matrizen, Eigenwerte, Koordinatensysteme, Gradient/Divergenz/Rotation.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1yBYOTYacF-cxyzF2VXVIY6vYuTp1kO_1",
-        "title": "KUE-CHE-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Wasser – Chemie, Physik und Vorkommen im Sonnensystem: Foundation Node v1.0: Molekülstruktur, Anomalien, Phasendiagramm, Wasser auf Mars/Ceres/Europa/Enceladus, Wasser und Leben.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1aHoqSceuElKK-UrjxH_zvDIFA14EpIri",
-        "title": "KUE-AST-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Das Sonnensystem – Aufbau, Entstehung, Objekte: Überblick v1.0: Sonne, Planeten, Asteroidengürtel, TNOs, Entstehung, Detailprofile Mars und Ceres, habitable Zone.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1bMXz0DNvDM61Aw_68oWR6l_3wL1pas-K",
-        "title": "KUE-BIO-0001-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Evolution – Mechanismen und Evidenz: Foundation Node v1.0: Selektion, Mutation, Drift, Genfluss, Evidenz, Zeitskalen, Epigenetik, neutrale Theorie, Astrobiologie.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1hUnllpcRAFZ3CtAYCvJQNAlPuIDyh2SW",
-        "title": "KUE-AST-0002-2026-DE.md",
-        "folder": "files (alt, KUE-Kopien Juni 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Raumfahrtgeschichte und aktuelle Missionen: Überblick v1.0: Raumfahrtmeilensteine, Marsmissionen (MOXIE), Antriebe, Lebenserhaltung, Marskolonisation, Weltraumrecht.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md",
-        "hinweis": "identische Kopie der gleichnamigen Datei in „OTA (alt, bis Okt. 2026)“"
-      },
-      {
-        "fileId": "1fYNyRWLis9QX8aWmDVDF_igMjvVy5iyo",
-        "title": "KUE-MAT-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Vektoren und lineare Algebra – Grundlagen: Foundation Node v1.0: Vektoren, Skalar-/Kreuzprodukt, Matrizen, Eigenwerte, Koordinatensysteme, Gradient/Divergenz/Rotation.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1qMom8V96Nj0Io3-WrOa7g3QVEY-RQAMX",
-        "title": "KUE-PHY-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Energie – Grundlagen und Erhaltungsprinzipien: Foundation Node v1.0: Energieformen, Erhaltungssatz, Noether, Wirkungsgrade, E=mc², Energieskalen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "14g1aP6x7nSzNRICEvc3m0rcyh87v38tO",
-        "title": "KUE-PHY-0002-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Gravitation – von Newton zu Einstein: Foundation Node v1.0: Newtonsche Gravitation, Kepler, ART, Zeitdilatation/GPS, Skalen, offene Fragen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1IWb3beykYl7UtE0Ubby9kLyqwvL-P3qP",
-        "title": "KUE-MAT-0002-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Orbitalmechanik – Grundlagen der Himmelsmechanik: Foundation Node v1.0: Zweikörperproblem, Keplerelemente, Δv/Tsiolkovsky, Hohmann, Lagrange-Punkte, Flyby, Störungen.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1-zbHEeSMFKrSzjJjy5H2hMZexA5ZsS8V",
-        "title": "KUE-AST-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Das Sonnensystem – Aufbau, Entstehung, Objekte: Überblick v1.0: Sonne, Planeten, Asteroidengürtel, TNOs, Entstehung, Detailprofile Mars und Ceres, habitable Zone.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1jIJ3e-9O6ABYXddqS1her6G_azAiomq1",
-        "title": "KUE-AST-0002-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Raumfahrtgeschichte und aktuelle Missionen: Überblick v1.0: Raumfahrtmeilensteine, Marsmissionen (MOXIE), Antriebe, Lebenserhaltung, Marskolonisation, Weltraumrecht.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "16zZ6X6wvrAcqhXPLGlpJE4pmv1ZG-88p",
-        "title": "KUE-HIS-0002-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Frühe Zivilisationen – Entstehung, Strukturen, Kollaps: Überblick v1.0: Neolithische Revolution, frühe Stadtstaaten, Spätbronzezeit-Kollaps, Achsenzeit, Rom bis 500 CE.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1p02qJuzsFg7eoZ0XyOUsiHOUfF8DI6SL",
-        "title": "KUE-HIS-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Geschichte der Naturwissenschaften – Überblick: Überblick v1.0: Wissenschaftsgeschichte von ionischer Naturphilosophie bis Molekularbiologie.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1BZ5S5szn59E5Jke1MtTloioJN6bnLD6a",
-        "title": "KUE-GEO-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Atmosphären – Erde, Mars, Venus im Vergleich: Foundation Node v1.0 (24.06.2026): Vergleich der Atmosphären von Erde, Mars, Venus inkl. Mars-Terraforming-Konzepte.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1MlLePGRPljZGy2sHDh5Hn1K_dMEbUKTS",
-        "title": "KUE-CHE-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Wasser – Chemie, Physik und Vorkommen im Sonnensystem: Foundation Node v1.0: Molekülstruktur, Anomalien, Phasendiagramm, Wasser auf Mars/Ceres/Europa/Enceladus, Wasser und Leben.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
-      {
-        "fileId": "1JoXsrQgdzmsRTS-PPtCdGfPmqB3kjrt3",
-        "title": "KUE-BIO-0001-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Evolution – Mechanismen und Evidenz: Foundation Node v1.0: Selektion, Mutation, Drift, Genfluss, Evidenz, Zeitskalen, Epigenetik, neutrale Theorie, Astrobiologie.",
-        "checkedAt": "2026-10-29",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261029-001.md"
-      },
       {
         "fileId": "1VLaJbXx_-tbZQlT7yLsGN1dtogyalNE3",
         "title": "OTA_TEC_KOMPONENTENSCHEMA_v1_0_VORSCHLAG.md",
@@ -10586,15 +10774,6 @@
         "hinweis": "Auf GitHub gibt es eine neuere, überarbeitete Fassung (zusätzliche [R]/[H]/[F]-Regeln, Testfall OTA-TEC-0085). Dort fehlen aber das YAML-Metadaten-Template, die Erläuterungen zu jedem der 14 Punkte und der Anlass-Absatz (CYGNUS-Evidenzaudit). Inhaltlich also nicht vollständig deckungsgleich; höchstens das YAML-Template und die Erläuterungen zu den 14 Punkten ergänzen, falls gewünscht."
       },
       {
-        "fileId": "1EqPdzcjj-ZdZLt0Fn1KPcEXRsBg5iqJ4",
-        "title": "OTA_TEC_INSTANZSCHEMA_v1_0.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "OTA-TEC-Instanzschema v1.0: 12-Punkte-Struktur und Grundregeln für Instanzreferenzen (Typ vs. Exemplar), Ausgangsfall VEX-47/Vex.",
-        "checkedAt": "2026-10-29",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261029-001.md"
-      },
-      {
         "fileId": "1Jx_FnCPBHnZQdFofNtIsjLe6OefBM-Nq",
         "title": "ERKENNTNISNOTIZ_Hexenteich_Nummernkollision.md",
         "folder": "OTA (alt, bis Okt. 2026)",
@@ -10602,15 +10781,6 @@
         "beschreibung": "Arbeitsnotiz vom 30.08.2026 zur Nummernkollision der Hexenteich-Nebendokumente (Hör-Stein, Splitterlupe, Mishkenaz) mit NOXIA-Rover/VEX-47.",
         "checkedAt": "2026-10-29",
         "hinweis": "Anliegen erledigt (OTA-TEC-0123/0124/0125-MULTI), Prozessnotiz – kein Request"
-      },
-      {
-        "fileId": "12StEuDx5KbyDpWp9qz-8tf38uGDY-rYw",
-        "title": "OTA_TEC_OBJEKT_DOSSIER_SCHEMA_v1_5_FREEZE.md",
-        "folder": "OTA (alt, bis Okt. 2026)",
-        "status": "nurDrive",
-        "beschreibung": "Deutsches 22-Punkte-Objekt-Dossier-Schema v1.5 (FROZEN), auf das sich mehrere TEC-Dossiers berufen, das aber selbst nicht auf GitHub liegt.",
-        "checkedAt": "2026-10-30",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261030-001.md"
       },
       {
         "fileId": "1zhRSGAH9UjFKb70Yy_9uSG6nEY-PA4d-",
@@ -10629,24 +10799,6 @@
         "beschreibung": "Konzeptdokument „Zeit“ (Neurologie, Phänomenologie, Kultur, KI) für Baumeister-Universum/Mishkenaz-Projekt; nicht eindeutig OTA/KUE, daher kein Request.",
         "checkedAt": "2026-10-30",
         "request": null
-      },
-      {
-        "fileId": "1IIu0PFoulmccP0eDaWsPAxUxzVIh48kd",
-        "title": "KUE-SCI-0183-2026-DE.md",
-        "folder": "OTA (alt, bis Okt. 2026)/KUE",
-        "status": "nurDrive",
-        "beschreibung": "KUE-Text v1.0 „Gravasterne: Die Formationsfrage gelöst“ (Jampolski & Rezzolla 2026); vollständig in der Drive-v1.1 enthalten, nicht auf GitHub.",
-        "checkedAt": "2026-10-30",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261030-001.md"
-      },
-      {
-        "fileId": "1kl84_K8HO_SFRnmlkUoEMNFLA3WYUKZz",
-        "title": "KUE-SCI-0183-2026-DE-v1_1.md",
-        "folder": "OTA (alt, bis Okt. 2026)/KUE",
-        "status": "nurDrive",
-        "beschreibung": "KUE-Text v1.1 zu Gravastern-Bildung mit Nachtrag S301/Lense-Thirring; Signatur auf GitHub anderweitig (Goldhydride) vergeben.",
-        "checkedAt": "2026-10-30",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261030-001.md"
       },
       {
         "fileId": "103pjxbPOy40pib8WI-f7kShd5hl6W0T2",
@@ -10685,24 +10837,6 @@
         "request": null
       },
       {
-        "fileId": "1X9VmXBDVfJ_v19B6pY3_LQpAjXxB6CHJ",
-        "title": "OTA-KARTE-0003-Baumeister-Netzwerk.md",
-        "folder": "OTA (alt, bis Okt. 2026)/KARTE",
-        "status": "unklar",
-        "beschreibung": "inhaltlich doppelt, aber sauberes UTF-8 – Vorlage zur Reparatur der Mojibake-Datei auf GitHub; erst danach nach _Kann weg",
-        "checkedAt": "2026-10-31",
-        "request": null
-      },
-      {
-        "fileId": "1v0V_W8k92l6a0IKyX40DukqlXf8OInnk",
-        "title": "OTA-KARTE-0001-Gehirn-Epochen (1).md",
-        "folder": "OTA (alt, bis Okt. 2026)/KARTE",
-        "status": "unklar",
-        "beschreibung": "inhaltlich doppelt, aber sauberes UTF-8 – Reparaturvorlage für die GitHub-Datei",
-        "checkedAt": "2026-10-31",
-        "request": null
-      },
-      {
         "fileId": "1GIL1xhaL77a36D9jrnbjLCKoY82rzdf3",
         "title": "OTA-ORG-0005-2090-DE-updated.docx",
         "folder": "OTA (alt, bis Okt. 2026)/ORG",
@@ -10713,209 +10847,12 @@
         "hinweis": "Wahrscheinlich Zwischenstand von OTA-ORG-0005-2090-DE (GitHub vorhanden); vor Verschieben einmal in Word öffnen und gegen overtime-archive.org/src/content/documents/OTA-ORG-0005-2090-DE.md prüfen. Danach kann der Ordner ORG nach „_Kann weg“."
       },
       {
-        "fileId": "1j6pz7icXIh_4axu-ARonD6EQDPk2St-R",
-        "title": "OTA-RED-0018-2091-DE (1).docx",
-        "folder": "OTA (alt, bis Okt. 2026)/RED",
-        "status": "unklar",
-        "beschreibung": "Kurzes klassifiziertes '72-Hz-Testprotokoll' (v1.0): Screening der Exchange-Teilnehmer mit einer Stufenskala 0–5 nach Hörgrenze (unter 18 kHz bis über 22 kHz, Stufe 5 meldet an Unit-7). Der Test nutzt einen 72-Hz-Grundton mit Obertönen bis 24 kHz und begründet ihn mit 72 = 12 × 6.",
-        "checkedAt": "2026-11-03",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261103-002.md",
-        "hinweis": "Das GitHub-Dokument OTA-RED-0018-2091-DE.md ist inhaltlich ein anderes ('STUFE-OMEGA – Auditive Kontamination', Grenzwert 21.500 Hz). Das 72-Hz-Testprotokoll steht auf GitHub in OTA-RED-0020-2091-DE.md, Abschnitt II, aber mit abweichender Skala (Stufen nach Reaktion auf 72 Hz statt nach Hörgrenze). Wahrscheinlich ein überholter früher Entwurf mit abweichendem Kanon; die Hz-Stufentabelle und die Unit-7-Meldung gibt es so auf GitHub nicht."
-      },
-      {
-        "fileId": "1fGvqHzkb7ADTvwxIz_taBi3QVWzOmgjj",
-        "title": "OTA-RED-0017-2091-DE (1).docx",
-        "folder": "OTA (alt, bis Okt. 2026)/RED",
-        "status": "nurDrive",
-        "beschreibung": "'Die vier Ausfälle': Untersuchungsbericht zu vier aus dem SSEP 2091 entfernten, frequenz-sensitiven Mars-Kindern. Die Drive-Datei ist v1.1 (korrigiert, 2025-12-31) mit an FND-0007 angepassten Teilnehmerzahlen (34 Nominierte → 30 Teilnehmer, 15+15; Phase-1-Aufschlüsselung Erde 8 / Mond 4 / Stationen 3) und einem anders gefassten Abschnitt IV ('34 Nominierte, 30 Teilnehmer, 4 Rückzüge').",
-        "checkedAt": "2026-11-03",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261103-002.md",
-        "hinweis": "Auf GitHub (overtime-archive.org/src/content/documents/OTA-RED-0017-2091-DE.md) liegt nur die ältere v1.0 mit den verworfenen Zahlen (150 → 146; 42/58/46). Die Fälle A–D und die Musteranalyse sind gleich. Dafür hat GitHub v1.0 Inhalte, die in Drive v1.1 fehlen (KN-01-Zusatz zu Vater Marek, KN-02, andere Verwandte Dokumente). Nicht mehr Inhalt, aber die Kanonkorrektur v1.1 fehlt auf GitHub. Vor dem Löschen sollte sie nach GitHub übernommen werden."
-      },
-      {
-        "fileId": "1qdPOz8PIjsKPJyaq_i8fGSyW1RwfEirP",
-        "title": "OTA-FND-0022-2026-DE-v1_0.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Omnizedenz-Formelbibliothek für Sun-Ethik v1.0 (Essay-Format). Signatur auf GitHub = Gandhaka; FND-0027 verweist auf „FND-0028 (ausständig)“.",
-        "checkedAt": "2026-11-07",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261107-001.md"
-      },
-      {
-        "fileId": "1Y7X5lJV_6JVabGMLrnNZzCX7EJCCKbQz",
-        "title": "OTA-FND-0022-2026-DE-v2_0.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Omnizedenz-Formelbibliothek v2.0 (Rebuild: Typsystem, Pakete A–J, Conformance Tests). Nicht auf GitHub.",
-        "checkedAt": "2026-11-07",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261107-001.md"
-      },
-      {
-        "fileId": "1bnVWwDsnDGGd6kSuxXOfU_xNM7-2AbLX",
-        "title": "OTA-FND-0022-2026-DE-v2_0_1.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Omnizedenz-Formelbibliothek v2.0.1. Nicht auf GitHub.",
-        "checkedAt": "2026-11-07",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261107-001.md"
-      },
-      {
-        "fileId": "1X95h5yJQGwFJAAOfdprSHOQJcauiOQ7y",
-        "title": "OTA-FND-0025-2026-DE-v1_0.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Vor-Mishkenaz-Phase: die Erinnerung an die Uralten v1.0. Signatur auf GitHub = Resonanzartefakte (bekannte Kollision, EXT-BW-OTA-20260830-001).",
-        "checkedAt": "2026-11-07",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261107-001.md"
-      },
-      {
-        "fileId": "1MHZE0uMFhGtvQQjLDL-6V7yWXz9CyfIo",
-        "title": "OTA-FND-0026-2026-DE-v1_0.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Werk-Physik der Zeitreise v1.0. Signatur auf GitHub = Persistente Materie.",
-        "checkedAt": "2026-11-07",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261107-001.md"
-      },
-      {
-        "fileId": "1oXkMicRHwSlUcwEStq0IpDwJIJ2L1TqX",
-        "title": "OTA-SCI-0045-2026-DE-v1_1 (1).docx",
-        "folder": "OTA (alt, bis Okt. 2026)/SCI",
-        "status": "nurDrive",
-        "beschreibung": "v1.1 mit Umbenennung Minari Park → Hana Ra (DIS), NALGAE-Bezug; GitHub v1.2 noch auf Minari-Stand.",
-        "checkedAt": "2026-11-08",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261108-001.md"
-      },
-      {
-        "fileId": "1l7LcondS21o9OOwyqJc3Kz9T5Xx72mIP",
-        "title": "OTA-SCI-0045-2026-DE-v1_1.docx",
-        "folder": "OTA (alt, bis Okt. 2026)/SCI",
-        "status": "unklar",
-        "beschreibung": "Halbfertige Zwischenfassung der Hana-Ra-Änderung, Teilmenge von 1oXkMicR…; nur historisch.",
-        "checkedAt": "2026-11-08",
-        "request": "overtime-archive.org/external-tasks/open/EXT-ECO-OTA-20261108-001.md"
-      },
-      {
         "fileId": "139TXTcYjqS2FDA-wORGvNXuiyfl1l1vp",
         "title": "OTA-FND-0017-2026-DE.docx",
         "folder": "OTA (alt, bis Okt. 2026)/FND",
         "status": "imZweifel",
         "beschreibung": "Λ-Africa, Word-Fassung; Kernaussagen und Λ/∇-Exkurs auf GitHub (FND-0017, FND-0001-NACHTRAG), Tabellen (Haplogruppen, OXPHOS, Kopf-Kulturen, Saga-Optionen, Evidenzmatrix) nicht eindeutig zuordenbar (rund 68 % Textüberdeckung) – liegen gelassen, Thomas prüft.",
         "checkedAt": "2026-11-22"
-      },
-      {
-        "fileId": "1V9k7JJbLMGAL23UGpz1EKuUkvkebXYyU",
-        "title": "OTA-FND-0010-CORRECTIONS-v1.1.md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "nurDrive",
-        "beschreibung": "Änderungsprotokoll (09.01.2026) zu einem „OTA-FND-0010-2025-DE“ über Sehnsucht (Scheibe/Baltes, sechs Kernmerkmale). Ein solches Dokument gibt es auf GitHub nicht (FND-0010 ist dort „Das χ-Feld als Präkursor-Theorie“). Im Zweifel liegen gelassen, kein Request – Thomas klärt, wo das Sehnsucht-Dokument liegt.",
-        "checkedAt": "2026-11-24"
-      },
-      {
-        "fileId": "1boiIKbEmfV6wAe59_pUMBt0LqbmJqfN4",
-        "title": "LIES MICH – Liv Dawn heißt jetzt Liv Mhira (2026-11-20).md",
-        "folder": "OTA (alt, bis Okt. 2026)/FND",
-        "status": "hinweis",
-        "beschreibung": "Hinweisdatei von Thomas für den Drive-Ordner (Umbenennung Liv Dawn → Liv Mhira); maßgeblich in OTA-BIO-0023 v1.2. Bleibt liegen, kein Request.",
-        "checkedAt": "2026-11-25"
-      },
-      {
-        "fileId": "1D-leyym8dFC5zSnBlH-kK0N01yDeNdz6",
-        "title": "OTA-TEC-0002-2095-DE-framework.docx",
-        "folder": "OTA (alt, bis Okt. 2026)/TEC",
-        "status": "nurDrive",
-        "beschreibung": "Gerüst FPD-Handbuch (Frequency-Plasma-Deposition, v3.1 Framework), Kapitel fast nur Platzhalter; echter Inhalt nur KN-0.1/0.2 und Referenzliste. Kein Gegenstück; als Gerüst kein Request – Thomas entscheidet.",
-        "checkedAt": "2026-11-25"
-      },
-      {
-        "fileId": "1lsfCrJ6xJY4rr0ImJp82yEPGlX3BCuxi",
-        "title": "OTA-TEC-0025-2091-DE-v2.1.docx",
-        "folder": "OTA (alt, bis Okt. 2026)/TEC",
-        "status": "imZweifel",
-        "beschreibung": "Bis auf Namenskorrektur „Kaelen Voss → Kaelen Asa Shiro“ (bewusst nicht übernommen, EXT-ECO-OTA-20261104-001) vollständig auf GitHub (v2.0).",
-        "checkedAt": "2026-11-25"
-      },
-      {
-        "fileId": "14cO6_n3QBprwDztypSuppPta0_bgXoSw",
-        "title": "OTA-TEC-0025-2091-DE-v2.1 (1).docx",
-        "folder": "OTA (alt, bis Okt. 2026)/TEC",
-        "status": "imZweifel",
-        "beschreibung": "Kopie von OTA-TEC-0025-2091-DE-v2.1.docx; siehe dort.",
-        "checkedAt": "2026-11-25"
-      },
-      {
-        "fileId": "1AwPEYdwAWUeKPlU7I_lSLG4_cBmLVkff",
-        "title": "OTA-TEC-0023-2089-DE-v1_1.docx",
-        "folder": "OTA (alt, bis Okt. 2026)/TEC",
-        "status": "imZweifel",
-        "beschreibung": "Fassungen auseinandergelaufen: nur hier 802 m → 864 m mit Noctis-Resonanz 864 Hz, Kammer-Typentabelle, 12 Relaisstationen, 72-Hz-Tabelle, KN-3.1; im Repo 802/864 m gemischt – Thomas entscheidet die kanonischen Werte (ca. 60–65 % Abdeckung).",
-        "checkedAt": "2026-11-25"
-      },
-      {
-        "fileId": "1bue-YjR6tCQ2u_bO1-cGyISEDj3RW3qZ",
-        "title": "LIES MICH – Liv Dawn heißt jetzt Liv Mhira (2026-11-20).md",
-        "folder": "OTA (alt, bis Okt. 2026)/CUL",
-        "status": "hinweis",
-        "beschreibung": "Zweite Hinweisdatei von Thomas (wie 1boiIKbE… in FND): Umbenennung Liv Dawn → Liv Mhira. Bleibt liegen, kein Request.",
-        "checkedAt": "2026-11-26"
-      },
-      {
-        "fileId": "19rrXS-WAirIEipWA4S-_FcP3U8RjDjph",
-        "title": "kue-sci-0195-2026-de.md",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "Essay-Arbeitsfassung 0.2 (17.10.2026) „Gold – ein Element, viele Geschichten“; GitHub KUE-SCI-0195 ist inzwischen v0.5 mit anderem Titel und Inhalt, Essaytext nirgends auf GitHub.",
-        "checkedAt": "2026-11-27",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261127-001.md"
-      },
-      {
-        "fileId": "1C4no13_Kdju1w_LaCORml02q4SvX83Sv",
-        "title": "kue-sci-0195-2026-de.md",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "Vorstufe 0.1 desselben Gold-Essays (in 0.2 aufgegangen); nicht auf GitHub.",
-        "checkedAt": "2026-11-27",
-        "request": "kueper.com/external-tasks/open/EXT-ECO-KUE-20261127-001.md"
-      },
-      {
-        "fileId": "1pl_kHY90_67Kb7UYhV97CLO5_G_qn3dq",
-        "title": "2026-09-25_PR130_archive-quality-after-encoding-batch-3.zip",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #130, Stand 52bf7cb/Merge 18df6bd; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-3.md)",
-        "checkedAt": "2026-12-01"
-      },
-      {
-        "fileId": "1m_FeFTtUcFGN-db6XnN9YEw4P_Yr3EGk",
-        "title": "2026-09-25_PR129_epistemic-quality-after-encoding-batch-2.zip",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. Enthält nur epistemic-quality.generated.json (CI-Artefakt ota-epistemic-quality nach PR #129, Stand d184e4f/Merge 986c809, generatedAt 25.09.2026: 297 Dokumente, Epistemik-Kennzahlen je Dokument). Diese Datei wurde nie committet (in keiner Repo-Historie); nur reproduzierbar aus Commit d184e4f via scripts/analyze-epistemic-metadata.mjs. Laut docs/artifact-retention.md ist Drive bewusst das Langzeitarchiv für solche Meilenstein-Snapshots.",
-        "checkedAt": "2026-12-01"
-      },
-      {
-        "fileId": "1wE95Mx3kh82UzEQKbeQ14LwgDjG2EJFc",
-        "title": "2026-09-25_PR129_archive-quality-after-encoding-batch-2.zip",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #129, Stand d184e4f/Merge 986c809; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-2.md)",
-        "checkedAt": "2026-12-01"
-      },
-      {
-        "fileId": "1f_l6_bzfBCLemymgTK68yk_176nYHSv0",
-        "title": "2026-09-25_PR128_epistemic-quality-after-encoding-batch-1.zip",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. Enthält nur epistemic-quality.generated.json (CI-Artefakt ota-epistemic-quality nach PR #128, Stand 7e39b06/Merge e195282, generatedAt 25.09.2026: 297 Dokumente, Epistemik-Kennzahlen je Dokument). Diese Datei wurde nie committet (in keiner Repo-Historie); nur reproduzierbar aus Commit 7e39b06 via scripts/analyze-epistemic-metadata.mjs. Laut docs/artifact-retention.md ist Drive bewusst das Langzeitarchiv für solche Meilenstein-Snapshots.",
-        "checkedAt": "2026-12-01"
-      },
-      {
-        "fileId": "1i9u0Q0Pg2ZqgtfuzOOg3dBpX33t_dPPl",
-        "title": "2026-09-25_PR128_archive-quality-after-encoding-batch-1.zip",
-        "folder": "OTA (alt, bis Okt. 2026)/_GITHUB/_sync-history",
-        "status": "nurDrive",
-        "beschreibung": "CI-Prüfpaket (JSON) vom 25.09.2026; laut overtime-archive.org/docs/artifact-retention.md bewusst nur in Drive als historischer Beleg aufbewahrt – bleibt liegen. overtime-archive.org/src/data/archive-quality.generated.json (ZIP = CI-Artefakt ota-archive-quality nach PR #128, Stand 7e39b06/Merge e195282; Snapshot vom 25.09.2026 selbst nicht committet, aber derselbe Bericht in neuerer Fassung im Repo, Stand 21758ac vom 30.11.2026, reproduzierbar per scripts/analyze-archive-content.mjs + annotate-explicit-relations.mjs; Begleitbericht docs/archive-quality-encoding-batch-1.md)",
-        "checkedAt": "2026-12-01"
       },
       {
         "fileId": "1DDG5jVsUE79mKvqJlzTlDvfOKbYD6n_9",
@@ -10993,7 +10930,7 @@
       }
     ],
     "remainingUncheckedApprox": 69,
-    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien. | Stand 2026-12-04: 25 in _sync-history geprüft (Ordner 35456048418: SCI-0025/0026/0009, FND-0009/0010; ältere Läufe: TEC-0125, META-0002, ORG-0007, SCI-0089/0088/0015 2×/0016/0086/0087/0024/0014/0013/0021/0083, TEC-0085/0018, FND-0006/0005, KARTE-0002): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version, Stichproben per Inhaltsauszug bestätigt). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 268. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 26 geänderte + 52 neue Dateien. Neu: create_file mit base64Content-Dateiverweis (sha256:<hash>:<Pfad>) statt textContent – spart Kontext, funktioniert. Hinweis Teil B: Struktur ist _sync-history (1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1)/overtime-archive (1GVj-mUs0qnPXCmwUP1QCzaT1hFDO3ohM)/<Lauf-ID>/; Abfrage \"'1GVj…' in ancestors and title contains '.md' and modifiedTime < '2026-09-19T16:45:00Z'\" liefert ab Seite 2 100 Treffer pro Seite – Restliste laut dieser Abfrage noch rund 75 ungeprüfte .md (u. a. TEC-0122/0082 2×/0092–0097/0019 2×/0029/0021/0028/0038/0090/0100–0105, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×) plus weitere Seiten. Größenabgleich: git rev-list --all --objects, Blob gleichen Namens mit gleicher Byte-Größe. | Stand 2026-12-07: 25 in _sync-history Seite 2 geprüft (TEC-0122, TEC-0082 2×, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×, TEC-0093 2×/0092 2×/0088/0085 2×/0090 2×/0019-2091 2×/0029-2048): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben TEC-0122 und SCI-0045 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 293. Teil A: 39 ersetzt, 21 neu (Tageslimit 60); Rückstand 43 neue Dateien (KUE-SCI-0238–0254, OTA-BIO/CUL/FND/HIS/LIT/SCI-0123/TEC-0026/0127). Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0021-2025 (1KPchgIfRJBM4VgORw_1Tm-JK92KA7n9k). „_Kann weg“ enthält jetzt rund 1.030 Dateien. | Stand 2026-12-08: 25 in _sync-history Seite 2 geprüft (TEC-0021 2×, 0029-2048, 0038, 0105, 0100, 0104, 0096, 0097, 0094, 0028-2048 2×, 0092 2×, 0091 2×, 0088 2×, 0090 2×, 0093 2×, 0089 2×, 0082): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 318. Teil A: 11 ersetzt, 49 neu (Tageslimit 60); Rückstand 4 neue Dateien (OTA-LIT-0011, SCI-0123, TEC-0026-2091, TEC-0127). Hinweis: Dateiverweise in create_file gehen nur aus dem Arbeitsverzeichnis (/home/claude), nicht aus /root – Dateien vorher dorthin kopieren. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0085 (1V-dJyZROSmf9pMyCZFDs7Frgj8kgKDZC). „_Kann weg“ enthält jetzt rund 1.040 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-09: 25 in _sync-history Seite 2 geprüft (TEC-0085 2×, 0029-2048 2×, 0019-2091 2×, 0082 2×, 0021-2025 2×, 0093, 0081, 0027-2091, 0028-2025, BIO-0006/0008/0010, SCI-0010/0017/0019/0042/0043/0048-2031, OBS-0004, KARTE-0001): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 343. Teil A: 36 ersetzt, 17 neu – Rückstand 0, Spiegel vollständig. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-SCI-0038-2026-EN (122AYTtpX-Mt_6ehifd6gglokCR89dtaW), danach SCI-0036, RED-0021-2040, ORG-0007-2031, ORG-0006 und weitere Seiten. „_Kann weg“ enthält jetzt rund 1.076 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-10: 25 in _sync-history geprüft (SCI-0038-EN, SCI-0036, RED-0021-2040, ORG-0007/0006, NAR-0004, OBS-0005, MON-0002, HIS-0006/0007/0008-MULTI/0003, KARTE-0003, FND-0024/0030/0018/0015/0016/0013A, BIO-0022, TEC-0082 3×, TEC-0093, SCI-0045): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0021, TEC-0093, ORG-0006 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 368. Teil A: 11 ersetzt, 11 neu. Neu: Restliste per \"'16z8ClaKdv-zTEdUV4c8YjDC06_At8WjQ' in ancestors and mimeType != folder\" (7 Seiten à 100, Ausgabe als Datei) vollständig gezählt – 94 ungeprüft, darunter ein bisher nicht erwähnter KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (Stand 27.10.). Größenvorabgleich: git rev-list --all --objects | git cat-file --batch-check. Nächster Lauf: _sync-history-Rest (TEC-0082 2×, SCI-0047/0048-2031/LSC-0003 aus 1wJthf…, SCI-0080, FND-0014 …), danach KUE-Ordner. „_Kann weg“ enthält jetzt rund 1.087 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11: 25 in _sync-history geprüft (FND-0014-2026, FND-0013-2026, FND-0013-2026, CUL-0013-2147-EN, RED-0015-2156-EN, TEC-0034-2026, TEC-0037-2026, TEC-0036-2026, FND-0024-2026, TEC-0015-2082, TEC-0003-2087, SCI-0042-2026, OBS-0007-1700BCE, OBS-0006-2026, META-0001-2026, NAR-0001-2087, HIS-0009-1200BCE, HIS-0008-3500BCE, FND-0018-4000BCE, SCI-0004-2087, SCI-0037-2026, FND-0030-2026, CUL-0019-2026, BIO-0010-2025, SCI-0047-2026): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0015-EN, FND-0013, SCI-0004 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 393. Teil A: 7 ersetzt, 4 neu (Prüfberichte). Restliste neu gezählt: 69 ungeprüft – _sync-history-Rest (SCI-0048-2031, LSC-0003, SCI-0080, FND-0014 2 059 B; alle größengleich mit GitHub-Blobs) und 5 .zip PR53–PR57 (bleiben liegen, Langzeitarchiv), danach KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (41 kue-sci-*.md), KUE-MTH/PHI/OBS/HIS (~20), KUE-SCI-QUANTUM-GRAVITY. Für KUE-Dateien Blobs aus kueper.com (git rev-list --all --objects) heranziehen. „_Kann weg“ enthält jetzt rund 1.094 Dateien (fortgeschrieben, nicht neu gezählt).",
+    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien. | Stand 2026-12-04: 25 in _sync-history geprüft (Ordner 35456048418: SCI-0025/0026/0009, FND-0009/0010; ältere Läufe: TEC-0125, META-0002, ORG-0007, SCI-0089/0088/0015 2×/0016/0086/0087/0024/0014/0013/0021/0083, TEC-0085/0018, FND-0006/0005, KARTE-0002): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version, Stichproben per Inhaltsauszug bestätigt). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 268. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 26 geänderte + 52 neue Dateien. Neu: create_file mit base64Content-Dateiverweis (sha256:<hash>:<Pfad>) statt textContent – spart Kontext, funktioniert. Hinweis Teil B: Struktur ist _sync-history (1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1)/overtime-archive (1GVj-mUs0qnPXCmwUP1QCzaT1hFDO3ohM)/<Lauf-ID>/; Abfrage \"'1GVj…' in ancestors and title contains '.md' and modifiedTime < '2026-09-19T16:45:00Z'\" liefert ab Seite 2 100 Treffer pro Seite – Restliste laut dieser Abfrage noch rund 75 ungeprüfte .md (u. a. TEC-0122/0082 2×/0092–0097/0019 2×/0029/0021/0028/0038/0090/0100–0105, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×) plus weitere Seiten. Größenabgleich: git rev-list --all --objects, Blob gleichen Namens mit gleicher Byte-Größe. | Stand 2026-12-07: 25 in _sync-history Seite 2 geprüft (TEC-0122, TEC-0082 2×, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×, TEC-0093 2×/0092 2×/0088/0085 2×/0090 2×/0019-2091 2×/0029-2048): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben TEC-0122 und SCI-0045 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 293. Teil A: 39 ersetzt, 21 neu (Tageslimit 60); Rückstand 43 neue Dateien (KUE-SCI-0238–0254, OTA-BIO/CUL/FND/HIS/LIT/SCI-0123/TEC-0026/0127). Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0021-2025 (1KPchgIfRJBM4VgORw_1Tm-JK92KA7n9k). „_Kann weg“ enthält jetzt rund 1.030 Dateien. | Stand 2026-12-08: 25 in _sync-history Seite 2 geprüft (TEC-0021 2×, 0029-2048, 0038, 0105, 0100, 0104, 0096, 0097, 0094, 0028-2048 2×, 0092 2×, 0091 2×, 0088 2×, 0090 2×, 0093 2×, 0089 2×, 0082): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 318. Teil A: 11 ersetzt, 49 neu (Tageslimit 60); Rückstand 4 neue Dateien (OTA-LIT-0011, SCI-0123, TEC-0026-2091, TEC-0127). Hinweis: Dateiverweise in create_file gehen nur aus dem Arbeitsverzeichnis (/home/claude), nicht aus /root – Dateien vorher dorthin kopieren. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0085 (1V-dJyZROSmf9pMyCZFDs7Frgj8kgKDZC). „_Kann weg“ enthält jetzt rund 1.040 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-09: 25 in _sync-history Seite 2 geprüft (TEC-0085 2×, 0029-2048 2×, 0019-2091 2×, 0082 2×, 0021-2025 2×, 0093, 0081, 0027-2091, 0028-2025, BIO-0006/0008/0010, SCI-0010/0017/0019/0042/0043/0048-2031, OBS-0004, KARTE-0001): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 343. Teil A: 36 ersetzt, 17 neu – Rückstand 0, Spiegel vollständig. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-SCI-0038-2026-EN (122AYTtpX-Mt_6ehifd6gglokCR89dtaW), danach SCI-0036, RED-0021-2040, ORG-0007-2031, ORG-0006 und weitere Seiten. „_Kann weg“ enthält jetzt rund 1.076 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-10: 25 in _sync-history geprüft (SCI-0038-EN, SCI-0036, RED-0021-2040, ORG-0007/0006, NAR-0004, OBS-0005, MON-0002, HIS-0006/0007/0008-MULTI/0003, KARTE-0003, FND-0024/0030/0018/0015/0016/0013A, BIO-0022, TEC-0082 3×, TEC-0093, SCI-0045): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0021, TEC-0093, ORG-0006 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 368. Teil A: 11 ersetzt, 11 neu. Neu: Restliste per \"'16z8ClaKdv-zTEdUV4c8YjDC06_At8WjQ' in ancestors and mimeType != folder\" (7 Seiten à 100, Ausgabe als Datei) vollständig gezählt – 94 ungeprüft, darunter ein bisher nicht erwähnter KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (Stand 27.10.). Größenvorabgleich: git rev-list --all --objects | git cat-file --batch-check. Nächster Lauf: _sync-history-Rest (TEC-0082 2×, SCI-0047/0048-2031/LSC-0003 aus 1wJthf…, SCI-0080, FND-0014 …), danach KUE-Ordner. „_Kann weg“ enthält jetzt rund 1.087 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11: 25 in _sync-history geprüft (FND-0014-2026, FND-0013-2026, FND-0013-2026, CUL-0013-2147-EN, RED-0015-2156-EN, TEC-0034-2026, TEC-0037-2026, TEC-0036-2026, FND-0024-2026, TEC-0015-2082, TEC-0003-2087, SCI-0042-2026, OBS-0007-1700BCE, OBS-0006-2026, META-0001-2026, NAR-0001-2087, HIS-0009-1200BCE, HIS-0008-3500BCE, FND-0018-4000BCE, SCI-0004-2087, SCI-0037-2026, FND-0030-2026, CUL-0019-2026, BIO-0010-2025, SCI-0047-2026): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0015-EN, FND-0013, SCI-0004 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 393. Teil A: 7 ersetzt, 4 neu (Prüfberichte). Restliste neu gezählt: 69 ungeprüft – _sync-history-Rest (SCI-0048-2031, LSC-0003, SCI-0080, FND-0014 2 059 B; alle größengleich mit GitHub-Blobs) und 5 .zip PR53–PR57 (bleiben liegen, Langzeitarchiv), danach KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (41 kue-sci-*.md), KUE-MTH/PHI/OBS/HIS (~20), KUE-SCI-QUANTUM-GRAVITY. Für KUE-Dateien Blobs aus kueper.com (git rev-list --all --objects) heranziehen. „_Kann weg“ enthält jetzt rund 1.094 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11 (EXT-KRES-ECO-20261210-002, Ökosystem-Kreislauf): 37 entschiedene Einträge von onlyInDrive nach checked umgetragen (35 zu erledigten Requests: 22 KUE-Foundation-Texte inkl. Kopien → KUE-SCI-0237–0245/KUE-HIS-0006/-0007, KUE-SCI-0183 v1.0/v1.1 → KUE-SCI-0216, TEC-Instanz- und Dossier-Schema, RED-0017/-0018, FND-0022/-0025/-0026, SCI-0045 ×2; dazu OTA-KARTE-0001/-0003 als doppelt, GitHub-Fassungen seit 31.10. ohne Mojibake), Request-Pfade auf done/ gesetzt, alle 37 in pendingMove. 14 Doppeleinträge (schon in checked) aus onlyInDrive entfernt, Zusatzangaben nach checked übernommen. onlyInDrive enthält jetzt nur noch 12 unentschiedene Dateien. Umgang mit pendingMove (430) liegt Thomas zur Entscheidung vor.",
     "pendingMove": [
       {
         "fileId": "1m6d9G4n4Hq4LmclUNoE2WuDAJKXoNxdG",
@@ -13024,6 +12961,191 @@
         "fileId": "1j2CFEIF89l486tRlkaNQ6T2dfqChrW4M",
         "newTitle": "[doppelt 2026-12-11] OTA-SCI-0047-2026-DE.md",
         "grund": "canMoveItemWithinDrive = false (2026-12-11)"
+      },
+      {
+        "fileId": "19ZqS7RPHM-6nWn2GIxg04vjb_UHq7p2w",
+        "newTitle": "[übernommen 2026-12-11] KUE-GEO-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1pJDWp3l0ALpQxtrxSdSs-2mNJgRBbzwd",
+        "newTitle": "[übernommen 2026-12-11] KUE-MAT-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "13Jxj0pXn40fLXS9x6ytqQPjonxDvlbOG",
+        "newTitle": "[übernommen 2026-12-11] KUE-PHY-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1hESDBp_rnedQsZLkp7Kp-39TQp9TAauO",
+        "newTitle": "[übernommen 2026-12-11] KUE-HIS-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1aDOW7Ei7JS7txhTu7wF6lc9kS-NHM5s5",
+        "newTitle": "[übernommen 2026-12-11] KUE-PHY-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1cOhA8mAggAIHiTn_U2CbbeCeHRa2shk-",
+        "newTitle": "[übernommen 2026-12-11] KUE-HIS-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1e43ZUMPGZKFjm3sxd-LtGLxaeMbHMDVg",
+        "newTitle": "[übernommen 2026-12-11] KUE-MAT-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1yBYOTYacF-cxyzF2VXVIY6vYuTp1kO_1",
+        "newTitle": "[übernommen 2026-12-11] KUE-CHE-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1aHoqSceuElKK-UrjxH_zvDIFA14EpIri",
+        "newTitle": "[übernommen 2026-12-11] KUE-AST-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1bMXz0DNvDM61Aw_68oWR6l_3wL1pas-K",
+        "newTitle": "[übernommen 2026-12-11] KUE-BIO-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1hUnllpcRAFZ3CtAYCvJQNAlPuIDyh2SW",
+        "newTitle": "[übernommen 2026-12-11] KUE-AST-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1fYNyRWLis9QX8aWmDVDF_igMjvVy5iyo",
+        "newTitle": "[übernommen 2026-12-11] KUE-MAT-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1qMom8V96Nj0Io3-WrOa7g3QVEY-RQAMX",
+        "newTitle": "[übernommen 2026-12-11] KUE-PHY-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "14g1aP6x7nSzNRICEvc3m0rcyh87v38tO",
+        "newTitle": "[übernommen 2026-12-11] KUE-PHY-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1IWb3beykYl7UtE0Ubby9kLyqwvL-P3qP",
+        "newTitle": "[übernommen 2026-12-11] KUE-MAT-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1-zbHEeSMFKrSzjJjy5H2hMZexA5ZsS8V",
+        "newTitle": "[übernommen 2026-12-11] KUE-AST-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1jIJ3e-9O6ABYXddqS1her6G_azAiomq1",
+        "newTitle": "[übernommen 2026-12-11] KUE-AST-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "16zZ6X6wvrAcqhXPLGlpJE4pmv1ZG-88p",
+        "newTitle": "[übernommen 2026-12-11] KUE-HIS-0002-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1p02qJuzsFg7eoZ0XyOUsiHOUfF8DI6SL",
+        "newTitle": "[übernommen 2026-12-11] KUE-HIS-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1BZ5S5szn59E5Jke1MtTloioJN6bnLD6a",
+        "newTitle": "[übernommen 2026-12-11] KUE-GEO-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1MlLePGRPljZGy2sHDh5Hn1K_dMEbUKTS",
+        "newTitle": "[übernommen 2026-12-11] KUE-CHE-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1JoXsrQgdzmsRTS-PPtCdGfPmqB3kjrt3",
+        "newTitle": "[übernommen 2026-12-11] KUE-BIO-0001-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1EqPdzcjj-ZdZLt0Fn1KPcEXRsBg5iqJ4",
+        "newTitle": "[übernommen 2026-12-11] OTA_TEC_INSTANZSCHEMA_v1_0.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "12StEuDx5KbyDpWp9qz-8tf38uGDY-rYw",
+        "newTitle": "[übernommen 2026-12-11] OTA_TEC_OBJEKT_DOSSIER_SCHEMA_v1_5_FREEZE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1IIu0PFoulmccP0eDaWsPAxUxzVIh48kd",
+        "newTitle": "[übernommen 2026-12-11] KUE-SCI-0183-2026-DE.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1kl84_K8HO_SFRnmlkUoEMNFLA3WYUKZz",
+        "newTitle": "[übernommen 2026-12-11] KUE-SCI-0183-2026-DE-v1_1.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1X9VmXBDVfJ_v19B6pY3_LQpAjXxB6CHJ",
+        "newTitle": "[doppelt 2026-12-11] OTA-KARTE-0003-Baumeister-Netzwerk.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1v0V_W8k92l6a0IKyX40DukqlXf8OInnk",
+        "newTitle": "[doppelt 2026-12-11] OTA-KARTE-0001-Gehirn-Epochen (1).md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1j6pz7icXIh_4axu-ARonD6EQDPk2St-R",
+        "newTitle": "[variante 2026-12-11] OTA-RED-0018-2091-DE (1).docx",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1fGvqHzkb7ADTvwxIz_taBi3QVWzOmgjj",
+        "newTitle": "[übernommen 2026-12-11] OTA-RED-0017-2091-DE (1).docx",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1qdPOz8PIjsKPJyaq_i8fGSyW1RwfEirP",
+        "newTitle": "[übernommen 2026-12-11] OTA-FND-0022-2026-DE-v1_0.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1Y7X5lJV_6JVabGMLrnNZzCX7EJCCKbQz",
+        "newTitle": "[übernommen 2026-12-11] OTA-FND-0022-2026-DE-v2_0.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1bnVWwDsnDGGd6kSuxXOfU_xNM7-2AbLX",
+        "newTitle": "[übernommen 2026-12-11] OTA-FND-0022-2026-DE-v2_0_1.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1X95h5yJQGwFJAAOfdprSHOQJcauiOQ7y",
+        "newTitle": "[übernommen 2026-12-11] OTA-FND-0025-2026-DE-v1_0.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1MHZE0uMFhGtvQQjLDL-6V7yWXz9CyfIo",
+        "newTitle": "[übernommen 2026-12-11] OTA-FND-0026-2026-DE-v1_0.md",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1oXkMicRHwSlUcwEStq0IpDwJIJ2L1TqX",
+        "newTitle": "[übernommen 2026-12-11] OTA-SCI-0045-2026-DE-v1_1 (1).docx",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1l7LcondS21o9OOwyqJc3Kz9T5Xx72mIP",
+        "newTitle": "[variante 2026-12-11] OTA-SCI-0045-2026-DE-v1_1.docx",
+        "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
       }
     ]
   },
