@@ -1,8 +1,8 @@
 # Claude-Läufe und DeepSeek-Workflows im Hybridbetrieb
 
 ```
-Stand:   10.12.2026 – Lauf 3: ohne Merge geschlossene Candidate-PRs (EXT-KRES-ECO-20261209-001); 02.12.2026 – KUE-Regeln (Realkorrekturen kanonischer Dokumente, Drive-Altbestand, methodische Setzungen) und OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
-Version: 2.6.1
+Stand:   11.12.2026 – Lauf 2/3: tatsächliche Startzeiten der Recherche-Workflows (EXT-KRES-ECO-20261210-001); 10.12.2026 – Lauf 3: ohne Merge geschlossene Candidate-PRs (EXT-KRES-ECO-20261209-001); 02.12.2026 – KUE-Regeln (Realkorrekturen kanonischer Dokumente, Drive-Altbestand, methodische Setzungen) und OTA-Regeln „Physik und Setzung“, „Status-Kopf“, „Kürzung eigener Modelldokumente“, „Drive-Dokumente ohne GitHub-Gegenstück“, „Kaputte Werkverweise“, „χ-Feld-Perspektiven“, „Modellrechnung“, „SABRE-Weltlinie“ (Thomas); 24.11.2026: Review-Regeln: überholte Agent-PRs schließen, zweites Review direkt nach erstem PASS, Label `kueper-hold` (Thomas); 23.11.2026: Regeln „Drive-Fassungen“ und „Drive-Datei nach _Kann weg“ (Thomas); 17.11.2026: Lauf 3 „KG-Merge und Rückfragen“ (Thomas); 13.11.2026: Hybridbetrieb; davor 1.0.0: vollständige Ablösung, am selben Tag zurückgenommen
+Version: 2.6.2
 ```
 
 Thomas, 13.11.2026:
@@ -69,7 +69,17 @@ Thomas, 13.11.2026:
 
 ## Lauf 2: Ökosystem-Recherche (täglich 07:13 Uhr, Claude)
 
-Läuft nach den nächtlichen Recherche-Workflows (Actions-Zeiten in UTC: 03:23, 03:53, 05:23, sonntags 04:17 – in Berlin eine Stunde später) und prüft deren Ergebnisse:
+Gedacht als Lauf nach den nächtlichen Recherche-Workflows (Actions-Zeiten in UTC: 03:23, 03:53, 05:23, sonntags 04:17 – in Berlin eine Stunde später) und prüft deren Ergebnisse:
+
+**Tatsächliche Startzeiten** (EXT-KRES-ECO-20261210-001, gemessen 11.12.2026 über die Actions-API, je 20 geplante Läufe vom 20.11. bis 10.12.2026, Verzögerung = `created_at` minus Cron-Zeit davor): GitHub startet die geplanten Läufe stark verspätet, die Reihenfolge „Recherche nachts, Prüfung morgens“ gilt deshalb nicht.
+
+| Workflow | Cron (UTC) | Verzögerung Median | Spanne | Start nach 07:13 Berlin |
+| --- | --- | --- | --- | --- |
+| Knowledge Research Loop | 03:23 | 9,6 Std. | 1,1–23,2 Std. | 18 von 20 |
+| OTA Workqueue Research | 03:53 | 9,6 Std. | 1,0–23,3 Std. | 18 von 20 |
+| Canon Conflict Loop | 05:23 | 10,3 Std. | 0,8–24,0 Std. | 17 von 20 |
+
+Folge: Lauf 2 prüft in der Regel die Ergebnisse des Vortags (das 24-Stunden-Fenster unten erfasst sie, es geht nichts verloren). Lauf 3 (19:37) erreicht Candidates eines Nachmittagslaufs wegen der 12-Stunden-Regel erst am nächsten Abend; am 10.12. startete der Knowledge Research Loop um 19:31 Berlin. Ob Zeiten oder Kriterien der Läufe angepasst werden, entscheidet Thomas; bis dahin bleiben Workflows und geplante Aufgaben unverändert.
 
 1. Neue oder geänderte Research Candidates, Recherche-Ergebnisse und daraus entstandene Requests der letzten 24 Stunden (KG `research/`, OTA-Workqueue, Canon-Conflict-Requests) lesen.
 2. **Prüfen:** Stimmen die Quellen (selbst öffnen), Daten und Evidenzstufen? Ist die epistemische Klasse richtig? Fiktion als Befund? Realwissen im OTA statt in KUE? Fehlen wichtige Gegenbelege?
