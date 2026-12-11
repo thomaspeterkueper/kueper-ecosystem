@@ -1,6 +1,6 @@
 {
   "id": "RES-20261009-FE52EA01",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-09T10:42:19+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -33,5 +33,27 @@
   "novelty_reason": "Not covered by any prior topic. RES-20260828-471FC77C covers need frameworks and relationship trust/affinity dynamics, not memory retention, consolidation, source monitoring or testimony transmission. No previous NOXIA/KUEPER research question addresses the epistemic memory model or its forgetting/distortion constants.",
   "fingerprint": "fe52ea01ba4a53c0",
   "updated_at": "2026-10-09T10:51:12+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/213"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/213",
+  "validated_at": "2026-12-11T22:17:02+00:00",
+  "validation_summary": "Der Kandidat ist eine belastbare Evidenzprüfung: Die qualitativen Mechanismen (Vergessenskurve, Salienz/Rehearsal, Schlafkonsolidierung, Quellenzerfall, Kettenverzerrung) sind richtungsgestützt; die konkreten Werte 0.45, ±0.08, 0.25, 0.65 und 0.85 sind Modellpostulate ohne externen Zahlenbeleg. Kein Kanon-Konflikt: Binäres Vergessen, Schlaf als Konsolidierungspfad und deterministische Laufzeit sind legitime Designvereinfachungen, keine Fehler. Eine konkrete Diskrepanz besteht jedoch: Der Kandidat prüft eine Konsolidierungsformel strength = 0.6·salience + 0.4·confidence, während consolidateDuringSleep im aktuellen Repository personCognition.consolidateMemories mit valence: 0 aufruft (retention = 0.58·salience + 0.20·recency; confidence geht nicht ein). Daher: Formel verifizieren, Konstanten als [T]/[H]-Postulate mit Kalibrierungspfad markieren und die Architekturthese 'begründete Mechanismen, kein Zufall' um einen deterministisch geseedeten stochastischen Restterm präzisieren. Die im Ka",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261211-001",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261211-002",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261211-003",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    }
+  ]
 }
