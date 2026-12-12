@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261212-1699262E",
+  "status": "queued",
+  "created": "2026-12-12T18:33:39+00:00",
+  "source_project": "ssf",
+  "source_repository": "thomaspeterkueper/solarsciencefoundation",
+  "source_path": "learning/durchquerbares-wurmloch-cataldo.md",
+  "source_ref": "73aaea5ab0196d6f67351487ad331ec09c62dbca",
+  "source_blob_sha": "5efebc3a628de5625cb398ed71eaa90fd8b399e0",
+  "title": "Check the Cataldo traversable-wormhole model's throat size, tides, transit speed and energy requirement before using its numbers in SSF or NOXIA",
+  "question": "learning/durchquerbares-wurmloch-cataldo.md summarises Cataldo, Classical and Quantum Gravity 2026, DOI 10.1088/1361-6382/aebade, as a human-traversable wormhole with a throat radius of about 100,000 km, 0.31 g longitudinal and 0.95 g transverse tides, stations at a coordinate of 550 million km, 66% of light speed at the throat, a 6.1-day transit, and a null-energy-condition violation equivalent to about 45,000 solar masses. The file's own Newtonian check gives only about 1% of light speed, so the coordinate, proper-distance, speed and duration relation is unresolved. What does the paper actually assume and derive for (a) the metric ansatz and matter content (Casimir-like negative energy versus phantom energy), and whether the throat radius and energy scale are free parameters or fixed by the field equations; (b) the throat radius, the mass/energy integral, and how the 45,000-solar-mass figure is computed; (c) the tidal-acceleration criterion and whether 0.31 g and 0.95 g satisfy the Morris–Thorne human-traversability condition or merely some weaker bound; (d) the relation between the 550 million km coordinate, the proper distance, the 66% c speed and the 6.1-day proper time; and (e) which numbers are model outputs, which are coordinate or unit conventions, and which must not be used as engineering targets?",
+  "why_now": "The file explicitly says the study was not found or read and that its numbers must be clarified before use in a game or learning module. A planned SSF case and the NOXIA canon both need the distinction between a mathematical solution and an achievable engineering target.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "T",
+    "S"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "General-relativistic traversable-wormhole solutions, the null energy condition, and the Morris–Thorne tidal-traversability criterion.",
+  "publication_route_hint": null,
+  "project_weight": 0.8,
+  "relevance_score": 0.8,
+  "scores": {
+    "project_relevance": 0.82,
+    "cross_project_reuse": 0.7,
+    "uncertainty": 0.9,
+    "evidence_potential": 0.78
+  },
+  "related_research_ids": [],
+  "novelty_reason": "No previous topic addresses traversable wormholes. The nearest SSF material is the Casimir-boundary note, which concerns the static Casimir effect and a fictional drive, not a wormhole metric, energy conditions or transit kinematics.",
+  "fingerprint": "1699262efe755103"
+}
