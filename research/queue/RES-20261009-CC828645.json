@@ -1,6 +1,6 @@
 {
   "id": "RES-20261009-CC828645",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-09T10:42:17+00:00",
   "source_project": "noxia",
   "source_repository": "thomaspeterkueper/noxiagame",
@@ -33,5 +33,27 @@
   "novelty_reason": "Distinct from the prior needs-model topic (RES-20260828-471FC77C), which covers Maslow/Max-Neef/Self-Determination Theory need dynamics and scored decision weighting. Habit automaticity, context-cue learning, automaticity thresholds and deliberation-bypass gates are a separate construct with a separate literature and are not addressed by any previous NOXIA/KUEPER research question.",
   "fingerprint": "cc828645aa6931ba",
   "updated_at": "2026-10-11T10:10:57+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/216"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/216",
+  "validated_at": "2026-12-12T20:58:20+00:00",
+  "validation_summary": "Der Kandidat stützt die Architektur (exponentielle Sättigungsform, Dual-Prozess-Bias/Gate, Kontext-Cue-Bindung, Familiarität-vs-Utility), aber nicht die konkreten Konstanten. Anders als in der Kandidaten-Anmerkung behauptet, liegen sowohl `lib/game/cognition/personHabit.ts` als auch `docs/decisions/NOXIA-LIVING-0011-habit-persistence-gates.md` in diesem Checkout vor; die Prüfung erfolgte gegen den tatsächlichen Code und die SQL-Funktion `record_person_habit_outcome`. Drei konkrete Punkte bleiben: (1) `strength` wächst monoton und kennt keinen Decay/Extinktion, obwohl Extinktion in NOXIA-LIVING-0011 bereits als Aktivierungs-Voraussetzung genannt ist; (2) die Werte 1/8, 0.18, 0.42 und 0.6 sind [H]-Postulate ohne zitierte Quelle und derzeit hart verdrahtet; (3) die Gate-Bedingung `repetitions >= 4` ist nicht bindend, weil strength(4)=0.3935 < 0.42 ist (effektiv ~5 Reps). Keine Kanonänderung; alle Aktionen betreffen noxia.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261212-001",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261212-002",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-NOXIA-20261212-003",
+      "target": "noxia",
+      "repository": "thomaspeterkueper/noxiagame"
+    }
+  ]
 }
