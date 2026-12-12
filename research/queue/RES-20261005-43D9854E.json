@@ -1,6 +1,6 @@
 {
   "id": "RES-20261005-43D9854E",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-05T10:35:27+00:00",
   "source_project": "mishkenaz",
   "source_repository": "thomaspeterkueper/mishkenaz.org",
@@ -37,5 +37,15 @@
   "novelty_reason": "Keine der bisherigen Topics behandelt Klausebene, Wortstellung oder Alignment: RES-20260915-0CD0C163 ist rein phonologisch (Segmentinventar, Silbenkanon, Prosodie), RES-20260822-69C82BFA behandelt Wortbildungsanker (-t-, -il, -tha-) und Diaspora-Mechanismen, RES-20260915-D8CB8EC4 und -3ADB7DC0 betreffen Aspekt/Evidentialität und Lexikalisierungstypologie. Die Frage, ob 'verbinitial + rollenkodiert + bi'/la'-Quell/Ziel' überhaupt an dokumentierte Wortstellungs- und Kasussysteme anschließt, ist damit materiell unberührt.",
   "fingerprint": "43d9854ec6eed3af",
   "updated_at": "2026-10-11T10:13:47+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/217"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/217",
+  "validated_at": "2026-12-12T20:59:33+00:00",
+  "validation_summary": "Der Candidate verankert das abstrakte R1-Profil (verbinitial, rollenkodiert, Quelle/Ziel als getrennte Kategorien, inversionslose Fragen, head-/dependent-marking) mit starken typologischen Quellen, belegt aber ausdrücklich weder die konkreten Morpheme noch die Kombination als Einzelsprache. Der aktuelle Stand kennzeichnet die konkrete Morphologie bereits als fiktional; offen ist nur, dass der Epistemik-Kasten in grammatik.astro §1 „reale linguistische Vergleichsfälle“ behauptet, ohne sie zu benennen. Daraus folgt eine Enrichment-Aktion: die vorhandene Aussage mit konkret benannten, quellengestützten Vergleichsfällen präzisieren und zugleich ihre Grenzen markieren. Kein Konflikt, keine Kanonänderung.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-MISH-20261212-001",
+      "target": "mishkenaz",
+      "repository": "thomaspeterkueper/mishkenaz.org"
+    }
+  ]
 }
