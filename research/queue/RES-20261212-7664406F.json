@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261212-7664406F",
+  "status": "queued",
+  "created": "2026-12-12T19:03:17+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0121-2026-DE.md",
+  "source_ref": "d87243303c060327b5c4cacfc0ceaceaf911499b",
+  "source_blob_sha": "4d7994ea88e2d8282f71bb11c16379e657ab2753",
+  "document_signature": "OTA-TEC-0121-2026-DE",
+  "title": "Realwelt-Audit der stationsgebundenen Astronomie in OTA-TEC-0121 (v1.1): reale Pointing-/Stabilitätsgrenzen, ISS-Vibrations-, Plume- und Thermikumgebung, Entkopplung und die Frage, welche Beobachtung ein Stationsmodul gegenüber einem Free-Flyer tragen kann",
+  "question": "Quellengestützter Realwelt-Audit der [R]- und [H/OFFEN]-Schicht von OTA-TEC-0121-2026-DE ('Orbitales Observatorium — Stationsmodul für astronomische und raumbezogene Beobachtung'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']; Engineering-Canonicalization ENG-SYS-STATION-BUS-0001 vom 2026-12-08). Das Dossier behauptet, ein stationsgebundenes Beobachtungsmodul sei eine reale technische Klasse, nennt als reale Anforderungen Pointing/Stabilisierung, störarme Sensorik, Thermalkontrolle, Datenverarbeitung und Sichtgeometrie, lässt aber Pointinggenauigkeit, Apertur und 'Stationsentkopplung' ausdrücklich [OFFEN] und verweist die wissenschaftliche Mission an KUE/SSF. (1) Reale Pointing- und Stabilitätsanforderungen: Berichte, welche Pointing-/Stabilitätswerte reale Weltraumobservatorien je Klasse erreichen bzw. benötigen (Weitfeld-Photometrie, Bildgebung, Spektroskopie, hochpräzise Astrometrie; u. a. Hubble, JWST, Kepler, TESS, Gaia) und trenne Bogenmaß-, Bogenminuten- und Milli-/Mikrobogensekunden-Anforderungen. (2) Stationsumgebung: Berichte die real gemessene Vibrations-/Mikrogravitationsumgebung der ISS (g-jitter, CMG-, Pumpen-, Thruster- und Plume-Ereignisse), die daraus folgenden Pointingstörungen und welche realen ISS-Instrumente (z. B. NICER, MAXI, AMS-02, SOLAR, ASIM) welche Beobachtungen trotzdem erreicht haben; trenne 'machbar' von 'präzisionsastronomisch konkurrenzfähig'. (3) Entkopplung: Prüfe reale Lösungen zur Schwingungs- und thermischen Entkopplung (passive Dämpfer, Hexapoden, Gimbal-/Pointing-Plattformen, Isolationsträger) und quantifiziere, welche Störunterdrückung damit erreichbar ist; stelle fest, wo ein Free-Flyer einem Stationsmodul überlegen bleibt. (4) Thermik, Straylight, Kontamination: Prüfe reale Anforderungen und Gegenmaßnahmen (thermische Stabilität, Sonnenschild/Baffle, Plume-/Outgassing-Kontamination) und ob die OTA-Fehlerliste (Vibration, Plume, thermische Gradienten, Straylight, Pointingfehler) vollständig und richtig gewichtet ist. (5) Kompatibilitätsgrenze: Nenne konkret, welche astronomischen Beobachtungsklassen ein Stationsmodul realistisch tragen kann und welche einen dedizierten Free-Flyer verlangen; das ist eine Grenzziehung, keine Missionsauslegung. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Weltraumobservatorien brauchen Pointing, Thermalkontrolle und Straylight-Kontrolle; Stationsvibration und Plume beeinflussen Messungen; Entkopplung ist ein reales Engineering-Problem), die zu '[R] Quelleninhalt, Bezugsgröße und Plattformklasse offen' abzuschwächen sind (jede implizite Aussage, ein Stationsmodul erreiche Observatoriumspräzision; jede Pointingzahl), die [H] bleiben müssen (konkrete Entkopplung, erreichbare Pointinggenauigkeit, Instrumentenklasse) und die [OFFEN] bleiben müssen (Apertur, Spektralband, Detektor, konkrete Mission). Stelle fest, dass keine kanonische Pointinggenauigkeit, keine kanonische Apertur, keine kanonische Vibrationsgrenze und keine kanonische Instrumentenklasse in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die sieben Schnittstellendomänen und ENG-SYS-STATION-BUS-0001 als Autorenentscheidung; die konkrete Instrumenten-/Missionsauslegung (KUE/SSF); OTA-TEC-0119/0120 als eigene Prüfgegenstände (nur als bestehende Grenzen zitieren); alle NOXIA-/OTA-Balancing- und Gameplay-Werte.",
+  "why_now": "Die Engineering-Canonicalization v1.1 vom 2026-12-08 hat den Plattformvertrag festgelegt und Pointing-, Vibrations- und thermische Grenzen ausdrücklich als offene Engineering-Größen markiert. Bevor KUEPER Engineering dort Werte schließt, braucht es reale Anker dafür, welche Beobachtungen ein Stationsmodul überhaupt tragen kann und wo ein Free-Flyer zwingend bleibt; das Dossier selbst nennt Stationsvibration, Plume und thermische Gradienten als messbegrenzende Faktoren, ohne sie zu quantifizieren.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Reale Weltraumobservatorien (Hubble, JWST, Kepler, TESS, Gaia), die gemessene ISS-Vibrations-/Mikrogravitationsumgebung samt g-jitter und Plume-Ereignissen, ISS-Instrumente wie NICER, MAXI, AMS-02, SOLAR und ASIM sowie reale passive/aktive Schwingungsisolations- und Pointing-Plattformen.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.7875,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein Eintrag der vorliegenden Rechercheliste behandelt stationsgebundene Astronomie oder OTA-TEC-0121. Die bisherigen TEC-Audits betreffen Fahrzeugklassen, ECLSS-Skalierung, Sabatier, Rohstoffgewinnung und Logistik; die Frage nach realen Pointing-/Stabilitätsgrenzen eines Stationsmoduls und der Grenze zum Free-Flyer ist ein eigener, noch nicht adressierter technischer Prüfgegenstand.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 212,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "7664406fa09e72fd"
+}
