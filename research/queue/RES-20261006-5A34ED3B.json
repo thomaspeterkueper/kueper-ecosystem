@@ -1,6 +1,6 @@
 {
   "id": "RES-20261006-5A34ED3B",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-06T10:27:22+00:00",
   "source_project": "omnizedenz",
   "source_repository": "thomaspeterkueper/omnizedenz.org",
@@ -34,5 +34,21 @@
   "novelty_reason": "Kein früherer Kandidat berührt biblische Exegese oder christliche Theologie. Die vorherigen Themen betreffen Erkenntnistheorie (Spiegelneurone/Interozeption), Physik/Zeit (Relativitätstheorie, Blockzeit) und minoische Archäologie (Diskos von Phaistos); die Frage ist weder eine Umformulierung noch eine Ausweitung davon, sondern ein neuer, im Repo ausdrücklich offener Prüfbereich.",
   "fingerprint": "5a34ed3b9d2199fc",
   "updated_at": "2026-10-10T10:05:40+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/215"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/215",
+  "validated_at": "2026-12-12T20:56:08+00:00",
+  "validation_summary": "Der Kandidat bestätigt und begründet historisch-kritisch die bestehende Kanonregel, biblische Stellen als Resonanz und nicht als Beweis der Omnizedenz zu behandeln; ein Kanonkonflikt entsteht nicht. Er liefert zugleich konkrete Differenzierungen für die tragende Apg-17,28-Stelle in „Gott ist eine Wolke“: Arat (Phainomena 5) ist als wörtliches Zitat gesichert, die Epimenides-Zuschreibung umstritten; die Areopagrede gilt als lukanische Komposition mit Umdeutung der paganen Zitate; „in ihm“ (ἔν τινι εἶναι) drückt primär Abhängigkeit aus; die stoischen Quellen sind pantheistisch gefärbt, aber nicht rein pantheistisch, und Panentheismus ist eine moderne Kategorie. Daraus folgen zwei Projektaktionen: die öffentliche Leseprobe quellenkritisch zu differenzieren und als Resonanz zu markieren sowie die bereits offene Stelle OMNI-09 mit der Kategorienunterscheidung Theismus/Pantheismus/Panentheismus/Omnizedenz zu klären.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OMNI-20261212-001",
+      "target": "omnizedenz",
+      "repository": "thomaspeterkueper/omnizedenz.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OMNI-20261212-002",
+      "target": "omnizedenz",
+      "repository": "thomaspeterkueper/omnizedenz.org"
+    }
+  ]
 }
