@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261212-0A5AEC81",
+  "status": "queued",
+  "created": "2026-12-12T18:33:37+00:00",
+  "source_project": "ssf",
+  "source_repository": "thomaspeterkueper/solarsciencefoundation",
+  "source_path": "lib/learningPaths/noxiaUnlockContent.ts",
+  "source_ref": "73aaea5ab0196d6f67351487ad331ec09c62dbca",
+  "source_blob_sha": "7853a42089bcec62151d40c928bafd1089ea4b1b",
+  "title": "Verify the Mars surface dose rates, solar-particle design event and shielding half-value layers in the NOXIA radiation-protection path",
+  "question": "PATH:SSF:NOX-RADIATION-PROTECTION-0001 teaches in lib/learningPaths/noxiaUnlockContent.ts that the Mars surface delivers about 0.6–0.7 mSv/day, that a solar-particle event delivers 30 mSv/h for two days unshielded, that the 30-day limit is 250 mSv, and that water shielding has a 6 cm half-value thickness; the worked answers then compute 143 mSv behind 20 cm water and a 15.2 cm water requirement. The quiz bank in lib/learningPaths/noxiaExamQuizzes.ts instead uses 0.5 mSv/day and repeats the 250 mSv limit. What do the MSL/RAD surface measurements, the current NASA Space Flight Human-System Standard / HRP dose limits, and peer-reviewed solar-particle-event and shielding-transport studies actually establish for (a) the representative and worst-case Mars surface dose-equivalent rates for GCR and SPE, with their uncertainties; (b) whether a 48-hour 30 mSv/h event is a defensible design-basis SPE or an extreme upper bound that must be labelled as such; (c) whether 250 mSv is the current 30-day limit or a legacy value, and which annual/career metric now governs; (d) whether a single 6 cm water half-value thickness is valid across the SPE proton spectrum and for GCR, and what attenuation is actually reported behind 5–20 cm water, polyethylene or regolith; and (e) which numbers and answer-key steps in the path must be corrected, re-scoped or explicitly marked as simplified design assumptions?",
+  "why_now": "The radiation-protection unit is already registered and learner-facing, and its worked examples and answer key are used in quizzes. The 0.5 versus 0.6–0.7 mSv/day inconsistency and the unlabelled 30 mSv/h design event can propagate directly into NOXIA habitat sizing and into learner assessments.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "R",
+    "S",
+    "A"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Mars surface radiation measured by MSL/RAD; NASA human-system dose limits; proton transport and shielding studies for solar-particle events.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.8,
+  "relevance_score": 0.8725,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.94
+  },
+  "related_research_ids": [],
+  "novelty_reason": "No previous topic addresses Mars surface radiation, NASA dose limits or shielding attenuation. Prior Mars topics concern the water triple point, perchlorate and regolith abundance, not the radiation environment or habitat shielding.",
+  "fingerprint": "0a5aec81ab7f75de"
+}
