@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261212-D61F60A1",
+  "status": "queued",
+  "created": "2026-12-12T18:33:38+00:00",
+  "source_project": "ssf",
+  "source_repository": "thomaspeterkueper/solarsciencefoundation",
+  "source_path": "learning/tiangong-picokelvin-bec.md",
+  "source_ref": "73aaea5ab0196d6f67351487ad331ec09c62dbca",
+  "source_blob_sha": "8300c847034e9a9aa8563f0c7161cc2034ec24fb",
+  "title": "Verify the 9.7 pK Tiangong Bose-Einstein condensate record and the effective-temperature and microgravity claims",
+  "question": "learning/tiangong-picokelvin-bec.md reports Xiong et al., Science 2026, DOI 10.1126/science.aea5324: about 20,000 Rb-87 atoms cooled to 9.7 pK (7.0–12.9 pK) on Tiangong, a 7 s observation, and prior records of 52 pK on the ISS (Gaaloul et al., Nat. Commun. 2022) and 38 pK in a drop tower (Deppner et al., PRL 2021). The file itself says the paper is unread and flags that the 2022 abstract says 'below 100 pK' while Science News says 52 pK. What do the primary paper and supplement actually establish for (a) what 9.7 pK measures — an effective temperature from cloud expansion, a fitted temperature, or a derived upper limit — and how the uncertainty is obtained; (b) the cooling and expansion method, and what microgravity changes quantitatively compared with drop towers and the ISS Cold Atom Lab; (c) the correct prior-record values and exactly which 'record' is being claimed; (d) whether the 7 s observation time and the 20 m³/10 t to 0.7 m³/0.5 t apparatus figures are in the paper or only in press reports; and (e) which statements must be labelled measurement, model-dependent inference, or press exaggeration?",
+  "why_now": "The 29.11.2026 case is explicitly queued for an SSF learning path in EXT-NOXIA-SSF-20261129-001, but its primary source has not been read and the prior-record value is contradictory. Building the module on the current text would freeze an unresolved pK value into learner-facing content.",
+  "languages": [
+    "en",
+    "zh",
+    "de"
+  ],
+  "evidence_profile": "science",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Tiangong, ISS Cold Atom Lab and drop-tower ultracold-atom thermometry; the published picokelvin temperature record.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.8,
+  "relevance_score": 0.845,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.72,
+    "uncertainty": 0.88,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "The lunar lava-tube topic came from the same 29.11.2026 case batch but audits GRAIL gravity, not ultracold-atom thermometry. No previous topic covers pK BEC records, effective temperature, or the Tiangong/ISS/drop-tower comparison.",
+  "fingerprint": "d61f60a1d534f8d4"
+}
