@@ -1,6 +1,6 @@
 {
   "id": "RES-20261212-D61F60A1",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-12T18:33:38+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -33,5 +33,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "The lunar lava-tube topic came from the same 29.11.2026 case batch but audits GRAIL gravity, not ultracold-atom thermometry. No previous topic covers pK BEC records, effective temperature, or the Tiangong/ISS/drop-tower comparison.",
-  "fingerprint": "d61f60a1d534f8d4"
+  "fingerprint": "d61f60a1d534f8d4",
+  "updated_at": "2026-12-12T19:01:42+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/431"
 }
