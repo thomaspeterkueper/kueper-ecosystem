@@ -1,6 +1,6 @@
 {
   "id": "RES-20261212-0A5AEC81",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-12T18:33:37+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -33,5 +33,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "No previous topic addresses Mars surface radiation, NASA dose limits or shielding attenuation. Prior Mars topics concern the water triple point, perchlorate and regolith abundance, not the radiation environment or habitat shielding.",
-  "fingerprint": "0a5aec81ab7f75de"
+  "fingerprint": "0a5aec81ab7f75de",
+  "updated_at": "2026-12-12T18:47:46+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/430"
 }
