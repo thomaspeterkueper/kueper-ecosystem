@@ -1,6 +1,6 @@
 {
   "id": "RES-20261011-3AE8B95C",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-11T10:54:58+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -38,5 +38,21 @@
   "novelty_reason": "Kein bisheriges OTA-Thema prueft die Mars-Eisressourcen-Verteilung, das Sublimationsregime bei ~600 Pa oder die Dampfdiffusion durch Ueberburden. Das naechstliegende Thema RES-20260919-7A1DB2F2 behandelt PV-Ertrag und Staubdeposition auf Mars/Mond, nicht die Eis-Ressourcen-/Transportphysik; RES-20260920-1C540EFB behandelt Mars-Waermeabfuhr von Radiatorflaechen, nicht subsurace vapour transport. Kein Rephrasing, keine Uebersetzung und keine kosmetische Verengung eines frueheren Themas.",
   "fingerprint": "3ae8b95cd804fe2f",
   "updated_at": "2026-10-11T11:04:20+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/219"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/219",
+  "validated_at": "2026-12-13T20:19:18+00:00",
+  "validation_summary": "Abgleich des Kandidaten (Audit von OTA-TEC-0034-2026-DE v1.3) mit dem aktuellen Stand v1.4. Die realen [R]-Kerne bleiben bestätigt: Sublimationsregime am Tripelpunkt (~600 Pa), Hudson et al. (2007) inkl. 3,7 ± 0,5 cm²/s, Dundas 2018/2023, Expositionstiefe 1–2 m sowie die Designschwellen (>5 Gew.-%, <2 Gew.-%, Overburden <2 m) als [H]. Die v1.4-Auslagerung von §3 nach DOC:KUE:KUE-SCI-0171-2026-DE ist bereits vollzogen; dadurch ist die im Candidate beanstandete [R]-Kennzeichnung „andere Abbau- und Prozessklasse“ entfallen (§11 spricht nur noch von einer anderen Ressourcenklasse) – insoweit keine Aktion. Zwei Klassifikationskorrekturen bleiben konkret: (1) §15 taggt „teils reineres Eis“ bei Mond-PSRs als [R], obwohl die Primärliteratur strittig ist; (2) der Hudson-Extrapolationswert liegt jetzt in KUE-SCI-0171 und sollte dort formal als Modell-/Extrapolationswert etikettiert werden. Die Verbotsfeststellung (kein kanonischer Eisgehalt, keine Mächtigkeit, Expositionstiefe oder Abbauverfahre",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261213-004",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261213-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
