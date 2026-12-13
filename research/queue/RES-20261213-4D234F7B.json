@@ -1,6 +1,6 @@
 {
   "id": "RES-20261213-4D234F7B",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-13T19:09:29+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -42,5 +42,7 @@
     "RES-20261203-F2F435E2"
   ],
   "novelty_reason": "Kein früheres OTA-Research-Topic prüft die Tageslängen-Zeitreihe selbst. RES-20261203-F2F435E2 auditierte Yamamoto et al. (2026) zu eozänen Umpolungsdauern und die nicht begutachtete Zenodo-Auswertung des Archivs; die LOD-/IERS-Arbeit in OTA-OBS-0005 und OTA-SCI-0036 war dort ausdrücklich nur als bestehende Grenze zugelassen und nicht Gegenstand. Dieser Gap nimmt erstmals den [R]-Messwert vom 5. Juli 2024, seine Fortschreibung 2025/2026 und die im Dokument selbst formulierte Falsifikationsregel in den Blick – also die Prüfbarkeit der Prognose, nicht die Umpolungsdauer.",
-  "fingerprint": "4d234f7b9a4818cb"
+  "fingerprint": "4d234f7b9a4818cb",
+  "updated_at": "2026-12-13T19:38:22+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/450"
 }
