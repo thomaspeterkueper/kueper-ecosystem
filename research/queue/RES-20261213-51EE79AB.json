@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261213-51EE79AB",
+  "status": "queued",
+  "created": "2026-12-13T18:01:24+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "docs/research/methusalem/menstruationsblut-regeneration-diagnostik-2026-12-13.md",
+  "source_ref": "6fee377cd7a4891d21e46816fa90c5252cfe9bd7",
+  "source_blob_sha": "ad56836007db075fd098513a7412d3542a96bc82",
+  "title": "KUE-MTH: In-Pad-Diagnostik (MenstruAI) – analytische und klinische Validierung, Präanalytik und IVD-Status prüfen",
+  "question": "Wie belastbar ist der in Dosnon et al. (2025, Advanced Science, DOI 10.1002/advs.202505170) beschriebene mikrofluidische In-Pad-Test für CRP, CEA und CA-125 im Menstruationsblut? Konkret: (1) Welche analytische Validierung nennt die Arbeit (Nachweisgrenze, Linearität, Wiederfindung, Kreuzreaktivität, Stabilität) und welche klinische Stichprobe, Referenzverfahren und statistische Genauigkeit? (2) Wie stark variieren die Analyten mit Zyklusphase, Probenvolumen, Hämolyse, Vaginalflora und Lagerung, und ist Menstruationsblut für diese Marker mit Serum oder Plasma austauschbar? (3) Gibt es unabhängige Replikationen, Vergleichsstudien oder systematische Übersichten zur diagnostischen Genauigkeit für ein bevölkerungsweites Krebs- oder Endometriosescreening? (4) Welchen regulatorischen Status hat ein solcher In-Pad-Test als In-vitro-Diagnostikum (CE-IVDR, FDA), und sind die im Dokument genannten Patentinteressen und Grenzen vollständig erfasst?",
+  "why_now": "Das am 13.12.2026 angelegte Dokument führt Diagnostik und Zelltherapie ausdrücklich als getrennte Evidenzreihen und verlangt in Prüfauftrag Nr. 2 den Vergleich mit Referenzverfahren, Zyklus- und Probenvariation sowie falsch positiven und falsch negativen Befunden. Die MDR-Meldung vom 12.12.2026 stellt das Konzept öffentlichkeitswirksam vor; ohne unabhängige Validierungsdaten bleibt unklar, ob es ein Screening- oder nur ein Machbarkeitsbefund ist.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Dosnon et al. 2025 (Advanced Science, DOI 10.1002/advs.202505170) sowie unabhängige analytische und klinische Validierungsstudien zu In-Pad-Immunoassays für CRP, CEA und CA-125; Referenzverfahren der klinischen Chemie; CE-IVDR-/FDA-Regulierung von In-vitro-Diagnostika.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.75,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.6,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.75
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Auftrag behandelt Menstruationsblut-Diagnostik, In-Pad-Sensoren oder IVD-Validierung. Der Auftrag ist neu durch den Methusalem-Zweig vom 13.12.2026 und adressiert eine andere Evidenzklasse als die MenSC-Zelltherapie: analytische und diagnostische Genauigkeit statt klinischer Zelltherapie.",
+  "fingerprint": "51ee79ab0dbf1786"
+}
