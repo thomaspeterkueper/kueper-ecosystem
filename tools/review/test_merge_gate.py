@@ -221,5 +221,31 @@ class CiWorkflowExemptionTests(unittest.TestCase):
         self.assertTrue(self.problems("supabase/migrations/1.sql", "", "create table x(id int);"))
 
 
+class VercelNotNeededTests(unittest.TestCase):
+    """Thomas, 13.12.2026: kein Vercel-Status nötig, wenn nichts zu bauen ist."""
+    import json as _json
+    rule = [r for r in _json.loads(merge_gate.DEFAULT_POLICY_PATH.read_text(encoding="utf-8"))["policies"][0]["required"] if r["id"] == "vercel"][0]["not_needed_if_only"]
+    policy = {"mode": "fail-closed", "required": [{"id": "vercel", "source": "commit_status", "context": "Vercel", "not_needed_if_only": rule}]}
+
+    def run_gate(self, files, statuses=()):
+        return merge_gate.evaluate(self.policy, HEAD, {"sha": HEAD, "statuses": list(statuses)}, {"check_runs": []}, None, files)
+
+    def test_ci_and_test_only_pr_passes_without_status(self):
+        r = self.run_gate([".github/workflows/a.yml", "lib/x/a.test.ts", "docs/a.md", "vitest.config.mts"])
+        self.assertTrue(r["allowed"]); self.assertEqual(r["details"][0]["state"], "not-needed")
+
+    def test_code_or_config_needs_status(self):
+        for f in ("lib/a.ts", "app/page.tsx", "package.json", "vercel.json", "next.config.ts", "lib/vitest.ts"):
+            self.assertFalse(self.run_gate([".github/workflows/a.yml", f])["allowed"], f)
+
+    def test_unknown_or_empty_file_list_needs_status(self):
+        self.assertFalse(self.run_gate(None)["allowed"])
+        self.assertFalse(self.run_gate([])["allowed"])
+
+    def test_present_status_must_still_be_success(self):
+        self.assertFalse(self.run_gate(["docs/a.md"], [{"context": "Vercel", "state": "failure"}])["allowed"])
+        self.assertFalse(self.run_gate(["docs/a.md"], [{"context": "Vercel", "state": "pending"}])["allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -49,6 +49,15 @@ Thomas, 13.12.2026: Reine CI-Workflow- und Testkonfigurationsänderungen brauche
 
 Rückweg: `ci_workflow_exemption` aus `registry/merge-gates.json` entfernen.
 
+### Vercel-Status bei Änderungen ohne Build (seit 13.12.2026)
+
+Fehlt der Vercel-Status, ist er nicht nötig, wenn jede geänderte Datei unter `required[vercel].not_needed_if_only` fällt. Das sind dieselben Pfade, die `noxiagame/scripts/vercel-ignore-build.sh` überspringt: Workflows, Tests, Doku, `research/`, `supabase/`, `vitest.*`. Vercel würde für solche PRs ohnehin nicht bauen, und für Branches ohne Vorschau gibt es gar keinen Status.
+
+- Ein vorhandener Vercel-Status muss weiter `success` sein.
+- Ist die Dateiliste nicht vollständig lesbar, wird der Status wieder verlangt.
+- Die Liste muss mit dem Ignore-Skript synchron bleiben.
+- Die Supabase-Prüfung gilt unverändert.
+
 ## Aufruf
 
 Das erste Review (DeepSeek) nutzt die Regel automatisch. Claude-Läufe prüfen vor dem Merge:

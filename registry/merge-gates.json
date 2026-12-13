@@ -37,7 +37,34 @@
         {
           "id": "vercel",
           "source": "commit_status",
-          "context": "Vercel"
+          "context": "Vercel",
+          "not_needed_if_only": {
+            "comment": "Thomas, 13.12.2026: Kein Vercel-Status nötig, wenn der PR nur Dateien ändert, die noxiagame/scripts/vercel-ignore-build.sh ohnehin überspringt (dann gibt es nichts zu bauen). Liste mit dem Skript synchron halten. Ein vorhandener Status muss weiter success sein.",
+            "prefixes": [
+              "docs/",
+              "external-tasks/",
+              "internal-tasks/",
+              "coordination/",
+              "experiments/",
+              "research/",
+              ".kueper/",
+              ".github/",
+              "supabase/",
+              "tests/"
+            ],
+            "globs": [
+              "*.md",
+              "*.test.ts",
+              "*.test.tsx",
+              "*.test.mts",
+              "*.test.mjs",
+              "*.test.js",
+              "*.test.sh",
+              "*.test.ts.txt",
+              "*.spec.ts",
+              "vitest.*"
+            ]
+          }
         },
         {
           "id": "supabase-preview",

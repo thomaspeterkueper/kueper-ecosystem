@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Declarative fail-closed external-check gate for PR review completion."""
 from __future__ import annotations
-import base64, json, os, subprocess, tempfile
+import base64, fnmatch, json, os, subprocess, tempfile
 from pathlib import Path
 from typing import Any, Callable
 import schema_compat
@@ -20,7 +20,19 @@ def _output_text(run: dict[str, Any]) -> str:
     output = run.get("output") if isinstance(run.get("output"), dict) else {}
     return "\n".join(str(output.get(k) or "") for k in ("title", "summary", "text")).casefold()
 
-def evaluate(policy: dict[str, Any], head_sha: str, status_payload: dict[str, Any], check_payload: dict[str, Any], skipped_fallback: Callable[[], list[str]] | None = None) -> dict[str, Any]:
+def build_not_needed(rule: dict[str, Any] | None, changed_files: list[str] | None) -> bool:
+    """True, wenn jede geänderte Datei unter eine Ausnahme fällt (Thomas, 13.12.2026).
+
+    Spiegelt das Vercel-Ignore-Skript des Zielrepos: Ändert ein PR nur solche
+    Dateien, würde Vercel ohnehin nicht bauen. Fail-closed: keine Regel, keine
+    oder unvollständige Dateiliste -> False."""
+    if not rule or not changed_files:
+        return False
+    prefixes = tuple(str(p) for p in rule.get("prefixes") or [])
+    globs = [str(g) for g in rule.get("globs") or []]
+    return all(f.startswith(prefixes) or any(fnmatch.fnmatchcase(f, g) for g in globs) for f in changed_files)
+
+def evaluate(policy: dict[str, Any], head_sha: str, status_payload: dict[str, Any], check_payload: dict[str, Any], skipped_fallback: Callable[[], list[str]] | None = None, changed_files: list[str] | None = None) -> dict[str, Any]:
     if policy.get("mode") != "fail-closed": raise MergeGateError("only fail-closed merge gate mode is supported")
     if str(status_payload.get("sha") or "").lower() != head_sha.lower(): return {"allowed": False, "reason": "stale-status-head", "details": []}
     check_runs, statuses = check_payload.get("check_runs"), status_payload.get("statuses")
@@ -33,6 +45,9 @@ def evaluate(policy: dict[str, Any], head_sha: str, status_payload: dict[str, An
         req_id=str(requirement.get("id") or "unnamed"); source=requirement.get("source")
         if source == "commit_status":
             matches=[s for s in statuses if isinstance(s,dict) and str(s.get("context") or "")==str(requirement.get("context") or "")]
+            if not matches and build_not_needed(requirement.get("not_needed_if_only"),changed_files):
+                # Kein Status, weil nichts zu bauen ist: nur Workflows, Tests, Doku usw. geändert.
+                details.append({"id":req_id,"state":"not-needed"}); continue
             if len(matches)!=1: return {"allowed":False,"reason":f"required-check-{req_id}-missing-or-ambiguous","details":details+[{"id":req_id,"matches":len(matches)}]}
             state=str(matches[0].get("state") or "").lower(); details.append({"id":req_id,"state":state})
             if state!="success": return {"allowed":False,"reason":f"required-check-{req_id}-{state or 'unknown'}","details":details}
@@ -102,6 +117,16 @@ def schema_compat_problems(repository:str, head_sha:str, base_ref:str, config:di
     except Exception as exc:  # noqa: BLE001 – fail-closed: jeder Fehler blockiert
         return [f"Ersatzprüfung fehlgeschlagen: {type(exc).__name__}: {str(exc)[:200]}"]
 
+def changed_files(repository:str, number:int|str)->list[str]|None:
+    """Dateien des PR über REST. None, wenn die Liste nicht vollständig lesbar ist."""
+    env=os.environ.copy(); token=env.get("KUEPER_BOT_TOKEN") or env.get("GITHUB_TOKEN")
+    if token: env["GH_TOKEN"]=token
+    cp=subprocess.run(["gh","api","--paginate",f"repos/{repository}/pulls/{number}/files?per_page=100","--jq",".[].filename"],text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,env=env,check=False)
+    if cp.returncode!=0: return None
+    files=[l for l in cp.stdout.splitlines() if l.strip()]
+    # GitHub liefert höchstens 3000 Dateien; dann ist die Liste nicht vollständig.
+    return files if 0<len(files)<3000 else None
+
 def _is_permission_denied(message:str)->bool:
     text=message.casefold()
     return "http 403" in text or "resource not accessible" in text
@@ -123,7 +148,8 @@ def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH
         return {"allowed":False,"reason":"unreadable-check-payload","details":[{"error":"check-runs-permission-denied","repository":repository}],"head_sha":head_sha}
     config=policy.get("schema_compat"); base_ref=str(meta.get("baseRefName") or "")
     fallback=(lambda: schema_compat_problems(repository,head_sha,base_ref,config)) if isinstance(config,dict) and base_ref else None
-    result=evaluate(policy,head_sha,status_payload,check_payload,fallback); result["head_sha"]=head_sha; return result
+    files=changed_files(repository,pr_url.rstrip("/").split("/")[-1])
+    result=evaluate(policy,head_sha,status_payload,check_payload,fallback,files); result["head_sha"]=head_sha; return result
 
 def main()->int:
     """Gate für einen PR nur über REST (Claude-Läufe): merge_gate.py <owner/repo> <nummer>. Ändert nichts."""
@@ -137,7 +163,7 @@ def main()->int:
     checks=_run_json(["gh","api",f"repos/{repository}/commits/{head_sha}/check-runs?per_page=100"])
     config=policy.get("schema_compat")
     fallback=(lambda: schema_compat_problems(repository,head_sha,pr["base"]["ref"],config)) if isinstance(config,dict) else None
-    result=evaluate(policy,head_sha,status,checks,fallback); result["head_sha"]=head_sha
+    result=evaluate(policy,head_sha,status,checks,fallback,changed_files(repository,number)); result["head_sha"]=head_sha
     print(json.dumps(result,ensure_ascii=False,indent=2)); return 0 if result["allowed"] else 1
 
 if __name__=="__main__": raise SystemExit(main())
