@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261213-4D234F7B",
+  "status": "queued",
+  "created": "2026-12-13T19:09:29+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0036-2026-DE.md",
+  "source_ref": "d87243303c060327b5c4cacfc0ceaceaf911499b",
+  "source_blob_sha": "fd0d61cc169dccbaa6eebafa47d629e5b65dc8e3",
+  "selection_method": "deterministic-document-scope-v1",
+  "selection_score": 239,
+  "context_paths": [
+    "src/content/documents/OTA-FND-0001-2025-DE.md",
+    "src/content/documents/OTA-FND-0001-NACHTRAG-2026-DE.md",
+    "src/content/documents/OTA-FND-0005-2025-DE.md"
+  ],
+  "title": "Realwelt-Audit des Tageslängen-Realankers und der LOD-Reversal-Prognose in OTA-SCI-0036 (v1.4): der Rekord vom 5. Juli 2024 (−1,66 ms), „seither keine neuen Rekorde“, τ_rev = 3,2 Jahre und das Falsifikationskriterium 2028–2033",
+  "question": "Quellengestützter Audit der als [R] geführten geodätischen Realanker und der daran geknüpften Prognose von OTA-SCI-0036-2026-DE (Abschnitte 1.5, 4.1, 3.2, Executive Summary und VI.2), gepinnt auf die im Workspace vorliegende v1.4 (Status AKTIV; Frontmatter ['R','H','T','S']; review.last 2026-12-02, review.next 2027-06-02). Wichtig zur Klassifikation: die im Dokument als [T] („To Be Tested“) geführte Prognose entspricht der Profilklasse H (falsifizierbare, noch nicht getestete Aussage), die Modellpostulate [H] entsprechen der Profilklasse T. Das Dokument behauptet: Am 5. Juli 2024 war der Tag etwa 1,66 ms kürzer als 86 400 s, der kürzeste seit Beginn der Atomuhrmessung; 2025 und 2026 wurde dieser Wert nicht wieder erreicht [R]; der Peak Juli 2024 markiere den Beginn eines Reversals [H]; LOD wechsle 2028–2032 von negativ zu positiv (+0,5 bis +2,0 ms), mit dLOD/dt ≥ +0,3 ms/Jahr und gedämpfter Exponentialfunktion bei τ_rev = 3,2 Jahren [T/H]; falls LOD bis 2033 negativ bleibt, sei „AVI widerlegt (95 % Konfidenz)“. (1) Messwert und Bezugsgröße: Verifiziere den 1,66-ms-Wert gegen IERS EOP 14 C04, IERS Bulletin A und die publizierten Rekordwerte; kläre die reale Definition von LOD (Überschusslänge des Tages relativ zu 86 400 s, Einheit ms, Vorzeichenkonvention), ob der Wert ein Tageswert, ein geglätteter Wert oder eine Auswertung von UT1-UTC ist, welcher Datenrelease zugrunde liegt und ob „kürzester Tag seit Beginn der Atomuhrmessung“ werktreu ist (frühere Rekorde u. a. 2022-06-29 und 2005; Grenze der Datenreihe). (2) „Seither keine neuen Rekorde“: Prüfe die Jahre 2025 und 2026 gegen die realen IERS-Monats-/Jahresmittel und Tageswerte; melde ausdrücklich, wenn neuere Werte den Rekord erreichen oder unterschreiten, und trenne Tagesextremwerte von Jahresmitteln. Prüfe, ob die Aussage als [R] mit offener Bezugsgröße (Datenrelease, Glättung, Bezugszeitraum) zu führen ist. (3) Reversal-Prognose: Prüfe die [H]-Deutung „Beginn des Reversals ab Ende 2024“ und die Prognose 2028–2032 gegen die reale geodätische und geophysikalische Literatur: Welche Anteile der LOD-Variabilität sind säkular (Gezeitenreibung, postglaziale Landhebung), welche sind Kern-Mantel-Austausch, welche intra-annuell/atmosphärisch (atmosphärischer Drehimpuls, Chandler-Wobble, ENSO) – und gibt es eine reale Modellklasse, die einen Vorzeichenwechsel des LOD-Überschusses in diesem Fenster vorhersagt? Berichte die realen Prädiktionshorizonte von IERS/USNO und die Größe der realen Vorhersageunsicherheit. (4) Falsifikationslogik: Prüfe, ob „Falls LOD bis 2033 negativ bleibt → AVI widerlegt (95 % Konfidenz)“ ein wohldefinierter Test ist: Welche Zeitreihe, welche Glättung, welches Aggregat (Tages-, Monats-, Jahresmittel), welches Signifikanzniveau und welches Vorhersagemodell liegen zugrunde, und kann eine einzelne, von säkularer Drift und intra-annueller Streuung dominierte Reihe diese Trennschärfe überhaupt tragen? Prüfe die interne Arithmetik τ_rev = 1/Γ_core bei Γ_core ~ 10⁻⁸ s⁻¹. (5) Rezeption: Berichte die reale Diskussion über Tageslänge und Schaltsekunden 2024–2026 (zeitweise diskutierte negative Schaltsekunde, spätere Revision der IERS-Planung, UTC-Reform) und ob sie die OTA-Rahmung stützt, relativiert oder ihr widerspricht. (6) Grenzziehung: Trenne den realen Messbefund [R] von der Deutung als Reversal [H] und von der Modellprognose [H]; stelle fest, dass eine reale LOD-Zeitreihe keine Aussage über Variabilität von Naturkonstanten trägt. (7) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (die Erde hatte 2024 einen der kürzesten gemessenen Tage; LOD wird von IERS kontinuierlich gemessen; LOD variiert auf mehreren Zeitskalen), die zu „[R] Quelleninhalt, Bezugsgröße und Datenrelease offen“ abzuschwächen sind (der exakte 1,66-ms-Wert, „kürzester seit Beginn der Atomuhrmessung“, „2025/2026 nicht erreicht“), die [H] bleiben müssen (Deutung als Reversal, 2028–2032-Fenster, +0,5 bis +2,0 ms, dLOD/dt ≥ +0,3 ms/Jahr, τ_rev = 3,2 Jahre) und die [OFFEN] bleiben müssen (tatsächlicher Verlauf 2027–2033, Belastbarkeit der Falsifikationsregel). Stelle fest, dass kein kanonischer LOD-Wert, keine kanonische Reversal-Zeit und kein kanonisches Falsifikationsjahr in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Langfassung KUE-SCI-0177 §VI a als solche (nur als bestehende Grenze zitieren, nicht neu erheben); OTA-OBS-0005-2026-DE als Monitoringdokument (nur als bestehende Grenze); die Geodynamo-Umpolungsdauern und die Zenodo-Auswertung aus RES-20261203-F2F435E2; die R(a)-Feldgleichungen und der τ_rev-Herleitungsteil als Modellpostulat; alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "Das Falsifikationsfenster 2028–2032 beginnt in rund einem Jahr, und die LOD-Reversal-Prognose ist die einzige kurzfristig prüfbare Vorhersage des Frameworks („+60 % für AVI“ im Validierungsplan). Der Rekordwert ist inzwischen über zwei Jahre alt; die IERS-Reihe für 2025/2026 entscheidet, ob „seither keine neuen Rekorde“ noch trägt. Das Dokument selbst nennt „reale Tageslängen 2027“ als Grund für den nächsten Review.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "IERS EOP 14 C04 und IERS Bulletin A (Tageslängen-/UT1-UTC-Zeitreihen), die publizierten Tagesrekordwerte (u. a. 2022-06-29 und 2024-07-05) sowie die geodätische Literatur zu säkularen, Kern-Mantel- und atmosphärischen LOD-Anteilen.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.87,
+  "scores": {
+    "project_relevance": 0.92,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.86
+  },
+  "related_research_ids": [
+    "RES-20261203-F2F435E2"
+  ],
+  "novelty_reason": "Kein früheres OTA-Research-Topic prüft die Tageslängen-Zeitreihe selbst. RES-20261203-F2F435E2 auditierte Yamamoto et al. (2026) zu eozänen Umpolungsdauern und die nicht begutachtete Zenodo-Auswertung des Archivs; die LOD-/IERS-Arbeit in OTA-OBS-0005 und OTA-SCI-0036 war dort ausdrücklich nur als bestehende Grenze zugelassen und nicht Gegenstand. Dieser Gap nimmt erstmals den [R]-Messwert vom 5. Juli 2024, seine Fortschreibung 2025/2026 und die im Dokument selbst formulierte Falsifikationsregel in den Blick – also die Prüfbarkeit der Prognose, nicht die Umpolungsdauer.",
+  "fingerprint": "4d234f7b9a4818cb"
+}
