@@ -1,13 +1,37 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-13",
   "policies": [
     {
       "repository": "thomaspeterkueper/noxiagame",
       "mode": "fail-closed",
       "schema_compat": {
         "migrations_dir": "supabase/migrations",
-        "blocked_paths": ["supabase/", ".github/"]
+        "blocked_paths": [
+          "supabase/",
+          ".github/"
+        ],
+        "ci_workflow_exemption": {
+          "comment": "Thomas, 13.12.2026: Reine CI-Workflow-Änderungen unter .github/workflows/ brauchen keine Supabase-Vorschau, wenn die Datei weder vorher noch nachher Produktionsbezug hat. Jeder Treffer unten blockiert. Andere Pfade unter .github/ bleiben geschützt. Doku: docs/operations/merge-gate-schema-compat.md",
+          "allow_deletions": false,
+          "forbidden_patterns": [
+            "\\$\\{\\{\\s*secrets\\.",
+            "\\bpull_request_target\\b",
+            "\\bworkflow_run\\b",
+            "^\\s*[a-z-]+\\s*:\\s*write\\s*$",
+            "\\bwrite-all\\b",
+            "\\bid-token\\b",
+            "^\\s*environment\\s*:",
+            "\\bself-hosted\\b",
+            "\\bvercel\\s+(deploy|--prod|build|env|pull|link|promote|alias)\\b|VERCEL_(TOKEN|ORG_ID|PROJECT_ID)|vercel-action",
+            "\\bsupabase\\s+(link|db\\s+(push|dump|pull|remote|reset)|migration\\s+(up|repair|squash)|functions\\s+deploy|secrets)\\b",
+            "https://[a-z0-9]{20}\\.supabase\\.co|postgres(ql)?://[^\\s'\"]*@(?!localhost|127\\.0\\.0\\.1|postgres[:/])",
+            "\\bgit\\s+push\\b",
+            "\\bgh\\s+(pr|release|issue|api|workflow|secret|variable)\\b",
+            "\\bnpm\\s+publish\\b",
+            "\\bcurl\\b[^\\n]*(supabase\\.co|vercel\\.com|api\\.github\\.com)"
+          ]
+        }
       },
       "required": [
         {
@@ -26,7 +50,12 @@
           "source": "check_run",
           "name": "Supabase Preview",
           "skipped_fallback": "schema-compat",
-          "reject_output_patterns": ["❌", "error:", "failure", "failed"]
+          "reject_output_patterns": [
+            "❌",
+            "error:",
+            "failure",
+            "failed"
+          ]
         }
       ]
     }

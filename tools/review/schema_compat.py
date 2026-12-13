@@ -13,6 +13,32 @@ from dataclasses import dataclass, field
 
 CODE = (".ts", ".tsx", ".js", ".jsx", ".mjs", ".mts", ".cjs", ".cts")
 TEST = re.compile(r"(\.test\.|\.spec\.|/__tests__/|^tests/)")
+WORKFLOW = re.compile(r"^\.github/workflows/[^/]+\.ya?ml$")
+
+
+def ci_workflow_findings(path: str, old: str, new: str, exemption: dict | None) -> list[str] | None:
+    """Ausnahme für reine CI-Workflow-Änderungen (Thomas, 13.12.2026).
+
+    None: Die Ausnahme greift nicht, der Pfad bleibt geschützt.
+    []: Erlaubt – eine Workflow-Datei unter .github/workflows/, die weder vorher
+        noch nachher Produktionsbezug hat (Secrets, Schreibrechte, Deployment,
+        Datenbankzugriff, privilegierte Trigger).
+    Sonst: Befunde, die blockieren.
+    """
+    if not exemption or not WORKFLOW.match(path):
+        return None
+    if not new.strip():
+        if not exemption.get("allow_deletions"):
+            return [f"{path}: Workflow gelöscht (braucht Freigabe)"]
+    problems = []
+    for pattern in exemption.get("forbidden_patterns") or []:
+        rx = re.compile(pattern, re.I | re.M)
+        for label, text in (("neu", new), ("bisher", old)):
+            hit = rx.search(text)
+            if hit:
+                problems.append(f"{path}: Produktionsbezug ({label}): {hit.group(0)[:60]}")
+                break
+    return problems
 
 
 # ── Hilfen ────────────────────────────────────────────────────────────────
@@ -427,8 +453,12 @@ def _changed_inputs(chain: Chain, old: str, new: str) -> list[str]:
     return [f"Eingabe geändert: {i} in {chain.text[:60]}" for i in idents if _definitions(new, i) - _definitions(old, i)]
 
 
-def check_changes(schema: Schema, changes: list[tuple[str, str, str]], blocked_paths: list[str]) -> list[str]:
-    """changes: (Pfad, alter Inhalt, neuer Inhalt). Leere Liste = verträglich."""
+def check_changes(schema: Schema, changes: list[tuple[str, str, str]], blocked_paths: list[str],
+                  ci_exemption: dict | None = None) -> list[str]:
+    """changes: (Pfad, alter Inhalt, neuer Inhalt). Leere Liste = verträglich.
+
+    ci_exemption: reine CI-Workflow-Änderungen ohne Produktionsbezug sind kein
+    geschützter Pfad (siehe ci_workflow_findings)."""
     problems, old_chains, old_loose = [], set(), set()
     old_code = "\n".join(c[1] for c in changes if c[0].endswith(CODE))
     new_code = "\n".join(c[2] for c in changes if c[0].endswith(CODE))
@@ -436,7 +466,11 @@ def check_changes(schema: Schema, changes: list[tuple[str, str, str]], blocked_p
         chains, loose = extract(old)
         old_chains |= {c.text for c in chains}
         old_loose |= set(loose)
-    for path, _, new in changes:
+    for path, old, new in changes:
+        ci = ci_workflow_findings(path, old, new, ci_exemption)
+        if ci is not None:
+            problems += ci
+            continue
         if any(path.startswith(p) for p in blocked_paths) or path.endswith(".sql"):
             problems.append(f"{path}: geschützter Pfad")
             continue
