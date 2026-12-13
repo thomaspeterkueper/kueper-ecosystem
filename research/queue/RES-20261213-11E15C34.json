@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261213-11E15C34",
+  "status": "queued",
+  "created": "2026-12-13T18:36:05+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-KARTE-0002-Epochen-g-Profile-DE.md",
+  "source_ref": "d87243303c060327b5c4cacfc0ceaceaf911499b",
+  "source_blob_sha": "a8c60b66569f920b5bc50f6135203118510578be",
+  "document_signature": "OTA-KARTE-0002-Epochen-g-Profile-DE",
+  "title": "Realwelt-Audit der 0,38-g-Spalte der Epochen-×-g-Profil-Matrix in OTA-KARTE-0002 (v1.0): was Teilgravitation wirklich über vestibuläre Entwicklung, kritische Phasen und 1g-Readaptation zeigt — und wo die Matrix reine [S]-Setzung ist",
+  "question": "Quellengestützter Realwelt-Audit der g-Profil-Spalte von OTA-KARTE-0002-Epochen-g-Profile-DE („Gehirn-Epochen × g-Profile — Referenzmatrix“), gepinnt auf die im Workspace vorliegende v1.0 (Status AKTIV; Frontmatter ['R','S','W']; metadata-reviewed 2026-09-08; Basis OTA-SCI-0021-2025-DE; der Realteil der Mousley-Epochen liegt inzwischen in DOC:KUE:KUE-SCI-0212-2026-DE, die raumfahrtmedizinische Realgrundlage in DOC:KUE:KUE-SCI-0211-2026-DE). Die Matrix ordnet den fünf Mousley-Epochen (0–9, 9–32, 32–66, 66–83, 83+) drei g-Profile zu und markiert die 1g-Spalte als [R], die 0,38-g-Spalte als [S]; die Requests OTA-REQ-20261109-002 und OTA-REQ-20261111-001 haben ausdrücklich festgehalten, dass OTA-KARTE-0002 bei ihrer eigenen Begutachtung auf die KUE-Verweise geprüft werden muss, und diese Wirkung ist bis heute offen. (1) Prämisse „keine Teilgravitationsdaten“: Verifiziere die Aussage, für 0,38 g bzw. Teilgravitation gebe es beim Menschen keine Messdaten. Berichte den realen Stand: Apollo-Aufenthalte bei ~0,16 g (Dauer, gemessene kardiovaskuläre, vestibuläre und sensorimotorische Effekte), Bettruhe-/Head-down-Tilt- und Kurzarmzentrifugenstudien, Parabelflug sowie Tierversuche mit partieller Gravitation (Ratten-/Mäuse-Zentrifugen bei 0,16–0,38 g, Hindlimb-Unloading als Analogie) — und trenne strikt, was gemessen, was modelliert und was Analogieschluss ist. (2) Vestibuläre Entwicklung von Geburt an (Zelle „Epoche I, 0,38g“): Prüfe gegen die reale Literatur zu Vestibularisentwicklung, kritischen Perioden und gravitationsabhängiger Reifung (Tiermodelle, Hyper-/Mikrogravitation, Bodenstudien), ob die Aussage „früh angepasste Mars-Lokomotion, vestibuläre Regewichtung von Geburt an“ einen empirischen Anker hat oder reine [S]-Setzung ist; melde ausdrücklich, wenn keine Daten vorliegen. (3) „Epoche 2.5 (18–25)“: Prüfe die Behauptung einer „finalen Mars-Kalibrierung“ und „maximalen Vulnerabilität bei 1g-Wechsel“ gegen reale Sensorimotorik- und Readaptationsforschung (Altersabhängigkeit der Nacherholung nach Raumflug, Cross-Coupling, Bewegungskrankheit) und stelle fest, ob ein kritisches Fenster 18–25 belegt, nur plausibel oder erfunden ist. (4) Alternszeilen (Epochen IV/V): Prüfe „langsamere sensorimotorische Alterung, höhere 1g-Vulnerabilität“, „spätere Manifestation, verstärkte Probleme bei 1g“ und „1g unmöglich“ gegen reale Alters- und Readaptationsdaten; trenne Populationsmittel von individueller Prognose. (5) 1g-Spalte: Bestätige, dass die 1g-Epochen nur als Populations-Querschnittsbefund (Mousley et al. 2025) und nicht als individuelle Verlaufskurve zu führen sind; verifiziere NICHT erneut die Epochengrenzen selbst (bereits RES-20261115-0C48D6FB / KUE-SCI-0212), sondern nur, ob die Matrix sie werktreu wiedergibt. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Mousley-Epochen als Populationsbefund; Mikrogravitation verändert Hirnarchitektur; für menschliche 0,38-g-Dauerexposition fehlen Messdaten), die [S] bleiben müssen (jede Zelle der 0,38-g-Spalte, „Epoche 2.5“, „vestibuläre Regewichtung von Geburt an“, jede 1g-Vulnerabilitätsaussage) und die [OFFEN] werden müssen (Teilgravitationsschwellen, kritische Fenster, Übertragbarkeit von Tier-/Analogie-Daten). Stelle fest, dass keine kanonische Teilgravitations-Toleranz, keine kanonische Epochengrenze unter 0,38 g und kein kanonisches kritisches Fenster in den Kanon oder in NOXIA-/SSF-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Mousley-Epochengrenzen als solche (nur als bestehende Grenze zitieren, nicht neu erheben); die 1g-Neurowissenschaft in KUE-SCI-0212 und die Raumfahrtmedizin in KUE-SCI-0211 (nicht neu erheben); die Werkentscheidung, die Matrix als Referenzkarte zu führen; alle NOXIA-/SSF-Werte.",
+  "why_now": "Der Archivbetrieb hat OTA-KARTE-0002 mehrfach ausdrücklich zur eigenen Begutachtung vorgemerkt (OTA-REQ-20261109-002, OTA-REQ-20261111-001), die Wirkung aber nie geschlossen: die Karte ist nur metadata-reviewed und ihre „Basis: Raumfahrtmedizin (2014–2025)“ steht ohne Quelle. Zugleich ist die Matrix die Referenz, nach der „jeder OTA-Charakter“ Epoche und g-Profil dokumentieren soll — ein falsch verankertes 0,38-g-Raster propagiert in den gesamten Generation-Mars-Bestand. Die beiden zugehörigen Realteile (KUE-SCI-0211 und KUE-SCI-0212) sind inzwischen konsolidiert, sodass ein sauber abgegrenzter Audit der g-Profil-Schicht jetzt ohne Doppelarbeit möglich ist.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "S"
+  ],
+  "real_world_anchor": "Mousley et al. (Nature Communications, 2025) als Populations-Querschnittsbefund; Apollo-Mondaufenthalte bei ~0,16 g; ISS-/Langzeit-Raumflugdaten zur Hirnarchitektur (KUE-SCI-0211); reale Teilgravitations-Tiermodelle (Ratten-/Mäuse-Zentrifugen bei 0,16–0,38 g, Hindlimb-Unloading) und die belegte Feststellung, dass für menschliche 0,38-g-Dauerexposition keine Messdaten existieren.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.83,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.82,
+    "uncertainty": 0.88,
+    "evidence_potential": 0.72
+  },
+  "related_research_ids": [
+    "RES-20261115-0C48D6FB"
+  ],
+  "novelty_reason": "RES-20261115-0C48D6FB (Mousley-Gehirnepochen in OTA-KARTE-0002) und die Auslagerung nach KUE-SCI-0212 haben nur die 1g-Epochengrenzen geprüft. Dieser Audit verzichtet ausdrücklich darauf und prüft erstmals die g-Profil-Modulationsschicht: die Prämisse „keine 0,38-g-Messdaten“, die vestibuläre Entwicklung von Geburt an, „Epoche 2.5“ und die 1g-Readaptationsaussagen. Diese Dimension ist in keinem vorliegenden Topic enthalten und wird von OTA-REQ-20261109/20261111 ausdrücklich als offen geführt.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 223,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "NO_HEADINGS",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "11e15c346c6e42e2"
+}
