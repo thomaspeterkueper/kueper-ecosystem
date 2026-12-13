@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261213-FD0703D7",
+  "status": "queued",
+  "created": "2026-12-13T18:01:26+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "docs/research/methusalem/gedaechtnis-alltagsfunktion-abklaerung-2026-12-13.md",
+  "source_ref": "6fee377cd7a4891d21e46816fa90c5252cfe9bd7",
+  "source_blob_sha": "4f8e3c596470ef2ba59b30add675a6d0ce571d32",
+  "title": "KUE-MTH: Anti-Amyloid-Antikörper in Deutschland – Zulassung, Erstattung, absolute Effekte und ARIA-Risiken klären",
+  "question": "Welche evidenzbasierte Antwort lässt sich auf die im Methusalem-Dokument bewusst offen gelassene Frage nach 'Verfügbarkeit und Wirkung von Anti-Amyloid-Therapien' geben? Konkret: (1) Sind Lecanemab und Donanemab in der EU bzw. in Deutschland zugelassen, für welche Patientengruppen (klinisches Stadium, Amyloid-Nachweis, Ausschlüsse) und mit welchem Monitoring? (2) Wie hat das G-BA bzw. IQWiG den Zusatznutzen bewertet, und welche Empfehlungen geben die DGN- bzw. S3-Leitlinien zur Anwendung? (3) Welche absoluten Effekte auf kognitive und funktionelle Endpunkte sowie welche ARIA-Häufigkeiten und schweren Folgen berichten CLARITY AD, TRAILBLAZER-ALZ 2 und unabhängige Metaanalysen? (4) Trägt die im Dokument gezogene Grenze, dass eine relative Verzögerung auf einer Studien-Skala weder Heilung noch eine pauschale Zahl gewonnener gesunder Lebenszeit ist, oder verschiebt die aktuelle Zulassungs- und Leitlinienlage diese Einschätzung?",
+  "why_now": "Die am 13.12.2026 angelegte Gedächtnisnotiz verweist Medienangaben zu Anti-Amyloid-Therapien ausdrücklich in eine eigene Recherche ('hier nicht geprüft'), während der Kognitionsblock gerade aufgebaut wird. Die Frage ist versorgungsrelevant und wird in der öffentlichen Debatte häufig mit relativen Studienprozenten statt mit absoluten Nutzen- und Risikozahlen beantwortet.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "EMA-Marktzulassungen und EPARs für Lecanemab und Donanemab; G-BA-/IQWiG-Nutzenbewertungen; DGN-/S3-Leitlinienempfehlungen; Phase-3-Studien CLARITY AD und TRAILBLAZER-ALZ 2 sowie unabhängige Metaanalysen zu absoluten Effekten und ARIA.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.81,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.7,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Auftrag behandelt Anti-Amyloid-Antikörper, Alzheimer-Therapie oder deutsche Erstattung. KUE-SCI-0220 deckt Prävention, Risikofaktoren und Blut-Biomarker ab, nicht die Therapie; die hiesige Lücke ist im Gedächtnis-Dokument selbst als ungeprüft markiert und keine Wiederholung eines früheren Themas.",
+  "fingerprint": "fd0703d7e2a16fad"
+}
