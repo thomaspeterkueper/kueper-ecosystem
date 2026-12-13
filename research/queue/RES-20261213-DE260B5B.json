@@ -1,6 +1,6 @@
 {
   "id": "RES-20261213-DE260B5B",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-13T19:09:27+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -40,5 +40,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein früheres OTA-Research-Topic behandelt die kosmologischen Realanker von OTA-SCI-0036. Die DESI-Debatte ist im Dokument an KUE-SCI-0191 ausgelagert, aber die OTA-Kurzfassung (2,8–4,2σ, Δw-Triade, Λ₀, −1,33 × 10⁻¹⁸ s⁻¹) wurde nie gegen die Primärpublikationen und den Stand 2026 geprüft; dieser Audit ist Frische-, Bezugsgrößen- und Attributionsprüfung der Kurzfassung, keine Neu-Erhebung der KUE-Langfassung.",
-  "fingerprint": "de260b5b257c422d"
+  "fingerprint": "de260b5b257c422d",
+  "updated_at": "2026-12-13T19:29:43+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/449"
 }
