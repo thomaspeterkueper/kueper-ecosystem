@@ -1,0 +1,38 @@
+{
+  "id": "RES-20261213-6098FC8C",
+  "status": "queued",
+  "created": "2026-12-13T18:01:23+00:00",
+  "source_project": "kueper-com",
+  "source_repository": "thomaspeterkueper/kueper.com",
+  "source_path": "docs/research/methusalem/menstruationsblut-regeneration-diagnostik-2026-12-13.md",
+  "source_ref": "6fee377cd7a4891d21e46816fa90c5252cfe9bd7",
+  "source_blob_sha": "ad56836007db075fd098513a7412d3542a96bc82",
+  "title": "KUE-MTH: Menstruationsblut-abgeleitete stromale Zellen – kontrollierte Studien, Registerstände und Zulassungsstatus statt Einzelfallbericht",
+  "question": "Welche kontrollierten klinischen Studien, systematischen Übersichten und Registereinträge existieren zu autologen Menstruationsblut-abgeleiteten stromalen Zellen (MenSCs) bei Asherman-Syndrom und weiteren gynäkologischen oder regenerativen Indikationen, und welche Zulassungs- bzw. ATMP-Einstufung haben entsprechende Produkte? Konkret: (1) Gibt es über Tan et al. (2016, Human Reproduction 31, 2723–2729, DOI 10.1093/humrep/dew235; n=7, unkontrolliert) hinaus randomisierte oder kontrollierte Studien, und was berichten sie zu Endometriumdicke, Schwangerschaft, Lebendgeburt, Sicherheit und Nachbeobachtung? (2) Welche laufenden oder abgeschlossenen Registereinträge (ClinicalTrials.gov, ChiCTR, EU-CTR) betreffen MenSC-Therapien, und sind Ergebnisse veröffentlicht? (3) Wie sind MenSC-Produkte regulatorisch einzuordnen (Arzneimittel für neuartige Therapien/ATMP, Gewebezubereitung, kosmetische Anwendung), und gibt es in der EU bzw. in Deutschland zugelassene Produkte? (4) Stützt die Evidenz die im Dokument gezogene Grenze, dass eine unkontrollierte Sieben-Personen-Studie kein isolierter Wirksamkeitsnachweis und keine Routineversorgung ist, oder gibt es inzwischen belastbarere Belege?",
+  "why_now": "Der jüngste Commit vom 13.12.2026 hat den Methusalem-Zweig zu Menstruationsblut angelegt. Das Dokument markiert Tan et al. ausdrücklich als kleine unkontrollierte Studie und fordert in Prüfauftrag Nr. 5 'neuere kontrollierte Studien und Registerstände' sowie in Nr. 3 den Nachweis von Kontrollgruppen und klinischen Endpunkten. Eine belastbare Antwort entscheidet, ob der Zweig als experimentelle Zelltherapie oder als etablierte Option eingeordnet werden darf.",
+  "languages": [
+    "en",
+    "de",
+    "zh"
+  ],
+  "evidence_profile": "general",
+  "claim_classes": [
+    "R",
+    "T",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Peer-reviewte klinische Studien und systematische Übersichten zu Menstruationsblut-abgeleiteten stromalen Zellen (MenSCs) bei Asherman-Syndrom und weiteren Indikationen; Einträge in ClinicalTrials.gov, ChiCTR und EU-CTR; EMA-/nationale ATMP- und Gewebezubereitungs-Regulierung.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.81,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.65,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Rechercheauftrag dieses Projekts betrifft Menstruationsblut, MenSCs, Asherman-Syndrom oder ATMP-Regulierung; die bisherigen Themen liegen bei Physik, Archäologie, Materialkunde und einzelnen KUE-SCI-Verifikationen. Der Bedarf entsteht neu aus dem Methusalem-Dokument vom 13.12.2026 und ist keine Umformulierung oder Übersetzung eines früheren Auftrags.",
+  "fingerprint": "6098fc8c5334ac85"
+}
