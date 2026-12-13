@@ -1,0 +1,44 @@
+{
+  "id": "RES-20261213-DE260B5B",
+  "status": "queued",
+  "created": "2026-12-13T19:09:27+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0036-2026-DE.md",
+  "source_ref": "d87243303c060327b5c4cacfc0ceaceaf911499b",
+  "source_blob_sha": "fd0d61cc169dccbaa6eebafa47d629e5b65dc8e3",
+  "selection_method": "deterministic-document-scope-v1",
+  "selection_score": 239,
+  "context_paths": [
+    "src/content/documents/OTA-FND-0001-2025-DE.md",
+    "src/content/documents/OTA-FND-0001-NACHTRAG-2026-DE.md",
+    "src/content/documents/OTA-FND-0005-2025-DE.md"
+  ],
+  "title": "Realwelt-Audit des DESI-Dunkle-Energie-Realankers in OTA-SCI-0036 (v1.4): die 2,8–4,2σ-Präferenz gegenüber ΛCDM, die Δw-Werte 0,16/0,25/0,33, Λ₀ = 1,1056 × 10⁻⁵² m⁻² und der Stand der Debatte 2026",
+  "question": "Quellengestützter Audit der als [R] geführten kosmologischen Realanker von OTA-SCI-0036-2026-DE (OMNIZEDENZ v2.3, „Mathematische Fundamente“; Abschnitte 1.4, 3.2, 4.2, VI.1 und VIII a), gepinnt auf die im Workspace vorliegende v1.4 (Status AKTIV; Frontmatter ['R','H','T','S']; review.last 2026-12-02, review.next 2027-06-02 mit der ausdrücklichen Begründung, DESI DR3/Reanalysen und reale Tageslängen 2027 beträfen „die Realanker direkt“; der Realteil ist laut Text an DOC:KUE:KUE-SCI-0191-2026-DE ausgelagert). Das Dokument trägt seine gesamte kosmologische Aussage auf wenigen Sätzen: DESI DR2 (2025) bevorzuge in Kombination mit CMB und Supernovae eine zeitlich veränderliche Zustandsgleichung gegenüber ΛCDM mit 2,8–4,2σ je nach Supernova-Stichprobe, „2026 datensatz- und analyseabhängig und nicht gesichert“ [R]; das Modellkriterium Δw = w₀ + 1 ≥ 0,15 sei mit Δw ≈ 0,16 (Pantheon+), 0,25 (DES-SN5YR) und 0,33 (Union3) „vorläufig erfüllt“ [H]; Λ₀ = 1,1056 × 10⁻⁵² m⁻² sei der Standard-ΛCDM-Wert [R]; und die relative Rate −1,33 × 10⁻¹⁸ s⁻¹ entspreche bei H₀ = 67,4 km/s/Mpc etwa 1 + w₀ ≈ 0,20. (1) Bibliographische Verifikation: Prüfe, ob DESI Collaboration, Adame et al. (2025), JCAP 02 (2025) 021, DOI 10.1088/1475-7516/2025/02/021, arXiv:2404.03002 („DESI 2024 VI“) und DESI Collaboration, Abdul-Karim et al. (2025), Phys. Rev. D, DOI 10.1103/tr6y-kpc6, arXiv:2503.14738 („DESI DR2 Results II“) in dieser Form existieren – Titel, vollständige Autorschaft, Journal, Band/Artikelnummer, DOI, Publikationsdatum, Peer-Review-Status – und ob die zitierten Werte dort stehen. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen DESI-DR1/DR2-Publikationen, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Zahlen und Bezugsgrößen: Kläre, welche Datenkombination welchen σ-Wert erzeugt (BAO+CMB+Pantheon+ vs. DES-SN5YR vs. Union3), ob 2,8σ die Unter- und 4,2σ die Obergrenze der veröffentlichten Spanne ist, ob die σ-Angabe auf Δχ², einem Modellvergleich oder einem Bayes-Faktor beruht und was genau gegen ΛCDM getestet wird (w₀wₐCDM vs. ΛCDM, mit oder ohne räumliche Krümmung und Neutrinomasse). Prüfe die Δw-Zuordnung 0,16/0,25/0,33 je Stichprobe, ob Δw = w₀ + 1 die richtige Bezugsgröße für „Entfernung von w = −1 bei z = 0“ ist und ob die Werte Zentralwerte mit Unsicherheiten oder bereits gerundete Ableitungen sind. (3) Interne Konsistenz und offene Normierung: Prüfe Λ₀ = 1,1056 × 10⁻⁵² m⁻² gegen die realen Planck-ΛCDM-Werte (Ω_Λ, H₀, c) und benenne die verwendete Planck-Version; prüfe die Rechnung −1,33 × 10⁻¹⁸ s⁻¹ ≙ 1 + w₀ ≈ 0,20 bei H₀ = 67,4 km/s/Mpc (Faktor −3(1+w₀)H₀) und ob die im Dokument selbst als [OFFEN] markierten Punkte (Einheit von ΔΛ_R, Volumen-/Zeitskalen-Normierung, fehlende Herleitung der DESI-Entsprechung) durch die reale Literatur geschlossen werden oder offen bleiben müssen. (4) Aktualität: Prüfe den Stand der Debatte zum Prüfzeitpunkt – DESI DR3/Y3, weitere DR2-Reanalysen, DES-Y5-/Union3.1-/Pantheon+-Kalibrationen, Rubin-LSST-Betriebsbeginn (im Dokument „seit Mitte 2026“) – und stelle fest, ob die OTA-Kurzfassung nach dem Stand 2026-12-13 noch werktreu ist oder eine der beiden Richtungen (Verstärkung/Abschwächung der Evolutionspräferenz) eingetreten ist. Nenne die reale Veröffentlichungskadenz und den nächsten belastbaren Fortschreibungspunkt; prüfe, ob review.next 2027-06-02 dazu passt. (5) Rezeption: Berichte, wie die 2025er/2026er Präferenz in der kosmologischen Literatur bewertet wird (systematische Unsicherheiten der SN-Kalibrierung, Look-elsewhere-Effekt, Modellraum, Kritik an w₀wₐ als Testgröße) und ob „nicht gesichert“ die Lage zutreffend kennzeichnet oder zu schwach bzw. zu stark formuliert ist. (6) Extrapolationsgrenze: Trenne strikt den realen empirischen Befund [R] von der im Dokument gezogenen Verbindung zur R(a)-Λ-Kopplung [T] und dem Δw-Kriterium als Modellschwelle; stelle fest, dass ein empirisch bevorzugtes w₀wₐ die R(a)-Feld-Dynamik nicht stützt, sondern nur eine phänomenologische Nachbarschaft beschreibt. (7) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (DESI misst BAO/SN und berichtet eine datensatzabhängige Präferenz für w(z) ≠ const; ΛCDM ist das Referenzmodell; Λ₀ ist eine reale Größenordnung), die zu „[R] Quelleninhalt, Bezugsgröße und Zeitraum offen“ abzuschwächen sind (die konkrete 2,8–4,2σ-Spanne, die Δw-Triade, jede E-Score-Zuordnung), die [T] bleiben müssen (R(a)-Λ-Kopplung, ΔΛ_R-Normierung, die behauptete Entsprechung zur DESI-Rate) und die [OFFEN] bleiben müssen (Einheitenproblem, Herleitung, künftige Datensätze). Stelle fest, dass kein kanonischer σ-Wert, kein kanonisches Δw und kein kanonischer Λ₀-Wert in den Kanon, in AVI-P oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Langfassung KUE-SCI-0191 als solche (nur als bestehende Grenze zitieren, nicht neu erheben); die R(a)-Feldgleichungen, χ- und ZPF-Terme als Modellpostulate; das Δw-Kriterium als Werkentscheidung; die LOD-Realanker (eigener Prüfgegenstand); alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "Der Review-Vermerk setzt review.next auf 2027-06-02 mit der Begründung, DESI DR3/Reanalysen beträfen „die Realanker direkt“; das dokumenteigene Δw-Kriterium ist nur „vorläufig erfüllt“ und kippt, sobald eine neuere SN-Stichprobe die Präferenz abschwächt. Der Roadmap-Punkt „+25 % für R(a)-Λ“ (2027–2030) hängt an genau diesen Zahlen, und die 2026er Datensatzlage (DR3, DES-Y5, Rubin-Beginn) ist der natürliche Prüfzeitpunkt vor dem nächsten Review.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "T",
+    "OFFEN"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "DESI-DR1/DR2-Publikationen (JCAP 02 (2025) 021; Phys. Rev. D 2025, DOI 10.1103/tr6y-kpc6) samt den darin berichteten σ-Präferenzen für w₀wₐ gegenüber ΛCDM; Planck-ΛCDM-Wert für Λ₀; nachfolgende SN-Kalibrationen (DES-Y5, Union3.1, Pantheon+) und DESI-DR3 als Frischeanker.",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 0.9,
+  "relevance_score": 0.88,
+  "scores": {
+    "project_relevance": 0.95,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.92
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früheres OTA-Research-Topic behandelt die kosmologischen Realanker von OTA-SCI-0036. Die DESI-Debatte ist im Dokument an KUE-SCI-0191 ausgelagert, aber die OTA-Kurzfassung (2,8–4,2σ, Δw-Triade, Λ₀, −1,33 × 10⁻¹⁸ s⁻¹) wurde nie gegen die Primärpublikationen und den Stand 2026 geprüft; dieser Audit ist Frische-, Bezugsgrößen- und Attributionsprüfung der Kurzfassung, keine Neu-Erhebung der KUE-Langfassung.",
+  "fingerprint": "de260b5b257c422d"
+}
