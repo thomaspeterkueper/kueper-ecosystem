@@ -1,6 +1,6 @@
 {
   "id": "RES-20261011-FCA2165B",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-11T10:54:57+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -38,5 +38,27 @@
   "novelty_reason": "Kein bisheriges OTA-Thema behandelt die Energie- oder Thermodynamikbasis der Regolith-Wasserextraktion. Benachbarte Themen beruehren nur Randbereiche (RES-20260919-7A1DB2F2: PV-Ertrag/Staub auf Mars/Mond; RES-20260919-D820B5A7: Proviantmasse/Kalorien; RES-20260920-E760DC70: Kommunikationsarchitektur) und tragen keine der hier geprueften ISRU-Energieanker. Kein Rephrasing, keine Uebersetzung und keine kosmetische Verengung eines frueheren Themas.",
   "fingerprint": "fca2165be654925d",
   "updated_at": "2026-10-11T10:59:25+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/218"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/218",
+  "validated_at": "2026-12-13T20:15:02+00:00",
+  "validation_summary": "Der Candidate prüft die Energie- und Zahlenbasis von OTA-TEC-0034-2026-DE (aktuell v1.4; die §5-Passagen stammen aus v1.3) gegen Primärliteratur. Ergebnis: Die v1.3/v1.4-Rahmung hält weitgehend stand — der ~0,8-kWh/kg-Boden ist als thermodynamische Untergrenze (Sublimationsenthalpie ~2,834 MJ/kg + Eis-Sensibelwärme, pro kg H₂O) korrekt; die 3,24–5,04 MJ/kg sind Zacny et al. (2012); die 4,1 MJ/kg sind Inglezakis' (2026, Tab. 3) eigene Summe aus 3,24 MJ/kg (th) + 0,86 MJ/kg (e), wobei 0,86 aus einem lunaren Bohr-SEC abgeleitet ist; die Verweigerung einer universellen elektrischen kWh/kg-Kennzahl ist sachlich gedeckt. Es entsteht kein Konfliktfall. Drei konkrete OTA-Aktionen: (1) die beiden §5-Marker „[OFFEN – Quelle nicht benannt]“ nach Volltextprüfung durch die belegten Zitate ersetzen und den v1.3.1-Vermerk als überholt kennzeichnen; (2) das 0,9–3,9-kWh/kg-Band als interne OTA-Größenordnungsspanne statt als Literaturwert deklarieren und Endpunkte/Eisgehalte/Prozessgrenzen nennen; (3) d",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261213-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261213-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261213-003",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
