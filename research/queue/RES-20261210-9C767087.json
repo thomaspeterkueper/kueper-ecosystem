@@ -1,6 +1,6 @@
 {
   "id": "RES-20261210-9C767087",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-10T18:35:13+00:00",
   "source_project": "products",
   "source_repository": "thomaspeterkueper/kueper-products",
@@ -31,5 +31,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Distinct from RES-20261116-9E55F11F (alkaline-cell capacity/self-discharge) and RES-20261128-F6F2B41B (SHT40 drift/calibration): those address the power source and measurement accuracy, not whether the stored observation record survives power loss, flash wear/retention and clock drift. It is also distinct from RES-20261116-EA7C03FA, which compares metadata/provenance standards, not physical data-retention qualification or timestamp trust.",
-  "fingerprint": "9c767087a5bb6699"
+  "fingerprint": "9c767087a5bb6699",
+  "updated_at": "2026-12-13T18:14:08+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/445"
 }
