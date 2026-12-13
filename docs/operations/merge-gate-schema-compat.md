@@ -1,7 +1,7 @@
 # Merge-Gate: Ersatzprüfung für „Supabase Preview: skipped“
 
 ```
-Stand:   08.12.2026 – von Thomas freigegeben (#160)
+Stand:   08.12.2026 – von Thomas freigegeben (#160); CI-Ausnahme 13.12.2026 (Thomas)
 Gilt für: `noxiagame` (`registry/merge-gates.json`, Feld `schema_compat`)
 Code:    `tools/review/schema_compat.py`, Aufruf in `tools/review/merge_gate.py`
 ```
@@ -18,7 +18,8 @@ Die Prüfung liest das Schema aus allen Migrationen auf dem Ziel-Branch und verg
 
 | Fall | Ergebnis |
 | --- | --- |
-| Änderung unter `supabase/` oder `.github/`, jede `.sql`-Datei | blockiert |
+| Änderung unter `supabase/` oder `.github/`, jede `.sql`-Datei | blockiert (Ausnahme: reine CI-Workflows, siehe unten) |
+| Workflow unter `.github/workflows/` ohne Produktionsbezug (vorher und nachher) | erlaubt |
 | Lesezugriff auf vorhandene Tabellen, Spalten und Fremdschlüssel | erlaubt |
 | Funktionsaufruf (`rpc`) mit passenden Parameternamen | erlaubt |
 | Tabelle, Spalte, Funktion oder Verknüpfung fehlt | blockiert |
@@ -28,6 +29,25 @@ Die Prüfung liest das Schema aus allen Migrationen auf dem Ziel-Branch und verg
 | Repository oder Migrationen nicht lesbar | blockiert |
 
 Blockiert heißt: Der PR wartet wie bisher auf Thomas.
+
+## Ausnahme: reine CI-Workflow-Änderungen (seit 13.12.2026)
+
+Thomas, 13.12.2026: Reine CI-Workflow- und Testkonfigurationsänderungen brauchen keine Supabase-Vorschau, wenn sie keine produktionsrelevanten Datenbank-, Deployment- oder Sicherheitsänderungen enthalten. Die Ausnahme ist gezielt umgesetzt. Das Gate wird dafür nicht allgemein umgangen.
+
+- Sie gilt nur für Dateien direkt unter `.github/workflows/` (`*.yml`, `*.yaml`). Alle anderen Pfade unter `.github/` bleiben geschützt, etwa `actions/`, `CODEOWNERS` und `dependabot.yml`.
+- Testkonfiguration (`vitest.config.*`) und Testdateien waren schon vorher kein geschützter Pfad.
+- Eine Workflow-Datei blockiert, wenn ihre alte **oder** neue Fassung eines der Muster in `registry/merge-gates.json` → `schema_compat.ci_workflow_exemption.forbidden_patterns` enthält:
+  - Secrets (`${{ secrets.… }}`),
+  - privilegierte Trigger (`pull_request_target`, `workflow_run`),
+  - Schreibrechte (`…: write`, `write-all`, `id-token`), `environment:`, `self-hosted`,
+  - Vercel- oder Supabase-Deployment- und Datenbankbefehle (`vercel deploy`, `supabase db push`, `supabase link` …),
+  - echte Supabase-Hosts oder entfernte Postgres-URLs,
+  - `git push`, `gh pr|api|release …`, `npm publish`, `curl` gegen Supabase, Vercel oder die GitHub-API.
+- Platzhalter für Builds (`https://example.supabase.co`, `build-only-…`) und lokale Test-Datenbanken (`services: postgres`, `localhost`) sind kein Produktionsbezug.
+- Gelöschte Workflows blockieren (`allow_deletions: false`), weil damit eine Prüfung wegfallen kann.
+- Vercel muss weiter `success` sein. `failure`, `neutral` und fehlende Checks blockieren wie bisher.
+
+Rückweg: `ci_workflow_exemption` aus `registry/merge-gates.json` entfernen.
 
 ## Aufruf
 

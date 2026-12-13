@@ -162,5 +162,64 @@ class SchemaCompatTests(unittest.TestCase):
             self.assertEqual(self.problems("db.from('nope')", path=path), [])
 
 
+class CiWorkflowExemptionTests(unittest.TestCase):
+    """Thomas, 13.12.2026: reine CI-Workflow-Änderungen ohne Produktionsbezug."""
+    import json as _json
+    policy = _json.loads((merge_gate.DEFAULT_POLICY_PATH).read_text(encoding="utf-8"))["policies"][0]["schema_compat"]
+    exemption = policy["ci_workflow_exemption"]
+    schema = merge_gate.schema_compat.parse_schema(SQL)
+    PLAIN = "name: x\non:\n  pull_request:\npermissions:\n  contents: read\njobs:\n  t:\n    runs-on: ubuntu-latest\n    steps:\n      - run: pnpm exec vitest run lib/a.test.ts\n"
+
+    def problems(self, path, old, new, exemption="default"):
+        ex = self.exemption if exemption == "default" else exemption
+        return merge_gate.schema_compat.check_changes(self.schema, [(path, old, new)], ["supabase/", ".github/"], ex)
+
+    def test_plain_workflow_change_passes(self):
+        new = self.PLAIN.replace("ubuntu-latest", "ubuntu-slim")
+        self.assertEqual(self.problems(".github/workflows/a.yml", self.PLAIN, new), [])
+        self.assertEqual(self.problems(".github/workflows/new.yaml", "", self.PLAIN), [])
+
+    def test_without_exemption_workflows_stay_protected(self):
+        self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN, self.PLAIN + "#", exemption=None))
+
+    def test_other_github_paths_stay_protected(self):
+        for path in (".github/actions/x/action.yml", ".github/CODEOWNERS", ".github/workflows/sub/a.yml", ".github/dependabot.yml"):
+            self.assertTrue(self.problems(path, "", "a: b\n"), path)
+
+    def test_deletion_blocks(self):
+        self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN, ""))
+
+    def test_production_relevance_blocks_old_or_new(self):
+        bad = [
+            "        env:\n          KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}\n",
+            "  pull_request_target:\n",
+            "permissions:\n  contents: write\n",
+            "      - run: npx vercel deploy --prod\n",
+            "      - run: supabase db push\n",
+            "      - run: git push origin main\n",
+            "      - run: gh pr merge 1\n",
+            "    environment: production\n",
+            "    runs-on: self-hosted\n",
+        ]
+        for snippet in bad:
+            self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN, self.PLAIN + snippet), snippet)
+            self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN + snippet, self.PLAIN.replace("latest", "slim") + snippet), "bisher: " + snippet)
+
+    def test_local_test_database_is_not_production(self):
+        local = self.PLAIN + "    services:\n      postgres:\n        image: postgres:17\n        env:\n          POSTGRES_PASSWORD: local_test_only\n      - run: supabase start\n"
+        self.assertEqual(self.problems(".github/workflows/a.yml", self.PLAIN, local), [])
+
+    def test_build_placeholders_are_not_production(self):
+        env = "    env:\n      NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co\n      SUPABASE_SERVICE_ROLE_KEY: build-only-service-role-key\n      DB: postgresql://postgres:local@localhost:5432/t\n"
+        self.assertEqual(self.problems(".github/workflows/a.yml", self.PLAIN, self.PLAIN + env), [])
+        real = env.replace("example", "abcdefghijklmnopqrst")
+        self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN, self.PLAIN + real))
+        remote = "      DB: postgresql://u:p@db.abcdefghijklmnopqrst.supabase.co:5432/postgres\n"
+        self.assertTrue(self.problems(".github/workflows/a.yml", self.PLAIN, self.PLAIN + remote))
+
+    def test_sql_and_supabase_paths_still_block(self):
+        self.assertTrue(self.problems("supabase/migrations/1.sql", "", "create table x(id int);"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -90,7 +90,7 @@ def schema_compat_problems(repository:str, head_sha:str, base_ref:str, config:di
             rows=_git(root,"diff","--no-renames","--name-status","-z",merge_base,head_sha).split("\0")[:-1]
             changes=[]
             for status,path in zip(rows[::2],rows[1::2]):
-                text=path.endswith(schema_compat.CODE+(".py",".sh"))
+                text=path.endswith(schema_compat.CODE+(".py",".sh")) or bool(schema_compat.WORKFLOW.match(path))
                 old=_git(root,"show",f"{merge_base}:{path}") if text and status!="A" else ""
                 new=_git(root,"show",f"{head_sha}:{path}") if text and status!="D" else ""
                 changes.append((path,old,new))
@@ -98,7 +98,7 @@ def schema_compat_problems(repository:str, head_sha:str, base_ref:str, config:di
             files=sorted((root/migrations).glob("*.sql"))
             if not files: return ["keine Migrationen auf dem Ziel-Branch gefunden"]
             schema=schema_compat.parse_schema([f.read_text(encoding="utf-8") for f in files])
-            return schema_compat.check_changes(schema,changes,list(blocked))
+            return schema_compat.check_changes(schema,changes,list(blocked),config.get("ci_workflow_exemption"))
     except Exception as exc:  # noqa: BLE001 – fail-closed: jeder Fehler blockiert
         return [f"Ersatzprüfung fehlgeschlagen: {type(exc).__name__}: {str(exc)[:200]}"]
 
