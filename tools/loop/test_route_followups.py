@@ -21,9 +21,10 @@ def _envelope(title):
 
 
 class FakeGitHub:
-    def __init__(self, envelopes, limit_on_put=None):
+    def __init__(self, envelopes, limit_on_put=None, rejected=None):
         self.envelopes = envelopes
         self.limit_on_put = limit_on_put
+        self.rejected = rejected
         self.reads = []
         self.puts = []
 
@@ -45,6 +46,10 @@ class FakeGitHub:
             return [{"type": "file", "name": "a.md", "path": "external-tasks/done/a.md"}]
         if path.startswith("/repos/o/kg/contents/external-tasks/done/a.md"):
             return _file("---\nrouting_fingerprint: abc123\n---\n")
+        if self.rejected is not None and path.startswith("/repos/o/kg/contents/external-tasks/rejected?"):
+            return [{"type": "file", "name": "r.md", "path": "external-tasks/rejected/r.md"}]
+        if self.rejected is not None and path.startswith("/repos/o/kg/contents/external-tasks/rejected/r.md"):
+            return _file(f"---\nrouting_fingerprint: {self.rejected}\n---\n")
         raise RuntimeError(f"GitHub GET {path}: HTTP 404: Not Found")
 
 
@@ -69,6 +74,13 @@ class RouterTest(unittest.TestCase):
         self.assertNotIn("stopped", report)
         self.assertEqual(len([p for p in fake.reads if "external-tasks/done/a.md" in p]), 1)
         self.assertEqual(fake.reads.count("/repos/o/kg"), 1)
+
+    def test_rejected_request_is_not_routed_again(self):
+        fp = rf.fingerprint("NOXIA", "KG", "t", "c")
+        fake = FakeGitHub({"1.json": _envelope("t"), "2.json": _envelope("anders")}, rejected=fp)
+        report = self.run_main(fake)
+        self.assertEqual([r["result"] for r in report["results"]], ["duplicate", "routed"])
+        self.assertEqual(len(fake.puts), 1)
 
     def test_same_request_twice_in_one_run_is_a_duplicate(self):
         report = self.run_main(FakeGitHub({"1.json": _envelope("t"), "2.json": _envelope("t")}))

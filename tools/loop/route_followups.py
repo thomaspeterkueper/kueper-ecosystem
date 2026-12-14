@@ -162,7 +162,10 @@ def existing_fingerprints(token: str, target: dict[str, Any]) -> set[str]:
 def _existing_fingerprints(token: str, repository: str) -> set[str]:
     branch = repo_default(token, repository)
     found: set[str] = set()
-    for state in ("open", "parked", "done"):
+    # rejected zählt mit (EXT-KRES-ECO-20261211-002): Eine Ablehnung ist endgültig für
+    # denselben Umschlag; ein geänderter Request (Titel oder requested_change) hat
+    # einen anderen Fingerabdruck und wird normal geroutet.
+    for state in ("open", "parked", "done", "rejected"):
         for item in list_dir(token, repository, f"external-tasks/{state}", branch):
             if item.get("type") != "file" or not item.get("name", "").endswith(".md"):
                 continue
