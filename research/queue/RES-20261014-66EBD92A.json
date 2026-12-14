@@ -1,6 +1,6 @@
 {
   "id": "RES-20261014-66EBD92A",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-14T08:51:17+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -34,5 +34,21 @@
   "novelty_reason": "Kein früherer Research-Topic dieses Projekts behandelt zeitabhängige Hochtemperaturverformung (Kriechen/Creep-Fatigue). Die bisherigen Themen betreffen KUE-SCI-0175/0168/0174/0169/0170/0183, MTH-0006, OBS-0101 und SCI-0001; Ermüdung/Bruchmechanik wurden als 0193/0194 bereits geschlossen, Kriechen ist der dort ausdrücklich als noch offen markierte Anschluss.",
   "fingerprint": "66ebd92ad61254de",
   "updated_at": "2026-10-15T08:32:25+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/223"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/223",
+  "validated_at": "2026-12-14T23:04:14+00:00",
+  "validation_summary": "Der Kandidat bestätigt und vertieft eine im aktuellen Backlog bereits ausdrücklich benannte Lücke: §20 (Pass 14) nennt einen späteren eigenständigen Baustein zu Kriechen/Creep-Fatigue/Hochtemperatur-Lebensdauer als sinnvoll, und die bestehenden Anker KUE-SCI-0190, -0193 und -0194 verweisen für Kriechen jeweils auf zusätzliche, nicht in ihrem Scope liegende Modelle. Es besteht kein materialer Widerspruch zu aktuellem Kanon; die Befunde sind strukturell anschlussfähig (Belastung ≠ Spannung ≠ Kriechrate ≠ Schädigung ≠ Restlebensdauer ≠ Freigabe). Handlungsbedarf besteht als Enrichment für die Planung eines eigenständigen KUE-SCI-Ankers sowie als Verifikation der nur sekundär belegten Regelwerksdetails, bevor konkrete Normzahlen oder Eckpunkte kanonisiert werden. OTA/NOXIA, SSF und Engineering sind ausdrücklich ausgeschlossen; für KG entsteht erst nach einer Ankerentscheidung ein Registrierungsbedarf.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261214-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261214-002",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
