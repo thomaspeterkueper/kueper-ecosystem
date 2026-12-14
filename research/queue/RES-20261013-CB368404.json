@@ -1,6 +1,6 @@
 {
   "id": "RES-20261013-CB368404",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-13T10:44:49+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -33,5 +33,21 @@
   "novelty_reason": "No prior topic addresses dementia/brain-health epidemiology, the Lancet Commission risk-factor model, or population attributable fraction framing. Earlier candidates were single-claim corrections (caramelization, red wine, Miller-Urey) and Mars/raw-material audits, none of which overlap.",
   "fingerprint": "cb368404926c3fb1",
   "updated_at": "2026-10-13T10:53:13+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/222"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/222",
+  "validated_at": "2026-12-14T23:02:44+00:00",
+  "validation_summary": "The candidate externally verifies the two evidence anchors referenced by the open high-priority SSF request SSF-REQ-20261006. The Lancet 2024 Commission model with 14 modifiable risk factors (~45% PAF) is current; the WHO document exists but is titled 'Risk reduction of cognitive decline and dementia: WHO guidelines, second edition' (15 July 2026), not 'WHO 2026 multidomain guidance', and WHO's own framework counts 19 risk factors plus multidomain interventions (not 14). The guideline contains a new conditional multidomain recommendation (certainty moderate to high). The candidate also supplies trial nuance (SPRINT MIND, ACHIEVE, FINGER/US POINTER) and clarifies PAF as a model-dependent population metric, not individual risk. No implemented SSF learning path or canon currently contradicts this evidence; the concrete action is to correct and enrich the open request's anchor specification before implementation, and separately to verify exact per-factor PAF values and life-course assignme",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261214-003",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261214-004",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    }
+  ]
 }
