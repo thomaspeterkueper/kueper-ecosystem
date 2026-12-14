@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261214-6147D9FA",
+  "status": "queued",
+  "created": "2026-12-14T19:39:04+00:00",
+  "source_project": "noxia",
+  "source_repository": "thomaspeterkueper/noxiagame",
+  "source_path": "docs/research/phobos-wasser-2026-12.md",
+  "source_ref": "4252aa5429366bbd484c61b7060c636d6772be3f",
+  "source_blob_sha": "2014f2571388edeb05c933ce94349020608f1058",
+  "title": "Wasser auf Phobos und Deimos: belegte Vorkommen, extrahierbare Ausbeute und Energiebedarf für einen Regolithofen",
+  "question": "Was establish peer-reviewte Spektroskopie-, Meteoriten- und thermophysikalische Studien sowie die JAXA-MMX-Missionsdokumentation über Art und Häufigkeit wasserhaltiger Phasen auf Phobos und Deimos (hydratisierte Schichtsilikate, Phyllosilikate, Eis in Tiefe), den erwartbaren Wassergehalt des Regoliths (Gewichtsprozent) und den Energiebedarf pro Kilogramm extrahierten Wassers beim Erhitzen bzw. bei thermischer Zersetzung? Welche Nachweisgrenzen und Unsicherheiten bestehen bis zur MMX-Probenrückführung 2031, und welche Energie-, Massen- und Ausbeutegrößen wären eine verteidigbare Grundlage für die Spielwerte des Regolithofens (+1 Wasser, −2 Energie, 3.000 Credits) und die 100-Bewohner-Grenze?",
+  "why_now": "Am 08.12.2026 wurde auf Grundlage der Recherchenotiz der Regolithofen für Phobos und Deimos als Spielweg freigegeben und als Migration vorbereitet; die Notiz nennt selbst nur qualitativ „wenig Ausbeute, viel Energie“ und stützt sich teils auf Sekundärzusammenfassungen, während die Spielwerte bereits als konkrete Kosten und Erträge kodiert sind.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "technical-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Planetary Science zu Phobos/Deimos (Spektroskopie, Meteoritenanaloga, thermische Wassergewinnung) und JAXA-MMX-Missionsdokumentation",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.8,
+  "scores": {
+    "project_relevance": 0.88,
+    "cross_project_reuse": 0.72,
+    "uncertainty": 0.82,
+    "evidence_potential": 0.78
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Auftrag behandelt Phobos, Deimos oder Wassergewinnung aus Regolith; die bisherigen Ressourcenaufträge betreffen Mars-Regolith-Sintern, Hydroponik und ECLSS auf dem Mars, nicht die Wasserphase und Extraktionsenergetik der Marsmonde.",
+  "fingerprint": "6147d9fa4f255811"
+}
