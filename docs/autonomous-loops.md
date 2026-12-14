@@ -63,7 +63,7 @@ V2 begrenzt autonome Ketten absichtlich:
 - maximal drei Follow-ups, die ein einzelner Project-Agent sinnvoll erzeugen soll;
 - maximale Routing-Tiefe standardmäßig `3`;
 - maximal zehn neu geroutete Requests pro Sweep;
-- Fingerprint-Deduplizierung gegen `open`, `parked` und `done` im Ziel-Repository;
+- Fingerprint-Deduplizierung gegen `open`, `parked`, `done` und `rejected` im Ziel-Repository – ein abgelehnter Request entsteht aus demselben Umschlag nicht erneut; wer ihn neu stellen will, ändert Titel oder `requested_change` (neuer Fingerabdruck) und begründet das (EXT-KRES-ECO-20261211-002);
 - keine spekulativen, bloß wünschenswerten oder selbstgerichteten Requests;
 - ein Follow-up wird erst im nächsten Sweep bearbeitet. Dadurch gibt es keine ungebremste Rekursion innerhalb eines Agentenlaufs.
 
