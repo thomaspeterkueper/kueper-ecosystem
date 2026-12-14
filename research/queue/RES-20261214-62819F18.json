@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261214-62819F18",
+  "status": "queued",
+  "created": "2026-12-14T20:07:15+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0114-2026-DE.md",
+  "source_ref": "0d6c5db5ceb11746d32e03066dbecff3dc170e4a",
+  "source_blob_sha": "35a198ef4386270cc6c9df2b8270a2fe3055d345",
+  "document_signature": "OTA-SCI-0114-2026-DE",
+  "title": "Realwelt-Audit der Horizontfragmentierungs-Theorie in OTA-SCI-0114 (v0.2): Cacciapaglia et al. (PRD 2026, arXiv:2606.24642), Flächensatz und Kerr-Fenster, Gregory-Laflamme und die Beobachtungsgrenze zu GW250114",
+  "question": "Quellengestützter Audit der als [R]/[I]/[H]/[OFFEN] geführten Realgrundlage von OTA-SCI-0114-2026-DE ('Horizontfragmentierung – theoretische Grenzfälle und Buchwelt-Anschluss'), gepinnt auf die im Workspace vorliegende v0.2 (Status ENTWURF, Revisionsstand 2026-11-11; Frontmatter ['R','I','H','OFFEN']; review.last 2026-11-07, review.next 2027-11-07; Realteil laut Revisionsvermerk nach DOC:KUE:KUE-SCI-0196-2026-DE ausgelagert; Aufräum-Request OTA-REQ-20261107-001). Das Brückendokument trägt seinen externen Gehalt auf einer einzigen namentlichen Theoriearbeit und der Verbindung zu GW250114: Cacciapaglia, Del Piano, Sannino und Vellucci (Physical Review D 2026; Preprint arXiv:2606.24642; Journaltitel 'When Black Holes Admit Pair-of-pants Topologies', Preprint-Titel 'When Black Holes Can Wear Pants') zeigten, dass in klassischer vierdimensionaler Relativitätstheorie der Flächensatz die Spaltung eines Schwarzschild-Lochs verbiete; bei Kerr-Löchern bleibe allenfalls ein schmales Fenster nahe maximaler Rotation; erst unter Extradimensionen, Superradianz oder modifizierter Gravitation werde Fragmentierung denkbar, und die Entropiebedingung sei nur notwendig, nicht hinreichend. Beobachtet sei eine Horizontspaltung nicht. (1) Bibliographische Verifikation: Prüfe, ob die Arbeit von Cacciapaglia, Del Piano, Sannino und Vellucci in dieser Form existiert – vollständige Autorschaft, Journal (Physical Review D), Band/Artikelnummer, DOI, Publikationsdatum, Peer-Review-Status sowie die Existenz von arXiv:2606.24642 und die beiden genannten Titel; prüfe die Begleitmitteilung der University of Southern Denmark vom 21.10.2026 auf Titel, URL und Datum. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zur Horizonttopologie, zum zweiten Hauptsatz/Flächensatz, zur Gregory-Laflamme-Instabilität, zu Trumpet-/Pair-of-Pants-Geometrien und zur Kerr-Extremalität, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Theorieinhalt: Prüfe die Aussagen im Detail – verbietet der klassische Flächensatz die Spaltung eines Schwarzschild-Lochs tatsächlich und unter welchen Symmetrie- und Regularitätsannahmen? Welches 'schmale Fenster nahe maximaler Rotation' bleibt für Kerr? Welche Rolle spielen kosmische Zensur, Topologieänderungen, die Entropiebedingung (notwendig vs. hinreichend), Gregory-Laflamme in höheren Dimensionen, Superradianz und modifizierte Gravitation? Ist die OTA-Kurzfassung werktreu oder verkürzt? (3) Beobachtungsgrenze: Prüfe die Aussage 'Beobachtet ist eine Horizontspaltung nicht' und ob die Verbindung zu GW250114 (OTA-SCI-0113; Hawking-Flächensatz-Test, Kerr-Ringdown) logisch trägt – insbesondere, dass ein beobachteter Flächensatz im getesteten Regime mathematische Randfälle außerhalb dieses Regimes nicht widerlegt. Trenne strikt den beobachteten [R]-Befund von der [I]/[H]-Theorie und der [H]-Buchweltanwendung; prüfe, ob 'Beobachtet ist eine Horizontspaltung nicht' eine saubere Negativbehauptung ist oder ob reale Beobachtungsgrößen (Gravitationswellen-Ringdowns, Echostudien) etwas anderes testen. (4) Rezeption: Berichte, ob die Arbeit rezipiert, kommentiert, zitiert oder kritisiert wurde und welchen Status die Frage der Horizontfragmentierung in der begutachteten Literatur hat. (5) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (der klassische Flächensatz ist ein etablierter Lehrsatz; Kerr-Schwarze-Löcher sind reale Lösungen; Horizonttopologie und Gregory-Laflamme sind reale Forschungsgegenstände; GW250114 ist ein reales Ereignis und ein Flächensatz-Test), die zu '[R] Quelleninhalt, Journal und Bezugsgröße offen' abzuschwächen sind (die konkrete PRD-Publikation, die Titelkombination, die Begleitmitteilung, die Aussage 'schmales Fenster nahe maximaler Rotation' als wörtliches Resultat), die [I]/[H] bleiben (theoretische Zulässigkeit von Fragmentierung, Extradimensionen/Superradianz/modifizierte Gravitation, Buchwelt-Anschluss) und die [OFFEN] bleiben müssen (beobachteter Nachweis einer Horizontspaltung, Realisierung in einer konkreten Theorie). Stelle fest, dass kein kanonisches Fragmentierungsszenario, keine kanonische Kerr-Fenstergrenze und keine kanonische Beobachtungsaussage in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Langfassung KUE-SCI-0196-2026-DE als solche (nur als bestehende Grenze zitieren, nicht neu erheben); die GW250114-Eckdaten als eigener Prüfgegenstand (bereits RES-20261201-8B517A60 für OTA-SCI-0113); die Buchwelt-Hinweise, Transferregeln und das AVI-P-Urteil als Autorenentscheidung; alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "OTA-SCI-0114 steht mit Priorität 6 und RELATION_GAP im Workqueue; die Primärquelle (Cacciapaglia et al., PRD 2026, arXiv:2606.24642) wurde bei der Aufräumaktion OTA-REQ-20261107-001 nur bibliographisch in die Quellenzeile übernommen, aber nie unabhängig gegen die reale Literatur geprüft. Der verwandte GW250114-Audit RES-20261201-8B517A60 hat OTA-SCI-0114 ausdrücklich ausgeschlossen. Vor dem nächsten Review am 2027-11-07 sollte die externe Trägerschicht des Brückendokuments unabhängig verifiziert und die Beobachtungsgrenze gegen den Flächensatz-Test geschärft werden.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Theoriearbeit Cacciapaglia, Del Piano, Sannino & Vellucci (Physical Review D 2026, arXiv:2606.24642) zur Zulässigkeit von Horizontfragmentierung/Pair-of-Pants-Topologien; klassischer Flächensatz, Kerr-Extremalität, Gregory-Laflamme und der GW250114-Flächensatz-Test.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.73,
+  "scores": {
+    "project_relevance": 0.76,
+    "cross_project_reuse": 0.64,
+    "uncertainty": 0.72,
+    "evidence_potential": 0.8
+  },
+  "related_research_ids": [
+    "RES-20261201-8B517A60"
+  ],
+  "novelty_reason": "RES-20261201-8B517A60 prüfte OTA-SCI-0113 (GW250114) und schloss OTA-SCI-0114 als Prüfgegenstand ausdrücklich aus; die Primärquelle Cacciapaglia et al. (PRD 2026, arXiv:2606.24642) sowie die Aussagen zu Flächensatz, Kerr-Fenster und Horizontspaltung sind bisher nicht extern auditiert.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 309,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "62819f1877d86753"
+}
