@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261214-ABA33D7D",
+  "status": "queued",
+  "created": "2026-12-14T19:39:01+00:00",
+  "source_project": "noxia",
+  "source_repository": "thomaspeterkueper/noxiagame",
+  "source_path": "docs/world/chronomap-erde/wissen/buto-saitenzeit.md",
+  "source_ref": "4252aa5429366bbd484c61b7060c636d6772be3f",
+  "source_blob_sha": "39e9e9892ce94c6cc1263b7d717a2911a0aa870d",
+  "title": "Buto (Tell el-Fara'in) um 600 v. Chr.: Nilarm, Heiligtum und Orakel zwischen Herodot und Grabungsbefund",
+  "question": "Was belegen peer-reviewte Ägyptologie, Archäologie und Geoarchäologie des Nildeltas für Buto/Per-Wadjet in der 26. Dynastie (um 600 v. Chr.): welcher Nilarm führte an der Stadt vorbei (Sebennytischer vs. Thermuthischer Arm bzw. Bahr Nashart/Kom el-Gir), welche Baustrukturen des Wadjet-Tempels und seines Bezirks (einschließlich des von Herodot II 155 genannten monolithischen Schreins und des Orakels) sind für diese Zeit archäologisch nachgewiesen, und wie ist die Gleichsetzung von Chemmis mit Achbit sowie die Lokalisierung der „schwimmenden Insel“ im Sumpfsee zu bewerten? Welche Herodot-Angaben zu Orakel, Fest und Kult sind durch Funde oder zeitgenössische Quellen gestützt, welche bleiben spätere Überlieferung [T]?",
+  "why_now": "Die am 14.12.2026 beschlossene Überarbeitung der Chronomap-Gespräche verlangt, dass Bewohner von Buto um 600 v. Chr. aktiv von Wadjet, dem Orakel, Chemmis und Isis/Horus erzählen; die Epochendatei und das Wissensblatt nennen den Nilarm ausdrücklich als offen und führen mehrere [P]-Punkte, während die aktuelle Erzählung noch keine Trennung von Befund und Herodot-Überlieferung für die Figuren bereitstellt.",
+  "languages": [
+    "en",
+    "de",
+    "fr"
+  ],
+  "evidence_profile": "technical-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Archäologie und Geoarchäologie des Nildeltas zu Buto/Tell el-Fara'in in der 26. Dynastie sowie Herodot II 155–156 als antike Quelle",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 1.0,
+  "relevance_score": 0.815,
+  "scores": {
+    "project_relevance": 0.86,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.82
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer rechercheauftrag behandelt Buto, das Nildelta oder die Saitenzeit; der Susiana-Auftrag betrifft die mesopotamische Küste, nicht die ägyptische Delta-Geoarchäologie.",
+  "fingerprint": "aba33d7d0dffbfa4"
+}
