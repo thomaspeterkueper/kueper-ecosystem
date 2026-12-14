@@ -1,6 +1,6 @@
 {
   "id": "RES-20261214-68B8F09C",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-12-14T20:07:15+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -42,5 +42,7 @@
       "LOW_SUBSTANCE"
     ]
   },
-  "fingerprint": "68b8f09c974886b0"
+  "fingerprint": "68b8f09c974886b0",
+  "updated_at": "2026-12-14T20:12:55+00:00",
+  "last_error": "candidate for ota-archive-evidence reports invalid claim class"
 }
