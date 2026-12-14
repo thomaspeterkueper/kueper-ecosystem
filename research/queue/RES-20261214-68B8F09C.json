@@ -1,0 +1,46 @@
+{
+  "id": "RES-20261214-68B8F09C",
+  "status": "queued",
+  "created": "2026-12-14T20:07:15+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0115-2026-DE.md",
+  "source_ref": "0d6c5db5ceb11746d32e03066dbecff3dc170e4a",
+  "source_blob_sha": "1ffcb6987c958392f1af5735eadcb84e6d2295c9",
+  "document_signature": "OTA-SCI-0115-2026-DE",
+  "title": "Realwelt-Audit des Einzelpositron-Quantenzyklotrons in OTA-SCI-0115 (v0.2): die Gabrielse-PRL-Meldung vom 21. Oktober 2026, der Stand der Positron-Magnetmoment-Messung und die Grenze zu CPT-Tests",
+  "question": "Quellengestützter Audit der als [R]/[I]/[OFFEN] geführten Realgrundlage von OTA-SCI-0115-2026-DE ('Einzelpositron im Quantenzyklotron – Messfähigkeit statt neuer Physik'), gepinnt auf die im Workspace vorliegende v0.2 (Status ENTWURF, Revisionsstand 2026-11-07; Frontmatter ['R','I','OFFEN']; review.last 2026-11-02, review.next 2027-11-02; Realteil laut Revisionsvermerk nach DOC:KUE:KUE-SCI-0197-2026-DE ausgelagert; Aufräum-Request OTA-REQ-20261102-002). Das Brückendokument trägt seine gesamte externe Aussage auf einem einzigen namentlichen Bericht: Die Forschungsgruppe um Gerald Gabrielse berichte in Physical Review Letters am 21. Oktober 2026 über ein Quantenzyklotron mit einem einzelnen Positron; ein geladenes Antiteilchen werde in einer Penning-Falle gespeichert und in quantisierten Bewegungszuständen untersucht. Beobachtet [R] sei kontrollierte Quantenbewegung eines gespeicherten Positrons; beabsichtigt [I] seien erheblich präzisere Messungen des magnetischen Moments, um es mit dem Elektron zu vergleichen; nicht beobachtet [OFFEN] seien eine CPT-Verletzung oder eine Erklärung des kosmischen Materieüberschusses. (1) Bibliographische Verifikation: Prüfe, ob eine Physical-Review-Letters-Arbeit der Gabrielse-Gruppe (Datum 21.10.2026) über ein Quantenzyklotron mit einem einzelnen Positron existiert – Titel, vollständige Autorschaft/Kollaboration, Journal, Band, Artikelnummer, DOI, Publikationsdatum, Peer-Review-Status – und ob der genannte Datums- und Journalbezug stimmt. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zu Einzel-Elektron-/Einzel-Positron-Penningfallen, Quantenzyklotron-Spektroskopie und magnetischen Momenten (u. a. Hanneke/Fogwell/Gabrielse 2008; Fan et al. 2023; frühere Positron-/Antiproton-g-Faktor-Messungen der Gabrielse-/BASE-/ALPHA-Gruppen), ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Messinhalt: Kläre, was tatsächlich berichtet wird – Einzelpositron in einer Penning-Falle, Auflösung quantisierter Zyklotron-/Magnetron-Zustände, Frequenz- bzw. Bildstromnachweis, Kühlung und Detektion, Betriebsbedingungen und Fehlerbalken; prüfe, ob 'kontrollierte Quantenbewegung eines gespeicherten Positrons' werktreu ist und worin die Neuheit gegenüber dem seit 2008/2023 demonstrierten Einzelelektron-Quantenzyklotron besteht. (3) Magnetmoment und CPT: Prüfe die [I]-Aussage 'erheblich präzisere Messungen des magnetischen Moments, um es mit dem Elektron zu vergleichen' gegen den realen Stand von Elektron- und Positron-g-Faktor, die zugehörigen Unsicherheiten und die Rolle der Feinstrukturkonstante α; berichte, welche CPT-Tests an Positron/Elektron und Antiproton/Proton real existieren, welchen Modellrahmen (z. B. Standard-Modell-Erweiterung) sie verwenden und ob ein Magnetmomentvergleich überhaupt eine CPT-Verletzung detektieren könnte. (4) Kosmischer Materieüberschuss: Prüfe, ob die Abgrenzung 'keine Erklärung des kosmischen Materieüberschusses' sachlich trägt und ob ein einzelnes gespeichertes Positron in einer irdischen Falle überhaupt eine Aussage zu Baryogenese oder CPT-Verletzung im frühen Universum tragen kann. (5) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Penning-Fallen speichern einzelne geladene Teilchen; Quantenzyklotron-Zustände einzelner Elektronen sind real demonstriert; magnetische Momente von Elektron und Positron sind reale Präzisionsobservablen; CPT-Symmetrietests sind real), die zu '[R] Quelleninhalt, Datum, Journal und Bezugsgröße offen' abzuschwächen sind (die konkrete PRL-Meldung vom 21.10.2026, die Gabrielse-Zuschreibung, die Neuheitsbehauptung 'Quantenzyklotron mit einem einzelnen Positron'), die [I] bleiben (präzisere Magnetmoment-Messung zum Elektron-Vergleich) und die [OFFEN] bleiben müssen (CPT-Verletzung, Erklärung des kosmischen Materieüberschusses). Stelle fest, dass kein kanonischer Messwert, keine kanonische Unsicherheit und keine kanonische CPT-Aussage in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die Langfassung KUE-SCI-0197-2026-DE als solche (nur als bestehende Grenze zitieren, nicht neu erheben); die Buchwelt-Anschlüsse, KG-/SSF-Handoffs und das AVI-P-Urteil als Autorenentscheidung; OTA-SCI-0114 als eigener Prüfgegenstand (nur als bestehende Grenze); alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "OTA-SCI-0115 steht mit Priorität 6 und RELATION_GAP im aktuellen Workqueue; der Realteil wurde am 2026-11-07 nach KUE-SCI-0197 ausgelagert, die zitierte PRL-Meldung vom 21.10.2026 wurde aber nie unabhängig bibliographisch oder inhaltlich geprüft. Der nächste Review-Termin ist erst 2027-11-02; Magnetmoment- und CPT-Präzisionsmessungen sind ein schnell bewegtes Feld, und ein externer Audit sollte vorliegen, bevor das Brückendokument als Referenz weiterwirkt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Physical-Review-Letters-Bericht der Gabrielse-Gruppe vom 21.10.2026 über ein Quantenzyklotron mit einem einzelnen Positron; realweltlich: Einzel-Elektron-/Einzel-Positron-Penningfallen, Quantenzyklotron-Bewegung, Elektron-/Positron-Magnetmoment und CPT-Symmetrietests.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.75,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.64,
+    "uncertainty": 0.72,
+    "evidence_potential": 0.84
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Research-Topic prüft OTA-SCI-0115 oder die Gabrielse-PRL-Meldung 2026; die abgeschlossenen Requests OTA-REQ-20261102-002 bzw. die Positron-Aufräumung sind reine Metadaten- und Brückenpflege und keine externe Evidenzprüfung.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 153,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "68b8f09c974886b0"
+}
