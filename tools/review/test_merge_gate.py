@@ -247,5 +247,70 @@ class VercelNotNeededTests(unittest.TestCase):
         self.assertFalse(self.run_gate(["docs/a.md"], [{"context": "Vercel", "state": "pending"}])["allowed"])
 
 
+class RepositoryArgumentTests(unittest.TestCase):
+    """EXT-KRES-ECO-20261211-006: ungenaue Repo-Argumente dürfen das Gate nicht aufheben."""
+
+    def test_full_name_resolves_and_keeps_policy(self):
+        self.assertEqual(merge_gate.resolve_repository("thomaspeterkueper/noxiagame"), "thomaspeterkueper/noxiagame")
+        self.assertIsNotNone(merge_gate.load_policy("thomaspeterkueper/noxiagame"))
+
+    def test_short_name_resolves_to_registered_repository_with_policy(self):
+        repo = merge_gate.resolve_repository("noxiagame")
+        self.assertEqual(repo, "thomaspeterkueper/noxiagame")
+        self.assertIsNotNone(merge_gate.load_policy(repo))
+
+    def test_case_differences_do_not_drop_the_policy(self):
+        self.assertEqual(merge_gate.resolve_repository("ThomasPeterKueper/NoxiaGame"), "thomaspeterkueper/noxiagame")
+        self.assertIsNotNone(merge_gate.load_policy("ThomasPeterKueper/NoxiaGame"))
+
+    def test_unknown_or_malformed_repository_is_not_resolved(self):
+        for arg in ("noxia-game", "someone/noxiagame", "thomaspeterkueper/", "/noxiagame", "a/b/c", "", "  "):
+            self.assertIsNone(merge_gate.resolve_repository(arg), arg)
+
+    def test_unknown_repository_blocks_evaluate_pr_without_github_calls(self):
+        original = merge_gate._run_json
+        def fail(args):
+            raise AssertionError("no GitHub call expected")
+        merge_gate._run_json = fail
+        try:
+            r = merge_gate.evaluate_pr("noxia-game", "https://github.com/thomaspeterkueper/noxiagame/pull/1")
+        finally:
+            merge_gate._run_json = original
+        self.assertFalse(r["allowed"]); self.assertEqual(r["reason"], "unknown-repository")
+
+    def test_cli_short_name_is_gated_like_full_name(self):
+        import io, contextlib
+        calls = []
+        original = merge_gate._run_json
+        def fake(args):
+            calls.append(args)
+            raise merge_gate.MergeGateError("stop after resolution")
+        merge_gate._run_json = fake
+        argv = sys.argv
+        try:
+            sys.argv = ["merge_gate.py", "noxiagame", "1485"]
+            with self.assertRaises(merge_gate.MergeGateError): merge_gate.main()
+        finally:
+            merge_gate._run_json = original; sys.argv = argv
+        self.assertEqual(calls[0][:3], ["gh", "api", "repos/thomaspeterkueper/noxiagame/pulls/1485"])
+
+    def test_cli_unknown_repository_returns_not_allowed(self):
+        import io, contextlib
+        argv = sys.argv; out = io.StringIO()
+        try:
+            sys.argv = ["merge_gate.py", "unbekannt", "1"]
+            with contextlib.redirect_stdout(out): code = merge_gate.main()
+        finally:
+            sys.argv = argv
+        self.assertEqual(code, 1)
+        self.assertIn('"allowed": false', out.getvalue())
+        self.assertIn("unknown-repository", out.getvalue())
+
+    def test_registered_repository_without_policy_still_allowed_by_policy_lookup(self):
+        repo = merge_gate.resolve_repository("kueper-ecosystem")
+        self.assertEqual(repo, "thomaspeterkueper/kueper-ecosystem")
+        self.assertIsNone(merge_gate.load_policy(repo))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,7 +1,7 @@
 # Merge-Gate: Ersatzprüfung für „Supabase Preview: skipped“
 
 ```
-Stand:   08.12.2026 – von Thomas freigegeben (#160); CI-Ausnahme 13.12.2026 (Thomas)
+Stand:   08.12.2026 – von Thomas freigegeben (#160); CI-Ausnahme 13.12.2026 (Thomas); Repo-Argument fail-closed 14.12.2026 (EXT-KRES-ECO-20261211-006)
 Gilt für: `noxiagame` (`registry/merge-gates.json`, Feld `schema_compat`)
 Code:    `tools/review/schema_compat.py`, Aufruf in `tools/review/merge_gate.py`
 ```
@@ -67,6 +67,8 @@ python3 tools/review/merge_gate.py thomaspeterkueper/noxiagame <PR-Nummer>
 ```
 
 `"allowed": true` heißt: Das Gate ist erfüllt. Der Aufruf ändert nichts.
+
+Repo-Argument (seit 14.12.2026, EXT-KRES-ECO-20261211-006): Es muss ein Repo aus `registry/projects.json` treffen, ohne Beachtung der Groß-/Kleinschreibung. Ein Kurzname wie `noxiagame` wird nur bei genau einem Treffer auf den vollen Namen aufgelöst und dann wie dieser geprüft; unbekannte, mehrdeutige oder fehlerhafte Angaben ergeben `"allowed": false` mit `unknown-repository`. `no-required-check-policy` (erlaubt) gibt es nur noch für registrierte Repos ohne Eintrag in `merge-gates.json`.
 
 ## Grenzen
 

@@ -9,10 +9,35 @@ ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_POLICY_PATH = ROOT / "registry" / "merge-gates.json"
 class MergeGateError(RuntimeError): pass
 
+DEFAULT_PROJECTS_PATH = ROOT / "registry" / "projects.json"
+
+def registered_repositories(path: Path = DEFAULT_PROJECTS_PATH) -> list[str]:
+    """Volle Namen (owner/name) aller Repos aus registry/projects.json."""
+    data = json.loads(path.read_text(encoding="utf-8")); projects = data.get("projects") if isinstance(data, dict) else None
+    if not isinstance(projects, list): raise MergeGateError("project registry has no projects array")
+    return [str(p["repository"]) for p in projects if isinstance(p, dict) and isinstance(p.get("repository"), str) and p["repository"].count("/") == 1]
+
+def resolve_repository(argument: str, projects_path: Path = DEFAULT_PROJECTS_PATH) -> str | None:
+    """Repo-Argument auf genau ein registriertes Repo (owner/name) auflösen, ohne Groß-/Kleinschreibung.
+
+    Fail-closed (EXT-KRES-ECO-20261211-006): Ein Kurzname wird nur übernommen, wenn er genau
+    einen Eintrag trifft; unbekannte oder mehrdeutige Namen ergeben None und sperren."""
+    text = str(argument or "").strip().casefold()
+    if not text or text.count("/") > 1: return None
+    repos = registered_repositories(projects_path)
+    if "/" in text:
+        owner, name = text.split("/")
+        if not owner or not name: return None
+        matches = [r for r in repos if r.casefold() == text]
+    else:
+        matches = [r for r in repos if r.split("/")[1].casefold() == text]
+    return matches[0] if len(matches) == 1 else None
+
 def load_policy(repository: str, path: Path = DEFAULT_POLICY_PATH) -> dict[str, Any] | None:
     data = json.loads(path.read_text(encoding="utf-8")); policies = data.get("policies")
     if not isinstance(policies, list): raise MergeGateError("merge gate registry has no policies array")
-    matches = [p for p in policies if isinstance(p, dict) and p.get("repository") == repository]
+    wanted = str(repository or "").strip().casefold()
+    matches = [p for p in policies if isinstance(p, dict) and str(p.get("repository") or "").casefold() == wanted]
     if len(matches) > 1: raise MergeGateError(f"multiple merge gate policies for {repository}")
     return matches[0] if matches else None
 
@@ -131,8 +156,10 @@ def _is_permission_denied(message:str)->bool:
     text=message.casefold()
     return "http 403" in text or "resource not accessible" in text
 
-def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH)->dict[str,Any]:
-    policy=load_policy(repository,policy_path)
+def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH, projects_path:Path=DEFAULT_PROJECTS_PATH)->dict[str,Any]:
+    resolved=resolve_repository(repository,projects_path)
+    if resolved is None: return {"allowed":False,"reason":"unknown-repository","details":[{"repository":repository}],"head_sha":None}
+    repository=resolved; policy=load_policy(repository,policy_path)
     if policy is None: return {"allowed":True,"reason":"no-required-check-policy","details":[],"head_sha":None}
     meta=_run_json(["gh","pr","view",pr_url,"--json","headRefOid,state,baseRefName"])
     if str(meta.get("state") or "").upper()!="OPEN": return {"allowed":False,"reason":"pr-not-open","details":[],"head_sha":meta.get("headRefOid")}
@@ -152,10 +179,15 @@ def evaluate_pr(repository:str, pr_url:str, policy_path:Path=DEFAULT_POLICY_PATH
     result=evaluate(policy,head_sha,status_payload,check_payload,fallback,files); result["head_sha"]=head_sha; return result
 
 def main()->int:
-    """Gate für einen PR nur über REST (Claude-Läufe): merge_gate.py <owner/repo> <nummer>. Ändert nichts."""
+    """Gate für einen PR nur über REST (Claude-Läufe): merge_gate.py <owner/repo> <nummer>. Ändert nichts.
+
+    Das Repo muss in registry/projects.json stehen; ein Kurzname wird nur bei eindeutigem Treffer aufgelöst,
+    sonst allowed false (unknown-repository)."""
     import sys
     if len(sys.argv)!=3: print(main.__doc__); return 2
-    repository,number=sys.argv[1],int(sys.argv[2]); policy=load_policy(repository)
+    repository,number=resolve_repository(sys.argv[1]),int(sys.argv[2])
+    if repository is None: print(json.dumps({"allowed":False,"reason":"unknown-repository","repository":sys.argv[1]})); return 1
+    policy=load_policy(repository)
     if policy is None: print(json.dumps({"allowed":True,"reason":"no-required-check-policy"})); return 0
     pr=_run_json(["gh","api",f"repos/{repository}/pulls/{number}"]); head_sha=pr["head"]["sha"]
     if pr["state"]!="open": print(json.dumps({"allowed":False,"reason":"pr-not-open"})); return 1
