@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261214-D2945203",
+  "status": "queued",
+  "created": "2026-12-14T19:39:03+00:00",
+  "source_project": "noxia",
+  "source_repository": "thomaspeterkueper/noxiagame",
+  "source_path": "docs/world/chronomap-erde/gegenden/persepolis/subsurface-hydraulics-research.md",
+  "source_ref": "4252aa5429366bbd484c61b7060c636d6772be3f",
+  "source_blob_sha": "8e09ca45179603f74359b611d8e5b57b47c178c1",
+  "title": "Persepolis: Wassermanagement, Kanäle und Bauphasen der Terrasse — was Grabungsberichte und Hydraulikforschung tatsächlich belegen",
+  "question": "Was belegen die Originalgrabungsberichte (Schmidt, Oriental Institute OIC 21; aktuelle Grabungen), die Iranica-Darstellung und neuere archaeometrische/hydraulische Studien über die unterirdischen Felskanäle, den Ostgraben, die südliche Ableitung, das vermutete achämenidische Becken und die nordwestliche Wasserzuführung auf der Persepolis-Terrasse: Querschnitt, Breite, Tiefe, Gefälle, Material, Wasserführung (ständig/trocken/zeitweise) und Bauphase je Segment? Sind die Anlagen als Oberflächen- bzw. Regenwasserentwässerung oder als Grundwasser-/Qanat-Systeme zu deuten, und welche Maße der Großen Treppe (Laufbreite, Grundriss der Arme, Stufenhöhe) sind in den Primärberichten belegt?",
+  "why_now": "Die Erdkarte benötigt belegte Maße für Stützmauer, Große Treppe und Gräben; die Recherchenotiz vom 25.11.2026 führt Querschnitt, Material, Gefälle und Bauphase ausdrücklich als unbekannt, der offene Auftrag zum Ostgraben von 30.11.2026 musste Breite und Tiefe als null zeichnen, und die Datierung der Anlagen auf die Zeitschnitte 518, 470 und 330 v. Chr. ist nicht für alle Segmente geklärt.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "technical-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Achämenidische Architektur- und Hydraulikarchäologie der Persepolis-Terrasse (Originalgrabungsberichte und peer-reviewte Studien)",
+  "publication_route_hint": "fictional_archive_document",
+  "project_weight": 1.0,
+  "relevance_score": 0.79,
+  "scores": {
+    "project_relevance": 0.82,
+    "cross_project_reuse": 0.76,
+    "uncertainty": 0.78,
+    "evidence_potential": 0.8
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Auftrag behandelt Persepolis oder achämenidische Terrassenhydraulik; der Susiana-Auftrag betrifft die holozäne Küsten- und Flussgeschichte der Ebene, nicht die Bau- und Entwässerungstechnik der Persepolis-Terrasse.",
+  "fingerprint": "d2945203d954ca6f"
+}
