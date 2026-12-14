@@ -1,81 +1,81 @@
 {
-  "generated_at": "2026-12-07T16:56:27+00:00",
+  "generated_at": "2026-12-14T22:30:41+00:00",
   "repos": {
     "thomaspeterkueper/kueper-ecosystem": {
       "workflows": {
-        "OTA Tech Object Audit": {
-          "runs": 69,
-          "success": 69,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
+        "KUEPER Autonomous Ecosystem Loop": {
+          "runs": 22,
+          "success": 21,
+          "rate": 0.955,
+          "longest_red_hours": 1.8,
           "red_now": false
         },
-        "KUEPER Agent Worker V7": {
-          "runs": 17,
-          "success": 17,
+        "OTA Tech Object Audit": {
+          "runs": 94,
+          "success": 94,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         },
         "OTA Workqueue Research": {
-          "runs": 7,
-          "success": 4,
-          "rate": 0.571,
-          "longest_red_hours": 52.3,
-          "red_now": true
+          "runs": 8,
+          "success": 7,
+          "rate": 0.875,
+          "longest_red_hours": 24.7,
+          "red_now": false
         },
         "KUEPER Knowledge Research Loop": {
+          "runs": 8,
+          "success": 8,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Git Mirror": {
+          "runs": 8,
+          "success": 8,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Offsite Backup": {
+          "runs": 8,
+          "success": 8,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Agent Worker V7": {
+          "runs": 14,
+          "success": 14,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Automated PR Review": {
+          "runs": 14,
+          "success": 14,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Governance Sweep": {
           "runs": 7,
           "success": 7,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         },
-        "KUEPER Git Mirror": {
-          "runs": 4,
-          "success": 4,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Automated PR Review": {
-          "runs": 18,
-          "success": 15,
-          "rate": 0.833,
-          "longest_red_hours": 15.6,
-          "red_now": false
-        },
-        "KUEPER Offsite Backup": {
-          "runs": 4,
-          "success": 4,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Autonomous Ecosystem Loop": {
-          "runs": 19,
-          "success": 19,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Governance Sweep": {
-          "runs": 6,
-          "success": 6,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
         "KUEPER Credential Health": {
-          "runs": 3,
-          "success": 0,
-          "rate": 0.0,
-          "longest_red_hours": 82.6,
-          "red_now": true
+          "runs": 8,
+          "success": 7,
+          "rate": 0.875,
+          "longest_red_hours": 18.4,
+          "red_now": false
         },
         "KUEPER Canon Conflict Loop": {
-          "runs": 6,
-          "success": 6,
+          "runs": 7,
+          "success": 7,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
@@ -89,26 +89,26 @@
         },
         "OTA Evidence Sweep": {
           "runs": 1,
-          "success": 0,
-          "rate": 0.0,
-          "longest_red_hours": 27.4,
-          "red_now": true
-        },
-        "KUEPER Restore Drill": {
-          "runs": 1,
           "success": 1,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         },
-        "External Tasks Lint": {
-          "runs": 1,
-          "success": 0,
-          "rate": 0.0,
-          "longest_red_hours": 112.8,
-          "red_now": true
-        },
         "Research Config Check": {
+          "runs": 4,
+          "success": 4,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "External Tasks Lint": {
+          "runs": 2,
+          "success": 2,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
+        "KUEPER Weekly Health Report": {
           "runs": 1,
           "success": 1,
           "rate": 1.0,
@@ -117,20 +117,20 @@
         }
       },
       "summary": {
-        "runs": 165,
-        "success": 154,
-        "rate": 0.933
+        "runs": 207,
+        "success": 204,
+        "rate": 0.986
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 0,
-          "8-30": 11,
-          ">30": 9
+          "0-7": 3,
+          "8-30": 7,
+          ">30": 14
         },
-        "total": 20,
+        "total": 24,
         "oldest": "2026-09-14"
       },
-      "branches": 338
+      "branches": 381
     },
     "thomaspeterkueper/noxiagame": {
       "error": "HTTP 403"
@@ -141,28 +141,28 @@
     "thomaspeterkueper/solarsciencefoundation": {
       "workflows": {
         "SSF tests": {
-          "runs": 25,
-          "success": 25,
+          "runs": 16,
+          "success": 16,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         }
       },
       "summary": {
-        "runs": 25,
-        "success": 25,
+        "runs": 16,
+        "success": 16,
         "rate": 1.0
       },
       "pull_requests": {
         "buckets": {
           "0-7": 1,
-          "8-30": 3,
+          "8-30": 4,
           ">30": 7
         },
-        "total": 11,
+        "total": 12,
         "oldest": "2026-09-01"
       },
-      "branches": 128
+      "branches": 135
     },
     "thomaspeterkueper/kueper-knowledge-graph": {
       "error": "HTTP 403"
@@ -170,61 +170,61 @@
     "thomaspeterkueper/overtime-archive.org": {
       "workflows": {
         "Sync canonical documents to Google Drive": {
-          "runs": 67,
-          "success": 67,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "Validate OTA": {
-          "runs": 112,
-          "success": 103,
-          "rate": 0.92,
-          "longest_red_hours": 29.9,
-          "red_now": false
-        }
-      },
-      "summary": {
-        "runs": 179,
-        "success": 170,
-        "rate": 0.95
-      },
-      "pull_requests": {
-        "buckets": {
-          "0-7": 1,
-          "8-30": 3,
-          ">30": 6
-        },
-        "total": 10,
-        "oldest": "2026-10-07"
-      },
-      "branches": 426
-    },
-    "thomaspeterkueper/kueper.com": {
-      "workflows": {
-        "Sync canonical documents to Google Drive": {
           "runs": 33,
           "success": 33,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
+        },
+        "Validate OTA": {
+          "runs": 109,
+          "success": 87,
+          "rate": 0.798,
+          "longest_red_hours": 8.3,
+          "red_now": true
         }
       },
       "summary": {
-        "runs": 33,
-        "success": 33,
+        "runs": 142,
+        "success": 120,
+        "rate": 0.845
+      },
+      "pull_requests": {
+        "buckets": {
+          "0-7": 3,
+          "8-30": 3,
+          ">30": 6
+        },
+        "total": 12,
+        "oldest": "2026-10-07"
+      },
+      "branches": 444
+    },
+    "thomaspeterkueper/kueper.com": {
+      "workflows": {
+        "Sync canonical documents to Google Drive": {
+          "runs": 21,
+          "success": 21,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        }
+      },
+      "summary": {
+        "runs": 21,
+        "success": 21,
         "rate": 1.0
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 2,
-          "8-30": 4,
-          ">30": 6
+          "0-7": 0,
+          "8-30": 5,
+          ">30": 7
         },
         "total": 12,
         "oldest": "2026-10-06"
       },
-      "branches": 169
+      "branches": 187
     },
     "thomaspeterkueper/thomas-kueper.de": {
       "workflows": {},
@@ -236,8 +236,8 @@
       "pull_requests": {
         "buckets": {
           "0-7": 0,
-          "8-30": 1,
-          ">30": 1
+          "8-30": 0,
+          ">30": 2
         },
         "total": 2,
         "oldest": "2026-09-16"
@@ -257,13 +257,13 @@
       "pull_requests": {
         "buckets": {
           "0-7": 0,
-          "8-30": 1,
-          ">30": 2
+          "8-30": 0,
+          ">30": 3
         },
         "total": 3,
         "oldest": "2026-08-29"
       },
-      "branches": 22
+      "branches": 24
     },
     "thomaspeterkueper/omnizedenz.org": {
       "workflows": {},
@@ -275,13 +275,13 @@
       "pull_requests": {
         "buckets": {
           "0-7": 0,
-          "8-30": 2,
-          ">30": 2
+          "8-30": 0,
+          ">30": 4
         },
         "total": 4,
         "oldest": "2026-07-19"
       },
-      "branches": 184
+      "branches": 186
     },
     "thomaspeterkueper/avi-modell": {
       "workflows": {},
@@ -299,7 +299,7 @@
         "total": 0,
         "oldest": null
       },
-      "branches": 27
+      "branches": 28
     },
     "thomaspeterkueper/contracomology": {
       "workflows": {},
@@ -317,7 +317,7 @@
         "total": 1,
         "oldest": "2026-10-05"
       },
-      "branches": 14
+      "branches": 15
     },
     "thomaspeterkueper/kueper-archive-schema": {
       "workflows": {},
@@ -353,7 +353,7 @@
         "total": 0,
         "oldest": null
       },
-      "branches": 2
+      "branches": 3
     },
     "thomaspeterkueper/zereya.de": {
       "workflows": {},
@@ -382,14 +382,14 @@
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 1,
+          "0-7": 0,
           "8-30": 0,
           ">30": 0
         },
-        "total": 1,
-        "oldest": "2026-12-07"
+        "total": 0,
+        "oldest": null
       },
-      "branches": 2
+      "branches": 3
     },
     "thomaspeterkueper/fluide-hermeneutics.org": {
       "workflows": {},
@@ -407,7 +407,7 @@
         "total": 0,
         "oldest": null
       },
-      "branches": 2
+      "branches": 3
     },
     "thomaspeterkueper/resonanceethics.org": {
       "workflows": {},
@@ -419,41 +419,51 @@
       "pull_requests": {
         "buckets": {
           "0-7": 0,
-          "8-30": 1,
-          ">30": 0
+          "8-30": 0,
+          ">30": 1
         },
         "total": 1,
         "oldest": "2026-11-14"
       },
-      "branches": 7
+      "branches": 8
     },
     "thomaspeterkueper/buecherwelten": {
       "error": "HTTP 403"
     },
     "thomaspeterkueper/kueper-products": {
       "error": "HTTP 403"
+    },
+    "thomaspeterkueper/kueper-research": {
+      "error": "HTTP 403"
+    },
+    "thomaspeterkueper/resonanz-linguistik": {
+      "error": "HTTP 403"
+    },
+    "thomaspeterkueper/chronoglyphik": {
+      "error": "HTTP 403"
     }
   },
   "external_tasks": {
     "buckets": {
-      "0-7": 2,
-      "8-30": 0,
+      "0-7": 7,
+      "8-30": 1,
       ">30": 0
     },
     "unknown": 0,
-    "total": 2,
+    "total": 8,
     "over_limit": []
   },
   "research_queue": {
-    "total": 349,
+    "total": 385,
     "status": {
-      "candidate-pr": 105,
-      "queued": 73,
-      "consumer-requests": 65,
+      "candidate-pr": 107,
+      "queued": 87,
+      "consumer-requests": 82,
       "needs-review": 59,
       "validation-error": 36,
+      "validated-no-action": 6,
       "reconciled": 6,
-      "validated-no-action": 5
+      "closed-unmerged": 2
     },
     "top_reasons": [
       {
@@ -470,30 +480,31 @@
       }
     ],
     "created_per_week": {
-      "2026-W42": 20,
-      "2026-W43": 15,
+      "2026-W43": 12,
       "2026-W44": 11,
       "2026-W45": 23,
       "2026-W46": 31,
       "2026-W47": 24,
       "2026-W48": 31,
-      "2026-W49": 19
+      "2026-W49": 19,
+      "2026-W50": 31,
+      "2026-W51": 5
     },
     "needs_review_by_profile": {
       "avi-theoretical-cosmology": {
-        "items": 16,
+        "items": 19,
         "needs_review": 3,
-        "share": 0.188
+        "share": 0.158
       },
       "conlang-scientific": {
-        "items": 4,
+        "items": 7,
         "needs_review": 0,
         "share": 0.0
       },
       "general": {
-        "items": 21,
-        "needs_review": 4,
-        "share": 0.19
+        "items": 24,
+        "needs_review": 3,
+        "share": 0.125
       },
       "historical-linguistic": {
         "items": 15,
@@ -506,56 +517,50 @@
         "share": 0.273
       },
       "ota-archive-evidence": {
-        "items": 130,
-        "needs_review": 11,
-        "share": 0.085
+        "items": 148,
+        "needs_review": 12,
+        "share": 0.081
       },
       "philosophy-comparative": {
         "items": 34,
-        "needs_review": 11,
-        "share": 0.324
+        "needs_review": 10,
+        "share": 0.294
       },
       "science": {
-        "items": 26,
+        "items": 31,
         "needs_review": 8,
-        "share": 0.308
+        "share": 0.258
       },
       "standards-technical": {
-        "items": 4,
+        "items": 5,
         "needs_review": 0,
         "share": 0.0
       },
       "technical-scientific": {
-        "items": 21,
+        "items": 24,
         "needs_review": 5,
-        "share": 0.238
+        "share": 0.208
       },
       "worldbuilding-scientific": {
         "items": 56,
-        "needs_review": 10,
-        "share": 0.179
+        "needs_review": 11,
+        "share": 0.196
       }
     },
-    "newest_entry": "2026-12-04"
+    "newest_entry": "2026-12-14"
   },
   "findings": [
     {
-      "kind": "workflow",
-      "severity": 1.5,
-      "text": "thomaspeterkueper/kueper-ecosystem: Workflow „KUEPER Credential Health“ nur 0% grün (0/3), derzeit rot",
-      "action": "Letzten roten Lauf von „KUEPER Credential Health“ in thomaspeterkueper/kueper-ecosystem ansehen; gleicher Fehler in Folge → Task anlegen."
-    },
-    {
-      "kind": "workflow",
-      "severity": 0.929,
-      "text": "thomaspeterkueper/kueper-ecosystem: Workflow „OTA Workqueue Research“ nur 57% grün (4/7), derzeit rot",
-      "action": "Letzten roten Lauf von „OTA Workqueue Research“ in thomaspeterkueper/kueper-ecosystem ansehen; gleicher Fehler in Folge → Task anlegen."
-    },
-    {
       "kind": "pr",
-      "severity": 0.75,
-      "text": "thomaspeterkueper/kueper-ecosystem: 9 offene PR(s) älter als 30 Tage",
+      "severity": 1.0,
+      "text": "thomaspeterkueper/kueper-ecosystem: 14 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/kueper-ecosystem sichten: übernehmen, neu aufsetzen oder schließen."
+    },
+    {
+      "kind": "workflow",
+      "severity": 0.702,
+      "text": "thomaspeterkueper/overtime-archive.org: Workflow „Validate OTA“ nur 80% grün (87/109), derzeit rot",
+      "action": "Letzten roten Lauf von „Validate OTA“ in thomaspeterkueper/overtime-archive.org ansehen; gleicher Fehler in Folge → Task anlegen."
     },
     {
       "kind": "pr",
@@ -565,32 +570,32 @@
     },
     {
       "kind": "pr",
+      "severity": 0.6499999999999999,
+      "text": "thomaspeterkueper/kueper.com: 7 offene PR(s) älter als 30 Tage",
+      "action": "Alte PRs in thomaspeterkueper/kueper.com sichten: übernehmen, neu aufsetzen oder schließen."
+    },
+    {
+      "kind": "pr",
       "severity": 0.6,
       "text": "thomaspeterkueper/overtime-archive.org: 6 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/overtime-archive.org sichten: übernehmen, neu aufsetzen oder schließen."
     },
     {
       "kind": "pr",
-      "severity": 0.6,
-      "text": "thomaspeterkueper/kueper.com: 6 offene PR(s) älter als 30 Tage",
-      "action": "Alte PRs in thomaspeterkueper/kueper.com sichten: übernehmen, neu aufsetzen oder schließen."
+      "severity": 0.5,
+      "text": "thomaspeterkueper/omnizedenz.org: 4 offene PR(s) älter als 30 Tage",
+      "action": "Alte PRs in thomaspeterkueper/omnizedenz.org sichten: übernehmen, neu aufsetzen oder schließen."
     },
     {
       "kind": "pr",
-      "severity": 0.4,
-      "text": "thomaspeterkueper/mishkenaz.org: 2 offene PR(s) älter als 30 Tage",
+      "severity": 0.44999999999999996,
+      "text": "thomaspeterkueper/mishkenaz.org: 3 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/mishkenaz.org sichten: übernehmen, neu aufsetzen oder schließen."
     },
     {
       "kind": "pr",
       "severity": 0.4,
-      "text": "thomaspeterkueper/omnizedenz.org: 2 offene PR(s) älter als 30 Tage",
-      "action": "Alte PRs in thomaspeterkueper/omnizedenz.org sichten: übernehmen, neu aufsetzen oder schließen."
-    },
-    {
-      "kind": "pr",
-      "severity": 0.35,
-      "text": "thomaspeterkueper/thomas-kueper.de: 1 offene PR(s) älter als 30 Tage",
+      "text": "thomaspeterkueper/thomas-kueper.de: 2 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/thomas-kueper.de sichten: übernehmen, neu aufsetzen oder schließen."
     },
     {
@@ -598,6 +603,12 @@
       "severity": 0.35,
       "text": "thomaspeterkueper/contracomology: 1 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/contracomology sichten: übernehmen, neu aufsetzen oder schließen."
+    },
+    {
+      "kind": "pr",
+      "severity": 0.35,
+      "text": "thomaspeterkueper/resonanceethics.org: 1 offene PR(s) älter als 30 Tage",
+      "action": "Alte PRs in thomaspeterkueper/resonanceethics.org sichten: übernehmen, neu aufsetzen oder schließen."
     }
   ]
 }
