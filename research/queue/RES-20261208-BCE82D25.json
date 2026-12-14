@@ -1,6 +1,6 @@
 {
   "id": "RES-20261208-BCE82D25",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-08T14:42:21+00:00",
   "source_project": "mishkenaz",
   "source_repository": "thomaspeterkueper/mishkenaz.org",
@@ -36,5 +36,7 @@
     "RES-20260915-0CD0C163"
   ],
   "novelty_reason": "Die bisherigen Kandidaten behandeln das R1-Inventar (RES-20260915-0CD0C163) und allgemeine Wandelmechanismen (RES-20260828-4570466F). Keiner prüft die vier im Buchanhang D genannten G2/G3-Regeln auf lautliche Plausibilität, belegte Parallelen und Gegenbeispiele; genau diese Regelprüfung entscheidet, ob die Formen als Design, Hypothese oder typologisch gestützt ausgewiesen werden und ob eine IPA-/Audiofassung überhaupt möglich ist.",
-  "fingerprint": "bce82d256ba270f5"
+  "fingerprint": "bce82d256ba270f5",
+  "updated_at": "2026-12-14T20:00:27+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/457"
 }
