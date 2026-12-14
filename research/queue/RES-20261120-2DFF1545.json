@@ -1,6 +1,6 @@
 {
   "id": "RES-20261120-2DFF1545",
-  "status": "queued",
+  "status": "needs-review",
   "created": "2026-11-20T11:56:33+00:00",
   "source_project": "endia",
   "source_repository": "thomaspeterkueper/endia.de",
@@ -33,5 +33,7 @@
     "RES-20260903-11C93480"
   ],
   "novelty_reason": "RES-20260903-11C93480 reviewed whether facts embedded in fiction are learned and which signalling, debriefing, retrieval and source-label guardrails follow, but it did not analyse the instructional-design constraint named in the current task: whether a fictional game frame is itself extraneous material under the coherence principle, and what separates intrinsic integration from seductive details. This is a distinct architecture-level question, not a rephrasing of the prior evidence review.",
-  "fingerprint": "2dff1545fe739487"
+  "fingerprint": "2dff1545fe739487",
+  "updated_at": "2026-12-14T19:45:54+00:00",
+  "last_error": "candidate for worldbuilding-scientific lacks a strong source type marker"
 }
