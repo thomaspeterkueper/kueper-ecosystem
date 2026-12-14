@@ -1,6 +1,6 @@
 {
   "id": "RES-20261013-37DB3308",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-13T10:44:47+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -34,5 +34,21 @@
   "novelty_reason": "No prior topic in this project touches tardigrades, Dsup/CAHS, or radiation biology. The only earlier biology-adjacent candidates were the Miller-Urey prebiotic-atmosphere question and the interstellar erythrulose detection, which are unrelated to organismal stress tolerance.",
   "fingerprint": "37db330894776e87",
   "updated_at": "2026-10-13T10:49:56+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/221"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/221",
+  "validated_at": "2026-12-14T23:01:35+00:00",
+  "validation_summary": "Die Recherche validiert die extern prüfbare Wissenschaftsschicht des offenen SSF-Requests SSF-REQ-20261008 (Tardigraden-Lernpfad zu Prävention, Toleranz, Reparatur, Clearance und Erholung). Es gibt keinen Konflikt mit vorhandenem SSF-Inhalt; der Request verlangt bereits die Korrektur des Einzelgen-Narrativs. Die Recherche liefert jedoch belastbare Präzisierungen, die vor Umsetzung des Lernpfads eingearbeitet werden sollten: Attributionskorrektur (Horikawa 2006 = Milnesium tardigradum, nicht Ramazzottius varieornatus), Evidenzgrading je Mechanismus (Dsup-Suffizienz belegt, Notwendigkeit offen; CAHS-Vitrifikation umstritten; Clearance schwach belegt; Trehalose nicht universell; HGT-Claim korrigiert; Sterilität >1000 Gy), Datierungsregeln gegen Rezyklierung alter Befunde und strahlenbiologische Anker (Gy vs. Sv, RBE/LET, LNT-Kontroverse, GCR/SPE). Zwei Punkte sind vor einer publikationsrelevanten Nutzung noch primär zu verifizieren.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261214-001",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261214-002",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    }
+  ]
 }
