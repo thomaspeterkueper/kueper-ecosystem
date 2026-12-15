@@ -1,0 +1,34 @@
+{
+  "id": "RES-20261215-2AF5941B",
+  "status": "queued",
+  "created": "2026-12-15T23:27:04+00:00",
+  "source_project": "noxia-universe",
+  "source_repository": "thomaspeterkueper/noxia-universe",
+  "source_path": "spaces/noxia/infrastructure/NXU-MARS-RACE-2050-2091.md",
+  "source_ref": "c64d704c20336db74ba5537a0f12e6d8469a64e4",
+  "source_blob_sha": "f4eb2cbf79872c4c028ef9a1ab70f603f4f56a28",
+  "title": "Mars-Transferkapazität und EDL-Kadenz: Trägt die 30-Personen-Obergrenze 500–600 Netto-Siedler pro 26-Monats-Fenster?",
+  "question": "Was belegen reale Mars-Transportarchitekturen (NASA-/Missionsstudien, peer-reviewte Interplanetarlogistik, EDL- und Aufstiegsanalysen, Synodik-/Fensterrechnungen) zu nutzbarer Nutzlast, Kabinenkapazität, Fahrzeugwiederverwendung, Earth-Departure- und Mars-Entry/Descent/Landing-Kadenz sowie Start- und Produktionsraten, wenn pro günstigem Transferfenster 500–600 Netto-Siedler bei maximal 30 Menschen pro bemanntem Fahrzeug (typisch 12–24) transportiert werden sollen? Welche Fahrzeugzahlen, Massenflüsse und Infrastrukturvoraussetzungen folgen daraus für 2050–2091, und wo gerät der kanonische Mars-Zuwachspfad (bis ~3.800 Menschen 2091) in Spannung zu realer EDL-, Treibstoff-, Rückkehr- und Hafenkapazität? Welche Annahmen (z. B. wieder verwendbare Lander, Orbit-to-Surface-Taxis, lokale Treibstoffproduktion) müsste der Kanon sichtbar als Engpass oder Setzung benennen, statt nur eine Siedlerzahl pro Fenster zu nennen?",
+  "why_now": "NXU-MARS-RACE-2050-2091 §5 nennt konkrete Planungszahlen: 500–600 Netto-Siedler in späten 2080er-Fenstern, maximal 30 Menschen pro Fahrzeug, typisch 12–24, und die meisten Frachtfahrzeuge unbemannt. Damit sind pro Fenster grob 20–50 bemannte Fahrzeuge plus Fracht- und Treibstoffflotte impliziert. Diese Kapazitätsrechnung ist bislang nicht gegen reale EDL- und Transferlogistik geprüft, obwohl sie die gesamte Bevölkerungs- und Stadtentwicklung Iterius Prime trägt und mit dem 30-Personen-Limit als Kanonentscheidung verknüpft ist.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Reale Mars-Transport- und EDL-Architekturstudien, NASA-/ESA-Missionskonzepte, peer-reviewte Interplanetarlogistik sowie Start-/Fenster-Kadenzdaten; nicht die fiktionale Marsbevölkerung selbst.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.8125,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.75,
+    "evidence_potential": 0.8
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Kandidat behandelt Earth–Mars-Transportkapazität, EDL-Kadenz oder die Plausibilität der 30-Personen-Regel und der Siedlerzuwächse pro Synodik. Die geschlossenen Themen betreffen Kommunikation, Startzonen-Sicherheitsabstände, Quadratur-Stationkeeping oder Energie, nicht die Frage, wie viele Fahrzeuge und Massen ein Marsfenster tatsächlich bewegen kann.",
+  "fingerprint": "2af5941b4d72ef9b"
+}
