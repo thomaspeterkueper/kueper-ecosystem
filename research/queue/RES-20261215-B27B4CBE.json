@@ -1,0 +1,35 @@
+{
+  "id": "RES-20261215-B27B4CBE",
+  "status": "queued",
+  "created": "2026-12-15T23:27:06+00:00",
+  "source_project": "noxia-universe",
+  "source_repository": "thomaspeterkueper/noxia-universe",
+  "source_path": "spaces/noxia/infrastructure/NXU-MARS-QUADRATURE-NETWORK.md",
+  "source_ref": "c64d704c20336db74ba5537a0f12e6d8469a64e4",
+  "source_blob_sha": "55fbdf01c8a6b0aefccf2146af03cc9c73e62543",
+  "title": "Rechts- und Governance-Rahmen für Multi-Betreiber-Mars und die Quadraturstationen: Was regeln reale Weltraumverträge wirklich?",
+  "question": "Was legen das Weltraumvertragswerk (Outer Space Treaty 1967, Haftungs- und Registrierungsübereinkommen), nationale Genehmigungsregime, die Artemis Accords, ISS-Governance und vergleichbare Modelle (Antarktisvertrag, maritime Zuständigkeits- und Betriebsregeln) real für Zuständigkeit, Haftung, Notfallentscheidungen, Ressourcennutzung, Stationsbetrieb und Konfliktlösung fest, wenn auf dem Mars mehrere Staaten, Unternehmen und Konsortien parallel Landefelder, Energie, Habitate und Siedlungen betreiben und drei heliozentrische Stationen wie Q1 hinzukommen? Welche Fragen sind völkerrechtlich geregelt, welche nur durch Vertragspraxis oder nationale Umsetzung, und welche sind offen oder umstritten (z. B. Ressourcenaneignung, Besteuerung, Strafgerichtsbarkeit, Durchsetzung von Notfallnormen, Haftung bei Unfällen zwischen Betreibern)? Welche realen Governance-Mechanismen müssten im Kanon sichtbar werden, damit „gemeinsame Notfallnormen entstehen schneller als gemeinsame Politik“ und das Verhältnis von Q1 zu Marsverwaltung, Erde und privaten Betreibern plausibel bleiben, statt als reine Hintergrundannahme zu wirken?",
+  "why_now": "NXU-MARS-RACE-2050-2091 §4 beschreibt einen Wettlauf nationaler Programme, kommerzieller Anbieter, Konsortien und Habitatbetreiber; §9 setzt interoperable Standards und schnellere gemeinsame Notfallnormen als gemeinsame Politik voraus. NXU-MARS-QUADRATURE-NETWORK §8 Punkt 6 lässt das Verhältnis der Stationen zu Marsverwaltung, Erde und privaten Betreibern ausdrücklich offen. Diese institutionelle Lücke ist ohne externe rechts- und governancewissenschaftliche Prüfung nicht belastbar zu schließen und berührt zugleich viele Noxia-Handlungsorte.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Reale völkerrechtliche Verträge, UN-COPUOS-Dokumente, nationale Raumfahrtgesetze, Artemis Accords sowie rechts- und politikwissenschaftliche Analysen zu Multi-Akteur-Governance, Haftung und Notfallregimen; nicht die fiktionale Marsverwaltung oder Q1-Verfassung.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.7875,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.75,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Kandidat behandelt Rechts-, Haftungs- oder Governance-Fragen. Die bisherigen Themen sind naturwissenschaftlich-technisch oder religionspraktisch ausgerichtet; die Multi-Betreiber-Ordnung von Mars und Quadraturstationen ist im Repo als offener Punkt benannt, aber extern noch nicht aufgearbeitet.",
+  "fingerprint": "b27b4cbe5aa7e938"
+}
