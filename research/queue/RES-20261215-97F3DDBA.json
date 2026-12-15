@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261215-97F3DDBA",
+  "status": "queued",
+  "created": "2026-12-15T23:55:42+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0113-2026-DE.md",
+  "source_ref": "35d13185a1bc0f4e5b9ee241c39e70135780520f",
+  "source_blob_sha": "8c474d11f27fee6999f4d43eb889d9281af00b37",
+  "document_signature": "OTA-TEC-0113-2026-DE",
+  "title": "Realwelt-Audit des Transferleistungs-Trade-offs im Schnellfrachter OTA-TEC-0113 (v1.1): Schub, spezifischer Impuls, Delta-v, Strukturmasse und Thermik als reale Grenzen eines zeitkritischen Transportrahmens",
+  "question": "Quellengestützter Audit der [R]-Anker und der [H/OFFEN]-Grenzen von OTA-TEC-0113-2026-DE ('Schnellfrachter — modularer Hochtempo-Transportrahmen'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']; Engineering-Canonicalization ENG-SYS-SHIP-BUS-0001 vom 2026-12-08). Das Dossier behauptet in §2 als [R], höhere Transferleistung erfordere abhängig von Missionsprofil und Antrieb einen Trade-off zwischen Schub, spezifischem Impuls, Treibstoff-/Energiebedarf, Strukturmasse, Thermik und Nutzlast, und in §10, performance-optimierte Transportarchitekturen und modulare Nutzlastträger seien reale Engineering-Klassen. (1) Physik prüfen: Verifiziere die Trade-off-Aussage gegen Raketengleichung, Schub-vs.-Isp-Zusammenhang realer Antriebsklassen (chemische Oberstufen/Triebwerke, nuklearthermisch, elektrisch/ionisch/Hall, Solarsegel) und Transfermechanik (Hohmann vs. hochenergetische/direkte Trajektorien; Reisezeit hängt von Delta-v und Beschleunigungsprofil ab, nicht allein von 'Geschwindigkeit'). Kläre, wo die Aussage werktreu ist und wo sie verkürzt (z. B. Energiebedarf vs. Treibstoffmasse, Schub vs. spezifischer Impuls, Nutzlast vs. Strukturmasse, Abwärme/Radiatormasse bei hoher Leistung). (2) Reale Systeme als Größenordnungen: Berichte reale Träger-/Oberstufen-, Fracht- und In-Space-Transferklassen (z. B. chemische Oberstufen, elektrische Tugs, modulare Nutzlastträger/ESPA-/Dispenser-Systeme, Frachtraumschiffe) hinsichtlich Masse, Nutzlast, Delta-v, Schub, Isp und Thermik, ohne einen kanonischen Wert zu setzen; trenne flugdemonstriert, in Entwicklung und Konzept. (3) Klassenprüfung: Prüfe §10, ob 'zeitkritischer Hochtempo-Frachter' und 'Schwerfrachter' reale, getrennte Fahrzeug-/Transportklassen sind oder eine Werkabstraktion, und welche realen Trade-offs eine schnelle gegenüber einer schweren/günstigen Transportarchitektur tatsächlich trennen. Prüfe ausdrücklich die These, hohe Leistungsdichte verschärfe Wartungs-/Thermiktrade-offs [H], gegen reale Raumfahrzeug-Thermik- und Zuverlässigkeitspraxis. (4) Abgrenzung: Trenne strikt die reale Physik und Technikklassen von der NOXIA-Typidentität und den Gameplay-Werten (Slotzahl, baseSpeed, Kosten, Unlock); der erhöhte Transitanspruch darf nicht aus dem NOXIA-Geschwindigkeitsfaktor abgeleitet werden. (5) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Tsiolkovsky-/Masseverhältnis-Trade-off; hoher Schub und hoher Isp stehen in realen Antrieben typischerweise in Spannung; Abwärme, Strukturmasse und Nutzlast begrenzen Leistung; modulare Nutzlastträger existieren), die zu '[R] Quelleninhalt, Antriebsklasse und Missionsprofil offen' abzuschwächen sind (jede implizite allgemeine 'Schnellfrachter'-Klasse, jede konkrete Trade-off-Größenordnung), die [H/F] bleiben (NOXIA-Rahmentyp, ENG-SYS-SHIP-BUS-0001-Schnittstellenarchitektur) und die [OFFEN] bleiben müssen (Antriebsklasse, Missionsraum, Delta-v, Leistung, Beschleunigungsprofil, Massen, Thermik- und Redundanzauslegung). Stelle fest, dass kein kanonischer Isp-, Schub-, Delta-v-, Massen- oder Thermikwert in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: OTA-TEC-0114 und OTA-TEC-0115 als eigene Prüfgegenstände (nur als bestehende Grenzen zitieren); die NOXIA-Balancing-, Slot-, Kosten- und Runtime-Werte; die Engineering-Schnittstellenentscheidung als solche; die Transferlogistik-Kanonisierung EXT-ENG-OTA-20260920 nur als bestehende Grenze.",
+  "why_now": "OTA-TEC-0113 ist ein v1.1-Rahmendossier für den NOXIA-Schnellfrachter mit einer konkreten physikalischen [R]-Behauptung, die bisher nicht extern geprüft wurde. Der Audit klärt, welche Teile des 'Hochtempo'-Rahmens real physikalisch tragen und wo die Werkklasse über reale Transportarchitekturen hinausgeht, bevor Engineering Leistungswerte schließt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Raketengleichung und Masseverhältnis, Schub-/Isp-Trade-off realer chemischer, nuklearthermischer und elektrischer Antriebe, Hohmann- vs. hochenergetische Transfertrajektorien, Abwärme-/Radiatormasse, reale modulare Nutzlastträger und Frachtraumschiffe.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.78,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.78
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Research-Topic zu OTA-TEC-0113. Frühere TEC-Audits betreffen Docking (OTA-TEC-0118), Stationsmodule (OTA-TEC-0119/0120/0121), Fahrwege/Fahrzeuge (OTA-TEC-0103/0104), ECLSS (OTA-TEC-0093) oder Fertigung (OTA-TEC-0101), nicht den Antriebs-/Transferleistungs-Trade-off eines Frachtschiffrahmens.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 348,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "97f3ddbad528234b"
+}
