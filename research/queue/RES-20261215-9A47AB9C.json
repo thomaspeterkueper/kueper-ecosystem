@@ -1,0 +1,34 @@
+{
+  "id": "RES-20261215-9A47AB9C",
+  "status": "queued",
+  "created": "2026-12-15T23:27:05+00:00",
+  "source_project": "noxia-universe",
+  "source_repository": "thomaspeterkueper/noxia-universe",
+  "source_path": "spaces/noxia/infrastructure/NXU-Q1-QUADRATURE-STATION.md",
+  "source_ref": "c64d704c20336db74ba5537a0f12e6d8469a64e4",
+  "source_blob_sha": "5d1a4457dd3ccb745154e47c4a9ea9a5cdb04a12",
+  "title": "Treibstoff-ISRU und Kryo-Langzeitlagerung für Mars und Q1: Was tragen Sabatier-/Elektrolyse-Ketten und Orbitaldepots wirklich?",
+  "question": "Was belegen reale Mars-ISRU-Programme und -Studien (MOXIE, Sabatier-/RWGS-Ketten, Wasserelektrolyse, CO2-Gewinnung aus der Marsatmosphäre) zu Ausbeute, Energie-, Wasser- und Kühlbedarf, Reinheitsanforderungen und Skalierung für die Treibstoffversorgung einer Siedlung mit ~3.800 Menschen und einer Flotte von 20–50 bemannten Transfers pro Fenster? Welche realen Grenzen — Kryo-Boil-off, Tank- und Dichtungstechnik, Materialermüdung, Sonneneinstrahlung, Microgravity-Thermalverhalten, Sicherheitsabstände — gelten für langfristige Depotlagerung von Methan/Lox (oder alternativen Propellantfamilien) an Mars und an heliozentrischen Stationen wie Q1, und welche Lagerdauern, Verlustraten, Energie- und Massenbilanzen sind belegt statt angenommen? Wo muss der Kanon für Q1 §18 Gate 10 und die Mars-Infrastruktur Treibstoffherstellung, Depotverluste und Nachschubabhängigkeit als Engpass ausweisen, statt „Treibstoff/Reaktionsmasse“ als selbstverständliche Versorgungsleistung zu setzen?",
+  "why_now": "NXU-Q1-QUADRATURE-STATION §2 nennt Treibstofflagerung und §9 Tanker-/Medienversorgung, §18 Gate 10 lässt „Depotrolle einschließlich Propellantfamilien und Lagerdauer“ ausdrücklich offen. Gleichzeitig setzt NXU-MARS-RACE-2050-2091 §8 industrielle Sauerstoffproduktion aus Marsatmosphäre und Wasser sowie viele bemannte Transfers voraus, ohne die Treibstoffkette, Kryo-Lagerung oder Depotverluste zu benennen. Diese Lücke berührt Transportkapazität, Stationslogistik und Sicherheitsarchitektur zugleich.",
+  "languages": [
+    "en"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Reale ISRU-Forschungs- und Missionsdaten (u. a. MOXIE, Sabatier-/Elektrolyse-Studien) sowie peer-reviewte Kryo-Lagerungs-, Boil-off- und Orbitaldepot-Analysen.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.8375,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.75,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Frühere Kandidaten behandeln Energieversorgung, ECLSS-Kreisläufe, Ceres-Ressourcen oder Quadratur-Stationkeeping, aber nicht lokale Treibstoffherstellung, vor allem Methan/Lox-Ketten, Kryo-Boil-off und die technische Depotrolle von Q1. Die Frage adressiert damit ein offenes Gate in NXU-Q1-QUADRATURE-STATION §18 und eine implizite Voraussetzung des Mars-Transports.",
+  "fingerprint": "9a47ab9c7bc8d2dd"
+}
