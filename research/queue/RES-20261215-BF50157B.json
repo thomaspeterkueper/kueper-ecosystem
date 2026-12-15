@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261215-BF50157B",
+  "status": "queued",
+  "created": "2026-12-15T23:55:42+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0099-2026-DE.md",
+  "source_ref": "35d13185a1bc0f4e5b9ee241c39e70135780520f",
+  "source_blob_sha": "00da3cc1d64bf15d2c85584e5e4c526c064acd8b",
+  "document_signature": "OTA-TEC-0099-2026-DE",
+  "title": "Realwelt-Audit der Marsmedizin-Autonomie in OTA-TEC-0099 (v1.0): Kommunikationslatenz, Evakuierungsgrenze und reale Isolationsmedizin als Anker für den medizinischen Kern",
+  "question": "Quellengestützter Audit der als [R] geführten Autonomieprämisse und der daran geknüpften [H/F]-Architektur von OTA-TEC-0099-2026-DE ('Tharsis Hub — Medizinischer Kern und Isolation'), gepinnt auf die im Workspace vorliegende v1.0 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']). Das Dossier trägt seine gesamte medizinische Standortbegründung auf einem einzigen [R]-Satz: 'Marsmedizin erfordert hohe lokale Autonomie, weil Evakuation und Echtzeitunterstützung nicht zuverlässig verfügbar sind.' (1) Prämisse verifizieren: Prüfe die reale Erde-Mars-Kommunikation (Einweg-Lichtzeit 3–22 min, Rundlauf bis ~44 min, Konjunktions-Blackout, Relay-Orbiter) und die realen Evakuierungszeiten (Transit 6–9 Monate je Richtung, Konjunktions- und Oppositionsklasse, minimaler Rundlauf, fehlende Notrückkehr) gegen NASA-/ESA-Dokumente und begutachtete Raumfahrtmedizin-Literatur; trenne 'nicht zuverlässig verfügbar' von absoluter Unmöglichkeit und kläre, für welche medizinischen Ereignisse Echtzeitunterstützung real entfällt. (2) Reale Konzepte: Berichte den Stand von NASA Exploration Medical Capability (ExMC) und Earth-Independent Medical Operations, ISS-Medizinkonzept/Telemedizin, Autonomiegrenzen bei Diagnose und Behandlung sowie reale Analogien (Antarktisstationen wie Concordia/South Pole/McMurdo, U-Boot-Medizin) und trenne Messung, Analogie und Übertragung. (3) Architektur [H/F] prüfen: Kläre, ob zwei druck- und brandschutzgetrennte klinische Zellen, ein Notfall-Stabilisierungsraum in einem zweiten Habitatcluster, 30-Tage-Medikamenten-/Sterilgutreserve und eigenständige Isolationsluftführung reale Krankenhaus-/Habitat-Designprinzipien (Redundanz, räumliche Trennung, getrennte Luftführung, Haltbarkeit) spiegeln oder reine Werkentscheidungen sind; bewerte die 30-Tage-Reserve nur als Plausibilitätsanker, nicht als kanonischen Wert. (4) Grenzziehung: Nenne, was ein reales Mars-Habitat an medizinischer Lokalkapazität tragen muss (Personal, Diagnostik, Blutversorgung, Medikamentenvorrat, Evakuierungsverzicht) und was ohne reale Basis bleibt; die konkrete Zellteilung, Raumzahl und Reserve bleiben [H/F/OFFEN]. (5) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Kommunikationslatenz und Konjunktionsphasen sind real; dringende Evakuierung von Mars ist real nicht verfügbar; lokale medizinische Autonomie ist eine reale Anforderung; ISS- und Antarktis-Isolationsmedizin sind reale Analogien), die zu '[R] Quelleninhalt, Bezugsgröße und Zeitraum offen' abzuschwächen sind (jede konkrete Latenz-, Rückkehrzeit- oder Reserveangabe, sofern sie als belegt geführt wird; die Formulierung 'nicht zuverlässig'), die [H/F] bleiben (zwei klinische Zellen, Emergency Annex, 30-Tage-Reserve, Isolationsluftführung) und die [OFFEN] bleiben müssen (medizinisches Personal, Betten-/Kapazitätszahlen, Mars-spezifische Evakuierungsarchitektur, genaue Reservendauer). Stelle fest, dass kein kanonischer Latenzwert, keine kanonische Evakuierungszeit, keine kanonische Reserve und keine kanonische Kapazitätszahl in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: OTA-TEC-0088 als generische Anlagenklasse und OTA-TEC-0038 als Bezug (nur als bestehende Grenzen zitieren); die NOXIA-Objekt-/Gameplay-Werte; OTA-TEC-0106 (autonomer ECLSS/Black Start, RES-20261209-72300474) als eigener Prüfgegenstand. Die Rohnotizen in research/mars-kolonie-497/teil-2-medical-werkstatt-fahrzeuge-wege-trassen.md sind keine verifizierten Quellen (dort ausdrücklich 'Quelle nicht erhalten') und dürfen nur als Hinweis auf offene Punkte, nicht als Beleg dienen.",
+  "why_now": "OTA-TEC-0099 ist ein Phase-2-Dossier des Tharsis Hub mit einer einzigen, aber architektonisch tragenden [R]-Prämisse, die bislang in keinem Research-Audit geprüft wurde; die vorhandenen Rohnotizen zur Marsmedizin sind ausdrücklich quellenlos. Eine externe Verifikation klärt die Autonomie-/Evakuierungsgrenze und trennt sie sauber von der [F/H]-Architektur, bevor Engineering oder Kanon darauf aufbauen.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Erde-Mars-Kommunikationslatenz (3–22 min Einweg, Konjunktions-Blackout), interplanetare Transfer-/Rückkehrzeiten und fehlende Notrückkehr, NASA Exploration Medical Capability / Earth-Independent Medical Operations, ISS-Telemedizin und Antarktis-/U-Boot-Isolationsmedizin.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.81,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.72,
+    "evidence_potential": 0.82
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein früherer Research-Topic zu OTA-TEC-0099. Die nächstliegenden Audits betreffen OTA-TEC-0106 (autonomer Black Start/ECLSS) und OTA-TEC-0093 (ECLSS/Sabatier) und berühren weder Mars-Evakuierung noch medizinische Autonomie oder Krankenhaus-/Isolationsarchitektur.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 209,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "bf50157b2ac75707"
+}
