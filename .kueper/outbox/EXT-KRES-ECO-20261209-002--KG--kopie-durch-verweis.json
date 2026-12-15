@@ -1,0 +1,16 @@
+{
+  "target": "KG",
+  "title": "KG – Kopien von ARS und Integration Closure Candidate durch Verweis plus eigene Teilaufgabe ersetzen",
+  "reason": "Ein Abgleich der Git-Blob-SHA (KRES-Baseline C04, nachgeprüft am 15.12.2026) zeigt byte-gleiche Forschungs- bzw. Architekturdokumente in mehreren Repos. Thomas hat am 11.12.2026 die Zuständigkeit festgelegt (EXT-KRES-ECO-20261211-005): ARS führt kueper-engineering (research/ars/autonomous-replicating-systems.md); Integration Closure Candidate führt kueper-ecosystem (docs/architecture/INTEGRATION_CLOSURE_CANDIDATE.md); Information Value / Memory Efficiency v0.1 und Beobachtungskandidaten Kernuhren/virtuelle Biologie 2026-10 führt kueper-knowledge-graph. Unabhängig fortgeschriebene Kopien würden auseinanderlaufen.",
+  "requested_change": "1) research/ars-autonomy-replication.md (Blob c78e1351, identisch mit der führenden Fassung https://github.com/thomaspeterkueper/kueper-engineering/blob/main/research/ars/autonomous-replicating-systems.md): Kopie durch einen Verweis auf die ENG-Fassung ersetzen und nur die KG-Teilaufgabe führen (Begriffe/Relationen zu ARS). 2) docs/integration-closure-candidate.md (Blob 031ed18f): Kopie durch einen Verweis auf https://github.com/thomaspeterkueper/kueper-ecosystem/blob/main/docs/architecture/INTEGRATION_CLOSURE_CANDIDATE.md ersetzen; KG-eigene Anteile (z. B. Tag integration-closure-candidate, Begriffsmapping) dürfen bleiben. Die KG-Dokumente Information Value / Memory Efficiency v0.1 und Beobachtungskandidaten Kernuhren/virtuelle Biologie 2026-10 bleiben hier führend und unverändert; NOXIA verweist künftig darauf. Keine Inhaltsänderung an Entitäten oder Relationen.",
+  "expected_result": "In kueper-knowledge-graph liegt keine byte-gleiche Kopie von ARS oder Integration Closure Candidate mehr; beide Dateien verweisen auf die führende Fassung und enthalten höchstens die KG-Teilaufgabe.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-ECO-20261209-002",
+  "depth": 1,
+  "estimated_effort": "low",
+  "affects": [
+    "KG",
+    "ENG",
+    "ECO"
+  ]
+}
