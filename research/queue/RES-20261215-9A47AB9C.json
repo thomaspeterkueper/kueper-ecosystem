@@ -1,6 +1,6 @@
 {
   "id": "RES-20261215-9A47AB9C",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-15T23:27:05+00:00",
   "source_project": "noxia-universe",
   "source_repository": "thomaspeterkueper/noxia-universe",
@@ -30,5 +30,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Frühere Kandidaten behandeln Energieversorgung, ECLSS-Kreisläufe, Ceres-Ressourcen oder Quadratur-Stationkeeping, aber nicht lokale Treibstoffherstellung, vor allem Methan/Lox-Ketten, Kryo-Boil-off und die technische Depotrolle von Q1. Die Frage adressiert damit ein offenes Gate in NXU-Q1-QUADRATURE-STATION §18 und eine implizite Voraussetzung des Mars-Transports.",
-  "fingerprint": "9a47ab9c7bc8d2dd"
+  "fingerprint": "9a47ab9c7bc8d2dd",
+  "updated_at": "2026-12-15T23:32:57+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/462"
 }
