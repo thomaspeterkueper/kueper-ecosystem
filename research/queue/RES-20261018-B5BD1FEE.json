@@ -1,6 +1,6 @@
 {
   "id": "RES-20261018-B5BD1FEE",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-18T08:56:30+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -43,5 +43,27 @@
   "novelty_reason": "Kein bisheriges Topic prueft lunare Regolith-Abrasivitaet, Dichtungsverschleiss oder Plume-Erosionsminderung durch Verdichtung. RES-20260919-7A1DB2F2 behandelt Staub auf PV-Feldern (Deposition, Reinigung, Ertrag) und RES-20260920-E760DC70 Mars-Radiatoren; beide beruehren weder Tribologie und Dichtungen noch Landeplatz-PSI oder EDS-Reifegrade. Die hier geforderte Pruefung der zwei zentralen Neuzitate und ihrer Vakuum-Uebertragbarkeit ist materiell neu.",
   "fingerprint": "b5bd1fee38da0719",
   "updated_at": "2026-10-18T09:28:59+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/229"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/229",
+  "validated_at": "2026-12-16T16:22:57+00:00",
+  "validation_summary": "Der Kandidat auditiert die Realanker von OTA-TEC-0084-2026-DE (v1.2; im Repo inzwischen v1.4) und bestätigt Bibliographie sowie Kernbefunde von Kalácska et al. (2024) und Dotson et al. (2025), zeigt aber mehrere Scope- und Quellenpräzisierungen, die im aktuellen Kanon noch nicht abgebildet sind: Die Aussage 'signifikant stärker abrasiv' ist nur deskriptiv belegt (keine Inferenzstatistik) und die Richtung Mond > Mars gilt nur für die geprüfte Edelstahl/PTFE-Paarung (Lubricants 2024 zeigt Gegenbeispiele); die Dotson-50-%-Zahl ist ein Atmosphärendruck-Laborbefund, keine Vakuum-/Landepad-Prognose, und die 2025er Icarus-Begleitstudie zur Knudsen-Abhängigkeit fehlt; die NASA-Statusangaben zu 'Surface Stabilization' und EDS-TRL 7 sind quellen- bzw. implementierungsabhängig zu prüfen. Keine Änderung an [F]-Setzungen, NOXIA-Werten oder PELICAN-spezifischen [H]/[OFFEN]-Punkten.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261216-001",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261216-002",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-OTA-20261216-003",
+      "target": "ota",
+      "repository": "thomaspeterkueper/overtime-archive.org"
+    }
+  ]
 }
