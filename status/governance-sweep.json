@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-15T01:23:34.389871+00:00",
+  "generated_at": "2026-12-16T02:12:19.113517+00:00",
   "findings": [
-    {
-      "id": "1e303d7b5231",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261209-002.md"
-    },
-    {
-      "id": "98a35a11b5ef",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261210-002.md"
-    },
     {
       "id": "6b1088d58591",
       "category": "task_addressed_to_eco",
@@ -30,12 +18,6 @@
       "category": "task_addressed_to_eco",
       "severity": "info",
       "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261211-004.md"
-    },
-    {
-      "id": "a8e7f0dbb1f8",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261211-005.md"
     }
   ],
   "new_since_last_run": []
