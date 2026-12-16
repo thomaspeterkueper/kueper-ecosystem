@@ -1,6 +1,6 @@
 {
   "id": "RES-20261013-90685E99",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-13T10:44:50+00:00",
   "source_project": "ssf",
   "source_repository": "thomaspeterkueper/solarsciencefoundation",
@@ -33,5 +33,21 @@
   "novelty_reason": "No prior topic covers heavy-ion physics, the QCD phase diagram or nuclear-data reference values. The earlier critical-materials candidates concerned iridium supply chains and permanent-magnet properties — different material and different claim class (market/supply snapshots), so there is no semantic overlap.",
   "fingerprint": "90685e996e210738",
   "updated_at": "2026-10-15T08:38:00+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/224"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/224",
+  "validated_at": "2026-12-16T01:25:52+00:00",
+  "validation_summary": "Der Kandidat bestätigt die im offenen SSF-Request SSF-REQ-20261006-gold-across-scales verlangte Lehrthese: Ein nicht-monotones Fluktuations- oder p_T-Korrelationssignal ist kein bestätigter QCD-kritischer Punkt. Er liefert belastbare Primärliteratur (BES-I 3,1 sigma, BES-II baseline-abhängig 2–5 sigma, STAR-FXT-p_T-Korrelation 2026 über 3,0–7,7 GeV samt nicht-kritischer Meson-Baryon-Alternativerklärung) sowie evaluierte Au-197-Referenzwerte (J^pi=3/2+, monoisotopisch, mu=+0,145746(9) mu_N, Q=+0,547(16) b) und korrigiert die FXT-Abdeckung. Kein Widerspruch zu bestehendem SSF-Inhalt; der Lernpfad ist noch nicht implementiert. Sinnvoll sind eine inhaltliche Anreicherung der geplanten Lernpfad-Module und eine vorgelagerte Verifikation der offenen Erratum-Frage.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261216-001",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-SSF-20261216-002",
+      "target": "ssf",
+      "repository": "thomaspeterkueper/solarsciencefoundation"
+    }
+  ]
 }
