@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261216-F1FDF126",
+  "status": "queued",
+  "created": "2026-12-16T14:37:16+00:00",
+  "source_project": "mishkenaz",
+  "source_repository": "thomaspeterkueper/mishkenaz.org",
+  "source_path": "src/pages/index.astro",
+  "source_ref": "e4bfbf0c47d1f930ca5d70330d1ee985a758027f",
+  "source_blob_sha": "6650aac8b923c8e0db269ab29ce20788080580b6",
+  "title": "Klima, Geografie und Lautsystem: Was ist am Zusammenhang von Luftfeuchte/Höhenlage und Ton bzw. Ejektiven wirklich belegt?",
+  "question": "Welche empirische Evidenz und welche Kritik gibt es zum Zusammenhang zwischen Klima/Geografie und phonologischen Inventaren – insbesondere Tonhöhensprachen und Luftfeuchte (Everett, Maddieson & Coupé) sowie Ejektive und Höhenlage (Lindell, Anderson, Everett) –, und was hält strengen Prüfungen mit arealer und phylogenetischer Kontrolle, alternativen Erklärungen (Subsistenz, Bevölkerungsdichte, Kontakt, Wanderung) und neueren Reanalysen stand? Konkret zu prüfen: Welche der auf index.astro und im Diaspora-Arbeitspapier genannten Befunde (S4–S7) sind repliziert, welche sind widerlegt oder methodisch umstritten, und welche Formulierung ist für den öffentlichen Statuskasten „umstritten, Gestaltungsidee, kein Befund“ und für die Ablehnung einer klimaabgeleiteten G5-Tonschicht tatsächlich tragfähig?",
+  "why_now": "Der öffentliche Statuskasten in src/pages/index.astro (Zeile 126) behauptet einen kontrovers diskutierten Zusammenhang von Klima/Geografie und Lautsystem und nutzt ihn als Gestaltungsidee; das Diaspora-Papier vom 02.12.2026 stützt sich dafür auf die Zweitdarstellung eines Candidates („Everett u. a. … umstritten, nicht repliziert“, S4–S7), ohne die Primärliteratur oder die seither erschienene Replikations- und Kritikliteratur zu prüfen. Für die gerade bearbeitete G5-Schicht (Tonalität, sprachgeschichte.astro) ist die Frage entscheidend, ob Klima auch nur als schwacher Plausibilitätsanker zulässig ist oder vollständig als Gestaltungsidee gekennzeichnet werden muss.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "conlang-scientific",
+  "claim_classes": [
+    "R",
+    "T"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Empirische und methodenkritische Forschung zum Zusammenhang von Klima/Geografie (Luftfeuchte, Höhenlage, Temperatur) und phonologischen Inventaren (Ton, Ejektive), einschließlich Replikationen und areal/phylogenetischer Kontrollen.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.75,
+  "scores": {
+    "project_relevance": 0.78,
+    "cross_project_reuse": 0.55,
+    "uncertainty": 0.82,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Keine der früheren Topics prüft die Klima-/Geografie-Phonologie-Hypothese; die G5-Tonschicht-Topic behandelt Ton, Intonation und Tonogenese, aber nicht umweltbedingte Erklärungen oder deren Replikationsstand.",
+  "fingerprint": "f1fdf126cd225883"
+}
