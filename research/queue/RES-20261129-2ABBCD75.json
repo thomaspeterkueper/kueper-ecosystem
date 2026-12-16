@@ -1,6 +1,6 @@
 {
   "id": "RES-20261129-2ABBCD75",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-29T12:13:10+00:00",
   "source_project": "avi-modell",
   "source_repository": "thomaspeterkueper/avi-modell",
@@ -31,5 +31,7 @@
   },
   "related_research_ids": [],
   "novelty_reason": "Kein früheres Research-Topic behandelt die Datenprodukte der Kanäle OBS-01–OBS-04; die bisherigen OBS-Kandidaten betreffen ausschließlich OBS-07 (Standard-Sirenen) und OBS-08 (TRGB). Die Frage ist neu und setzt den in der Matrix selbst formulierten nächsten Ausbauschritt um.",
-  "fingerprint": "2abbcd7552dfdc54"
+  "fingerprint": "2abbcd7552dfdc54",
+  "updated_at": "2026-12-16T14:57:32+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/467"
 }
