@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-11 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-16 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -144,7 +144,7 @@ Hinweis: Viele A/B-Dokumente sind Realdossiers ohne oder fast ohne Quellen. Vor 
 | OTA-SCI-0090-2026-DE | Utopia Planitia — Subsurface Ice and Settlement Potential | RHF | §2 Zhurong, §3 SHARAD-Untergrundeis | geprüft 2026-11-27 (nachgetragen) – Teile nach KUE (§2 → KUE-SCI-0202 vorhanden, §3 neu per EXT-OTA-KUE-20261127-003); NOXIA-Korridor bleibt; OTA-REQ-20261127-004 (A sofort, B nach KUE-Merge, C wartet auf Thomas) |
 | OTA-TEC-0034-2026-DE | Wasserextraktor Typ M — Regolith-Sublimationsanlage (Zeile ergänzt) | RHF | §3 Realanker (Eisvorkommen, Sublimation, Diffusion, Mikrowellenbelege), Energie-/Perchloratanker | geprüft 2026-12-04 (nachgetragen) – Teile nach KUE, Typ M/Designbänder/NOXIA bleiben; KUE-Gegenstück entgegen Prüfbericht vorhanden: KUE-SCI-0171 (EXT-OTA-KUE-20261204-001 entfällt); OTA-REQ-20261204-002 erledigt – A 2026-12-05 (v1.3.1), B 2026-12-06 (v1.4, Realteil §3 nach KUE-SCI-0171 ausgelagert) |
 | OTA-SCI-0125-2026-DE | Geosphäre und Biosphäre | RH | Forschungsanker, Gekoppelte Zustände (Zeile ergänzt) | geprüft 2026-12-10 – Teile nach KUE, Beobachtungsvertrag und NOXIA/SSF-Anschluss bleiben; EXT-OTA-KUE-20261209-geobiosphere-mycology-real-review (ergänzt), OTA-REQ-20261210-002 (A sofort, B nach Merge) – A umgesetzt 2026-12-11 (v0.2) |
-| OTA-SCI-0126-2026-DE | Mykologie, Substratentwicklung und Ecopoiesis | RH | Realanker und Reife (Zeile ergänzt) | geprüft 2026-12-10 – Teile nach KUE (Realanker), Ecopoiesis-Stufen und Betriebsvertrag bleiben; EXT-OTA-KUE-20261209-geobiosphere-mycology-real-review (ergänzt), OTA-REQ-20261210-003 (A sofort, B nach Merge, C wartet auf Thomas) |
+| OTA-SCI-0126-2026-DE | Mykologie, Substratentwicklung und Ecopoiesis | RH | Realanker und Reife (Zeile ergänzt) | geprüft 2026-12-10 – Teile nach KUE (Realanker), Ecopoiesis-Stufen und Betriebsvertrag bleiben; EXT-OTA-KUE-20261209-geobiosphere-mycology-real-review (ergänzt), OTA-REQ-20261210-003 (A sofort, B nach Merge, C wartet auf Thomas) – A umgesetzt 2026-12-16 (v0.2) |
 
 ## T – Entscheidung Thomas (eigene Hypothesen)
 
@@ -177,5 +177,9 @@ Geprüft 2026-12-11 (nachgetragen, fehlten in der Inventur): OTA-SCI-0013-2025-D
 Geprüft 2026-11-27 (nachgetragen, fehlte in der Inventur): OTA-SCI-0030-2090-DE – bleibt OTA (Kapitelübersicht, Realanker nur als Überschriften zum χ-Feld-/Λ-Modell); Metadaten direkt korrigiert, Quellen per OTA-REQ-20261127-002 (A/B sofort, C wartet auf Thomas). A/B umgesetzt 2026-12-02 (v1.3.1).
 
 Geprüft 2026-11-19 (nachgetragen, fehlte in der Inventur): OTA-SCI-0018-60000BCE-DE – bleibt OTA (Realkatalog als Anker der Paläolithikum-Setzung); Korrektur des Realteils per OTA-REQ-20261119-001 (Punkte A–G umsetzbar, H wartet auf Thomas) – A–G umgesetzt 2026-11-20 (v1.1).
+
+Geprüft 2026-12-16 (nachgetragen, fehlten in der Inventur): OTA-SCI-0048-2031-DE – bleibt OTA (EIQM-Bulletin 2031, Realanker verweisen auf KUE-SCI-0176; LHON-Teil über EXT-OTA-KUE-20261211-002); KN-01-Korrektur per OTA-REQ-20261216-001 (wartet auf Thomas). OTA-SCI-0004-2087-DE – bleibt OTA (fiktives Laborprotokoll, Evidenznotiz v1.1 aktuell; Abschluss vorgeschlagen). OTA-SCI-0016-2150-DE – KUE-Gegenstück vorhanden (KUE-SCI-0223), Setzung bleibt; Evidenznotiz per OTA-REQ-20261216-002 (A sofort, B wartet auf Thomas). OTA-SCI-0087-2026-DE – KUE-Gegenstück vorhanden (KUE-SCI-0187), §11 knapp genug; MHU-8-Ergänzung per OTA-REQ-20261216-003, Quellen nach KUE per EXT-OTA-KUE-20261216-001.
+
+Nachtrag 2026-12-16 zu OTA-SCI-0013-2025-DE: OTA-REQ-20261211-001 A.1 umgesetzt 2026-12-16 (v1.4); A.2 (Beleg in Kuratornotiz) und B warten auf Thomas.
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
