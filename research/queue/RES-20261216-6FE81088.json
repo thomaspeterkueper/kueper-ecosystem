@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261216-6FE81088",
+  "status": "queued",
+  "created": "2026-12-16T14:58:44+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0129-2026-DE.md",
+  "source_ref": "60e5d58b1a2d36091fb3c2800dbac8e33c44b368",
+  "source_blob_sha": "bdac9f5791f75da0ee968ed1f29306f82707b2be",
+  "document_signature": "OTA-TEC-0129-2026-DE",
+  "title": "Realwelt-Audit des 'Deep Scanner' in OTA-TEC-0129 (v0.1): reale planetare Prospektions-Sensorik (Radar, Gravimetrie, Magnetometrie, Neutronen-/Gamma, Hyperspektral), Eindringtiefe, Auflösung und Kalibriergrenzen",
+  "question": "Quellengestützter Realwelt-Audit der technischen Prämissen und [H/OFFEN]-Grenzen von OTA-TEC-0129-2026-DE ('Deep Scanner — multisensorische Prospektionsnutzlast'), gepinnt auf die im Workspace vorliegende v0.1 (Status ENTWURF; Frontmatter ['H','F','OFFEN']; gemeinsame Schnittstellen nach ENG-SYS-SHIP-BUS-0001, systems/ship-frame-module-architecture-r1.md Abschnitt 7). Das Dossier beschreibt eine mobile instrumentelle Nutzlastfamilie für 'körper- und missionsspezifische Fernerkundung', ausdrücklich keinen universellen Sensor; als Kandidaten nennt es Radar, Gravimetrie, Magnetometrie, Neutronen-/Gamma-Messung sowie optische und hyperspektrale Verfahren. Es behauptet eine Messkette 'Physische Realität → Rohsignal → kalibrierte Messung → räumliche Zuordnung → Interpretation → Prospektionshypothese → unabhängige Bestätigung', schließt eine garantierte Ressourcenerkennung aus und lässt Messgeometrie, Auflösung, Eindringtiefe, Kalibrierung, Unsicherheit und Abdeckungsgrad instrumentbezogen offen. (1) Reale Sensorverfahren und Leistungsgrenzen: Berichte für jede genannte Verfahrensklasse reale, flugdemonstrierte planetare Instrumente und ihre Größenordnungen – Radar-Sounder (z. B. MARSIS/SHARAD, Lunar Radar Sounder; Eindringtiefe in Eis vs. trockenes Regolith, Auflösung, Clutter), Gravimetrie (GOCE/GRACE/GRAIL; räumliche Auflösung, Tiefenempfindlichkeit, Nicht-Eindeutigkeit der Inversion), Magnetometrie (Mars Global Surveyor, MAVEN; Anomalien, begrenzte Tiefenaussage), Neutronen-/Gamma-Spektrometrie (Mars Odyssey HEND/GRS, Lunar Prospector; Nachweis von Wasserstoff/Eis, Eindringtiefe in Metern, Footprint, Hang-/Regolithkorrekturen) und optisch/hyperspektral (CRISM, M³, EMIT; Oberflächenmineralogie, keine Tiefeninformation). Trenne strikt Oberflächen- von Untergrundinformation und flugdemonstriert von Labor-/Konzeptstand. (2) 'Deep Scanner'-Anspruch: Prüfe, was 'tief' real bedeuten kann – welche Verfahren überhaupt unter die Oberfläche sehen, bis zu welcher Tiefe und unter welchen Bedingungen (Eis, trockenes Regolith, Gestein, Staub, Salz), und ob eine einzelne mobile Nutzlastfamilie diese Verfahren sinnvoll vereinen kann oder ob sie unterschiedliche Plattformen, Orbits, Leistungs-, Pointing- und Thermikanforderungen haben. Nenne reale Beispiele für Multisensor-Kombinationen (z. B. Mars-Orbiter- und Rover-Suiten) und wo deren Grenzen liegen. (3) Messkette und Inversion: Prüfe die dargestellte Kette (Rohsignal → kalibrierte Messung → räumliche Zuordnung → Interpretation → Prospektionshypothese → unabhängige Bestätigung) gegen reale Planetologie-/Fernerkundungspraxis: Kalibrierung, geometrische und radiometrische Korrektur, Inversions-Nichteindeutigkeit, Modellabhängigkeit (z. B. Dielektrizitätskonstante, Dichte, Regolithmächtigkeit), Detektionsschwellen und Fehlalarmquellen. Prüfe, ob 'keine garantierte Ressourcenerkennung; widersprüchliche Daten bleiben sichtbar' sachlich trägt und ob die geforderte 'unabhängige Bestätigung' (z. B. In-situ-Bohrung/Probenahme) real der Standard ist. (4) False-Positive-/Ressourcenprospektion: Prüfe reale Fälle, in denen Fernerkundungssignale als Ressourcen-/Eis- oder Kohlenwasserstoffhinweise gedeutet und später relativiert oder bestätigt wurden (z. B. Mars-Subsurface-Radarechos, Mond-PSR-Eis, Mars-Methan), und was daraus über die Belastbarkeit von Prospektionshypothesen folgt. (5) Plattformgrenzen: Prüfe die im Dossier genannten Host-Anforderungen (Energie, Daten, Pointing, elektromagnetische und thermische Verträglichkeit) gegen reale Instrumentenbedingungen – z. B. Magnetometer brauchen magnetisch saubere Ausleger und Störungsfreiheit, Radar hohe Sendeleistung und Antennenöffnung, Neutronen-/Gamma-Detektoren Abschirmung/Strahlungshintergrund, Hyperspektral kalte Detektoren – und ob eine gemeinsame Bus-Schnittstelle diese Konflikte real tragen kann. (6) Reklassifiziere: Nenne die Sätze, die als reale Technikprämissen [R] geführt werden können (Radar, Gravimetrie, Magnetometrie, Neutronen-/Gamma- und optisch/hyperspektrale Verfahren sind reale planetare Fernerkundungsklassen; jede Methode hat begrenzte Eindringtiefe, Auflösung und Kalibrierung; Fernerkundungsergebnisse sind hypothesenartig und benötigen Bestätigung), die [H/F/OFFEN] bleiben müssen (die konkrete mobile 'Deep Scanner'-Familie, Sensorkombination, Messgeometrie, Auflösung, Eindringtiefe, Kalibrierung, Abdeckungsgrad, Autonomie, Host-Schnittstellen) und stelle fest, dass keine kanonische Eindringtiefe, Auflösung, Detektionsschwelle oder Sensorausstattung in den Kanon, in NOXIA-Standardwerte oder in Engineering-Freigaben aufgenommen wird. AUSGESCHLOSSEN: die ENG-SYS-SHIP-BUS-0001-Interfacearchitektur und die NOXIA-Gameplay-/Kosten-/Slotwerte; OTA-TEC-0111 als eigener Prüfgegenstand (lokaler Oberflächen-Scanner, nur als bestehende Grenze zitieren); OTA-TEC-0115 als eigener Prüfgegenstand (nur als Grenze); OTA-TEC-0108 (Rohstoffgewinnung/Aufbereitung, RES-20261208-AA1B0B67) nur als bestehende Grenze; die Surveyor-9-Sensorfragen in OTA-TEC-0003 (RES-20261129-D4566236) nicht erneut erheben.",
+  "why_now": "OTA-TEC-0129 ist ein v0.1-Familienentwurf mit Frontmatter ['H','F','OFFEN'], der sich auf die gemeinsame Schnittstellenarchitektur ENG-SYS-SHIP-BUS-0001 (2026-12-08) stützt und dessen sämtliche instrumentbezogenen Größen offen sind. Die einzige Substanz des Dokuments liegt in der pauschalen Aufzählung realer Sensorverfahren und der Messkette; bevor Engineering Sensorauswahl, Host-Schnittstellen und Betriebsgrenzen schließt, muss extern geklärt werden, was diese Verfahren real leisten, welche Eindringtiefen und Auflösungen möglich sind und wo eine integrierte 'Deep Scanner'-Familie über reale Instrumentenklassen hinausgeht.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Planetare Fernerkundung und Geoprospektion: Radar-Sounder (MARSIS, SHARAD, LRS), Satellitengravimetrie (GRAIL, GRACE), Magnetometrie (MGS, MAVEN), Neutronen-/Gamma-Spektrometrie (Mars Odyssey HEND/GRS, Lunar Prospector) sowie optische/hyperspektrale Instrumente (CRISM, M³, EMIT) mit ihren realen Eindringtiefen, Auflösungen, Kalibrier- und Inversionsgrenzen.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.83,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.72,
+    "uncertainty": 0.88,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [
+    "RES-20261129-D4566236",
+    "RES-20261208-AA1B0B67"
+  ],
+  "novelty_reason": "Keine bisherige OTA-Research-ID behandelt OTA-TEC-0129 oder die multisensorische Prospektionsnutzlast als eigenen Gegenstand. Die verwandten IDs betreffen den fiktiven Surveyor-9-Rover in einer Mars-Lavaröhre (OTA-TEC-0003; dort einzelne Spezifikationen wie Lidar/XRF/Tether) bzw. die Rohstoffgewinnung und Aufbereitung in OTA-TEC-0108 (Mine/Comminution); hier geht es um die reale Leistungs- und Grenzlandschaft planetarer Prospektionssensorik und die Frage, ob und wie diese in einer mobilen Nutzlastfamilie kombinierbar ist.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 139,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "6fe81088c3bf218a"
+}
