@@ -1,0 +1,36 @@
+{
+  "id": "RES-20261216-CCCEBBBC",
+  "status": "queued",
+  "created": "2026-12-16T14:37:18+00:00",
+  "source_project": "mishkenaz",
+  "source_repository": "thomaspeterkueper/mishkenaz.org",
+  "source_path": "docs/abgleich/2026-12-02-indoarische-diaspora-reale-analogien.md",
+  "source_ref": "e4bfbf0c47d1f930ca5d70330d1ee985a758027f",
+  "source_blob_sha": "d9e74ce88877d64f0670e7ea0a379f67f59907d2",
+  "title": "Früh-Galut-Koine: Trägt das Modell der Koineisierung „in drei Generationen“ die geplante Zwischenschicht?",
+  "question": "Was belegt die soziolinguistische Forschung zu Koineisierung und Neudialektbildung (u. a. Trudgill, Siegel, Kerswill/Williams, Schneider) über Ablauf, Dauer und Determinismus von Mischung, Einebnung, Vereinfachung und Reallokation – insbesondere die im Arbeitspapier genannte Zeitspanne von „drei Generationen“? Wie streng ist diese Drei-Generationen-Angabe zu nehmen (deterministisches Modell vs. gradueller, kontakt- und demografieabhängiger Prozess), welche Gegenbeispiele und offenen Fragen gibt es, und welche Bedingungen (Gründergeneration, Siedleranteil, Kontaktdichte, Prestigeverhältnisse) müssten erfüllt sein, damit eine „Früh-Galut-Koine“ zwischen R1 und den Galut-Schichten nicht nur eine Erzählhypothese, sondern ein typologisch plausibles Kontaktmodell ist?",
+  "why_now": "Das Arbeitspapier vom 02.12.2026 (Zeile 24) schlägt eine Früh-Galut-Koine als Zwischenschicht vor und begründet sie mit einer knappen, aus einem Candidate übernommenen Formel („drei Generationen“, S8/S9); die Frage, ob diese Zwischenschicht in die Prüfmatrix aufgenommen wird, steht in §6 noch offen. Die Website nennt Koineisierung zugleich als „real belegten Mechanismus“ (index.astro, Zeile 125). Für die Ausarbeitung der G1–G6-Profile und der offenen Frage nach Reallokation (z. B. -ira) ist klärungsbedürftig, welche Reichweite der Mechanismus wirklich hat.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "conlang-scientific",
+  "claim_classes": [
+    "R",
+    "H"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Soziolinguistische Forschung zu Koineisierung und new-dialect formation, insbesondere zur Dauer und zu den Bedingungen von Mischung, Einebnung, Vereinfachung und Reallokation.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 1.0,
+  "relevance_score": 0.67,
+  "scores": {
+    "project_relevance": 0.8,
+    "cross_project_reuse": 0.45,
+    "uncertainty": 0.62,
+    "evidence_potential": 0.82
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Keine frühere Topic behandelt Koineisierung oder Neudialektbildung; die Topics zu G1-Liturgie, Galut-Straten und G6-Digitalwelt betreffen andere Kontakt- und Überlieferungsmechanismen.",
+  "fingerprint": "cccebbbc9d2ac84f"
+}
