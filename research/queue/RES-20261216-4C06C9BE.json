@@ -1,0 +1,50 @@
+{
+  "id": "RES-20261216-4C06C9BE",
+  "status": "queued",
+  "created": "2026-12-16T14:58:44+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-TEC-0117-2026-DE.md",
+  "source_ref": "60e5d58b1a2d36091fb3c2800dbac8e33c44b368",
+  "source_blob_sha": "722844cd35c1dab8f7a54efde7521da0c1dd9785",
+  "document_signature": "OTA-TEC-0117-2026-DE",
+  "title": "Realwelt-Audit des orbitalen Solar-Arrays in OTA-TEC-0117 (v1.1): reale Weltraum-PV-Technikklassen, Strahlungs-/Temperaturdegradation, Schatten- und Speicherstrategie sowie die L4/L5-Umgebung",
+  "question": "Quellengestützter Realwelt-Audit der [R]- und [H/OFFEN]-Schicht von OTA-TEC-0117-2026-DE ('Orbitales Solar-Array — modulares Stationsenergiemodul'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','H','F','OFFEN']; Engineering-Canonicalization ENG-SYS-STATION-BUS-0001 vom 2026-12-08; Zeitkontext ausdrücklich 'L4/L5- und Orbitalstationen'). Das Dossier trägt seine gesamte externe Schicht auf einem einzigen [R]-Satz: Photovoltaische Energieerzeugung im Weltraum, Maximum-Power-Point-Tracking, Leistungskonditionierung und ausrichtbare Arrays seien etablierte Technikklassen. Als Betriebs- und Fehlergrenzen nennt es Beleuchtungsgeometrie, Temperaturzyklen, Strahlungsdegradation, Mikrometeoroide, Mechanik-/Gelenkfehler und Ausfall der Leistungsaufbereitung; Zelltechnologie, Fläche, Leistung, Spannung, Speicher, Degradation und Schattenstrategie lässt es ausdrücklich [OFFEN]. (1) Technikklassen verifizieren: Prüfe, was an weltraumgestützter PV real etabliert ist – Silizium-, Mehrfach-Sperrschicht-(III-V)- und Dünnschichtzellen, Ausführungen starrer und entfaltbarer Arrays, Sun-Tracking-Mechanik, MPPT und Leistungskonditionierung, Batterie-/Regenerativ-Brennstoffzellen-Speicher – und trenne flugdemonstriert (ISS, Hubble, Raumsonden, GEO-Satelliten), in Entwicklung und Konzept. Nenne reale Leistungs-/Flächen-(W/m² bzw. W/kg)-Größenordnungen als Spannen, keine kanonischen Werte. (2) Degradationsmechanismen: Prüfe die reale Degradationspraxis – strahlungsinduzierte Zellschädigung durch Protonen/Elektronen im Van-Allen-Gürtel, GEO und interplanetaren Raum, UV-/Temperaturzyklen-Ermüdung, Mikrometeoroid-/Debris-Einschläge, Kontamination und Gelenk-/Entfaltungsfehler – und berichte typische End-of-Life-Degradationsraten je Umgebungsklasse als Größenordnung. Trenne Degradation der Zelle von Degradation von Interconnect, Beschichtung und Mechanik. (3) L4/L5-Kontext: Die OTA-Zeitangabe 'L4/L5- und Orbitalstationen' ist für den Realanker entscheidend: Kläre, welcher Strahlungs-, Teilchen- und Mikrometeoroid-Umgebung eine Station in Sonne-Erde L4/L5 real ausgesetzt wäre (kein Erdmagnetfeldschutz wie in LEO, keine Van-Allen-Gürtel-Durchquerung wie bei GEO-Transfer) und was das für PV-Degradation, Thermik und Speicherzyklen im Vergleich zu LEO/GEO bedeutet. (4) Schatten, Speicher und Lastprofil: Prüfe die reale Beziehung von Beleuchtungsgeometrie, Eclipse-/Schattenperioden, Batterie-/Speicherbedarf und Lastprofil für LEO, GEO und L4/L5 und ob die OTA-Feststellung, Batteriespeicher gehöre nur dann zum Modul, wenn Engineering dies festlegt, technisch tragfähig ist oder die Systemgrenze falsch schneidet (Eclipse-Reserve ist eine reale Systemfunktion). Prüfe ausdrücklich, ob eine 'Schattenstrategie' (Orientierung/Redundanz) ohne Speicher überhaupt einen Dauerbetrieb tragen kann. (5) Systemintegration: Prüfe die reale Stationspraxis zu elektrischer Übergabeschnittstelle, Busspannung, sektorieller Isolation, Redundanz und Abstand zu Plume-/Docking-Zonen gegen ISS-/Raumstations-Energiearchitektur; prüfe, ob 'Erzeugungsprofil statt bloßer Nennleistung' eine reale Auslegungsgröße ist. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Weltraum-PV, MPPT, Leistungskonditionierung und ausrichtbare Arrays sind reale Technikklassen; Beleuchtungsgeometrie, Temperaturzyklen, Strahlungsdegradation und Mikrometeoroide sind reale Einflüsse; Leistung hängt von Fläche, Zelltechnologie und Umgebung ab), die zu '[R] Quelleninhalt, Umgebungsklasse und Bezugsgröße offen' abzuschwächen sind (jede implizite Aussage über erreichbare Leistung, Lebensdauer oder Degradation; die Annahme, Speicher sei optional von der Modulgrenze trennbar) und die [H/F/OFFEN] bleiben müssen (Zelltechnologie, Fläche, Leistung, Spannung, Speicher, Schattenstrategie, Arraygeometrie, Stationsbus). Stelle fest, dass keine kanonische Leistung, Fläche, Spannung, Degradationsrate oder Speichergröße in den Kanon oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die sieben Schnittstellendomänen und ENG-SYS-STATION-BUS-0001 als Autorenentscheidung; die NOXIA-'Energie/Tick'- und Gameplay-Werte; OTA-TEC-0098 als eigener Prüfgegenstand (Radiator-/Staubfrage, RES-20261125-DB1792E5) und OTA-TEC-0082 (Strahlungs-/Rotationsgravitation, RES-20261129-188C0623) nur als bestehende Grenzen zitieren; OTA-TEC-0119/0120/0121 als eigene Prüfgegenstände.",
+  "why_now": "OTA-TEC-0117 ist in der aktuellen Qualitätsdiagnose als fragmentarisches Dossier mit Relation Gap und offenen Betriebsgrößen markiert und wurde am 2026-12-08 mit der Engineering-Canonicalization ENG-SYS-STATION-BUS-0001 versehen, wobei Zelltechnologie, Fläche, Leistung, Spannung, Speicher, Degradation und Schattenstrategie ausdrücklich offenbleiben. Die einzige [R]-Stütze ist eine pauschale Technikklassen-Behauptung; bevor Engineering Leistungsbereich, Speicher-/Schattenstrategie und Stationsbus schließt, muss geklärt sein, welche realen Degradations- und Umgebungsgrenzen (insbesondere für den im Dossier genannten L4/L5-Kontext) überhaupt gelten und welche Systemgrenzen-Aussage (Speicher optional) trägt.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Raumfahrt-Photovoltaik (ISS, Hubble, GEO-/interplanetare Arrays), Solarzellen-Degradation unter Protonen-/Elektronenstrahlung, thermische Zyklierung, MPPT/Leistungskonditionierung, Eclipse-/Schattenzyklen und Energiespeicher in LEO/GEO sowie die Strahlungs- und Teilchenumgebung im Sonne-Erde-System bei L4/L5.",
+  "publication_route_hint": "fictional_archive_document",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.83,
+  "scores": {
+    "project_relevance": 0.82,
+    "cross_project_reuse": 0.78,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.88
+  },
+  "related_research_ids": [
+    "RES-20261125-DB1792E5",
+    "RES-20261129-188C0623"
+  ],
+  "novelty_reason": "Keine bisherige OTA-Research-ID behandelt OTA-TEC-0117 oder weltraumgestützte Solar-Arrays. Die genannten verwandten IDs betreffen andere Prüfgegenstände und physikalische Nachbarsysteme (Radiator-Staubdegradation in OTA-TEC-0098; Strahlungs-/Rotationsgravitation in OTA-TEC-0082) und werden nur als bestehende Grenzen zitiert; die L4/L5-Umgebungs- und PV-Degradationsprüfung ist neu.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 204,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "4c06c9be381e189e"
+}
