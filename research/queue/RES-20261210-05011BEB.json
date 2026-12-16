@@ -1,6 +1,6 @@
 {
   "id": "RES-20261210-05011BEB",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-12-10T19:01:13+00:00",
   "source_project": "ota",
   "source_repository": "thomaspeterkueper/overtime-archive.org",
@@ -42,5 +42,7 @@
       "LOW_SUBSTANCE"
     ]
   },
-  "fingerprint": "05011beb3021b939"
+  "fingerprint": "05011beb3021b939",
+  "updated_at": "2026-12-16T14:48:57+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/466"
 }
