@@ -1,6 +1,6 @@
 {
   "id": "RES-20261014-5CB2DFAE",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-14T08:51:20+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -35,5 +35,27 @@
   "novelty_reason": "Kein früherer Research-Topic dieses Projekts berührt Gedächtnis-, Rekonsolidierungs- oder Engrammforschung. Das nächstliegende frühere Thema (MTH-0006, Autonomiegradient/LUCA) betrifft Biologie-Autonomie und Ursprung des Stoffwechsels, nicht Kognitionswissenschaft; KUE-PHI-0002 selbst wurde bisher nicht recherchiert.",
   "fingerprint": "5cb2dfae757a09d0",
   "updated_at": "2026-10-17T08:17:22+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/228"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/228",
+  "validated_at": "2026-12-16T16:16:20+00:00",
+  "validation_summary": "Der Kandidat ist ein belastbares Evidenzaudit zu KUE-PHI-0002 v0.7. Die zentrale Prüfung ergibt eine materielle Fehlwiedergabe der 2026er-Studie in §7: Der publizierte Essay behauptet einen allgemeinen Einbruch der transitiven A→C-Inferenz, während Schüren et al. (Science Advances 2026) keinen allgemeinen Gruppeneffekt (β = 0.317, P = 0.249), sondern nur eine Gruppe × Valenz-Interaktion (P = 0.029) berichten; die Item-Erinnerung ist ein Nullbefund, die Erstautorin ist Schüren. Weitere Überzeichnungen betreffen 'mechanistisch klar' (Engramme), 'kortikale Überschreibung' und die verbale Erreichbarkeit von Furchterinnerungen. Die Einstufungen zu RNA-Transfer, Rekonsolidierung/PTSD/Ketamin und Furchtsystemen sind überwiegend gut kalibriert; die [H]-Vorhersage zu reizfreien Intervallen ist teilweise gestützt, die Medien-/Rekonsolidierungskette nicht direkt getestet.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-004",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-005",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-006",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
