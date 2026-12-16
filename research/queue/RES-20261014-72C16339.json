@@ -1,6 +1,6 @@
 {
   "id": "RES-20261014-72C16339",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-14T08:51:19+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -36,5 +36,27 @@
   "novelty_reason": "Kein früherer Research-Topic dieses Projekts betrifft additiv gefertigte W/Stahl-Verbunde oder Fusionsmaterialien. Frühere Topics prüften UPE (0175), ΛΛ̄-Spinkorrelation (0168), U/Th-Geochemie (0174), Seismizität (0169), Magnetorezeption (0170), Goldhydrid (0183), Autonomiegradient (MTH-0006), TNO-Atmosphären (OBS-0101) und DESI-Dunkle-Energie (SCI-0001); keine berührt KUE-SCI-0167.",
   "fingerprint": "72c16339499e3471",
   "updated_at": "2026-10-17T08:05:52+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/227"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/227",
+  "validated_at": "2026-12-16T16:13:25+00:00",
+  "validation_summary": "Der Kandidat auditiert KUE-SCI-0167 v1.1 gegen die Primärliteratur. Die im Repository vorliegende Fassung ist bereits v1.2 (2026-10-30) und hat die drei im Kandidaten als materiell bezeichneten Korrekturen bereits umgesetzt (Fe7W6-Stöchiometrie ≈46 at% W, Strukturtyp W6Fe7/D8_5, aktualisierte PETRA-IV-/OFFEN-Formulierung); insoweit besteht kein Handlungsbedarf. Verbleibend sind konkrete Präzisierungen und Korrekturen: nicht belegte Nachweisgrenzen-Angaben in §2.2, unvollständige bzw. zu pauschale Restaustenit-Angaben sowie der zu hohe Ms-Wert und die TRIP-Einordnung in §4.1/§VI und die irreführende W/Cu-Analogie in §5.2. Die Einstufungen [H] und [OFFEN] werden durch die Evidenz bestätigt.",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-002",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261216-003",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
