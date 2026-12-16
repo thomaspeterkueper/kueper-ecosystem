@@ -1,6 +1,6 @@
 {
   "id": "RES-20261016-88579799",
-  "status": "candidate-pr",
+  "status": "validated-no-action",
   "created": "2026-10-16T08:18:39+00:00",
   "source_project": "zereya",
   "source_repository": "thomaspeterkueper/zereya.de",
@@ -35,5 +35,7 @@
   "novelty_reason": "Das frühere Thema prüfte eine Inhaltsfrage: welche Aussagen einer Resonanz-Ontologie durch etablierte Physik gedeckt sind. Dieses Thema prüft die davon unabhängige Darstellungs- und Provenienzfrage, wie eine öffentliche Plattform belegtes Wissen und kanonische Setzung für Lesende unterscheidbar hält. Es wird keine Physik erneut validiert und kein Kanon gegen Realwissenschaft geprüft.",
   "fingerprint": "8857979977e72798",
   "updated_at": "2026-10-16T08:33:23+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/226"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/226",
+  "validated_at": "2026-12-16T01:26:32+00:00",
+  "validation_summary": "Der Research Candidate ist eine realwissenschaftliche Synthese zur Wirkung fiktionaler/faktisch gemischter Darstellung auf Faktenüberzeugungen sowie zu Kennzeichnungs-, Quellen- und Provenienzpraktiken. Das deklarierte Quelldokument README.md enthält laut Kandidat selbst keine extern prüfbaren Tatsachenbehauptungen und keine Vermischung von Fiktion und Fakt; der aktuelle Zereya-Projektstand besteht aus README, einer rechtlichen Bauvorgabe für den künftigen Webauftritt und offenen External Tasks zur Link-Persistenz. Es gibt im Repository weder Weltbau-Enzyklopädie-Inhalte noch realwissenschaftliche Ankertexte oder Darstellungen, die als gesichertes Wissen erscheinen könnten. Die Designempfehlungen des Kandidaten (vollständige Provenienzkennzeichnung, Schichtenmodell, Prebunking) sind generische, auf ein noch nicht vorhandenes Format bezogene Übertragungen ohne direkten Bezug zu aktuellen Projektinhalten; der Kandidat weist selbst auf die fehlende Feldevidenz für das Zielformat hin. Es e"
 }
