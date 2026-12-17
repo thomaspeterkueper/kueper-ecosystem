@@ -1,6 +1,6 @@
 {
   "id": "RES-20261021-640F4624",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-21T08:42:18+00:00",
   "source_project": "kueper-com",
   "source_repository": "thomaspeterkueper/kueper.com",
@@ -35,5 +35,21 @@
   "novelty_reason": "Kein früherer Rechercheauftrag betrifft KUE-HIS-0001 oder die Geschichte der Vermessung. Die bisherigen Topics decken SCI-, PHI-, OBS- und MTH-Dokumente ab; die historischen Anker (Si.427, Śulbasūtras, Haidao Suanjing, Qanat, al-Bīrūnī) sind darin nicht enthalten.",
   "fingerprint": "640f4624e73beb4a",
   "updated_at": "2026-10-21T08:54:34+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/236"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/236",
+  "validated_at": "2026-12-17T11:53:28+00:00",
+  "validation_summary": "The source-critical audit of KUE-HIS-0001 v0.1 confirms the six historical claim complexes (Si.427, Sulbasutras, 'Indian circle', harpedonaptai, Ino/qanats/al-Biruni) and the §13 [OFFEN] section marker are substantially sound. There is no systemic factual contradiction, and no unproven narrative is marked [R]. The audit identifies local marker, attribution and source refinements needed before publication (attribute the Si.427 field-division reading to Mansfield and cite the peer-reviewed JCS 2020 article instead of the UNSW press release; add Sulbasutra verse references and widen the dating range; note the Katyayana radius condition; separate Brahmagupta from Prthudakasvamin; treat qanat 'Persian' ethnicity as an attribution and qualify Polybius; split Shen Kuo and Kaogongji markers; refine the §13 [OFFEN] classification). Two registered KG entities are directly affected: CON:L1:qanat, whose [R]-marked 'Persian qanats' and Polybius claim require verification/annotation, and CON:L1:erdr",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261217-001",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-KUE-20261217-002",
+      "target": "kueper-com",
+      "repository": "thomaspeterkueper/kueper.com"
+    }
+  ]
 }
