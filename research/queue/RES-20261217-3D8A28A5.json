@@ -1,0 +1,37 @@
+{
+  "id": "RES-20261217-3D8A28A5",
+  "status": "queued",
+  "created": "2026-12-17T10:03:28+00:00",
+  "source_project": "endia",
+  "source_repository": "thomaspeterkueper/endia.de",
+  "source_path": "docs/sun-und-davaru-literarische-grundlage.md",
+  "source_ref": "f37a851323749b7986ead4659fd379d617685fa6",
+  "source_blob_sha": "14d9a3b2988e9039124f652f656be46c175795d5",
+  "title": "Can an autonomy-supportive AI companion ('Sun' design principles) avoid fostering dependence in adolescent users, and what evidence separates autonomy support from attachment/dependence?",
+  "question": "What does empirical research on conversational agents, social chatbots, AI companions and parasocial relationships with adolescents establish about whether an AI companion designed around autonomy-supportive principles — offering options rather than directives, respecting refusal, not pressuring engagement, not tying self-worth to the relationship — actually increases autonomy and wellbeing or instead produces dependency, excessive use and unhealthy attachment? Which design features and outcome measures distinguish autonomy support from dependency-forming engagement (especially for 15–19-year-olds), what do longitudinal and clinical studies show about effects on adolescent social development, and what stricter guardrails would the evidence require before a real companion modelled on the fictional character Sun is offered to minors?",
+  "why_now": "docs/sun-und-davaru-literarische-grundlage.md states that whether AI companions make people freer or more dependent is an empirical question, that Endia also addresses adolescents, and that a real companion modelled on Sun would need its own stricter rules for them. The same document supplies concrete design principles from the fictional codex (options instead of decisions, refusal respected, no obligation to be productive) that are plausible real-world product requirements for a NOXIA/Sun runtime persona, so the answer can turn those literary guardrails into evidence-based safety criteria.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Peer-reviewed HCI, developmental and clinical psychology literature on conversational agents/AI companions, parasocial relationships, adolescent attachment and autonomy, and dependency-related outcomes.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.825,
+  "scores": {
+    "project_relevance": 0.85,
+    "cross_project_reuse": 0.9,
+    "uncertainty": 0.75,
+    "evidence_potential": 0.8
+  },
+  "related_research_ids": [
+    "RES-20260918-67530279"
+  ],
+  "novelty_reason": "RES-20260918-67530279 covers the legal disclosure and manipulation duties for an AI persona speaking to minors and the risks of trust, anthropomorphism and attachment. This gap addresses the materially unresolved positive design question: whether the specific autonomy-supportive design principles proposed for Sun empirically produce autonomy rather than dependence in adolescent users, and which measurable design criteria and stricter guardrails follow. That question is shared with resonanceethics.org, noxia and davaru.de.",
+  "fingerprint": "3d8a28a512957cd5"
+}
