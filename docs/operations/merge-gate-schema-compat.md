@@ -1,7 +1,7 @@
 # Merge-Gate: Ersatzprüfung für „Supabase Preview: skipped“
 
 ```
-Stand:   08.12.2026 – von Thomas freigegeben (#160); CI-Ausnahme 13.12.2026 (Thomas); Repo-Argument fail-closed 14.12.2026 (EXT-KRES-ECO-20261211-006)
+Stand:   08.12.2026 – von Thomas freigegeben (#160); CI-Ausnahme 13.12.2026 (Thomas); Repo-Argument fail-closed 14.12.2026 (EXT-KRES-ECO-20261211-006); Klarstellung reine Request-PRs 17.12.2026 (EXT-KRES-ECO-20261211-003)
 Gilt für: `noxiagame` (`registry/merge-gates.json`, Feld `schema_compat`)
 Code:    `tools/review/schema_compat.py`, Aufruf in `tools/review/merge_gate.py`
 ```
@@ -57,6 +57,10 @@ Fehlt der Vercel-Status, ist er nicht nötig, wenn jede geänderte Datei unter `
 - Ist die Dateiliste nicht vollständig lesbar, wird der Status wieder verlangt.
 - Die Liste muss mit dem Ignore-Skript synchron bleiben.
 - Die Supabase-Prüfung gilt unverändert.
+
+### Reine Request-PRs (Klarstellung 17.12.2026, EXT-KRES-ECO-20261211-003)
+
+Ein PR, der nur External Tasks zustellt (neue Datei unter `external-tasks/open/`), braucht keine eigene Ausnahme: `external-tasks/` steht in `not_needed_if_only`, `Supabase Preview` meldet `skipped`, und die Ersatzprüfung findet in Markdown keinen Datenbankzugriff. Ergebnis: `"allowed": true` mit `all-required-checks-green`. Gemischte PRs, geschützte Pfade, ein roter Supabase-Check oder ein vorhandener roter Vercel-Status blockieren weiter (Regressionstest `RequestOnlyPrTests` in `tools/review/test_merge_gate.py`). Das Gate prüft dabei nicht Lint, Quelle oder Dubletten des Requests; das bleibt Sache von Review und `tools/lint-external-tasks/lint.py`.
 
 ## Aufruf
 

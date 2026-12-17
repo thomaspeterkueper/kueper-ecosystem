@@ -312,5 +312,34 @@ class RepositoryArgumentTests(unittest.TestCase):
         self.assertIsNone(merge_gate.load_policy(repo))
 
 
+
+class RequestOnlyPrTests(unittest.TestCase):
+    """EXT-KRES-ECO-20261211-003: reine Request-PRs (neue Datei unter external-tasks/open/) in noxiagame
+    passieren das Gate seit den Regeln vom 13.12.2026 ohne eigene Ausnahme: Vercel nicht nötig
+    (Pfad external-tasks/), Supabase Preview skipped mit sauberer Ersatzprüfung. Regressionstest mit der
+    echten noxiagame-Policy; jede Abweichung (Code, Migration, roter Check) blockiert weiter."""
+    import schema_compat as _sc
+    policy = merge_gate.load_policy("thomaspeterkueper/noxiagame")
+    request = "external-tasks/open/EXT-KRES-NOXIA-20261211-001.md"
+
+    def run_gate(self, files, conclusion="skipped", statuses=()):
+        cfg = self.policy["schema_compat"]
+        problems = self._sc.check_changes(self._sc.parse_schema([]), [(f, "", "# Request\n") for f in files], cfg["blocked_paths"], cfg.get("ci_workflow_exemption"))
+        return merge_gate.evaluate(self.policy, HEAD, {"sha": HEAD, "statuses": list(statuses)}, checks(conclusion), lambda: problems, files)
+
+    def test_request_only_pr_passes_without_vercel_status(self):
+        r = self.run_gate([self.request])
+        self.assertTrue(r["allowed"], r)
+        self.assertEqual(r["details"][0]["state"], "not-needed")
+
+    def test_mixed_or_protected_changes_still_block(self):
+        for extra in ("lib/a.ts", "supabase/migrations/1_x.sql", ".github/CODEOWNERS", "package.json"):
+            self.assertFalse(self.run_gate([self.request, extra])["allowed"], extra)
+
+    def test_failed_supabase_check_or_vercel_status_still_blocks(self):
+        self.assertFalse(self.run_gate([self.request], conclusion="failure")["allowed"])
+        self.assertFalse(self.run_gate([self.request], statuses=[{"context": "Vercel", "state": "failure"}])["allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()
