@@ -17,3 +17,10 @@ Status: proposed P0, 2026-12-16. Tracking: #174.
 
 ## Acceptance
 No production rollout until independent review confirms actual branch controls, credential isolation, host isolation and fail-closed gateway behavior. Existing agents are not assumed compliant. Source: https://www.air.security/blog-posts/ai-hulud .
+
+## Festlegungen (Thomas, 2026-12-17)
+- **IOC-Quelle:** Primär der Bericht von Air Security (https://www.air.security/blog-posts/ai-hulud), ergänzt um verifizierte Herstellerinformationen. Jede Prüfung dokumentiert Quelle, Abrufdatum, Prüfumfang (Repository, Ref, immutable SHA, Pfade) und Ergebnis versioniert im Coverage-Ledger in #174. Die IOC-Liste wird bei jeder Prüfung neu gegen die Quelle abgeglichen.
+- **Prüfzeitraum:** Der 2026-12-03 ist eine einmalige Incident-Prüfgrenze (kein dauerhaftes Gate). Die Prüfung ab 2026-11-25 bleibt gültig; danach laufen inkrementelle Prüfungen über neue Commits und Push-Ereignisse.
+- **Verankerung:** Eingetragen in `docs/source-of-truth.md` (Abschnitt 3). Status bleibt „proposed“, bis die Durchsetzung nachgewiesen ist.
+- **Auto-Merge:** Standardmäßig aus; Umsetzung als eigener PR.
+- **Offene Folgearbeiten:** Härtung der fünf Agentenschleifen und der Secret-Workflows in separaten PRs; keine Produktionsänderung und kein Merge ohne gesonderte Freigabe.

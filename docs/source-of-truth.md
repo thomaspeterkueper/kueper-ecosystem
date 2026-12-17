@@ -42,6 +42,7 @@ Kein Repository darf fremde Domänen stillschweigend kanonisieren.
 | Forschungsportfolio, Forschungsinventar, Review- und Freigabevorbereitung (Koordination, keine fachliche Wahrheit) | `kueper-research` (ECO-ARC-0041); Inhalte bleiben in KG, KUE und den Fachrepos |
 | Forschungsquellen, Modelle und Experimente der Resonanzlinguistik | `resonanz-linguistik` (ECO-ARC-0042); Symbolbedeutungen bei OMNI |
 | Forschungsquellen, Grammatik, Modelle und Experimente der Chronoglyphik | `chronoglyphik` (ECO-ARC-0042); Symbolbedeutungen bei OMNI, Vokabular-Freigabe über KG |
+| Systemweite Agenten- und Entwicklungssicherheit (KUEPER-SEC-0001: Gates, IOC-Quelle, Prüfumfang, Coverage-Ledger) | `kueper-ecosystem` (`docs/security/KUEPER-SEC-0001.md`, Tracking Issue #174); Status vorgeschlagen, bis Thomas den PR freigibt |
 
 ## 4. Referenzieren ist erlaubt
 
@@ -108,3 +109,4 @@ Bis zur Entscheidung bleiben fachliche Grundlagen dort, wo sie ausdrücklich ang
 - 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).
 - 09.12.2026: Zeile `kueper-research` ergänzt (EXT-KUE-ECO-20261209-001, ECO-ARC-0041).
 - 09.12.2026: Zeilen `resonanz-linguistik` und `chronoglyphik` ergänzt (EXT-OMNI-ECO-20261208-001, ECO-ARC-0042).
+- 17.12.2026: Zeile Agenten- und Entwicklungssicherheit ergänzt (KUEPER-SEC-0001, Issue #174, PR #175; Thomas-Entscheidung 17.12.2026).
