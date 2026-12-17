@@ -15,20 +15,24 @@
 #
 # Wer der App einen neuen Quellordner gibt (z. B. components/), trägt ihn unten ein.
 
-if [ -z "$VERCEL_GIT_PREVIOUS_SHA" ]; then
-  echo "Kein Vergleichs-Commit bekannt: Build läuft."
-  exit 1
-fi
-
-if ! git cat-file -e "$VERCEL_GIT_PREVIOUS_SHA^{commit}" 2>/dev/null; then
-  echo "Vergleichs-Commit nicht im Klon vorhanden: Build läuft."
-  exit 1
+# Vergleichs-Commit: der zuletzt gebaute Commit dieses Branches. Fehlt er –
+# typisch beim ersten Push eines neuen Branches –, wird bei Vorschauen mit dem
+# vorigen Commit verglichen (seit 17.12.2026); Produktion baut dann immer.
+BASE="$VERCEL_GIT_PREVIOUS_SHA"
+if [ -z "$BASE" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+  if [ "$VERCEL_ENV" = "preview" ] && git cat-file -e "HEAD^{commit}" 2>/dev/null && git rev-parse -q --verify HEAD^ >/dev/null; then
+    BASE=$(git rev-parse HEAD^)
+    echo "Neuer Branch ohne gebauten Vorgänger: Vergleich mit dem vorigen Commit."
+  else
+    echo "Kein Vergleichs-Commit verfügbar: Build läuft."
+    exit 1
+  fi
 fi
 
 # Build-relevant: App-Ordner, alle Dateien im Wurzelverzeichnis außer Markdown
 # (package.json, Lockfile, next.config.mjs, tsconfig.json, vercel.json …) und
 # dieses Skript selbst.
-if git diff --quiet "$VERCEL_GIT_PREVIOUS_SHA" HEAD -- \
+if git diff --quiet "$BASE" HEAD -- \
   app lib components public styles \
   ':(glob)*' \
   ':(exclude,glob)*.md' \
