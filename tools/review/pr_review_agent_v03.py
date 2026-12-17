@@ -25,7 +25,7 @@ def run_with_stdin(cmd: list[str], *, cwd: Path | None = None, env: dict[str, st
     """Preserve worker.run semantics while moving Claude's prompt off argv.
 
     The base reviewer invokes Claude as:
-      claude -p --dangerously-skip-permissions <PROMPT>
+      claude -p [--tools ""] <PROMPT>
 
     For that exact shape, remove the final prompt argument and send it as stdin.
     Every other command is delegated unchanged to the original worker helper.
@@ -34,7 +34,6 @@ def run_with_stdin(cmd: list[str], *, cwd: Path | None = None, env: dict[str, st
         len(cmd) >= 4
         and cmd[0] == "claude"
         and cmd[1] == "-p"
-        and "--dangerously-skip-permissions" in cmd
     ):
         prompt = cmd[-1]
         cli = cmd[:-1]

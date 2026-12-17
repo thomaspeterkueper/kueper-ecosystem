@@ -98,6 +98,15 @@ def validate_review(data: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+
+REVIEWER_ENV_ALLOWLIST = ("PATH", "HOME", "LANG", "LC_ALL", "TMPDIR", "TZ", "NODE_OPTIONS", "SSL_CERT_FILE", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY")
+
+
+def reviewer_env() -> dict[str, str]:
+    """Minimal environment for the model process: no Supabase, GitHub or other secrets."""
+    return {k: os.environ[k] for k in REVIEWER_ENV_ALLOWLIST if k in os.environ}
+
+
 def gh_json(root: Path, env: dict[str, str], *args: str) -> dict[str, Any]:
     raw = worker.run(["gh", *args], cwd=root, env=env).stdout
     return json.loads(raw)
@@ -209,7 +218,7 @@ Return ONLY valid JSON with exactly this top-level shape:
 }}
 PASS is allowed only when there are no blocking findings. Do not invent findings merely to avoid PASS.
 """
-        env = os.environ.copy()
+        env = reviewer_env()
         env.update({
             "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
             "ANTHROPIC_AUTH_TOKEN": os.environ["DEEPSEEK_API_KEY"],
@@ -220,7 +229,11 @@ PASS is allowed only when there are no blocking findings. Do not invent findings
             "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-v4-flash",
             "CLAUDE_CODE_EFFORT_LEVEL": "max",
         })
-        cp = worker.run(["claude", "-p", "--dangerously-skip-permissions", prompt], cwd=root, env=env, check=False)
+        # Hardening (KUEPER-SEC-0001): the reviewer model only sees the prompt (diff and
+        # governance text are embedded). It gets no tools, an empty working directory
+        # (the clone's remote URL carries KUEPER_BOT_TOKEN) and a scrubbed environment.
+        with tempfile.TemporaryDirectory(prefix="kueper-review-sandbox-") as sandbox:
+            cp = worker.run(["claude", "-p", "--tools", "", prompt], cwd=Path(sandbox), env=env, check=False)
         if cp.returncode != 0:
             lower = (cp.stdout or "").lower()
             if "insufficient balance" in lower or "http 402" in lower:
