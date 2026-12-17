@@ -1,6 +1,6 @@
 {
   "id": "RES-20261121-01F95519",
-  "status": "queued",
+  "status": "candidate-pr",
   "created": "2026-11-21T11:23:40+00:00",
   "source_project": "zereya",
   "source_repository": "thomaspeterkueper/zereya.de",
@@ -33,5 +33,7 @@
     "RES-20260827-C23DE6E3"
   ],
   "novelty_reason": "C4FA4833 behandelt Kennzeichnung und Navigation für menschliche Lesende (Kontinuitätslabels, Herkunftsvermerke), 88579799 die Wirkung auf Leserüberzeugungen samt redaktioneller Quellenleitlinien, C23DE6E3 die internen Kanon-Datenkonventionen der Schwester-Repositories. Keine dieser Fragen prüft externe, maschinenlesbare Vokabulare und den Fehlermodus der Entitätsverschmelzung in Suchmaschinen, Wissensgraphen und KI-Retrieval. Anderer Adressat (Crawler statt Leser), andere Evidenzbasis (schema.org/Wikidata-Richtlinien statt kommunikationswissenschaftlicher Studien), anderer Fehlermodus (Identitätskollaps statt Fehlüberzeugung).",
-  "fingerprint": "01f95519e2c86e2b"
+  "fingerprint": "01f95519e2c86e2b",
+  "updated_at": "2026-12-17T10:28:14+00:00",
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/476"
 }
