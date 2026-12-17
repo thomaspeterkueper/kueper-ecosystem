@@ -1,0 +1,47 @@
+{
+  "id": "RES-20261217-4FB7F496",
+  "status": "queued",
+  "created": "2026-12-17T10:39:59+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0095-2026-DE.md",
+  "source_ref": "b39cc76b555245a04cc4eaf6887f4594c923ad51",
+  "source_blob_sha": "6f195e25aa1cb00fdd021ba2955915510c87d1be",
+  "document_signature": "OTA-SCI-0095-2026-DE",
+  "title": "Realwelt-Audit der galaktischen zentralen Oberflächendichte in OTA-SCI-0095 (v1.2): die Yoon-2026-Arbeit in Physics of the Dark Universe, die Phantom-Halo-Skala ~170 M☉/pc², Donato et al. 2009 (90–220 M☉/pc²) und die MOND-/Verlinde-Diskrimination",
+  "question": "Quellengestützter Audit der als [R]/[H]/[OFFEN] geführten Realgrundlage von OTA-SCI-0095-2026-DE ('Galaktische zentrale Oberflächendichte — emergente Gravitation als Modell-Diskriminationsfall'), gepinnt auf die im Workspace vorliegende v1.2 (Status ENTWURF; Frontmatter ['R','H','OFFEN']; review.last 2026-11-20, review.next 2027-05-20; Revisionsvermerk 2026-11-22: Realteil nach DOC:KUE:KUE-SCI-0215-2026-DE ausgelagert). Der review.reason hält ausdrücklich fest, dass die Primärquelle bibliographisch noch nicht bestätigt ist und Verlinde-/MOND-Tests derzeit in rascher Folge erscheinen. Das Brückendokument trägt seine gesamte externe Aussage auf einem Absatz: Youngsub Yoon leite 2026 in Physics of the Dark Universe in einer von Verlindes emergenter Gravitation inspirierten Beschreibung eine charakteristische 'Phantom-Halo'-Oberflächendichte von rund 170 M☉/pc² ab – in der Größenordnung der aus Halo-Fits abgeleiteten zentralen Oberflächendichte von grob 90–220 M☉/pc² (Donato et al. 2009); es sei eine Theoriearbeit, keine neue Messung; auch MOND sage eine solche Skala voraus, und wie universell sie sei, bleibe offen. (1) Bibliographische Verifikation: Prüfe, ob die Arbeit von Youngsub Yoon, 'A characteristic phantom-halo surface-density scale in Verlinde-inspired emergent gravity', Physics of the Dark Universe (2026), in dieser Form existiert – vollständige Autorschaft, Journal, Band/Artikelnummer, DOI, Publikationsdatum, Peer-Review-Status – und ob der Autor und die Arbeit tatsächlich zur Verlinde'schen emergenten Gravitation gehören. Prüfe ebenso Donato et al. 2009 ('A constant dark matter halo surface density in galaxies'?) bibliographisch und inhaltlich – vollständige Autorschaft, Journal (MNRAS?), Band, Seiten, DOI, Datenbasis. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen Arbeiten zu Verlinde-emergenter Gravitation, Phantom-Halos, galaktischer Oberflächendichte und MOND, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) Zahlen und Definitionen prüfen: Verifiziere die ~170 M☉/pc² gegen den Volltext der Yoon-Arbeit und die 90–220 M☉/pc² gegen Donato et al. 2009. Kläre, was 'zentrale Oberflächendichte' physikalisch bezeichnet (Σ_0 der Dunkle-Materie-Verteilung innerhalb eines Kernradius/Referenzradius, Definition der Halo-Fits, Profilfamilien, Massenkonvention), welchen Einheiten- und Kosmologiebezug sie hat, ob 170 M☉/pc² eine abgeleitete Vorhersage, eine Größenordnungsabschätzung oder ein Fitwert ist und ob 'Phantom-Halo' der Terminus der Arbeit ist. Prüfe, ob die OTA-Aussage 'Theoriearbeit, keine neue Messung' werktreu ist. (3) Donato et al. 2009 und Universalität: Prüfe die reale Datenbasis und Streuung der zentralen Oberflächendichte (Galaxientypen, Zwerggalaxien, niedrige/höhe Oberflächenhelligkeit, Rotationskurven-Diversität) und berichte den aktuellen Stand (u. a. SPARC, spätere Oberflächendichte- und Kern-Radius-Studien) – ist die Universalität der 90–220 M☉/pc² belegt, umstritten oder durch neuere Daten relativiert? (4) Modellvergleich MOND/emergent/Dunkle Materie: Prüfe die Aussage, MOND sage 'eine solche Skala' voraus – über welche Herleitung (a₀ ≈ 1,2×10⁻¹⁰ m/s², Σ_MOND ~ a₀/G) und wie verhält sich die MOND-Skala numerisch zu 170 M☉/pc² und zu Donato et al.? Prüfe, ob Verlinde-emergente Gravitation, MOND und Dunkle-Materie-Halos hier tatsächlich eine vorab unterscheidbare Vorhersage machen oder phänomenologisch degeneriert sind; berichte reale Diskriminationskanäle (Radial Acceleration Relation, Zwerggalaxien, Galaxienhaufen, Bullet Cluster, CMB, Gravitationslinsung) und den Stand der im review.reason genannten 'Zwerggalaxien-Vergleich 2026'-Entwicklung. (5) Rezeption: Suche nach Zitierungen, Kommentaren, Reanalysen und Kritik der Yoon-Arbeit und der Donato-Universalität und berichte, ob die Arbeit rezipiert ist oder kaum beachtet. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (Existenz einer begutachteten Theoriearbeit zur Oberflächendichte [nach Verifikation]; die zentrale Oberflächendichte ist eine aus dynamischen Daten unter Profil-/Gravitationsannahmen abgeleitete Größe; MOND und Verlinde-inspirierte Modelle existieren als reale Theorieklassen; Donato et al. 2009 ist eine reale Studie), die zu '[R] Quelleninhalt, Definition und Bezugsgröße offen' abzuschwächen sind (die konkrete 170 M☉/pc², die 90–220 M☉/pc², die Zuschreibung an Physics of the Dark Universe, jede 'MOND sagt dasselbe voraus'-Verkürzung) und die [H]/[OFFEN] bleiben müssen (Universalität der Skala, Modell-Diskrimination, Verlinde-/MOND-Deutung). Stelle fest, dass keine kanonische Oberflächendichte, keine kanonische MOND-Skala und keine kanonische Modellauswahl in den Kanon, in AVI-P oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die AVI-Regel 'Predictive degeneracy before ontology selection' und die AVI-Einordnung als Autorenentscheidung; die Langfassung KUE-SCI-0215-2026-DE als solche (nur als bestehende Grenze zitieren, nicht neu erheben); OTA-SCI-0037, OTA-SCI-0093 und OTA-SCI-0094 als eigene Prüfgegenstände (nur als bestehende Grenzen zitieren); alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "Der eigene review.reason von OTA-SCI-0095 nennt die fehlende bibliographische Bestätigung der Primärquelle und die rasche Folge neuer Verlinde-/MOND-Tests ausdrücklich als Grund für die anstehende 6-Monats-Wiedervorlage (2027-05-20); die gesamte quantitative Realbehauptung (Yoon 2026, 170 M☉/pc², Donato 2009 90–220 M☉/pc², MOND-Skala) steht in einem einzigen unbefestigten Absatz, und ein unabhängiger Quellen-/Zahlen-/Modellvergleichs-Audit fehlt bislang.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "H",
+    "OFFEN"
+  ],
+  "real_world_anchor": "Yoon (2026), Physics of the Dark Universe, Verlinde-inspirierte emergente Gravitation und 'Phantom-Halo'-Oberflächendichte ~170 M☉/pc²; Donato et al. (2009) zu zentraler Dunkle-Materie-Oberflächendichte ~90–220 M☉/pc²; MOND-Skala und reale Verlinde-/MOND-/Dunkle-Materie-Vergleichsliteratur (Radial Acceleration Relation, Zwerggalaxien, Galaxienhaufen).",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.76,
+  "scores": {
+    "project_relevance": 0.75,
+    "cross_project_reuse": 0.65,
+    "uncertainty": 0.8,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [],
+  "novelty_reason": "Kein priorer Research-Eintrag hat OTA-SCI-0095 zum Prüfgegenstand; die Workqueue listet es mit Priorität 6, und der dokumenteigene review.reason markiert die Primärquelle ausdrücklich als bibliographisch unbestätigt. Die Prüfung ist damit eine erstmalige unabhängige Verifikation der Yoon-/Donato-Zahlen und des MOND-/Emergent-Gravity-Vergleichs, nicht eine Wiederholung eines bestehenden Audits.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 241,
+    "quality_flags": [
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "4fb7f4966fbb45aa"
+}
