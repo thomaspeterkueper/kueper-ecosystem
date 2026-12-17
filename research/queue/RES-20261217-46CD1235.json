@@ -1,0 +1,38 @@
+{
+  "id": "RES-20261217-46CD1235",
+  "status": "queued",
+  "created": "2026-12-17T10:03:26+00:00",
+  "source_project": "endia",
+  "source_repository": "thomaspeterkueper/endia.de",
+  "source_path": "docs/fakt-fiktion-checkliste.md",
+  "source_ref": "f37a851323749b7986ead4659fd379d617685fa6",
+  "source_blob_sha": "766d8823b4f8fc22b0e80fe6669e0e37051e0093",
+  "title": "Does realistic vs. clearly fantastical framing moderate fiction-induced false beliefs and source confusion?",
+  "question": "What does empirical research on narrative persuasion, fiction effects on real-world beliefs, source monitoring and genre cues establish about the checklist claim that 'a clearly unrealistic framing itself acts as a fiction signal' and that realistic-seeming passages therefore need stronger labelling? Specifically: do readers learn and misattribute real-world facts differently from realistic fiction than from obviously fantastical or game-like fiction; which mechanisms (narrative transportation, perceived realism, identification, prior knowledge, plausibility monitoring) drive any difference; how large are the effects and for which ages; and does the evidence support scaling provenance-label intensity to the perceived realism of a passage instead of applying uniform labels?",
+  "why_now": "docs/fakt-fiktion-checkliste.md states the 'Erkennbar fiktionale Welt' architecture hint as a design premise without any citation, while the other guardrails carry study references (Marsh & Fazio 2006; Butler et al. 2009; Appel & Richter 2007). endia.de mixes a recognisably speculative near-future world with realistic digital-rights and technology explainers, so whether realism raises or lowers source-confusion risk directly determines label placement and page structure.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Peer-reviewed psychology of fiction, narrative persuasion and source-monitoring literature on perceived realism/genre framing as a moderator of belief adoption from fictional narratives.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.8125,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.8,
+    "uncertainty": 0.7,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [
+    "RES-20260903-11C93480",
+    "RES-20261120-2DFF1545"
+  ],
+  "novelty_reason": "RES-20260903-11C93480 established the general fiction-learning and source-monitoring evidence for the four guardrails, and RES-20261120-2DFF1545 asks about the coherence principle and seductive-details costs of embedding facts in a game frame. Neither addresses the specific uncited premise that the perceived realism of the fictional frame itself moderates fiction-induced false beliefs, which is the claim this checklist architecture hint rests on.",
+  "fingerprint": "46cd1235dc766161"
+}
