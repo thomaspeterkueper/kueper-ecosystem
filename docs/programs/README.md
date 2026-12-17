@@ -22,6 +22,7 @@ als External Tasks.
 | Robotik / MiniNode | Familie interoperabler autonomer Roboterknoten von der Evidenz über Ontologie und Systemarchitektur bis zu Kanon, Gameplay und realem Prototypenpfad | [`robotics-mininode.md`](robotics-mininode.md) | registriert 2026-11-15 |
 | Energy Grid Layer | Energienetz-Schicht und Lernmodul: Kapazität, Engpässe, Speicher, Inselbetrieb und Lernszenarien von der Evidenz bis zum Spiel | [`energy-grid.md`](energy-grid.md) | registriert 2026-11-15 |
 | Piazzi-Lights / Ceres 2091 | Zuständigkeitsgrenze NOXIA-Autorenarbeit ↔ Engineering für die Ceres-Siedlung; Autorenparameter provisional-selected bis zur Kanonisierung | [`piazzi-lights.md`](piazzi-lights.md) | registriert 2026-11-15 |
+| ECCI – Emergent Cognition and Collective Intelligence | Kognition künstlicher Systeme (Arbeitsraum, Gedächtnis, Bedeutungsbildung, verteilte Information, Treue von Selbstauskünften); Koordination KRES, Beobachtung NOXIA; Registrierung ist keine experimentelle Freigabe | [`ecci.md`](ecci.md) | registriert 2026-12-17 |
 
 ## Aufnahme weiterer Programme
 

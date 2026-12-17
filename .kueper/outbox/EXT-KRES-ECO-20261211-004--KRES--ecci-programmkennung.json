@@ -1,0 +1,9 @@
+{
+  "target": "KRES",
+  "title": "ECCI ist bei ECO als Programm registriert – Programmkennung `ecci` in ECCI-Dokumenten nachtragen",
+  "reason": "EXT-KRES-ECO-20261211-004 ist erledigt: ECO hat ECCI am 17.12.2026 als Cross-Repository-Programm registriert (kueper-ecosystem/docs/programs/ecci.md). Der Request bat um Rückmeldung der Programm-ID, damit ECCI-Dokumente und der KG-Request EXT-KRES-KG-20261211-003 darauf verweisen können.",
+  "requested_change": "In kueper-research/research/inventory/ECCI-program-proposal.md und den übrigen ECCI-Dokumenten die Arbeitsbezeichnung durch den Verweis auf die Registrierung ersetzen bzw. ergänzen: Programmkennung `ecci`, Name „ECCI – Emergent Cognition and Collective Intelligence“, Registrierung kueper-ecosystem/docs/programs/ecci.md. Die Registrierung ist keine Forschungs- oder Experimentfreigabe nach docs/RELEASE-POLICY.md; Zuständigkeiten je Domäne siehe Abschnitt 3 der Registrierung, bei Abweichungen zum Programmdokument v0.2 bitte als Request an ECO melden.",
+  "expected_result": "ECCI-Dokumente in kueper-research verweisen auf die ECO-Registrierung und die Programmkennung `ecci`; abweichende Zuständigkeiten sind als Request an ECO gemeldet oder es gibt keine.",
+  "priority": "low",
+  "affects": ["KRES", "KG", "NOXIA"]
+}
