@@ -1,24 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:03:07.540130+00:00",
-  "findings": [
-    {
-      "id": "6b1088d58591",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261211-001.md"
-    },
-    {
-      "id": "7c533ceba32f",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261211-003.md"
-    },
-    {
-      "id": "d5d1058cdb05",
-      "category": "task_addressed_to_eco",
-      "severity": "info",
-      "message": "Offener, an ECO adressierter Task in 'ecosystem': EXT-KRES-ECO-20261211-004.md"
-    }
-  ],
+  "generated_at": "2026-12-17T12:51:44.798328+00:00",
+  "findings": [],
   "new_since_last_run": []
 }
