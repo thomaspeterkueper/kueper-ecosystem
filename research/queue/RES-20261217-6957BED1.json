@@ -1,0 +1,49 @@
+{
+  "id": "RES-20261217-6957BED1",
+  "status": "queued",
+  "created": "2026-12-17T10:39:59+00:00",
+  "source_project": "ota",
+  "source_repository": "thomaspeterkueper/overtime-archive.org",
+  "source_path": "src/content/documents/OTA-SCI-0105-2026-DE.md",
+  "source_ref": "b39cc76b555245a04cc4eaf6887f4594c923ad51",
+  "source_blob_sha": "8d8bf6156a7689dca60c22499c0f129c9f5dacc6",
+  "document_signature": "OTA-SCI-0105-2026-DE",
+  "title": "Realwelt-Audit der b→sμμ-Spannungen in OTA-SCI-0105 (v1.1): der CMS-2026-Befund in sechs Zerfallskanälen, die LHCb-B⁰→K*⁰μ⁺μ⁻-Abweichung mit 'gut 4σ'-C₉-Verschiebung und die hadronische Unsicherheitsdebatte",
+  "question": "Quellengestützter Audit der als [R]/[I]/[OFFEN] geführten Realgrundlage von OTA-SCI-0105-2026-DE ('Seltene b→sμμ-Zerfälle – CMS- und LHCb-Spannungen mit dem Standardmodell'), gepinnt auf die im Workspace vorliegende v1.1 (Status ENTWURF; Frontmatter ['R','I','OFFEN']; Revisionsvermerk 2026-11-18, Realteil nach DOC:KUE:KUE-SCI-0205-2026-DE ausgelagert; review.last 2026-11-10, review.next 2027-05-10 mit dem Hinweis auf die erwartete CMS-Veröffentlichung zu CMS-PAS-BPH-24-005 und LHCb-Run-3-Winkelanalysen). Das Brückendokument trägt seine gesamte externe Aussage auf einem knappen Absatz: Zerfälle vom Typ b→sμ⁺μ⁻ seien im Standardmodell stark unterdrückt und deshalb empfindlich für neue Teilchen; CMS habe 2026 in sechs solchen Zerfallskanälen durchweg etwas kleinere Raten als vorhergesagt gefunden; LHCb habe in Winkelverteilungen von B⁰→K*⁰μ⁺μ⁻ eine Abweichung gefunden, die einer Verschiebung des Koeffizienten C₉ um 'gut 4σ' entspreche; ob dahinter neue Physik oder unterschätzte hadronische Effekte (Formfaktoren, Charm-Schleifen) stehen, sei offen, eine Entdeckung sei das nicht. (1) Bibliographische Verifikation: Prüfe, ob die CMS-Analyse CMS-PAS-BPH-24-005 sowie eine zugehörige 2026er-Veröffentlichung existieren und was sie tatsächlich berichtet – welche sechs b→sμ⁺μ⁻-Kanäle (z. B. B⁰→K*⁰μμ, B⁺→K*⁺μμ, B_s⁰→φμμ, Λ_b→Λμμ), welcher Datensatz (Run 2/Run 3, Luminosität), welche Observablen (Verzweigungsverhältnisse, Winkelobservablen), welche Standardmodell-Vorhersagen samt Unsicherheiten und ob die Raten durchweg unter der Vorhersage liegen. Melde jede Nichtbestätigung ausdrücklich und nenne die nächstliegenden realen CMS-/LHCb-/ATLAS-Arbeiten zu b→sμ⁺μ⁻, ohne sie stillschweigend zu substituieren; beachte, dass die Angaben in einem Archiv mit fiktiver 2026er-Datierung stehen und die reale Literaturlage zum Prüfzeitpunkt maßgeblich ist. (2) LHCb-Befund und 4σ-Aussage: Kläre, welche LHCb-Publikation (Run 1, Run 1+2 oder Run 3) in B⁰→K*⁰μ⁺μ⁻ welche Observable analysiert (P5′, weitere P_i′, differentielle Verzweigungsverhältnisse), ob die 'gut 4σ'-Aussage eine lokale oder globale Signifikanz, ein einzelner Bin oder ein globaler Fit an C₉ (C₉ bzw. C₉U) ist und ob es sich um eine neue 2026er-Analyse oder die bereits seit 2013/2020/2023 diskutierte P5′-Anomalie handelt. Prüfe die Formulierung 'Verschiebung des Koeffizienten C₉ um gut 4σ' gegen die reale Fit-Literatur (z. B. globale b→sμμ-Fits) und trenne Messung, Fit-Annahme und Modellinterpretation. (3) Hadronische Unsicherheiten: Prüfe den Satz, offen sei, ob neue Physik oder unterschätzte hadronische Effekte (Formfaktoren, Charm-Schleifen) vorliegen, gegen den realen Stand der Theorie – Lichtkegel-Summenregeln vs. Gitter-QCD, nichtfaktorisierbare Charm-Loop-Beiträge, Formfaktor-Unsicherheiten, Quark-Hadron-Dualität – und ob 'Formfaktoren, Charm-Schleifen' die wesentlichen Kontrollen benennt oder verkürzt. (4) Konsistenz anderer Kanäle und Experimente: Berichte den realen Stand zu weiteren b→sℓℓ-Observablen (B⁺→K⁺μμ, B_s→φμμ, b→sγ, B→K*γ, R_K/R_K*) sowie zu CMS-vs.-LHCb-vs.-ATLAS-Vergleich, und prüfe, ob die OTA-Aussage über CMS und LHCb hinaus Konsistenz oder Spannung verschweigt. (5) Aktualität und Rezeption: Prüfe den Stand zum Prüfzeitpunkt (CMS-PAS-BPH-24-005, LHCb-Run-3-Ergebnisse, globale Fits, kombinierte Analysen) und ob review.next 2027-05-10 zur realen Veröffentlichungskadenz passt; berichte, ob die Abweichungen sich verstärkt, abgeschwächt oder als hadronisch erklärt haben. (6) Reklassifiziere: Nenne die Sätze, die [R] bleiben können (b→sμ⁺μ⁻-Zerfälle sind im Standardmodell unterdrückt und sensitive Flavour-Observablen; CMS und LHCb betreiben reale Präzisionsmessungen in diesen Kanälen; hadronische Effekte sind reale Unsicherheitsquellen), die zu '[R] Quelleninhalt, Signifikanz und Bezugsgröße offen' abzuschwächen sind (die konkreten CMS-Raten in sechs Kanälen, die 'gut 4σ'-C₉-Verschiebung, jede implizite globale Signifikanzaussage) und die [I]/[OFFEN] bleiben müssen (BSM-Deutung, hadronische vs. neue Physik). Stelle fest, dass keine kanonische Signifikanz, keine kanonische C₉-Verschiebung und keine kanonische BSM-Aussage in den Kanon, in AVI-P oder in NOXIA-Standardwerte aufgenommen wird. AUSGESCHLOSSEN: die AVI-P-Bewertung T1–T4 und das Fazit 'AVI unverändert lassen' als Autorenentscheidung; die bereits nach KUE-SCI-0205 ausgelagerte Langfassung als solche (nur als bestehende Grenze zitieren, nicht neu erheben); OTA-SCI-0120 (LHCb B⁰→μ⁺μ⁻, b→d-Kanal, RES-20261127-AA74D08C) und OTA-SCI-0107 (STAR, RES-20261209-22B67D9E) als eigene Prüfgegenstände (nur als bestehende Grenzen zitieren); alle NOXIA-/OTA-Balancing-Werte.",
+  "why_now": "OTA-SCI-0105 ist der höchstpriorisierte Eintrag der Workqueue (Priorität 9) und trägt seine gesamte quantitative Realbehauptung – einschließlich der starken 'gut 4σ'-C₉-Aussage – auf einem einzigen unquellenbelegten Absatz; der review.reason nennt ausdrücklich ausstehende CMS-/LHCb-Veröffentlichungen, und der Realteil ist zwar nach KUE-SCI-0205 ausgelagert, aber die OTA-Kurzfassung selbst wurde nie unabhängig gegen CMS-/LHCb-Primärliteratur geprüft. Ein früherer Audit zu OTA-SCI-0120 betraf den anderen b→d-Kanal B⁰→μ⁺μ⁻, nicht b→sμμ.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "evidence_profile": "ota-archive-evidence",
+  "claim_classes": [
+    "R",
+    "OFFEN"
+  ],
+  "real_world_anchor": "CMS-Analyse CMS-PAS-BPH-24-005 und zugehörige 2026er-Publikation zu sechs b→sμ⁺μ⁻-Zerfallskanälen; LHCb-B⁰→K*⁰μ⁺μ⁻-Winkelanalyse und die C₉-Verschiebung ('gut 4σ'); Standardmodell-Vorhersagen und hadronische Unsicherheiten (Formfaktoren, Charm-Schleifen) der Flavour-Physik; globale b→sμμ-Fits.",
+  "publication_route_hint": "real_scientific_epaper",
+  "external_research_required": true,
+  "project_weight": 0.9,
+  "relevance_score": 0.84,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.7,
+    "uncertainty": 0.85,
+    "evidence_potential": 0.9
+  },
+  "related_research_ids": [
+    "RES-20261127-AA74D08C"
+  ],
+  "novelty_reason": "Der verwandte Audit RES-20261127-AA74D08C prüfte OTA-SCI-0120 (LHCb-Evidenz für B⁰→μ⁺μ⁻, ein b→d-Übergang). Hier ist OTA-SCI-0105 selbst der Gegenstand und der Kanal ist b→sμ⁺μ⁻ mit CMS-2026-Sechs-Kanal-Befund und LHCb-C₉-Verschiebung – eine neue, bislang nicht auditierte Primärquellen- und Signifikanzprüfung. RES-20261209-22B67D9E (STAR) schloss OTA-SCI-0105 ausdrücklich als eigenen Prüfgegenstand aus und zitierte es nur als Grenze.",
+  "workqueue_basis": {
+    "substance": "FRAGMENT",
+    "words": 242,
+    "quality_flags": [
+      "GENERIC_SUMMARY",
+      "RELATION_GAP",
+      "NO_VISUAL",
+      "LOW_SUBSTANCE"
+    ]
+  },
+  "fingerprint": "6957bed12bebc9fd"
+}
