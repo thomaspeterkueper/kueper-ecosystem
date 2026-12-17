@@ -1,0 +1,39 @@
+{
+  "id": "RES-20261217-89F9CEFF",
+  "status": "queued",
+  "created": "2026-12-17T10:03:27+00:00",
+  "source_project": "endia",
+  "source_repository": "thomaspeterkueper/endia.de",
+  "source_path": "docs/fakt-fiktion-checkliste.md",
+  "source_ref": "f37a851323749b7986ead4659fd379d617685fa6",
+  "source_blob_sha": "766d8823b4f8fc22b0e80fe6669e0e37051e0093",
+  "title": "Do the four Fakt/Fiktion guardrails generalise to 15–19-year-old readers, given their college/K-12 evidence base?",
+  "question": "What does developmental cognitive and media psychology establish about how 15–19-year-olds differ from college and K-12 samples in (a) source monitoring and reality monitoring, (b) susceptibility to misinformation and suggestion, (c) narrative transportation and persuasion, and (d) responsiveness to debriefing and corrective feedback — and does that evidence support applying the checklist's four guardrails (item-near labels, debriefing, retrieval with feedback, repeated provenance labels) unchanged to mid-adolescents, or does it require age-specific calibration of label density, feedback design and debriefing? The result should state which guardrail elements have direct adolescent evidence, which rest on downward or upward extrapolation, and what minimum design changes the developmental evidence implies.",
+  "why_now": "docs/fakt-fiktion-checkliste.md concedes at the foot that the evidence comes largely from college/K-12 samples and that direct studies on YA readers are missing, yet the checklist is written as a general rule for endia.de, whose declared audience is 15–19-year-olds. The legal baseline separately invokes a 'maturity gap' that reaches adult cognitive capacity around 16 but psychosocial maturity after 18, making the age-transfer question consequential rather than cosmetic.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "evidence_profile": "worldbuilding-scientific",
+  "claim_classes": [
+    "R"
+  ],
+  "external_research_required": true,
+  "real_world_anchor": "Peer-reviewed developmental psychology and media-effects research on adolescent source monitoring, suggestibility/misinformation susceptibility, narrative persuasion, and debriefing/corrective-feedback effectiveness.",
+  "publication_route_hint": "real_scientific_epaper",
+  "project_weight": 0.7,
+  "relevance_score": 0.8125,
+  "scores": {
+    "project_relevance": 0.9,
+    "cross_project_reuse": 0.85,
+    "uncertainty": 0.65,
+    "evidence_potential": 0.85
+  },
+  "related_research_ids": [
+    "RES-20260903-11C93480",
+    "RES-20261120-9670FC77",
+    "RES-20261120-4A6E8415"
+  ],
+  "novelty_reason": "The prior follow-ups are dimension-specific: RES-20261120-9670FC77 asks how often provenance labels must be repeated and includes age-specific effects for repetition only; RES-20261120-4A6E8415 asks about retrieval-practice conditions and corrective feedback on fiction-contaminated facts. This gap asks the cross-cutting developmental question whether the source-monitoring, suggestibility, transportation and debriefing mechanisms underlying all four guardrails transfer to the 15–19 age band, and what calibration that requires across the guardrail set.",
+  "fingerprint": "89f9cefff9d914ba"
+}
