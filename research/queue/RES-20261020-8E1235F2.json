@@ -1,6 +1,6 @@
 {
   "id": "RES-20261020-8E1235F2",
-  "status": "candidate-pr",
+  "status": "consumer-requests",
   "created": "2026-10-20T08:40:38+00:00",
   "source_project": "contracomology",
   "source_repository": "thomaspeterkueper/contracomology",
@@ -34,5 +34,21 @@
   "novelty_reason": "Die bisherigen Themen prüfen einzelne Thesen (Ontologie, Zeitformen, Rückwirkung), nicht den methodologischen Status des Gesamtunternehmens. Die Frage ist auch keine Umformulierung von RES-20261008-5715F6F5: Dort geht es um die Neuheit der Kategorien, hier um den im Repo ausdrücklich gegeneinander gesetzten Unterschied zwischen Analyse, Poetik und Haltung.",
   "fingerprint": "8e1235f24b03e111",
   "updated_at": "2026-10-20T09:02:59+00:00",
-  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/234"
+  "candidate_pr": "https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/234",
+  "validated_at": "2026-12-17T11:51:26+00:00",
+  "validation_summary": "Der Kandidat ordnet die Kontrakomologie belastbar als primär hermeneutische Praxis ein (sekundär deskriptive Phänomenologie und nicht-präskriptive Poetik, marginal regionale Werk-Ontologie) und verneint zu Recht einen Conflict mit dem Kanon: Die Projekttexte verweigern eine starke normative Poetik ausdrücklich. Seine Entlastung, 'analytische Methode' existiere nur als ungenutzter i18n-String, ist gegen den aktuellen Repo-Stand jedoch unvollständig: app/layout.tsx:6 setzt 'Analytisches Framework zur Beschreibung von Zeitstrukturen…' aktiv als globale Meta-Description ein, während app/[locale]/documents/page.tsx:7 'keine Analysetechnik' und app/[locale]/page.tsx:10 'Eine Methode des genauen Hörens und Lesens' sagt. Daraus folgen zwei CONTRA-Aktionen (Statusklärung der Selbstbeschreibung; explizite poietische/esthesische Registertrennung auf der Publikationsseite) sowie eine KG-Konsistenzprüfung zum gemeldeten [W]/[R]-Widerspruch bei CON:L0:zeit-these. Die empfohlene KUE-SCI-Publikation i",
+  "consumer_requests": [
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261217-001",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    },
+    {
+      "result": "created",
+      "id": "EXT-KG-CONTRA-20261217-002",
+      "target": "contracomology",
+      "repository": "thomaspeterkueper/contracomology"
+    }
+  ]
 }
