@@ -260,7 +260,7 @@ def main() -> int:
         run(["git", "clone", "--quiet", "--depth", "1", auth_url(OTA_REPO, token), str(temp)])
         source_ref = run(["git", "rev-parse", "HEAD"], cwd=temp).strip()
         workqueue = build_workqueue(temp)
-        agent_cmd = os.environ.get("KUEPER_DISCOVERY_AGENT_CMD", "claude -p --dangerously-skip-permissions").split()
+        agent_cmd = os.environ.get("KUEPER_DISCOVERY_AGENT_CMD", "false").split()
         run(agent_cmd, cwd=temp, stdin=prompt(workqueue, previous))
         proposal = temp / ".kueper-ota-workqueue-discovery.json"
         if not proposal.exists():
