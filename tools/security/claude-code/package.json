@@ -1,0 +1,8 @@
+{
+  "name": "kueper-claude-code-pin",
+  "private": true,
+  "description": "KUEPER-SEC-0001: pinned Claude Code frontend. package-lock.json carries sha512 integrity for the wrapper and every platform binary package; install only with `npm ci`.",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "2.1.345"
+  }
+}

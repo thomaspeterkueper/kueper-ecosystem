@@ -37,7 +37,12 @@ jobs:
           node-version: "22"
 
       - name: Install Claude Code agent frontend
-        run: npm install --global @anthropic-ai/claude-code@2.1.352
+        shell: bash
+        run: |
+          # KUEPER-SEC-0001: pinned by tools/security/claude-code/package-lock.json (sha512 integrity), no global install
+          npm ci --prefix "$GITHUB_WORKSPACE/tools/security/claude-code"
+          echo "$GITHUB_WORKSPACE/tools/security/claude-code/node_modules/.bin" >> "$GITHUB_PATH"
+          test "$("$GITHUB_WORKSPACE/tools/security/claude-code/node_modules/.bin/claude" --version)" = "2.1.345 (Claude Code)"
 
       - name: Verify configuration
         shell: bash

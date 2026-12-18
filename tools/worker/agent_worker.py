@@ -15,6 +15,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+import guarded_agent
 from provider_router import route
 
 
@@ -156,7 +157,7 @@ Payload:
 Rules:
 - Re-evaluate the task against the current repository before changing anything.
 - Implement the smallest complete solution owned by this repository.
-- Run relevant tests/build/lint and repair failures caused by your changes.
+- You have no shell: do not try to run tests, builds or linters; the pull request's CI verifies your change.
 - Never expose secrets or weaken tests.
 - Do not edit other repositories.
 - If blocked by a genuine owner/creative decision, leave the repo unchanged and print `KUEPER_PARK_OWNER: <reason>`.
@@ -176,7 +177,7 @@ Rules:
         })
         run(["git", "config", "user.name", "KUEPER Ecosystem Bot"], cwd=root)
         run(["git", "config", "user.email", "ecosystem-bot@users.noreply.github.com"], cwd=root)
-        agent = run(["claude", "-p", "--dangerously-skip-permissions", prompt], cwd=root, env=env, check=False)
+        agent = guarded_agent.run_agent(prompt, root, env)
         output = agent.stdout or ""
         if agent.returncode != 0:
             lower = output.lower()
