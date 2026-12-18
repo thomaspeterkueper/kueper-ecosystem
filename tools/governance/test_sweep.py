@@ -184,5 +184,71 @@ class RollingTaskTests(unittest.TestCase):
         self.assertEqual(lint.lint_file(str(self.open_path)), [])
 
 
+class GitHubRetryTests(unittest.TestCase):
+    """Vorübergehende Netzfehler brechen den Sweep nicht mehr ab (Lauf 50295766906)."""
+
+    def setUp(self):
+        self._urlopen = mod.urllib.request.urlopen
+        self._sleep = mod.time.sleep
+        mod.time.sleep = lambda s: None
+
+    def tearDown(self):
+        mod.urllib.request.urlopen = self._urlopen
+        mod.time.sleep = self._sleep
+
+    def _response(self, payload):
+        import io
+        import json
+
+        class Resp(io.BytesIO):
+            status = 200
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        return Resp(json.dumps(payload).encode())
+
+    def test_retries_remote_disconnected(self):
+        calls = []
+
+        def fake(req, timeout=None):
+            calls.append(timeout)
+            if len(calls) == 1:
+                raise mod.http.client.RemoteDisconnected("closed")
+            return self._response({"ok": True})
+
+        mod.urllib.request.urlopen = fake
+        st, data = mod.GitHub("t").get("/x")
+        self.assertEqual((st, data), (200, {"ok": True}))
+        self.assertEqual(len(calls), 2)
+        self.assertIsNotNone(calls[0])
+
+    def test_gives_up_after_retries(self):
+        calls = []
+
+        def fake(req, timeout=None):
+            calls.append(1)
+            raise ConnectionResetError("reset")
+
+        mod.urllib.request.urlopen = fake
+        with self.assertRaises(ConnectionResetError):
+            mod.GitHub("t").get("/x")
+        self.assertEqual(len(calls), mod.GitHub.RETRIES)
+
+    def test_404_not_retried(self):
+        calls = []
+
+        def fake(req, timeout=None):
+            calls.append(1)
+            raise mod.urllib.error.HTTPError(req.full_url, 404, "nf", {}, None)
+
+        mod.urllib.request.urlopen = fake
+        self.assertEqual(mod.GitHub("t").get("/x"), (404, None))
+        self.assertEqual(len(calls), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

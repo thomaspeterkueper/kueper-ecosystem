@@ -36,10 +36,12 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import http.client
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
@@ -245,15 +247,34 @@ class GitHub:
     def __init__(self, token: str) -> None:
         self.token = token
 
+    # Vorübergehende Netzfehler (z. B. RemoteDisconnected, Lauf 50295766906
+    # am 18.12.2026) und 5xx-Antworten werden mit kurzem Backoff wiederholt,
+    # statt den ganzen Sweep abbrechen zu lassen.
+    RETRIES = 3
+    BACKOFF_SECONDS = 2.0
+    TIMEOUT_SECONDS = 30
+
     def get(self, path: str) -> tuple[int, Any]:
-        req = urllib.request.Request(API + path)
-        req.add_header("Authorization", f"Bearer {self.token}")
-        req.add_header("Accept", "application/vnd.github+json")
-        try:
-            with urllib.request.urlopen(req) as r:
-                return r.status, json.load(r)
-        except urllib.error.HTTPError as e:
-            return e.code, None
+        attempt = 0
+        while True:
+            attempt += 1
+            req = urllib.request.Request(API + path)
+            req.add_header("Authorization", f"Bearer {self.token}")
+            req.add_header("Accept", "application/vnd.github+json")
+            try:
+                with urllib.request.urlopen(req, timeout=self.TIMEOUT_SECONDS) as r:
+                    return r.status, json.load(r)
+            except urllib.error.HTTPError as e:
+                if e.code >= 500 and attempt < self.RETRIES:
+                    time.sleep(self.BACKOFF_SECONDS * attempt)
+                    continue
+                return e.code, None
+            except (urllib.error.URLError, http.client.HTTPException,
+                    ConnectionError, TimeoutError):
+                if attempt < self.RETRIES:
+                    time.sleep(self.BACKOFF_SECONDS * attempt)
+                    continue
+                raise
 
     def contents(self, repo: str, path: str, ref: str) -> Any:
         st, data = self.get(f"/repos/{repo}/contents/{path}?ref={ref}")
