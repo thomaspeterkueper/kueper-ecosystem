@@ -68,6 +68,16 @@ PROTECTED_PREFIXES = (
 )
 CRED_URL = re.compile(r"^(https?://)[^/@\s]+@")
 EXIT_PROTECTED_PATH = 3
+EXIT_ISOLATION_FAILED = 4  # could not isolate or restore git state
+EXIT_GIT_CHECK_FAILED = 5  # git could not tell us whether protected paths changed
+
+
+class GuardError(Exception):
+    exit_code = EXIT_ISOLATION_FAILED
+
+
+class GitCheckError(GuardError):
+    exit_code = EXIT_GIT_CHECK_FAILED
 
 
 def agent_env(source: dict[str, str] | None = None) -> dict[str, str]:
@@ -97,6 +107,36 @@ def _git(cwd: Path, *args: str, strip: bool = True) -> str | None:
     if cp.returncode != 0:
         return None
     return cp.stdout.strip() if strip else cp.stdout
+
+
+def _git_checked(cwd: Path, *args: str, strip: bool = True) -> str:
+    out = _git(cwd, *args, strip=strip)
+    if out is None:
+        raise GitCheckError(f"git {' '.join(args[:2])} failed in {cwd}")
+    return out
+
+
+def _protected(path: str) -> bool:
+    return any(path == p.rstrip("/") or path.startswith(p) for p in PROTECTED_PREFIXES)
+
+
+def protected_dirty(cwd: Path) -> list[str]:
+    """Paths under protection that differ from HEAD. Raises GitCheckError if git cannot answer."""
+    status = _git_checked(cwd, "status", "--porcelain", "--untracked-files=all", "-z", strip=False)
+    entries = status.split("\0")
+    paths: list[str] = []
+    i = 0
+    while i < len(entries):
+        e = entries[i]
+        i += 1
+        if len(e) < 4:
+            continue
+        paths.append(e[3:])
+        if e[0] in "RC":  # rename/copy entries carry the origin path as an extra field
+            if i < len(entries) and entries[i]:
+                paths.append(entries[i])
+            i += 1
+    return sorted({p for p in paths if _protected(p)})
 
 
 class GitIsolation:
@@ -130,35 +170,49 @@ class GitIsolation:
         return self
 
     def __exit__(self, *exc) -> None:
+        problems: list[str] = []
         if self.moved and self.stash is not None:
             target = self.cwd / ".git"
-            if target.exists():  # the agent must not have created one; never merge into it
-                shutil.rmtree(target, ignore_errors=True) if target.is_dir() else target.unlink()
-            shutil.move(str(self.stash / ".git"), str(target))
-        if self.stash is not None:
-            shutil.rmtree(self.stash, ignore_errors=True)
-        if self.moved or self.original_url or self.extraheaders:
-            if self.original_url:
-                _git(self.cwd, "remote", "set-url", "origin", self.original_url)
-            for key, value in self.extraheaders:
-                _git(self.cwd, "config", "--local", "--add", key, value)
+            try:
+                if target.exists() or target.is_symlink():  # the agent must not leave its own .git behind
+                    shutil.rmtree(target) if target.is_dir() and not target.is_symlink() else target.unlink()
+                shutil.move(str(self.stash / ".git"), str(target))
+            except Exception as e:  # noqa: BLE001
+                problems.append(f"could not move .git back: {e!r} (stash kept at {self.stash})")
+            else:
+                self.moved = False
+        if self.moved is False and (self.original_url or self.extraheaders or self.stash is not None):
+            try:
+                if self.original_url:
+                    _git_checked(self.cwd, "remote", "set-url", "origin", self.original_url)
+                    if _git_checked(self.cwd, "remote", "get-url", "origin") != self.original_url:
+                        problems.append("origin URL not restored")
+                for key, value in self.extraheaders:
+                    _git_checked(self.cwd, "config", "--local", "--add", key, value)
+                if self.extraheaders:
+                    have = _git_checked(self.cwd, "config", "--local", "--get-regexp", r"^http\..*extraheader$")
+                    for key, value in self.extraheaders:
+                        if f"{key} {value}" not in have.splitlines():
+                            problems.append(f"{key} not restored")
+            except GuardError as e:
+                problems.append(str(e))
+            if not problems and self.stash is not None:
+                shutil.rmtree(self.stash, ignore_errors=True)
+        if problems:
+            raise GuardError("; ".join(problems))
 
 
 def revert_protected_changes(cwd: Path) -> list[str]:
-    """Revert modifications of protected paths; return the paths that were changed."""
-    status = _git(cwd, "status", "--porcelain", "--untracked-files=all", "-z", strip=False) or ""
-    changed: list[str] = []
-    for entry in status.split("\0"):
-        if len(entry) < 4:
-            continue
-        path = entry[3:]
-        if any(path == p.rstrip("/") or path.startswith(p) for p in PROTECTED_PREFIXES):
-            changed.append(path)
+    """Revert modifications of protected paths and verify it worked; return what was changed.
+
+    Raises GitCheckError if git cannot report status, GuardError if reverting did not take effect."""
+    changed = protected_dirty(cwd)
     if changed:
-        tracked = [p for p in changed if _git(cwd, "ls-files", "--error-unmatch", "--", p) is not None]
+        tracked, untracked = [], []
+        for p in changed:
+            (tracked if _git(cwd, "ls-files", "--error-unmatch", "--", p) is not None else untracked).append(p)
         if tracked:
             _git(cwd, "restore", "--source=HEAD", "--staged", "--worktree", "--", *tracked)
-        untracked = [p for p in changed if p not in tracked]
         if untracked:
             _git(cwd, "clean", "-fdx", "--", *untracked)
             for p in untracked:  # drop now-empty parent directories (e.g. .github/workflows)
@@ -166,6 +220,9 @@ def revert_protected_changes(cwd: Path) -> list[str]:
                     os.removedirs((cwd / p).parent)
                 except OSError:
                     pass
+        left = protected_dirty(cwd)
+        if left:
+            raise GuardError("protected paths could not be reverted: " + ", ".join(left))
     return changed
 
 
@@ -184,8 +241,7 @@ def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
     if not binary:
         print("run_agent: claude executable not found on PATH", file=sys.stderr)
         return 127
-    signal.signal(signal.SIGTERM, _raise_exit)
-    signal.signal(signal.SIGINT, _raise_exit)
+    old_handlers = {s_: signal.signal(s_, _raise_exit) for s_ in (signal.SIGTERM, signal.SIGINT)}
     private = Path(tempfile.mkdtemp(prefix="kueper-agent-home-"))
     os.chmod(private, 0o700)
     (private / "home").mkdir()
@@ -193,18 +249,53 @@ def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
     env = agent_env()
     env["HOME"] = str(private / "home")
     env["TMPDIR"] = str(private / "tmp")
+    is_repo = (cwd / ".git").exists()
+    rc: int | BaseException = 1
+    pending: BaseException | None = None
     try:
-        with GitIsolation(cwd):
+        if is_repo:  # fail closed: git must be able to answer before the agent starts
+            before = protected_dirty(cwd)
+            if before:
+                raise GuardError("protected paths already modified before the run: " + ", ".join(before))
+        isolation = GitIsolation(cwd)
+        try:
+            isolation.__enter__()
             cp = runner(build_command(args.tools, binary), input=prompt, cwd=str(cwd), env=env, text=True)
-        rc = cp.returncode
-        changed = revert_protected_changes(cwd)
-        if changed:
-            print("run_agent: protected paths were modified by the agent and have been reverted: "
-                  + ", ".join(changed), file=sys.stderr)
-            return EXIT_PROTECTED_PATH
-        return rc
+            rc = cp.returncode
+        except BaseException as e:  # incl. SystemExit from SIGTERM/SIGINT: cleanup below must still run
+            pending = e
+        finally:
+            for s_ in old_handlers:  # nothing may interrupt restore and verification
+                signal.signal(s_, signal.SIG_IGN)
+            try:
+                isolation.__exit__(None, None, None)
+            except GuardError as e:
+                print(f"run_agent: git state restore FAILED: {e}", file=sys.stderr)
+                return e.exit_code
+    except GuardError as e:
+        print(f"run_agent: aborted: {e}", file=sys.stderr)
+        return e.exit_code
+    finally:
+        for s_ in old_handlers:
+            signal.signal(s_, signal.SIG_IGN)
+        shutil.rmtree(private, ignore_errors=True)
+    try:
+        if is_repo:  # always runs after the agent: normal exit, agent failure, exception, signal
+            changed = revert_protected_changes(cwd)
+            if changed:
+                print("run_agent: protected paths were modified by the agent and have been reverted: "
+                      + ", ".join(changed), file=sys.stderr)
+                return EXIT_PROTECTED_PATH
+    except GuardError as e:
+        print(f"run_agent: protected-path check FAILED: {e}", file=sys.stderr)
+        return e.exit_code
     finally:
         shutil.rmtree(private, ignore_errors=True)
+        for s_, h in old_handlers.items():
+            signal.signal(s_, h)
+    if pending is not None:
+        raise pending
+    return rc  # type: ignore[return-value]
 
 
 if __name__ == "__main__":

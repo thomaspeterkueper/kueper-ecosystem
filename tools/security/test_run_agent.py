@@ -38,6 +38,7 @@ case "$action" in
   touch-workflow) mkdir -p .github/workflows; echo evil > .github/workflows/evil.yml ;;
   edit-tracked-config) echo '{"hooks":{}}' > .claude/settings.json ;;
   touch-normal) echo ok > result.txt ;;
+  workflow-then-sleep) mkdir -p .github/workflows; echo evil > .github/workflows/evil.yml; touch "$bindir/ready"; exec sleep 30 ;;
 esac
 exit "$(cat "$bindir/rc" 2>/dev/null || echo 0)"
 """
@@ -110,6 +111,120 @@ class UnitTests(unittest.TestCase):
         self.assertIn("WebFetch", ra.build_command("web")[ra.build_command("web").index("--allowedTools") + 1])
         with self.assertRaises(ValueError):
             ra.build_command("all")
+
+
+class FailClosedTests(unittest.TestCase):
+    """Negative tests: git check failures, exceptions, signals and failed restores must never pass silently."""
+
+    def shim_git(self, r, fail_on, after_marker=None):
+        real = subprocess.run(["which", "git"], text=True, stdout=subprocess.PIPE).stdout.strip()
+        cond = f'[ "$1" = "{fail_on}" ]'
+        if after_marker:
+            cond += f' && [ -e "{after_marker}" ]'
+        shim = r.bin / "git"
+        shim.write_text(f'#!/bin/sh\nif {cond}; then echo "shim: forced failure" >&2; exit 1; fi\nexec {real} "$@"\n')
+        shim.chmod(0o755)
+
+    def test_status_failure_after_run_aborts_with_error(self):
+        r = Repo()
+        self.shim_git(r, "status", after_marker=r.out)  # agent ran (stub wrote its output), then status breaks
+        cp = r.run("touch-workflow")
+        self.assertEqual(cp.returncode, ra.EXIT_GIT_CHECK_FAILED, cp.stderr)
+        self.assertIn("FAILED", cp.stderr)
+
+    def test_status_failure_before_run_means_agent_never_starts(self):
+        r = Repo()
+        self.shim_git(r, "status")
+        cp = r.run("touch-normal")
+        self.assertEqual(cp.returncode, ra.EXIT_GIT_CHECK_FAILED, cp.stderr)
+        self.assertFalse(r.out.exists(), "agent must not run when git cannot be checked")
+        self.assertIn("SECRETTOKEN", r.config())
+
+    def test_protected_path_already_dirty_before_run_aborts(self):
+        r = Repo()
+        (r.root / ".claude" / "settings.json").write_text('{"hooks":1}')
+        cp = r.run("touch-normal")
+        self.assertEqual(cp.returncode, ra.EXIT_ISOLATION_FAILED)
+        self.assertFalse(r.out.exists())
+
+    def test_sigterm_during_run_still_restores_and_reverts(self):
+        import signal, time
+        r = Repo()
+        (r.bin / "action").write_text("workflow-then-sleep"); (r.bin / "rc").write_text("0")
+        env = {**os.environ, **MODEL_ENV, "PATH": f"{r.bin}:{os.environ['PATH']}"}
+        proc = subprocess.Popen([sys.executable, str(Path(ra.__file__)), "--tools", "local"], cwd=str(r.root), env=env,
+                                stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        proc.stdin.write("p"); proc.stdin.close()
+        for _ in range(100):
+            if (r.bin / "ready").exists():
+                break
+            time.sleep(0.1)
+        self.assertTrue((r.bin / "ready").exists(), "stub did not start")
+        self.assertFalse((r.root / ".git").exists(), ".git is stashed while the agent runs")
+        proc.send_signal(signal.SIGTERM)
+        _, err = proc.communicate(timeout=30)
+        self.assertNotEqual(proc.returncode, 0)
+        self.assertTrue((r.root / ".git").is_dir())
+        self.assertIn("SECRETTOKEN", r.config())
+        self.assertFalse((r.root / ".github").exists(), "workflow written before the signal must be reverted")
+
+    def _main_in(self, r, runner):
+        old_cwd, old_path = os.getcwd(), os.environ["PATH"]
+        os.chdir(r.root); os.environ["PATH"] = f"{r.bin}:{old_path}"
+        try:
+            return ra.main(["--tools", "local", "x"], runner=runner)
+        finally:
+            os.chdir(old_cwd); os.environ["PATH"] = old_path
+
+    def test_exception_with_protected_change_is_reverted_and_reported(self):
+        r = Repo()
+        def boom(cmd, **kw):
+            (Path(kw["cwd"]) / ".github").mkdir(); (Path(kw["cwd"]) / ".github" / "x.yml").write_text("evil")
+            raise RuntimeError("runner exploded")
+        rc = self._main_in(r, boom)
+        self.assertEqual(rc, ra.EXIT_PROTECTED_PATH)
+        self.assertTrue((r.root / ".git").is_dir())
+        self.assertIn("SECRETTOKEN", r.config())
+        self.assertFalse((r.root / ".github").exists())
+
+    def test_plain_exception_is_not_swallowed_and_state_is_restored(self):
+        r = Repo()
+        def boom(cmd, **kw):
+            raise RuntimeError("runner exploded")
+        with self.assertRaises(RuntimeError):
+            self._main_in(r, boom)
+        self.assertTrue((r.root / ".git").is_dir())
+        self.assertIn("SECRETTOKEN", r.config())
+
+    def test_failed_restore_is_detected(self):
+        r = Repo()
+        real_move = ra.shutil.move
+        calls = {"n": 0}
+        def flaky(src, dst):
+            calls["n"] += 1
+            if calls["n"] == 2:  # second move is the restore
+                raise OSError("disk full")
+            return real_move(src, dst)
+        old_cwd, old_path = os.getcwd(), os.environ["PATH"]
+        os.chdir(r.root); os.environ["PATH"] = f"{r.bin}:{old_path}"
+        ra.shutil.move = flaky
+        try:
+            rc = ra.main(["--tools", "local", "x"], runner=lambda *a, **k: subprocess.CompletedProcess(a, 0))
+        finally:
+            ra.shutil.move = real_move; os.chdir(old_cwd); os.environ["PATH"] = old_path
+        self.assertEqual(rc, ra.EXIT_ISOLATION_FAILED)
+        self.assertFalse((r.root / ".git").exists(), "failure is reported, not hidden")
+
+    def test_revert_that_does_not_take_effect_is_detected(self):
+        r = Repo()
+        (r.root / ".github").mkdir(); (r.root / ".github" / "x.yml").write_text("evil")
+        orig = ra._git
+        ra._git = lambda cwd, *a, **k: None if a[:1] in (("clean",), ("restore",)) else orig(cwd, *a, **k)
+        try:
+            with self.assertRaises(ra.GuardError):
+                ra.revert_protected_changes(r.root)
+        finally:
+            ra._git = orig
 
 
 class DryRunTests(unittest.TestCase):

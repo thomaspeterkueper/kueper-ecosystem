@@ -26,6 +26,14 @@ Die automatisierten Werkstätten bleiben gesperrt, bis Thomas gesondert freigibt
 
 Nachprüfen: `npm view @anthropic-ai/claude-code@2.1.345 dist.integrity dist-tags` und Vergleich mit `tools/security/claude-code/package-lock.json`.
 
+## Nachbesserung nach ChatGPT-Prüfung (Stand 85dbeb66)
+
+* **Git-Prüffehler brechen ab:** `git status` wird vor dem Lauf geprüft (Fehler → Agent startet nicht, Exit 5; bereits veränderte geschützte Pfade → Exit 4) und nach dem Lauf (Fehler → Exit 5, nie "sauber" angenommen). Nach dem Zurücksetzen wird erneut geprüft; bleibt etwas übrig → Exit 4. Rename-/Copy-Einträge im Status werden ausgewertet.
+* **Kontrolle immer:** Wiederherstellung und Schutzpfadprüfung laufen bei Normalende, Agentenfehler, Exception und SIGTERM/SIGINT; während der Aufräumphase sind die Signale ignoriert. Danach wird eine ggf. abgefangene Exception erneut ausgelöst (außer bei Schutzpfadverstoß: Exit 3).
+* **Fehlgeschlagene Wiederherstellung erkannt:** `.git`-Rückverschieben, `origin`-URL und `extraheader` werden nach der Wiederherstellung verifiziert; Fehler → Exit 4 mit Meldung, Stash bleibt zur Wiederherstellung erhalten.
+* Negativtests (`FailClosedTests`): Status-Fehler vor/nach Lauf (git-Shim), vorab veränderter Schutzpfad, SIGTERM mitten im Lauf, Exception im Runner (mit/ohne Schutzpfadänderung), fehlgeschlagenes Zurückverschieben, wirkungsloses Zurücksetzen. Gesamt jetzt 66 Tests.
+* Exit-Codes: 3 Schutzpfad geändert (zurückgesetzt), 4 Isolation/Wiederherstellung fehlgeschlagen, 5 Git-Prüfung nicht möglich, 127 Binary fehlt.
+
 ## Workflows
 
 * Alle acht Workflows mit Claude-Installation (`autonomous-loop`, `agent-worker-v7`, `pr-review-agent`, `knowledge-research-loop`, `ota-workqueue-research`, `canon-conflict-loop`, `ota-evidence-sweep`, `targeted-research`): `npm ci --prefix tools/security/claude-code`, PATH-Eintrag, harte Versionsprüfung (`2.1.345 (Claude Code)`).
@@ -40,7 +48,7 @@ Nachprüfen: `npm view @anthropic-ai/claude-code@2.1.345 dist.integrity dist-tag
 5. Actions sind weiterhin nicht SHA-gepinnt (siehe Hauptbericht).
 6. Ein echter End-to-End-Lauf mit dem realen Binary und einem Modell wurde **nicht** durchgeführt (würde Modell-Zugangsdaten erfordern). Geprüft wurden Schalter-Verfügbarkeit (`--help`, Version) und das Wrapper-Verhalten mit Stub.
 
-## Testlauf (lokal, ohne Secrets, 58 Tests)
+## Testlauf (lokal, ohne Secrets, 66 Tests)
 
 ```
 python3 -m unittest tools.security.test_run_agent tools.security.test_no_permission_bypass tools.worker.test_guarded_agent \
