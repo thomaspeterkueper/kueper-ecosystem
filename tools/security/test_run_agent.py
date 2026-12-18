@@ -281,6 +281,31 @@ class NoGitAndCredentialStripTests(unittest.TestCase):
         self.assertIn("SECRETTOKEN", r.config())
         self.assertIn("SECRETHEADER", r.config())
 
+    def test_config_is_byte_identical_after_aborted_strip_with_multiple_headers(self):
+        for fail_key in ("http.https://github.com/.extraheader", "http.https://example.com/.extraheader"):
+            r = Repo()
+            g = lambda *a: subprocess.run(["git", "-C", str(r.root), *a], check=True)
+            g("config", "http.https://example.com/.extraheader", "X-TWO: SECRETTWO")
+            g("config", "--add", "http.https://github.com/.extraheader", "X-THREE: SECRETTHREE")
+            before = r.config()
+            real = subprocess.run(["which", "git"], text=True, stdout=subprocess.PIPE).stdout.strip()
+            shim = r.bin / "git"
+            shim.write_text(f'#!/bin/sh\nif [ "$3" = "--unset-all" ] && [ "$4" = "{fail_key}" ]; then exit 1; fi\nexec {real} "$@"\n'); shim.chmod(0o755)
+            cp = r.run("touch-normal")
+            self.assertEqual(cp.returncode, ra.EXIT_GIT_CHECK_FAILED, cp.stderr)
+            self.assertFalse(r.out.exists())
+            after = r.config()
+            self.assertEqual(sorted(after.splitlines()), sorted(before.splitlines()), "config must be identical (no duplicates, nothing lost)")
+            for needle in ("SECRETHEADER", "SECRETTWO", "SECRETTHREE"):
+                self.assertEqual(after.count(needle), 1, needle)
+
+    def test_config_is_identical_after_successful_run(self):
+        r = Repo()
+        before = r.config()
+        self.assertEqual(r.run("touch-normal").returncode, 0)
+        self.assertEqual(sorted(r.config().splitlines()), sorted(before.splitlines()))
+        self.assertEqual(r.config().count("SECRETHEADER"), 1)
+
     def test_credentials_on_another_remote_or_rewrite_rule_abort(self):
         for extra in (["remote", "add", "backup", "https://user:LEAK@example.com/x.git"],
                       ["config", "url.https://tok:LEAK2@github.com/.insteadOf", "https://github.com/"]):

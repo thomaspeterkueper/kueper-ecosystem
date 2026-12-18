@@ -159,11 +159,14 @@ class GitIsolation:
             _git_checked(self.cwd, "remote", "set-url", "origin", CRED_URL.sub(r"\1", url))
             self.original_url = url  # only after the strip succeeded; nothing to restore otherwise
         listing = _git(self.cwd, "config", "--local", "--get-regexp", r"^http\..*extraheader$") or ""
+        found: list[tuple[str, str]] = []
         for line in listing.splitlines():
             key, _, value = line.partition(" ")
-            self.extraheaders.append((key, value))
-        for key, _ in self.extraheaders:
+            found.append((key, value))
+        for key in dict.fromkeys(k for k, _ in found):  # each key once; --unset-all drops all of its values
             _git_checked(self.cwd, "config", "--local", "--unset-all", key)
+            # only entries that were really removed are restored later (no duplicates after a partial failure)
+            self.extraheaders.extend((k, v) for k, v in found if k == key)
         # verify: nothing credential-like may remain anywhere in the local config
         leftovers = CRED_ANYWHERE.findall((git_dir / "config").read_text(errors="replace"))
         if leftovers:
@@ -193,12 +196,14 @@ class GitIsolation:
                     if _git_checked(self.cwd, "remote", "get-url", "origin") != self.original_url:
                         problems.append("origin URL not restored")
                 for key, value in self.extraheaders:
-                    _git_checked(self.cwd, "config", "--local", "--add", key, value)
+                    present = _git(self.cwd, "config", "--local", "--get-all", key) or ""
+                    if value not in present.splitlines():  # idempotent: never add a value twice
+                        _git_checked(self.cwd, "config", "--local", "--add", key, value)
                 if self.extraheaders:
-                    have = _git_checked(self.cwd, "config", "--local", "--get-regexp", r"^http\..*extraheader$")
+                    have = _git_checked(self.cwd, "config", "--local", "--get-regexp", r"^http\..*extraheader$").splitlines()
                     for key, value in self.extraheaders:
-                        if f"{key} {value}" not in have.splitlines():
-                            problems.append(f"{key} not restored")
+                        if have.count(f"{key} {value}") != 1:
+                            problems.append(f"{key} not restored exactly once")
             except GuardError as e:
                 problems.append(str(e))
             if not problems and self.stash is not None:
