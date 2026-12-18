@@ -19,6 +19,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agent_worker as worker  # noqa: E402
+import guarded_agent  # noqa: E402
 import agent_worker_v71 as v71  # noqa: E402
 import agent_worker_v72 as v72  # noqa: E402
 
@@ -71,7 +72,7 @@ Rules:
 - Read repository governance and the originating task context available in the findings/payload.
 - Fix every blocking finding with the smallest complete change.
 - Preserve unrelated behavior and existing architecture boundaries.
-- Run relevant deterministic tests, typecheck/lint/build where practical.
+- You have no shell: do not try to run tests, builds or linters; the pull request's CI verifies your change.
 - Do not weaken or delete tests to obtain green output.
 - Do not merge the PR.
 - Do not modify other repositories.
@@ -89,7 +90,7 @@ Rules:
             "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-v4-flash",
             "CLAUDE_CODE_EFFORT_LEVEL": "max",
         })
-        agent = worker.run(["claude", "-p", "--dangerously-skip-permissions", prompt], cwd=root, env=env, check=False)
+        agent = guarded_agent.run_agent(prompt, root, env)
         output = agent.stdout or ""
         if agent.returncode != 0:
             lower = output.lower()

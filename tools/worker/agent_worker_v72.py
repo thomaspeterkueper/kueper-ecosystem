@@ -11,6 +11,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agent_worker as worker  # noqa: E402
+import guarded_agent  # noqa: E402
 import agent_worker_v71 as v71  # noqa: E402
 from direct_main_guard import install_pre_push_guard  # noqa: E402
 
@@ -52,7 +53,7 @@ Payload:
 Rules:
 - Re-evaluate the task against the current repository before changing anything.
 - Implement the smallest complete solution owned by this repository.
-- Run relevant tests/build/lint and repair failures caused by your changes.
+- You have no shell: do not try to run tests, builds or linters; the pull request's CI verifies your change.
 - Never expose secrets or weaken tests.
 - Do not edit other repositories.
 - Never push, cherry-pick, recreate, or otherwise integrate changes directly onto the repository default branch. Publish changes only on the task/PR branch. If PR Ready/Merge is unavailable, keep the PR blocked; do not substitute a default-branch write.
@@ -92,7 +93,7 @@ Cross-project follow-ups:
             "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-v4-flash",
             "CLAUDE_CODE_EFFORT_LEVEL": "max",
         })
-        agent = worker.run(["claude", "-p", "--dangerously-skip-permissions", prompt], cwd=root, env=env, check=False)
+        agent = guarded_agent.run_agent(prompt, root, env)
         output = agent.stdout or ""
         if agent.returncode != 0:
             lower = output.lower()
