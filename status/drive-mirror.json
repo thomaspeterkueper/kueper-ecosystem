@@ -40,9 +40,9 @@
     }
   },
   "lastSync": {
-    "kueper.com": "f1f13c00ce159211d128bc33a20f11c610e6f330",
-    "overtime-archive.org": "fa6aeeb3530f4c52942b5d46458effe25748444e",
-    "kueper-ecosystem/reviews": "5be0c14"
+    "kueper.com": "054f6bb156a54633825bb98d1c93c9dea067f0e1",
+    "overtime-archive.org": "a54aed8daa11c347062988db72c7c23beaf3b0e5",
+    "kueper-ecosystem/reviews": "6d40292"
   },
   "documents": {
     "kueper-ecosystem/reviews/2026-10-29-KUE-SCI-0004-2026-DE.md": {
@@ -631,9 +631,9 @@
       "syncedAt": "2026-11-21"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0171-2026-de.md": {
-      "fileId": "1rNyhytEApGItxQLeXk4UMkP5z7wibPtPbl1Uk_Yaaiw",
-      "hash": "5d10f03d2b0a9d676cce7bc07aae6fb1db2d2702",
-      "syncedAt": "2026-12-08"
+      "fileId": "1tC0I0DEzx6v_ND1wpZUFuaNWs_beC_uKBWxRV2fjXB8",
+      "hash": "9f542ffffd953c403251f473360b075ac784c2bd",
+      "syncedAt": "2026-12-18"
     },
     "kueper.com/src/content/kue/sci/kue-sci-0172-2026-de.md": {
       "fileId": "14AP2-rORYy5qDuttDJzqIuJANrUZ7i6SdugLtXGgHWA",
@@ -906,14 +906,14 @@
       "syncedAt": "2026-12-04"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0014-2092-DE.md": {
-      "fileId": "1QbT-yFYzUNK8SdhIMSC4f7LKDEwQTl7T1K-1N26pbpw",
-      "hash": "6cdb1c2d3210d6386e3af2c0bd5d25e423440de6",
-      "syncedAt": "2026-10-30"
+      "fileId": "1titdKZGhXAGvpTlF_5GqibcwDL1aKo2Cpzg4FGsw1Hk",
+      "hash": "5427d081075f0f02c66a13e0761a1d40b7317b5c",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0015-2091-DE.md": {
-      "fileId": "1LRwJct1q6FvX_tKOV2cDSotC-AvwtEYHCA1uOyiCVTs",
-      "hash": "95a072bb13d8e1faeaedfee06f008534607447ec",
-      "syncedAt": "2026-12-04"
+      "fileId": "1X4aBNy_i0P435xMUR5SkIcXmlPgzNVvf4IlaJRi8pFo",
+      "hash": "cdc47945050122b708f18834dbd9d4b3ca85c19e",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0016-2123-DE.md": {
       "fileId": "1JEFfGstAhQHSEa7r_mBDTF3imcbOQBl0cQiz3AHDE48",
@@ -1006,19 +1006,19 @@
       "syncedAt": "2026-10-30"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0035-2092-DE.md": {
-      "fileId": "1zAm7uFtz6HhRlZHOlAIkPpgJoOR294H4slS3QRGAdxM",
-      "hash": "ec53039e72c9f448b73ca2bd24e3b871e58aad9f",
-      "syncedAt": "2026-12-03"
+      "fileId": "1sFMi6GUSIz7QKDWWTZZWfE6SwgaVl6URCx3Oyh17rTc",
+      "hash": "dbf896e152550a72a3cbca5225bd9930fdd53efe",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0036-2092-DE.md": {
-      "fileId": "1_ki8nL5Q4E2CJZcku-i2J7Y06qD4_r73xMNWh2Zc7n4",
-      "hash": "5b19da54bfe53f8067aaeb1d26d3f48d487e93be",
-      "syncedAt": "2026-10-30"
+      "fileId": "13Rs_SVh6t30UMHPDjpqcbFdnRbVNt_IWdxeQoSYGGjw",
+      "hash": "8d0d5be4b6876d11d69337c204f221312475f23f",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-BIO-0037-2092-DE.md": {
-      "fileId": "1Dw4fgjZYcQUz9FUt1wu9qkVMQGP5gEby8zI5kwiOKyg",
-      "hash": "ae318dcba8d57aac4c05d65f8b8ef4c31c289151",
-      "syncedAt": "2026-10-30"
+      "fileId": "1vMGehCOrAzzsTcajJIH1vNvBbJTR5fvc8B5UajWSltg",
+      "hash": "b7242290f61efcde84ea735d7b6af7069f2703c9",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-CHR-0001-2072-DE.md": {
       "fileId": "1FDEUe6ScQF1OUg-HO19PzC3MZgGCYYMh4vkmdJ94lPQ",
@@ -1646,9 +1646,9 @@
       "syncedAt": "2026-11-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0004-2087-DE.md": {
-      "fileId": "1OeV5L0pPF7tVJQHbkLwtpj6Rej_xzVCch47J9xyO8KE",
-      "hash": "91e80d7b96efdc2d68bf45973a213dd9b7a18301",
-      "syncedAt": "2026-11-23"
+      "fileId": "1z-m_eQ6p2TcoWWteLMe731PdJZc8lHleo1rPejDLe_g",
+      "hash": "24401c12e46c953b472ed9e208689eb92e311231",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0007-2026-Cuancoa.md": {
       "fileId": "1W7qY8fSTKLB1SWHBxfdbbn-McxfRRLbBAxTKNlXNVsc",
@@ -1676,9 +1676,9 @@
       "syncedAt": "2026-11-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0013-2025-DE.md": {
-      "fileId": "1xHQMdS_LlY3jrJ6Q27iHx1q7NjehorkY8papLPYP26I",
-      "hash": "a29ae5cdfa6c8d0537a91b725d831e05d3f9737e",
-      "syncedAt": "2026-12-11"
+      "fileId": "1XPaO_P3GhL7l4hGlM1WX5BqFPxSTBG4Ycpu8JUsmNqY",
+      "hash": "0b94acce154a0e8d9e41812423b6717b986326ec",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0014-2025-DE.md": {
       "fileId": "1AqQzjorKwzkka4aUWUAoOAbotdRhDLaR_si9r13WQhc",
@@ -1691,9 +1691,9 @@
       "syncedAt": "2026-12-03"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0016-2150-DE.md": {
-      "fileId": "1aITMnFJI8_xcOdJZiLtgrDYXSlNrMkzNyBeKTN-EqZQ",
-      "hash": "a368dca1a88109a3af9fab56f8713e54f1239d7a",
-      "syncedAt": "2026-12-04"
+      "fileId": "1j13X9hqNzQ0LnKo2xWYoEJP_WJ2wo5ZEVJu4bQrYXIA",
+      "hash": "25831e1b32efcf32021183700d476b208ac43549",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0017-2025-DE.md": {
       "fileId": "1uXWPILCq3UmZg9MVGUDOqEjoCyMnwly57j8iN2MgpZ4",
@@ -1856,14 +1856,14 @@
       "syncedAt": "2026-11-10"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0048-2031-DE.md": {
-      "fileId": "1B9bDxAdlgKC_MdxzcKXcDaxXb0xyg73-oIsbHbbuECE",
-      "hash": "3aaac9c2a147cafc68f2f6cae35dbc8b0fd6aec9",
-      "syncedAt": "2026-11-24"
+      "fileId": "1Z2tQ5uhLbqMixDbjeUQBa2RMsvZChKFHfcCCBe7fuD4",
+      "hash": "fc933dbc4c77039096b307bb6f15a4e6c7a4de86",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0048-NACHTRAG-2026-DE.md": {
-      "fileId": "1hqNusRiPKz21lXv6WmFp4qXSqXUk4MK59FoP_HruyMc",
-      "hash": "1ee392d389bde00e1014a400badb6669d84057e8",
-      "syncedAt": "2026-12-11"
+      "fileId": "1pyTGoMIalyjRa15fIGM1CLZ1H3Tk8Xx_EZ0kHNeNv_k",
+      "hash": "adc8460353107884bd5c26ea82d9b03e53c1fe6b",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0057-2026-DE.md": {
       "fileId": "1z1czRRFi2lYcVZpd3XaMKq8q6J2FkqA_rL7V5L_BPAg",
@@ -1956,19 +1956,19 @@
       "syncedAt": "2026-11-24"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0087-2026-DE.md": {
-      "fileId": "16LTGDtiwTw__hj0dOVkvD9VuF9_ELSWyayqZEU6kKhs",
-      "hash": "8588c2ae7affece347807832dadf2ec72e81964b",
-      "syncedAt": "2026-11-23"
+      "fileId": "1OaG0M1dbKnoruNuUDSWWPHwQ4z8Kl5RSO4C8PDV1rew",
+      "hash": "7cb6a3402c291a2b1c964edb659aa73caaad62da",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0088-2026-DE.md": {
-      "fileId": "1GTTg6Nu5hjOsg5mk4HZGAKCPLEGYZD5USJ9l4j8kaOo",
-      "hash": "16ea1bde1f7d00306b5c4c3155a8ab0e33dd6a93",
-      "syncedAt": "2026-11-23"
+      "fileId": "1VsJGC2-XJ4jN4y5FBcjluDIRH9Gh2IJDchzvdP1oKsk",
+      "hash": "fa26cf607fd411fea3f162d36b86cfb408e3339b",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0089-2026-DE.md": {
-      "fileId": "18vnCU8qllJHUuonbE9a3Umug4ZdsZkr8RCAhzKpxVwI",
-      "hash": "521dd92a801e76ef43ebbe487e94c9a1d3b802c2",
-      "syncedAt": "2026-12-10"
+      "fileId": "1-0GVil7jS6K7o7D6Y7dRVk0QREDfBXOuQoFs2VAMhR8",
+      "hash": "ef3b74580a16d2fae66eeef1049ec31f99b600fc",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0090-2026-DE.md": {
       "fileId": "1IN16yk22oFCRIVa__PizR8wqGrWp1bq0Cg3l2uA_GtI",
@@ -2006,9 +2006,9 @@
       "syncedAt": "2026-12-02"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0097-2026-DE.md": {
-      "fileId": "1m5UF-roPgixi2pulpO0FJkpzUGBYOs3C8kn96vIeW1g",
-      "hash": "29e9a8bca112b5098b96479547c7a959e360fcf6",
-      "syncedAt": "2026-12-09"
+      "fileId": "1QtGqe9qD8TT-IcVVi8A6XsqOQQBvBEmvsGX9AgYrG40",
+      "hash": "9984bb3a9fa05bf56a8deaf7ff6c404e6526a512",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0098-2026-DE.md": {
       "fileId": "1FOMULXtFRPMBItlTfp9JQObmxcp-GVwwtv-JVWxfuBs",
@@ -2131,14 +2131,14 @@
       "syncedAt": "2026-11-04"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0001-2196-DE.md": {
-      "fileId": "1jLNkXkHLDF2wDjZ7mh2_ZDdmi9W5S_SbzUqpTEUwb-k",
-      "hash": "1ab0a4e24149eaaf28f59a9b86a0546b82160b7f",
-      "syncedAt": "2026-12-03"
+      "fileId": "1MuZKxIHuoQ-X5oLJwSazPb0Uo99_3mMAyye6cXlZmA8",
+      "hash": "fece86eda8ba29a9e84c7c522b44e3ec6926b377",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0003-2087-DE.md": {
-      "fileId": "1gNlYTOoiSq1ua54Po_v_cb7x9g-bcscRb7KEHrvoyoU",
-      "hash": "00eb23bac17c307069b63368072cfd5e8df7acc4",
-      "syncedAt": "2026-12-07"
+      "fileId": "1iLRCukenHhjk_Heoi249drH7pOlL9aRJi7kgBPXG_DU",
+      "hash": "c309d16759b12dd17cdba2377651a3ee4b1b2ec7",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0004-2087-DE.md": {
       "fileId": "1zEui8FvxN58r7hGBssxXx5IqT80-mLKNvQtGvQkEUhA",
@@ -2251,14 +2251,14 @@
       "syncedAt": "2026-12-07"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0033-2026-DE.md": {
-      "fileId": "1eNsrMdZREgXPcpMI2-vuSzRqAjsRRpXzvOKxcLg08Fs",
-      "hash": "9426f2b28653687336582668ff3aa8af7e22b780",
-      "syncedAt": "2026-12-11"
+      "fileId": "151tyBrb14BCrrN1knEQ28UzmRm4FPa69VZCNBWBsaVI",
+      "hash": "708c12dc32b2daee6c57788ddf40a5196d1b7acd",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0034-2026-DE.md": {
-      "fileId": "1upXZm08S6psherdKNiIhWygJGc-DFvyai5Nh9u5IYJ8",
-      "hash": "96ea88e631953e121b71d0b4364e8b1ff8492915",
-      "syncedAt": "2026-12-07"
+      "fileId": "1LnFPvyIOGh91ZnJbkIe86yUbou-cUjkHpqBbaXxvJI0",
+      "hash": "81e71d32fc3584d58b5b339d2741993265ab78fb",
+      "syncedAt": "2026-12-18"
     },
     "overtime-archive.org/src/content/documents/OTA-TEC-0035-2026-DE.md": {
       "fileId": "1k5sSOf_YkWoOQEDLuR4nn-c43loojeUwPVDV_GXNdZw",
@@ -3376,9 +3376,9 @@
       "syncedAt": "2026-12-10"
     },
     "overtime-archive.org/src/content/documents/OTA-SCI-0126-2026-DE.md": {
-      "fileId": "1DHKoCXsfxqBnojxhzlfeMGdp-brXb0iO53kJyoz0enk",
-      "hash": "ef4ef9c20faa158b55eb60664e3b7807486d814f",
-      "syncedAt": "2026-12-10"
+      "fileId": "1v8Hn2SRYxArELrZTWoGS7oEq7uPBVy4_2pbi0riNdXs",
+      "hash": "93fb53f73f4ccef939f09687f9e736c2d914b591",
+      "syncedAt": "2026-12-18"
     },
     "kueper-ecosystem/reviews/2026-12-10-OTA-SCI-0126-2026-DE.md": {
       "fileId": "1MtOmAp2snNPPZiHSWG_ocHUjQAtBYPGmTuwhH5De9tQ",
@@ -3419,6 +3419,111 @@
       "fileId": "1GkKTiw4BvI_GXP3pjN2llrd_pAFvbQ4Z597PoEK40jc",
       "hash": "95f8860c46264b09a157838bc8f4d94f26cbdec4",
       "syncedAt": "2026-12-11"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0050-2091-DE.md": {
+      "fileId": "1titZm-aMWKKpD5kXbTiCRsRvWgRVXqoM5jGZCfvA9Fc",
+      "hash": "536b3766970faed0b8bbb3193c0dd7055fabcec1",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0047-2091-DE.md": {
+      "fileId": "1BeRB3cdAiEtUg9ZKw2yJ689J4qIQR0kR7WAD18beri4",
+      "hash": "ae000df8bf8168b35eb72c91fa939b8cddfc0a3e",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0041-2091-DE.md": {
+      "fileId": "1O49nrCoD7KAtZYM37qno-EHI115Ni67OSUCZON9QH5Y",
+      "hash": "a5af7dfeae1194790f47f24ec7a8889a2cde18c5",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0042-2091-DE.md": {
+      "fileId": "17TQVFBESrvR3pQMHRlG8jMG_V4rsQCmbQQv8x6Fkeug",
+      "hash": "49540e57bb9cdb62192b504ede12afc83540eb8c",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0039-2091-DE.md": {
+      "fileId": "1eDPx9vDeBg3I1_a8cH8Q1BCXLo24c0nkSPmbwLkY-fQ",
+      "hash": "5c20e86b19469a371e1e669b84e1eef4fe6fdb0c",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0045-2091-DE.md": {
+      "fileId": "1On0MzWKHTq5tIUjIZxsx3oXvFJSQXJf2wOFE_qA1MwQ",
+      "hash": "c87e6a892cee4805dc2a9477797170d9cd7de93f",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0044-2091-DE.md": {
+      "fileId": "1ZlRIBkj_s9OQp5m-K-ojtlIv01qjtMaR0gtSbKl76Fs",
+      "hash": "d7c5fe61b2765e1822315ffaa651001b53561703",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0046-2091-DE.md": {
+      "fileId": "1g7mAMBRC2P8crrKxFs2Js-ghr6xYeUWw7Chno7nd2xE",
+      "hash": "83b67197b193fec1b18a369eb6c085c1b763a518",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0049-2091-DE.md": {
+      "fileId": "1BYV_Yk7Tevqn_0WlztOjMuLbV-UJYzeLG27MQGD4pIE",
+      "hash": "864b0157dd1e798f9c0d00ea07aa13edac296e41",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0043-2091-DE.md": {
+      "fileId": "18vdox9vmY65GZxTxtzqIAg1vKyogK8s_CEDLewRMJjI",
+      "hash": "949b74aa115dc7ce308d83bd35f918677672ff4d",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0048-2091-DE.md": {
+      "fileId": "1gtpIfD6WikC6qmGIoebHlQoFQ6TvmFazbSGKiJu69vM",
+      "hash": "70fb4e10df2d44e4e7258fd03ec60f9b61720138",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0040-2091-DE.md": {
+      "fileId": "1-G-pYzwxHjNiBq8i9DoMlqajQgPmXi4EUrwJWm9D9Zw",
+      "hash": "3c5c753deef4f6e1181e3043c9cd858f62b3cd3d",
+      "syncedAt": "2026-12-18"
+    },
+    "overtime-archive.org/src/content/documents/OTA-BIO-0051-2091-DE.md": {
+      "fileId": "1KmnQgNjysp8Am5tws0B_mxsHxd2E1ASTmU4G07M9AOo",
+      "hash": "1acf7a0358863a84b046231dbf9e55934057b53a",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-18-OTA-TEC-0001-2196-DE.md": {
+      "fileId": "1bodj7FakdtvJjpi9ll-3WeXQUA2MFTtRqJn-1vEDcuQ",
+      "hash": "c5a3d27fc07cd2a3ae349d28eed6a9c48bb3f670",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0087-2026-DE.md": {
+      "fileId": "1GBEjA7Xa1TpJXGUEC2h3ua-TVFK3nxxMWCuQL9UtDs8",
+      "hash": "07cd668ede12e304fa6cb01138a3f2abc84f3c04",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-18-OTA-SCI-0088-2026-DE.md": {
+      "fileId": "1fd0pM-vEuxpNRbQ3wXCwNEXOSJbEtOvS3TuqGenj3HA",
+      "hash": "3bc46203af09d4dbebe91244beb33d61136f7952",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0004-2087-DE.md": {
+      "fileId": "1Lc5V9jQ2iLKtpD9p4XBZ56HrpVQAWMZn5kdNuXhvy2g",
+      "hash": "b806091fc9111aca0a9f9a5a7671f00e3953ac0a",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0016-2150-DE.md": {
+      "fileId": "1dkZUrhQwk4fFzZ9Vzt9drYDqR6KLV__s8-jhgzp-mNY",
+      "hash": "14175e51424a7a0c71ae09c737a0fe0735dc7e60",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-18-OTA-SCI-0097-2026-DE.md": {
+      "fileId": "1AV42CRN1Id3WAafQHH2tQhanPdReEgFQTl3G5Xlbvck",
+      "hash": "8630a8978eec59bd5b2f0a92612455d0b87add57",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-18-OTA-TEC-0003-2087-DE.md": {
+      "fileId": "1BWW1pqDJT5k4xMbpLTZ41WFQbnUoFA6grXfsowSGFJ0",
+      "hash": "65809c59c41019edc9cb5dbe18d3584bd2f7ec85",
+      "syncedAt": "2026-12-18"
+    },
+    "kueper-ecosystem/reviews/2026-12-16-OTA-SCI-0048-2031-DE.md": {
+      "fileId": "11iEutio1RHWtosMPCEEFT5eRiCSk1KgD4lHCEeTX4VI",
+      "hash": "2b22f908b570d70961e265d960db432ef1b826f3",
+      "syncedAt": "2026-12-18"
     }
   },
   "altbestand": {
@@ -10761,6 +10866,181 @@
         "request": "overtime-archive.org/external-tasks/done/EXT-ECO-OTA-20261108-001.md",
         "entscheidung": "nicht übernommen, in der übernommenen Fassung enthalten (Thomas-Entscheidung 02.12.2026)",
         "umgetragen": "2026-12-11 aus onlyInDrive (EXT-KRES-ECO-20261210-002); Drive-Datei noch nicht verschoben"
+      },
+      "1gaIex6F4dOXzTOiyA440zekiXleiCeAG": {
+        "title": "kue-sci-0176-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0176-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1iAEJeYJ7PDEgTErnZ9C3nguZ59J1O65c": {
+        "title": "kue-sci-0200-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0200-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1ETI3JQIkJlAYrYJ5R_9inLydcWWcRlDE": {
+        "title": "kue-sci-0186-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0186-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1DqnaXdDyqGfE3fDtuvYbDTqBrZFRkslV": {
+        "title": "kue-sci-0171-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0171-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1Fh89HEk5LmuLHnM-gjbds3zrhD-iHeHd": {
+        "title": "kue-sci-0180-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0180-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1odqRIq1MMz5O0HOnyeg03NRcaXc2KwQE": {
+        "title": "kue-sci-0199-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0199-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1YJm22v3r0L8vyTQMwTthyX4fHDCCyfrD": {
+        "title": "kue-sci-0191-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0191-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1zYYnv395t-S0N2Ctrl3fmQF7KkaMv9ay": {
+        "title": "kue-sci-0198-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0198-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1voCEGPLoobjujuLedvDHj95ziHK1K1k3": {
+        "title": "kue-sci-0197-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0197-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1lIK-g4O28ecRKfkFh69nWFdirifuxwYW": {
+        "title": "kue-sci-0187-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0187-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "15g8IlK7MdCk3GrH1DjzXOxEUWCW5AmxT": {
+        "title": "kue-sci-0195-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0195-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1qaw8YMGZRjQ-HdzY5I0ixFwEDJtGUMin": {
+        "title": "kue-sci-0188-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0188-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1OqwULFICvvlXwDNPnlRn1lUZhw5mQEZp": {
+        "title": "kue-sci-0194-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0194-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1xnOVdpixxap-dXLtMjKHvhKjRpLdHaIh": {
+        "title": "kue-sci-0192-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0192-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1pzewiKqAdfaxZ7xbD3KZHgKMWX3Sug8X": {
+        "title": "kue-sci-0185-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0185-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1nvUfbhG6eY2078E8NwebAVFGwMlqSoEE": {
+        "title": "kue-sci-0193-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0193-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1Z2-EkxAlpQ6T2fKY8T2WRK-lhwc3agCF": {
+        "title": "kue-sci-0189-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0189-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1sHoyZxsEej8P3QYoGxPPa3d9Ax8yaSPt": {
+        "title": "kue-sci-0190-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0190-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1R7EJaqF6C6S-FzumsgxJMmdl_k1Om8ft": {
+        "title": "kue-sci-0196-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0196-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1Tk9qh2-SGPZOJFgeCvfHh1K27fmi2TcU": {
+        "title": "kue-sci-0183-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0183-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1fTATgI9AYWqSjqgdnHTx0r5riEGTWhwP": {
+        "title": "kue-sci-0169-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0169-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1jRZXE9GBTGIx8-DmleHMDaSms6OzkwvF": {
+        "title": "kue-sci-0170-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0170-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1Xnoym_bdl_DEW9iWUK2nmfL1kjoVTwpn": {
+        "title": "kue-sci-0177-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0177-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1V_wfBIKWlwZkw4mgapi9AyHLSis3f2Do": {
+        "title": "kue-sci-0012-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0012-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
+      },
+      "1pvTPaZGwna-Bwfc_RjhR4O2Sy5QvTCgX": {
+        "title": "kue-sci-0179-2026-de.md",
+        "folder": "KUE (alt, Stand 27.10.2026)",
+        "status": "doppelt",
+        "fundstelle": "kueper.com/src/content/kue/sci/kue-sci-0179-2026-de.md (Name und Byte-Größe gleich mit GitHub-Blob; Stichprobe kue-sci-0198 per git hash-object identisch)",
+        "checkedAt": "2026-12-18"
       }
     },
     "onlyInDrive": [
@@ -10929,8 +11209,8 @@
         "movedAt": "2026-11-02"
       }
     ],
-    "remainingUncheckedApprox": 69,
-    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien. | Stand 2026-12-04: 25 in _sync-history geprüft (Ordner 35456048418: SCI-0025/0026/0009, FND-0009/0010; ältere Läufe: TEC-0125, META-0002, ORG-0007, SCI-0089/0088/0015 2×/0016/0086/0087/0024/0014/0013/0021/0083, TEC-0085/0018, FND-0006/0005, KARTE-0002): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version, Stichproben per Inhaltsauszug bestätigt). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 268. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 26 geänderte + 52 neue Dateien. Neu: create_file mit base64Content-Dateiverweis (sha256:<hash>:<Pfad>) statt textContent – spart Kontext, funktioniert. Hinweis Teil B: Struktur ist _sync-history (1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1)/overtime-archive (1GVj-mUs0qnPXCmwUP1QCzaT1hFDO3ohM)/<Lauf-ID>/; Abfrage \"'1GVj…' in ancestors and title contains '.md' and modifiedTime < '2026-09-19T16:45:00Z'\" liefert ab Seite 2 100 Treffer pro Seite – Restliste laut dieser Abfrage noch rund 75 ungeprüfte .md (u. a. TEC-0122/0082 2×/0092–0097/0019 2×/0029/0021/0028/0038/0090/0100–0105, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×) plus weitere Seiten. Größenabgleich: git rev-list --all --objects, Blob gleichen Namens mit gleicher Byte-Größe. | Stand 2026-12-07: 25 in _sync-history Seite 2 geprüft (TEC-0122, TEC-0082 2×, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×, TEC-0093 2×/0092 2×/0088/0085 2×/0090 2×/0019-2091 2×/0029-2048): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben TEC-0122 und SCI-0045 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 293. Teil A: 39 ersetzt, 21 neu (Tageslimit 60); Rückstand 43 neue Dateien (KUE-SCI-0238–0254, OTA-BIO/CUL/FND/HIS/LIT/SCI-0123/TEC-0026/0127). Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0021-2025 (1KPchgIfRJBM4VgORw_1Tm-JK92KA7n9k). „_Kann weg“ enthält jetzt rund 1.030 Dateien. | Stand 2026-12-08: 25 in _sync-history Seite 2 geprüft (TEC-0021 2×, 0029-2048, 0038, 0105, 0100, 0104, 0096, 0097, 0094, 0028-2048 2×, 0092 2×, 0091 2×, 0088 2×, 0090 2×, 0093 2×, 0089 2×, 0082): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 318. Teil A: 11 ersetzt, 49 neu (Tageslimit 60); Rückstand 4 neue Dateien (OTA-LIT-0011, SCI-0123, TEC-0026-2091, TEC-0127). Hinweis: Dateiverweise in create_file gehen nur aus dem Arbeitsverzeichnis (/home/claude), nicht aus /root – Dateien vorher dorthin kopieren. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0085 (1V-dJyZROSmf9pMyCZFDs7Frgj8kgKDZC). „_Kann weg“ enthält jetzt rund 1.040 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-09: 25 in _sync-history Seite 2 geprüft (TEC-0085 2×, 0029-2048 2×, 0019-2091 2×, 0082 2×, 0021-2025 2×, 0093, 0081, 0027-2091, 0028-2025, BIO-0006/0008/0010, SCI-0010/0017/0019/0042/0043/0048-2031, OBS-0004, KARTE-0001): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 343. Teil A: 36 ersetzt, 17 neu – Rückstand 0, Spiegel vollständig. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-SCI-0038-2026-EN (122AYTtpX-Mt_6ehifd6gglokCR89dtaW), danach SCI-0036, RED-0021-2040, ORG-0007-2031, ORG-0006 und weitere Seiten. „_Kann weg“ enthält jetzt rund 1.076 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-10: 25 in _sync-history geprüft (SCI-0038-EN, SCI-0036, RED-0021-2040, ORG-0007/0006, NAR-0004, OBS-0005, MON-0002, HIS-0006/0007/0008-MULTI/0003, KARTE-0003, FND-0024/0030/0018/0015/0016/0013A, BIO-0022, TEC-0082 3×, TEC-0093, SCI-0045): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0021, TEC-0093, ORG-0006 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 368. Teil A: 11 ersetzt, 11 neu. Neu: Restliste per \"'16z8ClaKdv-zTEdUV4c8YjDC06_At8WjQ' in ancestors and mimeType != folder\" (7 Seiten à 100, Ausgabe als Datei) vollständig gezählt – 94 ungeprüft, darunter ein bisher nicht erwähnter KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (Stand 27.10.). Größenvorabgleich: git rev-list --all --objects | git cat-file --batch-check. Nächster Lauf: _sync-history-Rest (TEC-0082 2×, SCI-0047/0048-2031/LSC-0003 aus 1wJthf…, SCI-0080, FND-0014 …), danach KUE-Ordner. „_Kann weg“ enthält jetzt rund 1.087 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11: 25 in _sync-history geprüft (FND-0014-2026, FND-0013-2026, FND-0013-2026, CUL-0013-2147-EN, RED-0015-2156-EN, TEC-0034-2026, TEC-0037-2026, TEC-0036-2026, FND-0024-2026, TEC-0015-2082, TEC-0003-2087, SCI-0042-2026, OBS-0007-1700BCE, OBS-0006-2026, META-0001-2026, NAR-0001-2087, HIS-0009-1200BCE, HIS-0008-3500BCE, FND-0018-4000BCE, SCI-0004-2087, SCI-0037-2026, FND-0030-2026, CUL-0019-2026, BIO-0010-2025, SCI-0047-2026): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0015-EN, FND-0013, SCI-0004 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 393. Teil A: 7 ersetzt, 4 neu (Prüfberichte). Restliste neu gezählt: 69 ungeprüft – _sync-history-Rest (SCI-0048-2031, LSC-0003, SCI-0080, FND-0014 2 059 B; alle größengleich mit GitHub-Blobs) und 5 .zip PR53–PR57 (bleiben liegen, Langzeitarchiv), danach KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (41 kue-sci-*.md), KUE-MTH/PHI/OBS/HIS (~20), KUE-SCI-QUANTUM-GRAVITY. Für KUE-Dateien Blobs aus kueper.com (git rev-list --all --objects) heranziehen. „_Kann weg“ enthält jetzt rund 1.094 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11 (EXT-KRES-ECO-20261210-002, Ökosystem-Kreislauf): 37 entschiedene Einträge von onlyInDrive nach checked umgetragen (35 zu erledigten Requests: 22 KUE-Foundation-Texte inkl. Kopien → KUE-SCI-0237–0245/KUE-HIS-0006/-0007, KUE-SCI-0183 v1.0/v1.1 → KUE-SCI-0216, TEC-Instanz- und Dossier-Schema, RED-0017/-0018, FND-0022/-0025/-0026, SCI-0045 ×2; dazu OTA-KARTE-0001/-0003 als doppelt, GitHub-Fassungen seit 31.10. ohne Mojibake), Request-Pfade auf done/ gesetzt, alle 37 in pendingMove. 14 Doppeleinträge (schon in checked) aus onlyInDrive entfernt, Zusatzangaben nach checked übernommen. onlyInDrive enthält jetzt nur noch 12 unentschiedene Dateien. Umgang mit pendingMove (430) liegt Thomas zur Entscheidung vor.",
+    "remainingUncheckedApprox": 44,
+    "note": "Stand 2026-11-23: 'OTA (alt, bis Okt. 2026)/SCI' weiter bearbeitet – 25 Dateien geprüft: 21 doppelt (12 .md, 9 .docx), 4 nur in Drive (SCI-0084/0085 Magnetokalorik → EXT-ECO-OTA-20261123-001; Gender-Voice-Langfassung → -002; SCI-0017-EN → -003). Auffällig: GitHub OTA-SCI-0031-2024-DE.md hat „×“ als „—“ verstümmelt (z. B. Zeile 170 „~1,6—“). Restbestand SCI laut Liste noch u. a. SCI-0026-2048 (2×), 0018-60000BCE, 0015, 0014, 0010, 0009, 0004, 0008, 0012, 0007 (.docx); danach FND/TEC und weitere Serienordner. Hinweise: search_files liefert ohne Titelfilter nur 5 Treffer pro Seite; mit parentId = '<Ordner>' und \"title != '…'\"-Ausschlüssen der onlyInDrive-Titel kommt die ganze Restliste in einem Aufruf. download_file_content: .docx haben kein zentrales Verzeichnis – word/document.xml über den lokalen Header lesen (zlib raw deflate). Vergleich .md per Zeilenabdeckung inkl. Historie, .docx per 6-Wort-Schindeln. _Kann weg enthält rund 730 Einträge. | Stand 2026-11-23 (Ökosystem-Kreislauf, Thomas: „ab nach kann weg und weiter“): 24 Dateien aus onlyInDrive entschieden und nach „_Kann weg“ verschoben (übernommen: KOM-0002, INDEX-RKF, SCI-0041 + Zenodo-Analyse, BIO-0007, BIO-0027, FND-0027 v1.0.1, Mars-Rohrecherchen; als Variante vermerkt: SCI-0017-EN, SCI-0093, SCI-0008/BIO-0004 Bellmann, BIO-0006/0010/0011/0015, SCI-0048, SCI-0038-EN, CUL-0013-EN, HIS-0006/0007). Verbleibende onlyInDrive-Einträge sind neue Kanondokumente ohne GitHub-Gegenstück und warten auf Thomas. | Stand 2026-11-23 abends (Ökosystem-Kreislauf): SCI-0084/0085 Magnetokalorik ([R], kein Kanon) als OTA-SCI-0121/0122 übernommen und nach „_Kann weg“ verschoben (EXT-ECO-OTA-20261123-001). | Stand 2026-11-24: 25 geprüft (SCI-Restliste vollständig, FND bis auf „LIES MICH – Liv Dawn heißt jetzt Liv Mhira“ und FND-0031-NACHTRAG): 22 doppelt, 3 nur in Drive (FND-0019 v1.1 docx+pdf → EXT-ECO-OTA-20261124-001; FND-0010-CORRECTIONS im Zweifel). Verschieben der .docx nach „_Kann weg“ schlug heute mit „caller does not have permission to move this file“ fehl (nur die .md ging) – 21 Dateien in altbestand.pendingMove, nächster Lauf versucht es erneut. Danach weiter mit HIS, ORG, LIT und „files (alt, KUE-Kopien Juni 2026)“. | Stand 2026-11-25: 25 geprüft (FND-Rest, TEC zu zwei Dritteln): 17 doppelt, 5 nur in Drive (FND-0031-NACHTRAG → EXT-ECO-OTA-20261125-001, TEC-0026 BTI → -002, TEC-0027-2089 Baumeister-Kammern → -003, TEC-0002-Framework ohne Request, LIES MICH bleibt), 3 im Zweifel (TEC-0025-2091 v2.1 2×, TEC-0023-2089 v1.1). WICHTIG: Seit heute meldet Drive für fast alle Altbestand-Dateien (auch .md) canMoveItemWithinDrive = false und canEdit = false – nur vom Connector angelegte/zuletzt berührte Dateien lassen sich noch verschieben. Daher nur 1 Datei (FND-0017-NACHTRAG) verschoben; 16 weitere doppelte stehen zusätzlich in pendingMove (jetzt 39). Thomas muss sie selbst nach „_Kann weg“ ziehen oder dem Connector wieder vollen Drive-Zugriff geben. Weiter mit TEC-Rest (0019-2091, 0019-2095, 0018, 0016, 0004, 0015-2082, 0003, 0001-2196 3×), dann „files (alt, KUE-Kopien Juni 2026)“. Neu: Docs per create_file mit Dateireferenz (base64Content = sha256:<hex>:<Pfad>) statt textContent – spart den Inhalt im Aufruf. | Stand 2026-11-26: 25 geprüft – TEC-Ordner fertig (10: 9 doppelt, OTA-TEC-0001-2196 (2).docx v1.1 nur in Drive → EXT-ECO-OTA-20261126-001), LIES-MICH-Kopie in CUL (hinweis), und neu entdeckt: „OTA (alt)/_GITHUB/_sync-history“ (alte Sync-Stände von GitHub-Dateien in Zeitstempel-Unterordnern, bisher nie geprüft) – 14 davon geprüft, alle doppelt (ältere oder gleiche Versionen). Alle übrigen Serienordner (SCI, FND, BIO, HIS, ORG, LIT, ART, ARC, CUL, KARTE, KOM, RED) und „files (alt, KUE-Kopien Juni 2026)“ enthalten nur noch geprüfte Dateien (onlyInDrive/imZweifel/pendingMove). Verschieben weiterhin unmöglich (canMoveItemWithinDrive = false für Altbestand); 23 neue doppelte in pendingMove (jetzt 62). Nächster Lauf: _sync-history weiter (search_files mit '1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1' in ancestors und title-Ausschlüssen; Version im BRIEF-Snippet mit GitHub vergleichen). Hinweis: title != filtert Titel mit Unterstrich nicht zuverlässig. | Stand 2026-11-27: 25 in _sync-history geprüft: 23 doppelt (ältere oder gleiche Sync-Stände; Abgleich jetzt per download_file_content – landet als Datei, nicht im Kontext – und Zeilenabdeckung), 2 nur in Drive (kue-sci-0195 Arbeitsfassungen 0.1/0.2, Gold-Essay → EXT-ECO-KUE-20261127-001). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 85. Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen (bereits geprüfte Titel aus checked mit folder _sync-history). | Stand 2026-11-28: 25 in _sync-history geprüft (u. a. kue-phi-0003 v1.0–1.4 6×, OTA-META-0005/0007–0010, HIS-0010 2×, ORG-0001/0002, TEC-0023/0024/0090, SCI-0044/0095/0098–0101/0106): alle 25 doppelt, Text jeweils vollständig in einer GitHub-Version (Zeilenabdeckung 100 %). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 110. Achtung: Die erste Ergebnisseite (5 Treffer) muss mitgezählt werden – nextPageToken liefert danach bis zu 100 auf einmal (Ausgabe landet als Datei). Nächster Lauf: _sync-history weiter mit Titel-Ausschlüssen; Rest u. a. META-0005 (3 weitere), TEC-0084 (3), TEC-0087 (3), TEC-0086/0034 (je 2), viele SCI/TEC/RED/BIO, dazu .zip-Prüfpakete (PR56–PR130). | Stand 2026-11-30: 25 in _sync-history geprüft (kue-phi-erhellter-blick v0.1–0.7 7×, kue-phi-verantwortung-erkennens v0.1–0.9.3 12×, HIS-0011 v0.1, TEC-0016 v1.0, SCI-0023/0019/0010 v1.0, FND-0013 v1.0): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false, auch für pendingMove erneut geprüft); pendingMove jetzt 135. Teil A: Erstaufbau abgeschlossen (562 Dokumente gespiegelt). Nächster Lauf: _sync-history weiter (Rest u. a. SCI-0032/0030/0034/0035/0048-NACHTRAG, INDEX-RKF, FND-0012/0013B, CUL-0013, TEC-0029, SCI-0030-2090, .zip PR128–PR130 und weitere Seiten). | Stand 2026-12-01: 25 in _sync-history geprüft: 20 doppelt (u. a. SCI-0030/0032/0034/0035, FND-0012/0013B, INDEX-RKF, CUL-0013, TEC-0029/0022/0082/0093, META-0005 3×; Zeilenabdeckung 100 %), 5 .zip-Prüfpakete PR128–PR130 bleiben liegen – laut overtime-archive.org/docs/artifact-retention.md ist Drive das gewollte Langzeitarchiv für solche ZIP-Snapshots (künftig alle .zip in _sync-history so behandeln, nicht nach „_Kann weg“). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 155. Teil A: 17 ersetzt, 5 neu. Nächster Lauf: _sync-history Seite 2 weiter (ab OTA-TEC-0082 1bIl7c…, META-0005 sind erledigt). „_Kann weg“ enthält jetzt rund 855 Dateien. | Stand 2026-12-02: 25 in _sync-history Seite 2 geprüft (TEC-0082 v1.5/v1.6, TEC-0084 v1.0/v1.1, TEC-0085, TEC-0086 2×, TEC-0034 2×, TEC-0087/0095/0037/0030-2091/0027-2091, TEC-0025-2050 2×, SCI-0086/0020/0084, BIO-0001/0007/0008, LSC-0002, HIS-0004-2085, RED-0022-MULTI): alle 25 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version). Achtung: Klone sind flach – vor dem Vergleich git fetch --unshallow, sonst fehlen alte Versionen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 180. Teil A: 18 ersetzt, 6 neu. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0087 (1Q6m87lChOIACw55w0aGG1Rtiuv4-1rWC). „_Kann weg“ enthält jetzt rund 873 Dateien. | Stand 2026-12-02 (Drive-Regel „_Kann weg“): 44 entschiedene und in overtime-archive.org/master gemergte Drive-Fassungen von onlyInDrive nach checked umgetragen; 4 nach „_Kann weg“ verschoben (BIO-0032-2091→BIO-0011, SCI-2608-01→SCI-0123, FND-2608-01→FND-0033, FND-0031-NACHTRAG→FND-0039), 40 nicht verschiebbar (canMoveItemWithinDrive = false) → pendingMove jetzt 220. 12 am 23.11. entschiedene Dateien (BIO-0004/0006/0007/0010/0011/0015/0027, CUL-0013, HIS-0006/0007) liegen bereits in „_Kann weg“, Eintrag unverändert. Nicht angefasst: HIS-/TEC-2608-01 (beschädigt), SCI-0045 v1.1 (2 Dateien, Kanonfrage). | Stand 2026-12-03: 25 in _sync-history Seite 3 geprüft (TEC-0083/0036/0087 2×/0082/0025-2091/0004/0031/0023/0084/0019-2095, SCI-0029/0043, RED-0003/0016/0017/0018/0019/0023, ORG-0003/0004, BIO-0015, NAR-0002): 23 doppelt (Zeilenabdeckung 100 % in je einer GitHub-Version), 2 .zip-Prüfpakete PR72 bleiben liegen. Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 243. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 79 geänderte + 44 neue Dateien (große Änderungswelle in OTA seit 02.12.). Hinweis: create_file meldet gelegentlich „Resource has been exhausted“ – erst neu anlegen, danach den Vorgänger verschieben (am 03.12. wurde SCI-0032 vorab verschoben und dann nachgelegt). Nächster Lauf: _sync-history Seite 3 weiter ab OTA-SCI-0026-2026 (1rYGsUVCn02bWsWjwjJXPq8BJI0mnh50c). „_Kann weg“ enthält jetzt rund 933 Dateien. | Stand 2026-12-04: 25 in _sync-history geprüft (Ordner 35456048418: SCI-0025/0026/0009, FND-0009/0010; ältere Läufe: TEC-0125, META-0002, ORG-0007, SCI-0089/0088/0015 2×/0016/0086/0087/0024/0014/0013/0021/0083, TEC-0085/0018, FND-0006/0005, KARTE-0002): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version, Stichproben per Inhaltsauszug bestätigt). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 268. Teil A: 60 ersetzt (Tageslimit), 0 neu; Rückstand 26 geänderte + 52 neue Dateien. Neu: create_file mit base64Content-Dateiverweis (sha256:<hash>:<Pfad>) statt textContent – spart Kontext, funktioniert. Hinweis Teil B: Struktur ist _sync-history (1Qs2K2mqdizv-9p2GDCBNQqBAHgfFREr1)/overtime-archive (1GVj-mUs0qnPXCmwUP1QCzaT1hFDO3ohM)/<Lauf-ID>/; Abfrage \"'1GVj…' in ancestors and title contains '.md' and modifiedTime < '2026-09-19T16:45:00Z'\" liefert ab Seite 2 100 Treffer pro Seite – Restliste laut dieser Abfrage noch rund 75 ungeprüfte .md (u. a. TEC-0122/0082 2×/0092–0097/0019 2×/0029/0021/0028/0038/0090/0100–0105, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×) plus weitere Seiten. Größenabgleich: git rev-list --all --objects, Blob gleichen Namens mit gleicher Byte-Größe. | Stand 2026-12-07: 25 in _sync-history Seite 2 geprüft (TEC-0122, TEC-0082 2×, LSC-0003 2×, SCI-0048 2×/0047 2×/0045 2×/0080 2×, TEC-0093 2×/0092 2×/0088/0085 2×/0090 2×/0019-2091 2×/0029-2048): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben TEC-0122 und SCI-0045 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 293. Teil A: 39 ersetzt, 21 neu (Tageslimit 60); Rückstand 43 neue Dateien (KUE-SCI-0238–0254, OTA-BIO/CUL/FND/HIS/LIT/SCI-0123/TEC-0026/0127). Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0021-2025 (1KPchgIfRJBM4VgORw_1Tm-JK92KA7n9k). „_Kann weg“ enthält jetzt rund 1.030 Dateien. | Stand 2026-12-08: 25 in _sync-history Seite 2 geprüft (TEC-0021 2×, 0029-2048, 0038, 0105, 0100, 0104, 0096, 0097, 0094, 0028-2048 2×, 0092 2×, 0091 2×, 0088 2×, 0090 2×, 0093 2×, 0089 2×, 0082): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 318. Teil A: 11 ersetzt, 49 neu (Tageslimit 60); Rückstand 4 neue Dateien (OTA-LIT-0011, SCI-0123, TEC-0026-2091, TEC-0127). Hinweis: Dateiverweise in create_file gehen nur aus dem Arbeitsverzeichnis (/home/claude), nicht aus /root – Dateien vorher dorthin kopieren. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-TEC-0085 (1V-dJyZROSmf9pMyCZFDs7Frgj8kgKDZC). „_Kann weg“ enthält jetzt rund 1.040 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-09: 25 in _sync-history Seite 2 geprüft (TEC-0085 2×, 0029-2048 2×, 0019-2091 2×, 0082 2×, 0021-2025 2×, 0093, 0081, 0027-2091, 0028-2025, BIO-0006/0008/0010, SCI-0010/0017/0019/0042/0043/0048-2031, OBS-0004, KARTE-0001): alle 25 doppelt (alle heruntergeladen, git hash-object identisch mit je einer GitHub-Blob-Version). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 343. Teil A: 36 ersetzt, 17 neu – Rückstand 0, Spiegel vollständig. Nächster Lauf: _sync-history Seite 2 weiter ab OTA-SCI-0038-2026-EN (122AYTtpX-Mt_6ehifd6gglokCR89dtaW), danach SCI-0036, RED-0021-2040, ORG-0007-2031, ORG-0006 und weitere Seiten. „_Kann weg“ enthält jetzt rund 1.076 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-10: 25 in _sync-history geprüft (SCI-0038-EN, SCI-0036, RED-0021-2040, ORG-0007/0006, NAR-0004, OBS-0005, MON-0002, HIS-0006/0007/0008-MULTI/0003, KARTE-0003, FND-0024/0030/0018/0015/0016/0013A, BIO-0022, TEC-0082 3×, TEC-0093, SCI-0045): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0021, TEC-0093, ORG-0006 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 368. Teil A: 11 ersetzt, 11 neu. Neu: Restliste per \"'16z8ClaKdv-zTEdUV4c8YjDC06_At8WjQ' in ancestors and mimeType != folder\" (7 Seiten à 100, Ausgabe als Datei) vollständig gezählt – 94 ungeprüft, darunter ein bisher nicht erwähnter KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (Stand 27.10.). Größenvorabgleich: git rev-list --all --objects | git cat-file --batch-check. Nächster Lauf: _sync-history-Rest (TEC-0082 2×, SCI-0047/0048-2031/LSC-0003 aus 1wJthf…, SCI-0080, FND-0014 …), danach KUE-Ordner. „_Kann weg“ enthält jetzt rund 1.087 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11: 25 in _sync-history geprüft (FND-0014-2026, FND-0013-2026, FND-0013-2026, CUL-0013-2147-EN, RED-0015-2156-EN, TEC-0034-2026, TEC-0037-2026, TEC-0036-2026, FND-0024-2026, TEC-0015-2082, TEC-0003-2087, SCI-0042-2026, OBS-0007-1700BCE, OBS-0006-2026, META-0001-2026, NAR-0001-2087, HIS-0009-1200BCE, HIS-0008-3500BCE, FND-0018-4000BCE, SCI-0004-2087, SCI-0037-2026, FND-0030-2026, CUL-0019-2026, BIO-0010-2025, SCI-0047-2026): alle 25 doppelt (Dateigröße byte-gleich mit je einer GitHub-Blob-Version; Stichproben RED-0015-EN, FND-0013, SCI-0004 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 393. Teil A: 7 ersetzt, 4 neu (Prüfberichte). Restliste neu gezählt: 69 ungeprüft – _sync-history-Rest (SCI-0048-2031, LSC-0003, SCI-0080, FND-0014 2 059 B; alle größengleich mit GitHub-Blobs) und 5 .zip PR53–PR57 (bleiben liegen, Langzeitarchiv), danach KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH (41 kue-sci-*.md), KUE-MTH/PHI/OBS/HIS (~20), KUE-SCI-QUANTUM-GRAVITY. Für KUE-Dateien Blobs aus kueper.com (git rev-list --all --objects) heranziehen. „_Kann weg“ enthält jetzt rund 1.094 Dateien (fortgeschrieben, nicht neu gezählt). | Stand 2026-12-11 (EXT-KRES-ECO-20261210-002, Ökosystem-Kreislauf): 37 entschiedene Einträge von onlyInDrive nach checked umgetragen (35 zu erledigten Requests: 22 KUE-Foundation-Texte inkl. Kopien → KUE-SCI-0237–0245/KUE-HIS-0006/-0007, KUE-SCI-0183 v1.0/v1.1 → KUE-SCI-0216, TEC-Instanz- und Dossier-Schema, RED-0017/-0018, FND-0022/-0025/-0026, SCI-0045 ×2; dazu OTA-KARTE-0001/-0003 als doppelt, GitHub-Fassungen seit 31.10. ohne Mojibake), Request-Pfade auf done/ gesetzt, alle 37 in pendingMove. 14 Doppeleinträge (schon in checked) aus onlyInDrive entfernt, Zusatzangaben nach checked übernommen. onlyInDrive enthält jetzt nur noch 12 unentschiedene Dateien. Umgang mit pendingMove (430) liegt Thomas zur Entscheidung vor. | Stand 2026-12-18: Teil A: 20 ersetzt, 21 neu (Rückstand 0; die 20 Vorgänger heißen jetzt „[ersetzt 2026-12-18] <Titel>“ in „_Kann weg“, Titel der alten Fassung aus der neuen Zuordnung übernommen). Teil B: 25 in KUE-Ordner 1-AEQxLWj0zAkTasasrXjxl88LBn9SFZH geprüft (kue-sci-0012/0169/0170/0171/0176/0177/0179/0180/0183/0185–0200): alle 25 doppelt (Name + Byte-Größe gleich mit GitHub-Blob aus kueper.com-Historie, Stichprobe 0198 per git hash-object identisch). Verschieben weiter unmöglich (canMoveItemWithinDrive = false); pendingMove jetzt 455. Restliste noch rund 44 (u. a. KUE-Ordner-Rest kue-sci-0001/0004/0013/0059/0064/0100/0167/0168/0172–0175/0178/0181/0182/0184 sowie KUE-MTH/PHI/OBS/HIS, KUE-SCI-QUANTUM-GRAVITY, 5 .zip PR53–PR57 bleiben liegen, 4 _sync-history-Reste). „_Kann weg“ enthält jetzt rund 1.114 Dateien (fortgeschrieben, nicht neu gezählt). Hinweis: add_repo war in diesem Lauf nicht verfügbar; Repos per git clone über HTTPS geholt.",
     "pendingMove": [
       {
         "fileId": "1m6d9G4n4Hq4LmclUNoE2WuDAJKXoNxdG",
@@ -13146,6 +13426,131 @@
         "fileId": "1l7LcondS21o9OOwyqJc3Kz9T5Xx72mIP",
         "newTitle": "[variante 2026-12-11] OTA-SCI-0045-2026-DE-v1_1.docx",
         "grund": "nicht verschoben: Drive verweigert das Verschieben seit 24.11.2026 (canMoveItemWithinDrive = false); Umgang mit pendingMove wartet auf Thomas (EXT-KRES-ECO-20261210-002)"
+      },
+      {
+        "fileId": "1gaIex6F4dOXzTOiyA440zekiXleiCeAG",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0176-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1iAEJeYJ7PDEgTErnZ9C3nguZ59J1O65c",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0200-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1ETI3JQIkJlAYrYJ5R_9inLydcWWcRlDE",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0186-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1DqnaXdDyqGfE3fDtuvYbDTqBrZFRkslV",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0171-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1Fh89HEk5LmuLHnM-gjbds3zrhD-iHeHd",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0180-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1odqRIq1MMz5O0HOnyeg03NRcaXc2KwQE",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0199-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1YJm22v3r0L8vyTQMwTthyX4fHDCCyfrD",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0191-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1zYYnv395t-S0N2Ctrl3fmQF7KkaMv9ay",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0198-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1voCEGPLoobjujuLedvDHj95ziHK1K1k3",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0197-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1lIK-g4O28ecRKfkFh69nWFdirifuxwYW",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0187-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "15g8IlK7MdCk3GrH1DjzXOxEUWCW5AmxT",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0195-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1qaw8YMGZRjQ-HdzY5I0ixFwEDJtGUMin",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0188-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1OqwULFICvvlXwDNPnlRn1lUZhw5mQEZp",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0194-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1xnOVdpixxap-dXLtMjKHvhKjRpLdHaIh",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0192-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1pzewiKqAdfaxZ7xbD3KZHgKMWX3Sug8X",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0185-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1nvUfbhG6eY2078E8NwebAVFGwMlqSoEE",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0193-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1Z2-EkxAlpQ6T2fKY8T2WRK-lhwc3agCF",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0189-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1sHoyZxsEej8P3QYoGxPPa3d9Ax8yaSPt",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0190-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1R7EJaqF6C6S-FzumsgxJMmdl_k1Om8ft",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0196-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1Tk9qh2-SGPZOJFgeCvfHh1K27fmi2TcU",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0183-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1fTATgI9AYWqSjqgdnHTx0r5riEGTWhwP",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0169-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1jRZXE9GBTGIx8-DmleHMDaSms6OzkwvF",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0170-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1Xnoym_bdl_DEW9iWUK2nmfL1kjoVTwpn",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0177-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1V_wfBIKWlwZkw4mgapi9AyHLSis3f2Do",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0012-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
+      },
+      {
+        "fileId": "1pvTPaZGwna-Bwfc_RjhR4O2Sy5QvTCgX",
+        "newTitle": "[doppelt 2026-12-18] kue-sci-0179-2026-de.md",
+        "grund": "nicht verschoben: canMoveItemWithinDrive = false (Altbestand); Umgang mit pendingMove wartet auf Thomas"
       }
     ]
   },
