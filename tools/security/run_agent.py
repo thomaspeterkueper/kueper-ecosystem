@@ -67,6 +67,7 @@ PROTECTED_PREFIXES = (
     "tools/security/", ".mcp.json", ".gitmodules", ".gitattributes", ".npmrc",
 )
 CRED_URL = re.compile(r"^(https?://)[^/@\s]+@")
+CRED_ANYWHERE = re.compile(r"(?i)://[^/\s@]+@|extraheader|authorization")
 EXIT_PROTECTED_PATH = 3
 EXIT_ISOLATION_FAILED = 4  # could not isolate or restore git state
 EXIT_GIT_CHECK_FAILED = 5  # git could not tell us whether protected paths changed
@@ -151,18 +152,22 @@ class GitIsolation:
 
     def __enter__(self) -> "GitIsolation":
         git_dir = self.cwd / ".git"
-        if not git_dir.exists():
-            return self
-        url = _git(self.cwd, "remote", "get-url", "origin")
-        if url and CRED_URL.match(url):
-            self.original_url = url
-            _git(self.cwd, "remote", "set-url", "origin", CRED_URL.sub(r"\1", url))
+        if not git_dir.is_dir() or git_dir.is_symlink():
+            raise GuardError(".git is missing or not a plain directory; refusing to run an agent here")
+        url = _git_checked(self.cwd, "remote", "get-url", "origin")
+        if CRED_URL.match(url):
+            _git_checked(self.cwd, "remote", "set-url", "origin", CRED_URL.sub(r"\1", url))
+            self.original_url = url  # only after the strip succeeded; nothing to restore otherwise
         listing = _git(self.cwd, "config", "--local", "--get-regexp", r"^http\..*extraheader$") or ""
         for line in listing.splitlines():
             key, _, value = line.partition(" ")
             self.extraheaders.append((key, value))
         for key, _ in self.extraheaders:
-            _git(self.cwd, "config", "--local", "--unset-all", key)
+            _git_checked(self.cwd, "config", "--local", "--unset-all", key)
+        # verify: nothing credential-like may remain anywhere in the local config
+        leftovers = CRED_ANYWHERE.findall((git_dir / "config").read_text(errors="replace"))
+        if leftovers:
+            raise GuardError("credential-like entries remain in .git/config after stripping; refusing to run")
         self.stash = Path(tempfile.mkdtemp(prefix="kueper-gitstash-"))
         os.chmod(self.stash, 0o700)
         shutil.move(str(git_dir), str(self.stash / ".git"))
@@ -233,6 +238,8 @@ def _raise_exit(signum, _frame):  # turn termination into an exception so `final
 def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tools", required=True, choices=("local", "web"))
+    ap.add_argument("--allow-no-git", action="store_true",
+                    help="tests/local use only: run in a directory without .git (no credential or protected-path checks). Workers never pass this.")
     ap.add_argument("prompt", nargs="*")
     args = ap.parse_args(argv)
     prompt = " ".join(args.prompt) if args.prompt else sys.stdin.read()
@@ -249,7 +256,14 @@ def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
     env = agent_env()
     env["HOME"] = str(private / "home")
     env["TMPDIR"] = str(private / "tmp")
-    is_repo = (cwd / ".git").exists()
+    is_repo = (cwd / ".git").exists() or (cwd / ".git").is_symlink()
+    if not is_repo and not args.allow_no_git:
+        print("run_agent: no .git in the working directory; refusing to run (use --allow-no-git only for git-free test runs)",
+              file=sys.stderr)
+        shutil.rmtree(private, ignore_errors=True)
+        for s_, h in old_handlers.items():
+            signal.signal(s_, h)
+        return EXIT_ISOLATION_FAILED
     rc: int | BaseException = 1
     pending: BaseException | None = None
     try:
@@ -259,7 +273,8 @@ def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
                 raise GuardError("protected paths already modified before the run: " + ", ".join(before))
         isolation = GitIsolation(cwd)
         try:
-            isolation.__enter__()
+            if is_repo:
+                isolation.__enter__()
             cp = runner(build_command(args.tools, binary), input=prompt, cwd=str(cwd), env=env, text=True)
             rc = cp.returncode
         except BaseException as e:  # incl. SystemExit from SIGTERM/SIGINT: cleanup below must still run
@@ -293,6 +308,9 @@ def main(argv: list[str] | None = None, runner=subprocess.run) -> int:
         shutil.rmtree(private, ignore_errors=True)
         for s_, h in old_handlers.items():
             signal.signal(s_, h)
+    if isinstance(pending, GuardError):
+        print(f"run_agent: aborted before the agent started: {pending}", file=sys.stderr)
+        return pending.exit_code
     if pending is not None:
         raise pending
     return rc  # type: ignore[return-value]

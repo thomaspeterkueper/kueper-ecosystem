@@ -31,7 +31,8 @@ Nachprüfen: `npm view @anthropic-ai/claude-code@2.1.345 dist.integrity dist-tag
 * **Git-Prüffehler brechen ab:** `git status` wird vor dem Lauf geprüft (Fehler → Agent startet nicht, Exit 5; bereits veränderte geschützte Pfade → Exit 4) und nach dem Lauf (Fehler → Exit 5, nie "sauber" angenommen). Nach dem Zurücksetzen wird erneut geprüft; bleibt etwas übrig → Exit 4. Rename-/Copy-Einträge im Status werden ausgewertet.
 * **Kontrolle immer:** Wiederherstellung und Schutzpfadprüfung laufen bei Normalende, Agentenfehler, Exception und SIGTERM/SIGINT; während der Aufräumphase sind die Signale ignoriert. Danach wird eine ggf. abgefangene Exception erneut ausgelöst (außer bei Schutzpfadverstoß: Exit 3).
 * **Fehlgeschlagene Wiederherstellung erkannt:** `.git`-Rückverschieben, `origin`-URL und `extraheader` werden nach der Wiederherstellung verifiziert; Fehler → Exit 4 mit Meldung, Stash bleibt zur Wiederherstellung erhalten.
-* Negativtests (`FailClosedTests`): Status-Fehler vor/nach Lauf (git-Shim), vorab veränderter Schutzpfad, SIGTERM mitten im Lauf, Exception im Runner (mit/ohne Schutzpfadänderung), fehlgeschlagenes Zurückverschieben, wirkungsloses Zurücksetzen. Gesamt jetzt 66 Tests.
+* Negativtests (`FailClosedTests`): Status-Fehler vor/nach Lauf (git-Shim), vorab veränderter Schutzpfad, SIGTERM mitten im Lauf, Exception im Runner (mit/ohne Schutzpfadänderung), fehlgeschlagenes Zurückverschieben, wirkungsloses Zurücksetzen. Gesamt jetzt 72 Tests.
+* **Zweite Nachbesserung (Review von 2d0a69d):** Ohne `.git` im Arbeitsverzeichnis (oder wenn `.git` Datei/Symlink ist) verweigert der Wrapper den Lauf (Exit 4, Agent startet nicht); Worker über `guarded_agent.py` können das nicht umgehen. Git-freie Testläufe nur mit dem ausdrücklichen CLI-Schalter `--allow-no-git` (kein Credential-/Schutzpfadschutz, nie von Workern gesetzt). Fehler beim Entfernen der Zugangsdaten (origin-URL, `extraheader`) brechen vor dem Agentenstart ab (Exit 5); danach wird `.git/config` auf verbliebene Credential-Muster geprüft (weitere Remotes mit Credentials, `insteadOf`-Regeln, `AUTHORIZATION`) und bei Fund abgebrochen (Exit 4). 6 neue Negativtests, gesamt 72.
 * Exit-Codes: 3 Schutzpfad geändert (zurückgesetzt), 4 Isolation/Wiederherstellung fehlgeschlagen, 5 Git-Prüfung nicht möglich, 127 Binary fehlt.
 
 ## Workflows
@@ -48,7 +49,7 @@ Nachprüfen: `npm view @anthropic-ai/claude-code@2.1.345 dist.integrity dist-tag
 5. Actions sind weiterhin nicht SHA-gepinnt (siehe Hauptbericht).
 6. Ein echter End-to-End-Lauf mit dem realen Binary und einem Modell wurde **nicht** durchgeführt (würde Modell-Zugangsdaten erfordern). Geprüft wurden Schalter-Verfügbarkeit (`--help`, Version) und das Wrapper-Verhalten mit Stub.
 
-## Testlauf (lokal, ohne Secrets, 66 Tests)
+## Testlauf (lokal, ohne Secrets, 72 Tests)
 
 ```
 python3 -m unittest tools.security.test_run_agent tools.security.test_no_permission_bypass tools.worker.test_guarded_agent \

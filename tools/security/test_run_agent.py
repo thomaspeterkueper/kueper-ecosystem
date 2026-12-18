@@ -227,6 +227,71 @@ class FailClosedTests(unittest.TestCase):
             ra._git = orig
 
 
+class NoGitAndCredentialStripTests(unittest.TestCase):
+    def test_no_git_refuses_by_default_and_agent_never_starts(self):
+        with tempfile.TemporaryDirectory() as d:
+            b = Path(d) / "bin"; b.mkdir(); out = Path(d) / "o"
+            (b / "claude").write_text(STUB.replace("@OUT@", str(out)).replace("@BIN@", str(b))); (b / "claude").chmod(0o755)
+            cwd = Path(d) / "work"; cwd.mkdir()
+            env = {**os.environ, "PATH": f"{b}:{os.environ['PATH']}"}
+            cp = subprocess.run([sys.executable, str(Path(ra.__file__)), "--tools", "local", "hello"], cwd=str(cwd), env=env,
+                                text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL)
+            self.assertEqual(cp.returncode, ra.EXIT_ISOLATION_FAILED, cp.stderr)
+            self.assertFalse(out.exists())
+            self.assertIn("refusing", cp.stderr)
+
+    def test_worker_path_without_git_is_refused(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "worker"))
+        import guarded_agent
+        with tempfile.TemporaryDirectory() as d:
+            b = Path(d) / "bin"; b.mkdir(); out = Path(d) / "o"
+            (b / "claude").write_text(STUB.replace("@OUT@", str(out)).replace("@BIN@", str(b))); (b / "claude").chmod(0o755)
+            cwd = Path(d) / "work"; cwd.mkdir()
+            env = {**os.environ, "PATH": f"{b}:{os.environ['PATH']}"}
+            cp = guarded_agent.run_agent("x", cwd, env)
+            self.assertEqual(cp.returncode, ra.EXIT_ISOLATION_FAILED)
+            self.assertFalse(out.exists())
+
+    def test_git_dir_that_is_a_file_is_refused(self):
+        r = Repo()
+        import shutil
+        shutil.rmtree(r.root / ".git"); (r.root / ".git").write_text("gitdir: /elsewhere\n")
+        cp = r.run("touch-normal")
+        self.assertIn(cp.returncode, (ra.EXIT_ISOLATION_FAILED, ra.EXIT_GIT_CHECK_FAILED), cp.stderr)
+        self.assertFalse(r.out.exists())
+
+    def test_failure_to_strip_origin_credentials_aborts_before_agent(self):
+        r = Repo()
+        real = subprocess.run(["which", "git"], text=True, stdout=subprocess.PIPE).stdout.strip()
+        shim = r.bin / "git"
+        shim.write_text(f'#!/bin/sh\nif [ "$1" = "remote" ] && [ "$2" = "set-url" ]; then exit 1; fi\nexec {real} "$@"\n'); shim.chmod(0o755)
+        cp = r.run("touch-normal")
+        self.assertEqual(cp.returncode, ra.EXIT_GIT_CHECK_FAILED, cp.stderr)
+        self.assertFalse(r.out.exists(), "agent must not start with credentials still present")
+        self.assertIn("SECRETTOKEN", r.config())
+
+    def test_failure_to_unset_extraheader_aborts_before_agent(self):
+        r = Repo()
+        real = subprocess.run(["which", "git"], text=True, stdout=subprocess.PIPE).stdout.strip()
+        shim = r.bin / "git"
+        shim.write_text(f'#!/bin/sh\nfor a in "$@"; do [ "$a" = "--unset-all" ] && exit 1; done\nexec {real} "$@"\n'); shim.chmod(0o755)
+        cp = r.run("touch-normal")
+        self.assertEqual(cp.returncode, ra.EXIT_GIT_CHECK_FAILED, cp.stderr)
+        self.assertFalse(r.out.exists())
+        self.assertIn("SECRETTOKEN", r.config())
+        self.assertIn("SECRETHEADER", r.config())
+
+    def test_credentials_on_another_remote_or_rewrite_rule_abort(self):
+        for extra in (["remote", "add", "backup", "https://user:LEAK@example.com/x.git"],
+                      ["config", "url.https://tok:LEAK2@github.com/.insteadOf", "https://github.com/"]):
+            r = Repo(url="https://github.com/o/r.git")
+            subprocess.run(["git", "-C", str(r.root), *extra], check=True)
+            cp = r.run("touch-normal")
+            self.assertEqual(cp.returncode, ra.EXIT_ISOLATION_FAILED, cp.stderr)
+            self.assertFalse(r.out.exists())
+            self.assertTrue((r.root / ".git").is_dir())
+
+
 class DryRunTests(unittest.TestCase):
     def test_model_process_sees_no_secrets_no_git_no_caller_home(self):
         r = Repo()
@@ -295,7 +360,7 @@ class DryRunTests(unittest.TestCase):
             b = Path(d) / "bin"; b.mkdir()
             (b / "claude").write_text(STUB.replace("@OUT@", str(Path(d) / "o")).replace("@BIN@", str(b))); (b / "claude").chmod(0o755)
             env = {**os.environ, "PATH": f"{b}:{os.environ['PATH']}"}
-            cp = subprocess.run([sys.executable, str(Path(ra.__file__)), "--tools", "web", "hello"], cwd=d, env=env,
+            cp = subprocess.run([sys.executable, str(Path(ra.__file__)), "--tools", "web", "--allow-no-git", "hello"], cwd=d, env=env,
                                 text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL)
             self.assertEqual(cp.returncode, 0, cp.stderr)
 
