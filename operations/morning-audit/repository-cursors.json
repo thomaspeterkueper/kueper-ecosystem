@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "repositories": {},
+  "rule": "Advance only successfully verified scopes; preserve gaps and pagination."
+}
