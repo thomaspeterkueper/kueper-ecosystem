@@ -237,7 +237,7 @@ def execute(token:str,item:dict[str,Any],payload:dict[str,Any])->dict[str,Any]:
         run(["git","clone","--quiet","--branch",default,"--single-branch",auth_url(TARGET,token),str(root)])
         run(["git","checkout","-b",branch],cwd=root)
         run(["git","config","user.name","KUEPER Research Bot"],cwd=root);run(["git","config","user.email","research-bot@users.noreply.github.com"],cwd=root)
-        cmd=shlex.split(os.environ.get("KUEPER_RESEARCH_AGENT_CMD","claude -p --dangerously-skip-permissions"))
+        cmd=shlex.split(os.environ.get("KUEPER_RESEARCH_AGENT_CMD","false"))
         cp=run(cmd,cwd=root,check=False,stdin=research_prompt(item,source_context))
         if cp.returncode:raise RuntimeError((cp.stdout or "")[-4000:])
         meta=validate_result(root,item);(root/".research-result.json").unlink()
