@@ -1,6 +1,6 @@
 # Governance-Sweep — Bericht
 
-Erzeugt: 2026-12-19T11:53:43.987463+00:00
+Erzeugt: 2026-12-20T11:59:23.984451+00:00
 
 **1 Fund(e)** — 0 error, 0 warning, 1 info
 
