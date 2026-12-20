@@ -156,3 +156,15 @@ test('projection metadata marks the timeline as non-canonical and documents the 
   assert.match(caveats, /Kaiwu/)
   assert.match(caveats, /Suchzentrum/)
 })
+
+test('canon projection reflects the author decisions of 13.12. and 20.12.2026', () => {
+  assert.equal(byId('EVENT:NOXIA:scsa_gegruendet').time.start, '2041')
+  assert.equal(byId('EVENT:NOXIA:grosse_stille').time.end, '2087-02-24')
+  assert.equal(byId('EVENT:NOXIA:chi_feld').time.start, '2140')
+  assert.ok(byId('EVENT:NOXIA:lena_signal_2092').characters?.includes('Lena Sokolov'))
+  const stale = byId('EVENT:NOXIA:signal_empfangen')
+  assert.equal(stale.canonicality, 'deprecated')
+  for (const event of SEED_EVENTS.filter((e) => e.canonicality !== 'deprecated')) {
+    assert.ok(!(event.characters ?? []).some((name) => /^Lena Kowalski$/.test(name)), `${event.id}: Lena heißt Sokolov`)
+  }
+})

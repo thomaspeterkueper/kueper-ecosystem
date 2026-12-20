@@ -25,6 +25,8 @@ export type UniverseEvent = {
   relation_refs: string[];
 };
 
+import { CANON_EVENTS } from "./canon-events";
+
 export const UTOPIA_MARS_SCOPE = "Utopia/Mars";
 
 export const SEED_EVENTS: UniverseEvent[] = [
@@ -338,14 +340,14 @@ export const SEED_EVENTS: UniverseEvent[] = [
   },
   {
     id: "EVENT:NOXIA:signal_empfangen",
-    title: "Lena Kowalski empfängt das 432-FREQ-ECHO-Signal",
+    title: "[Überholt] Lena Kowalski empfängt das 432-FREQ-ECHO-Signal",
     summary:
-      "Während des Schüleraustauschprogramms empfängt Lena Kowalski — Tochter Marek Kowalskis — auf ihrem persönlichen Gerät eine nicht autorisierte Transmission unbekannten Ursprungs. Zusammen mit Rashid und Keiko Nakamura (Tochter Harukas und James') bildet sie die 'Triade', die die Ereignisse um AXIS und PROMETHEUS erstmals aus Kinderperspektive zusammensetzt.",
+      "Überholt (Autorenentscheidung 13.12.2026): Lena heißt Sokolov, das Signal fällt in den Januar 2092 (siehe EVENT:NOXIA:lena_signal_2092); die 432-FREQ-ECHO-Handlung wird nicht in den aktuellen Kanon übernommen. Ursprünglicher Text: Während des Schüleraustauschprogramms empfängt Lena Kowalski — Tochter Marek Kowalskis — auf ihrem persönlichen Gerät eine nicht autorisierte Transmission unbekannten Ursprungs. Zusammen mit Rashid und Keiko Nakamura (Tochter Harukas und James') bildet sie die 'Triade', die die Ereignisse um AXIS und PROMETHEUS erstmals aus Kinderperspektive zusammensetzt.",
     location: "Mars, Sektor B-12",
-    characters: ["Lena Kowalski", "Rashid", "Keiko Nakamura"],
+    characters: ["Lena Sokolov", "Rashid Al-Mansouri", "Keiko Nakamura"],
     time: { start: "2091-09-03", precision: "day", certainty: "exact", display: "3. September 2091" },
     universe_or_scope: "NOXIA",
-    canonicality: "canonical",
+    canonicality: "deprecated",
     epistemic_status: "fictional",
     source_refs: ["OTA-BIO-0011"],
     relation_refs: ["WORK:NOXIA:generation_mars"],
@@ -356,7 +358,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     summary:
       "Lena, Rashid und Keiko — die Kinder derer, die AXIS entdeckten, unter Verlust starben oder die Bewegung dagegen gründeten — beginnen, unabhängig von ihren Eltern die unterdrückte Geschichte der Mars-Kolonie zu rekonstruieren.",
     location: "Mars, Sektor B-12",
-    characters: ["Lena Kowalski", "Rashid", "Keiko Nakamura"],
+    characters: ["Lena Sokolov", "Rashid Al-Mansouri", "Keiko Nakamura"],
     time: { start: "2091", precision: "year", certainty: "exact", display: "2091" },
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
@@ -584,6 +586,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     source_refs: ["OTA-META-0004-2076-DE", "OTA-SOC-0001-2076-DE", "OTA-HIS-0004-2021-DE"],
     relation_refs: ["WORK:NOXIA:generation_mars"],
   },
+  ...CANON_EVENTS,
 ];
 
 export const PROJECTION_SOURCE = "local-seed-v0.2.0";
