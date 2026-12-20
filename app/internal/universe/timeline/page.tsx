@@ -20,7 +20,7 @@ import {
   zoomViewport,
   type TimelineViewport,
 } from "./timeline-math";
-import type { UniverseEvent } from "./seed-projection";
+import type { UniverseEvent, UniverseEventKind } from "./seed-projection";
 
 type ApiResponse = {
   generated_at: string;
@@ -50,6 +50,47 @@ const AXIS_HEIGHT = 46;
 
 function sortKey(e: UniverseEvent): number {
   return temporalToYear(e.time) ?? Number.MAX_SAFE_INTEGER;
+}
+
+
+const BAR_COLOR: Record<string, string> = {
+  epoch: "#4a6fa5",
+  book: "#a5658a",
+  life: "#cba25f",
+};
+const BAR_ROW = 24;
+const BAR_LANES: { kind: UniverseEventKind; label: string }[] = [
+  { kind: "epoch", label: "Epochen" },
+  { kind: "book", label: "Bücher (Zeitraum der Handlung)" },
+  { kind: "life", label: "Lebenszeiten" },
+];
+
+type Lane =
+  | { key: string; label: string; type: "bars"; items: UniverseEvent[] }
+  | { key: string; label: string; type: "points"; items: UniverseEvent[] };
+
+function endYear(e: UniverseEvent): number | null {
+  return e.time.end ? temporalToYear({ ...e.time, start: e.time.end }) : null;
+}
+
+/** Verteilt Streifen so auf Zeilen, dass sich keine zwei überlappen. */
+function packRows(items: UniverseEvent[], openEnd: number): Map<string, number> {
+  const rows: number[] = [];
+  const result = new Map<string, number>();
+  const sorted = [...items].sort((a, b) => sortKey(a) - sortKey(b));
+  for (const item of sorted) {
+    const start = temporalToYear(item.time) ?? 0;
+    const end = endYear(item) ?? openEnd;
+    let row = rows.findIndex((last) => last < start);
+    if (row === -1) {
+      row = rows.length;
+      rows.push(end);
+    } else {
+      rows[row] = end;
+    }
+    result.set(item.id, row);
+  }
+  return result;
 }
 
 function TimelineExplorer({ events, onSelect }: { events: UniverseEvent[]; onSelect: (event: UniverseEvent) => void }) {
@@ -82,6 +123,30 @@ function TimelineExplorer({ events, onSelect }: { events: UniverseEvent[]; onSel
     () => Array.from(new Set(events.map((event) => event.universe_or_scope))).sort(),
     [events]
   );
+  const lanes = useMemo<Lane[]>(() => {
+    const result: Lane[] = [];
+    for (const { kind, label } of BAR_LANES) {
+      const items = events.filter((event) => event.kind === kind);
+      if (items.length > 0) result.push({ key: kind, label, type: "bars", items });
+    }
+    for (const scope of scopes) {
+      const items = events.filter((event) => (event.kind ?? "event") === "event" && event.universe_or_scope === scope);
+      if (items.length > 0) result.push({ key: `scope:${scope}`, label: `Schlüsselstellen · ${scope}`, type: "points", items });
+    }
+    return result;
+  }, [events, scopes]);
+  const laneLayouts = useMemo(() => {
+    let top = AXIS_HEIGHT;
+    return lanes.map((lane) => {
+      const rows = lane.type === "bars" ? packRows(lane.items, bounds.max) : null;
+      const rowCount = rows ? Math.max(...Array.from(rows.values())) + 1 : 0;
+      const height = lane.type === "bars" ? 30 + rowCount * BAR_ROW : LANE_HEIGHT;
+      const layout = { lane, rows, top, height };
+      top += height;
+      return layout;
+    });
+  }, [lanes, bounds.max]);
+  const totalHeight = AXIS_HEIGHT + laneLayouts.reduce((sum, item) => sum + item.height, 0);
   const ticks = useMemo(() => buildTicks(viewport, Math.max(5, Math.floor(width / 150))), [viewport, width]);
   const span = viewport.max - viewport.min;
 
@@ -142,7 +207,7 @@ function TimelineExplorer({ events, onSelect }: { events: UniverseEvent[]; onSel
         style={styles.timelineShell}
         title="Ziehen zum Verschieben · Mausrad/Trackpad zum Zoomen"
       >
-        <div style={{ height: AXIS_HEIGHT + scopes.length * LANE_HEIGHT, minHeight: 220, position: "relative", userSelect: "none" }}>
+        <div style={{ height: totalHeight, minHeight: 220, position: "relative", userSelect: "none" }}>
           <div style={{ position: "absolute", left: 0, right: 0, top: AXIS_HEIGHT - 1, borderTop: "1px solid #2a3544" }} />
 
           {ticks.map((tick) => {
@@ -155,15 +220,57 @@ function TimelineExplorer({ events, onSelect }: { events: UniverseEvent[]; onSel
             );
           })}
 
-          {scopes.map((scope, laneIndex) => {
-            const laneEvents = events.filter((event) => event.universe_or_scope === scope);
-            const clusterInput: ClusterPoint[] = laneEvents.map((event) => ({ id: event.id, temporal: event.time, event }));
+          {laneLayouts.map(({ lane, rows, top, height }) => {
+            if (lane.type === "bars" && rows) {
+              return (
+                <div key={lane.key} style={{ position: "absolute", left: 0, right: 0, top, height, borderBottom: "1px solid #151d28" }}>
+                  <div style={styles.laneLabel}>{lane.label}</div>
+                  {lane.items.map((item) => {
+                    const startYear = temporalToYear(item.time);
+                    if (startYear === null) return null;
+                    const end = endYear(item);
+                    const open = end === null;
+                    const x1 = yearToRatio(startYear, viewport) * width;
+                    const x2 = yearToRatio(end ?? bounds.max, viewport) * width;
+                    const left = Math.max(0, x1);
+                    const right = Math.min(width, x2);
+                    if (right < 0 || left > width) return null;
+                    const barWidth = Math.max(6, right - left);
+                    const color = BAR_COLOR[item.kind ?? "epoch"] ?? "#8ea0b8";
+                    return (
+                      <button
+                        type="button"
+                        key={item.id}
+                        onPointerDown={(ev) => ev.stopPropagation()}
+                        onClick={(ev) => {
+                          ev.stopPropagation();
+                          onSelect(item);
+                        }}
+                        title={`${item.time.display}: ${item.title}`}
+                        style={{
+                          ...styles.bar,
+                          left,
+                          width: barWidth,
+                          top: 26 + (rows.get(item.id) ?? 0) * BAR_ROW,
+                          background: open ? `linear-gradient(90deg, ${color}, transparent)` : color,
+                          opacity: item.canonicality === "canonical" ? 1 : 0.72,
+                          borderStyle: item.time.certainty === "exact" ? "solid" : "dashed",
+                        }}
+                      >
+                        {item.title}
+                      </button>
+                    );
+                  })}
+                </div>
+              );
+            }
+            const scope = lane.key;
+            const clusterInput: ClusterPoint[] = lane.items.map((event) => ({ id: event.id, temporal: event.time, event }));
             const clusters = clusterByPixel(clusterInput, viewport, width, 28);
-            const top = AXIS_HEIGHT + laneIndex * LANE_HEIGHT;
 
             return (
-              <div key={scope} style={{ position: "absolute", left: 0, right: 0, top, height: LANE_HEIGHT, borderBottom: "1px solid #151d28" }}>
-                <div style={styles.laneLabel}>{scope}</div>
+              <div key={scope} style={{ position: "absolute", left: 0, right: 0, top, height, borderBottom: "1px solid #151d28" }}>
+                <div style={styles.laneLabel}>{lane.label}</div>
                 {clusters.map((cluster, clusterIndex) => {
                   const item = cluster.items[0];
                   const left = cluster.x;
@@ -423,6 +530,7 @@ const styles: Record<string, React.CSSProperties> = {
   tickLabel: { position: "absolute", top: 9, transform: "translateX(-50%)", color: "#697589", fontFamily: "Lato, sans-serif", fontSize: "0.58rem", whiteSpace: "nowrap" },
   tickLine: { position: "absolute", top: AXIS_HEIGHT - 1, bottom: 0, borderLeft: "1px solid #182231" },
   laneLabel: { position: "absolute", left: 9, top: 7, zIndex: 2, padding: "0.12rem 0.35rem", background: "rgba(5,7,12,0.78)", color: "#aab2bf", fontFamily: "Lato, sans-serif", fontSize: "0.56rem", letterSpacing: "0.09em", textTransform: "uppercase", pointerEvents: "none" },
+  bar: { position: "absolute", height: 20, overflow: "hidden", whiteSpace: "nowrap", textOverflow: "ellipsis", textAlign: "left", padding: "0 0.5rem", border: "1px solid rgba(5,7,12,0.7)", borderRadius: "3px", color: "#05070c", fontFamily: "Lato, sans-serif", fontSize: "0.62rem", fontWeight: 700, cursor: "pointer" },
   marker: { position: "absolute", top: "55%", border: "2px solid #05070c", borderRadius: "50%", color: "#05070c", fontFamily: "Lato, sans-serif", fontWeight: 800, fontSize: "0.58rem", lineHeight: 1, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", boxShadow: "0 0 0 1px rgba(255,255,255,0.12)" },
   caveatBox: { maxWidth: 980, margin: "1rem auto 0", padding: "0.7rem 1rem", background: "#0c1119", border: "1px solid #1e2733", borderRadius: "3px", textAlign: "left" },
   caveatList: { margin: "0.5rem 0 0", paddingLeft: "1.1rem", color: "#9aa3b2", fontSize: "0.78rem", lineHeight: 1.6 },

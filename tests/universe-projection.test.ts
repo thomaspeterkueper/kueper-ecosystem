@@ -168,3 +168,20 @@ test('canon projection reflects the author decisions of 13.12. and 20.12.2026', 
     assert.ok(!(event.characters ?? []).some((name) => /^Lena Kowalski$/.test(name)), `${event.id}: Lena heißt Sokolov`)
   }
 })
+
+test('strips (epochs, books, lives) have a start; closed strips end after they start; open ends stay open', () => {
+  const strips = SEED_EVENTS.filter((event) => event.kind !== undefined && event.kind !== 'event')
+  assert.ok(strips.length > 0)
+  assert.ok(strips.some((s) => s.kind === 'epoch') && strips.some((s) => s.kind === 'book') && strips.some((s) => s.kind === 'life'))
+  for (const strip of strips) {
+    const start = temporalToYear(strip.time)
+    assert.notEqual(start, null, `${strip.id}: start missing`)
+    if (strip.time.end) {
+      const end = temporalToYear({ ...strip.time, start: strip.time.end })
+      assert.ok(end !== null && end >= (start as number), `${strip.id}: end before start`)
+    }
+  }
+  for (const id of ['STRIP:NOXIA:leben_kaelen', 'STRIP:NOXIA:leben_rashid']) {
+    assert.equal(byId(id).time.end, undefined, `${id}: Lebensende ist offen`)
+  }
+})

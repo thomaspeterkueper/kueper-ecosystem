@@ -5,8 +5,12 @@
 // als eigener Scope "Utopia/Mars" aufgenommen. Marker-Mapping, Regeln und
 // Quellenstand: docs/utopia-mars-chronology-projection.md
 
+export type UniverseEventKind = "event" | "life" | "epoch" | "book";
+
 export type UniverseEvent = {
   id: string;
+  /** Streifenart: Lebenszeit, Epoche, Buch-Zeitraum oder (Standard) einzelne Schlüsselstelle. */
+  kind?: UniverseEventKind;
   title: string;
   summary: string;
   location?: string;
@@ -25,7 +29,7 @@ export type UniverseEvent = {
   relation_refs: string[];
 };
 
-import { CANON_EVENTS } from "./canon-events";
+import { CANON_EVENTS, STRIP_EVENTS } from "./canon-events";
 
 export const UTOPIA_MARS_SCOPE = "Utopia/Mars";
 
@@ -587,6 +591,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     relation_refs: ["WORK:NOXIA:generation_mars"],
   },
   ...CANON_EVENTS,
+  ...STRIP_EVENTS,
 ];
 
 export const PROJECTION_SOURCE = "local-seed-v0.2.0";
