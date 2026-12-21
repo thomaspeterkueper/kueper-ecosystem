@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-18 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-21 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -183,5 +183,9 @@ Geprüft 2026-12-16 (nachgetragen, fehlten in der Inventur): OTA-SCI-0048-2031-D
 Nachtrag 2026-12-16 zu OTA-SCI-0013-2025-DE: OTA-REQ-20261211-001 A.1 umgesetzt 2026-12-16 (v1.4); A.2 (Beleg in Kuratornotiz) und B warten auf Thomas.
 
 Geprüft 2026-12-18 (nachgetragen, fehlten in der Inventur): OTA-SCI-0097-2026-DE – bleibt OTA (Eis- und Standortanker dienen der Alpha-7-Wahl; Utopia verweist auf KUE-SCI-0233); Korrektur per OTA-REQ-20261218-001 (A sofort, B wartet auf Thomas). OTA-SCI-0088-2026-DE – KUE-Gegenstück vorhanden (KUE-SCI-0187 v0.5), §14 bereits minimal; Ergänzung per OTA-REQ-20261218-002 (sofort), Mausgeburten nach KUE per EXT-OTA-KUE-20261216-001. OTA-TEC-0001-2196-DE – bleibt OTA, kein Request. OTA-TEC-0003-2087-DE – bleibt OTA; Evidenznotiz per OTA-REQ-20261218-003 (A sofort, B wartet auf Thomas).
+
+Geprüft 2026-12-21 (nachgetragen, fehlten in der Inventur): OTA-TEC-0004-2087-DE – bleibt OTA (GD-9, Atom-Interferometrie als dienender Anker, AVI-Teil unberührt); Evidenznotiz und [F]-Antriebshinweis per OTA-REQ-20261221-001 (A/B sofort). OTA-TEC-0015-2082-DE – bleibt OTA (LRV-15, KN-01 dienend); RIMFAX-Tiefe per OTA-REQ-20261221-002 (A/B sofort), Curatorial-Note-Marker in OTA-REQ-20261218-003 B ergänzt (wartet auf Thomas). OTA-TEC-0016-2063-DE – bleibt OTA (KITE-Shuttle, Realanker aktuell); MOXIE-Werte nach KUE-SCI-0242 per EXT-OTA-KUE-20261221-001. OTA-TEC-0018-2091-DE – bleibt OTA (reines Werkdokument); Rashid-Zeitlinie per OTA-REQ-20261221-003 (wartet auf Thomas).
+
+Nachtrag 2026-12-21: OTA-SCI-0016-2150-DE – OTA-REQ-20261216-002 A umgesetzt 2026-12-21 (v1.1; B wartet auf Thomas). OTA-SCI-0087-2026-DE – OTA-REQ-20261216-003 umgesetzt 2026-12-21 (v1.3).
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
