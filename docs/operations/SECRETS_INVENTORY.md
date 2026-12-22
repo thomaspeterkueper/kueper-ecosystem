@@ -1,7 +1,7 @@
 # Secrets-Inventur
 
 ```
-Stand:   08.12.2026 – Zweck und Rechte von `KUEPER_WORKFLOW_TOKEN` korrigiert; 02.12.2026 – Heartbeat-, Backup- und Spiegel-Secrets ergänzt (Thomas-Entscheidung 02.12.2026); 13.11.2026 erste Fassung (ECO-OPS-20261028-secret-health)
+Stand:   11.12.2026 – `KUEPER_KG_READ_TOKEN` (Vercel-Projekt `kueper-com`) und seine optionale Credential-Prüfung ergänzt; 08.12.2026 – Zweck und Rechte von `KUEPER_WORKFLOW_TOKEN` korrigiert; 02.12.2026 – Heartbeat-, Backup- und Spiegel-Secrets ergänzt (Thomas-Entscheidung 02.12.2026); 13.11.2026 erste Fassung (ECO-OPS-20261028-secret-health)
 Pflege:  bei jedem neuen, umbenannten oder entfernten Secret
 ```
 
@@ -46,6 +46,7 @@ Automatisch von GitHub gestellt und nicht zu pflegen: `GITHUB_TOKEN`.
 
 | Name | Ort | Zweck | Nutzer | Anbieter | Rechteumfang | Ablauf | Erneuert durch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| `KUEPER_KG_READ_TOKEN` | Vercel-Umgebung des Projekts `kueper-com` (Production und Preview); optional als GitHub-Actions-Secret in `kueper-ecosystem` für den Credential-Check gespiegelt | Build liest `exports/document-references-0.1.json` aus `kueper-knowledge-graph` (`scripts/sync-legal.mjs` in `kueper.com`) | Vercel-Build von `kueper.com`, Credential-Check | GitHub (fine-grained PAT) | Contents: read auf `thomaspeterkueper/kueper-knowledge-graph` (Metadata: read vergibt GitHub automatisch) | am 08.12.2026 erneuert (ECO-OPS-20261206-kueper-com-kg-read-token); Ablaufdatum offen – Thomas | Thomas |
 | `kueper_github_dispatch_token` | Supabase Vault | Externer Scheduler stößt GitHub-Workflows an (`docs/operations/external-scheduler.md`) | `public.kueper_enable_external_scheduler()` und Cron-Jobs | GitHub (PAT) | soll nur Workflow-Dispatch in `kueper-ecosystem` dürfen | offen – Thomas | Thomas |
 | `SUPABASE_SERVICE_ROLE_KEY` bzw. `SUPABASE_SECRET_KEY` | Vercel-Umgebung des Dashboards | `app/api/traces`, `app/api/operations` | Control-Plane-Dashboard | Supabase | volle Datenbankrechte | offen – Thomas | Thomas |
 | `SUPABASE_URL` | Vercel-Umgebung des Dashboards | wie oben | Control-Plane-Dashboard | Supabase | – | – | – |
@@ -59,6 +60,8 @@ Secrets der übrigen registrierten Repos (z. B. `noxiagame` mit Vercel- und Supa
 ## Prüfung
 
 `tools/ops/credential_health.py` prüft die Secrets der Control Plane ohne Werte auszugeben (Status, Ablaufdatum, Restguthaben) – siehe dort. Seit 02.12.2026 läuft es täglich über `.github/workflows/credential-health.yml`; bei einem Problem schlägt der Lauf fehl und pflegt `external-tasks/open/ECO-OPS-credential-alert.md`.
+
+Seit 11.12.2026 prüft der Credential-Check zusätzlich `KUEPER_KG_READ_TOKEN` gegen `thomaspeterkueper/kueper-knowledge-graph`. Dafür muss derselbe Tokenwert einmalig als GitHub-Actions-Secret `KUEPER_KG_READ_TOKEN` in `kueper-ecosystem` hinterlegt werden (Owner-Handlung, optional); fehlt der Spiegel, meldet der Check nur `missing` und schlägt nicht fehl. So fällt ein ablaufendes Token vor dem nächsten roten Vercel-Build von `kueper.com` auf.
 
 ## Bekannte Altlasten
 
