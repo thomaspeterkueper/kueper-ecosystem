@@ -58,7 +58,8 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: '>=22.24.0 <23'
+          check-latest: true
 
       - name: Install Claude Code agent frontend
         run: npm install --global @anthropic-ai/claude-code
