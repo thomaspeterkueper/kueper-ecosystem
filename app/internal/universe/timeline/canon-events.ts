@@ -368,7 +368,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā"],
+    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/altassyrische-kaufleute-kanes_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/haendler-und-ritual-ersatz_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/asbur-materialien-und-artefakte_V1-0_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -381,7 +381,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā, Fassung Mai 2026"],
+    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā, Fassung Mai 2026", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/datierung-bruchtag-empfehlung_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/manuscript/neue-fassung-2026-05.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_ritual_der_fuenf", "EVENT:NOXIA:matsya_abreise", "STRIP:NOXIA:dvaraka_fuenf_wege"],
   },
   {
@@ -394,7 +394,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Das Lied von Dvārakā, Fassung Mai 2026"],
+    source_refs: ["Das Lied von Dvārakā, Fassung Mai 2026", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/haendler-und-ritual-ersatz_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/manuscript/neue-fassung-2026-05.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -407,7 +407,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Das Lied von Dvārakā", "Der große Rahmen §9.2"],
+    source_refs: ["Das Lied von Dvārakā", "Der große Rahmen §9.2", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/flut-und-untergangssagen-je-fluchtlinie_V1-2_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -419,7 +419,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3"],
+    source_refs: ["Der große Rahmen §3.3", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/flut-und-untergangssagen-je-fluchtlinie_V1-2_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -431,7 +431,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3"],
+    source_refs: ["Der große Rahmen §3.3", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/handelsnetze-und-fluchtwege_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/altassyrische-kaufleute-kanes_V1-0_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -443,7 +443,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3"],
+    source_refs: ["Der große Rahmen §3.3", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/handelsnetze-und-fluchtwege_V1-0_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -455,7 +455,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3"],
+    source_refs: ["Der große Rahmen §3.3", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/handelsnetze-und-fluchtwege_V1-0_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
 ];
@@ -851,7 +851,7 @@ export const STRIP_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā"],
+    source_refs: ["Der große Rahmen §3.3", "Das Lied von Dvārakā", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/research/dvaraka-sage-und-ausgrabungen_V1-1_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/manuscript/neue-fassung-2026-05.md"],
     relation_refs: [],
   },
   {
@@ -865,7 +865,7 @@ export const STRIP_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3"],
+    source_refs: ["Der große Rahmen §3.3", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/manuscript/neue-fassung-2026-05.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/resonanzorte-weltachse_V1-1_2026-12-24.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
   {
@@ -879,7 +879,7 @@ export const STRIP_EVENTS: UniverseEvent[] = [
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: ["Der große Rahmen §3.3", "§9.2"],
+    source_refs: ["Der große Rahmen §3.3", "§9.2", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/das-lied-von-dvaraka/editorial/wellen-und-fluchtlinien_V1-0_2026-12-25.md", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/handelsnetze-und-fluchtwege_V1-0_2026-12-25.md"],
     relation_refs: ["EVENT:NOXIA:dvaraka_tag_des_bruchs"],
   },
 ];
