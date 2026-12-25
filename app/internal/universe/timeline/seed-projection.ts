@@ -431,7 +431,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     universe_or_scope: "Baumeister",
     canonicality: "canonical",
     epistemic_status: "fictional",
-    source_refs: [],
+    source_refs: ["https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/nalgae/work.yaml"],
     relation_refs: ["WORK:BAUMEISTER:nalgae"],
   },
   {
