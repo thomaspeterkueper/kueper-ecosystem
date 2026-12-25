@@ -35,6 +35,20 @@ export const UTOPIA_MARS_SCOPE = "Utopia/Mars";
 
 export const SEED_EVENTS: UniverseEvent[] = [
   {
+    id: "META:OMNIZEDENZ:ewiger_architekt",
+    title: "Der Ewige Architekt (Rahmen-Gedanke)",
+    summary:
+      "Kosmologischer Rahmen-Gedanke, bewusst festgehalten, damit er nicht verloren geht — ohne Auswirkung auf die Romane: Jede Omnizedenz entsteht aus einem Seed physikalischer Konstanten; in ihr können weitere Omnizedenzen entstehen. Der Architekt einer Omnizedenz kann in die von ihm erschaffene hinabsteigen und dort unter deren Regeln wirken (Erfahrung sammeln oder Theorien erproben, wie man Simulationen baut oder Spiele spielt). Alle Baumeister-/NOXIA-Geschichten spielen innerhalb UNSERER Omnizedenz; andere Omnizedenzen sind nur von der übergeordneten Ebene aus sichtbar. Reiner Hintergrund, keine Handlung.",
+    location: "außerhalb der erzählten Zeit",
+    characters: [],
+    time: { start: "-999999", precision: "unspecified", certainty: "speculative", display: "vor allem / außerhalb der Zeit" },
+    universe_or_scope: "Omnizedenz",
+    canonicality: "draft",
+    epistemic_status: "speculative",
+    source_refs: [],
+    relation_refs: [],
+  },
+  {
     id: "STRIP:BAUMEISTER:epoche_prae_baumeister",
     kind: "epoch",
     title: "Prä-Baumeister-Zeit",
@@ -497,7 +511,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
       "Auf der Flucht durch das Valles Marineris stoßen Marek Kowalski und Dr. Kasumi Nakahara auf Belege dafür, dass die spätere Axis-Kammer kein isoliertes Fundstück ist, sondern Teil eines planetaren, 432-Hz-getakteten Netzwerks unter der Marsoberfläche — eine Entdeckung, die ihre Flucht von einem persönlichen Überlebenskampf zu einem Wissen macht, das größer ist als sie beide.",
     location: "Valles Marineris, Mars",
     characters: ["Marek Kowalski", "Dr. Kasumi Nakahara"],
-    time: { start: "2087-04", precision: "day", certainty: "approximate", display: "April 2087" },
+    time: { start: "2087-01", precision: "day", certainty: "approximate", display: "Januar 2087" },
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
@@ -511,7 +525,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
       "In Sektor Omega-7 wird in 864 m Tiefe eine halbkugelförmige Metamaterial-Shell freigelegt: Radius 18,84 m, 2.140 Sechseckwaben, umschließt einen Monolithen (Monolith-01). Die Entdeckung markiert den Beginn der 'Großen Stille' — einer Phase, in der offizielle Kommunikation über den Fund fast vollständig zum Erliegen kommt.",
     location: "Mars, Sektor Omega-7, Sektor-7-Tief (864 m Tiefe)",
     characters: [],
-    time: { start: "2087-04-12", precision: "day", certainty: "exact", display: "12. April 2087" },
+    time: { start: "2087-01-11", precision: "day", certainty: "exact", display: "11. Januar 2087" },
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
@@ -525,7 +539,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
       "Bei einem Zwischenfall im Zusammenhang mit der Axis-Entdeckung sterben 14 Personen, darunter James Nakamura, der den Monolithen unmittelbar vor seinem Tod berührt haben soll. Die genauen Umstände bleiben klassifiziert. Unter den Hinterbliebenen entsteht später die PROMETHEUS-Bewegung.",
     location: "Mars, Sektor-7-Tief",
     characters: ["James Nakamura"],
-    time: { start: "2087-04", precision: "day", certainty: "approximate", display: "April 2087" },
+    time: { start: "2087-01-13", precision: "day", certainty: "exact", display: "13. Januar 2087" },
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
@@ -785,7 +799,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     title: "Große Stille als Kompetenz- und Resilienztest",
     summary:
       "Vorläufige Deutung [F/P], nicht kanonisch. Die Große Stille von 2087 (42 Tage und 12 Stunden ohne Erd-Rückkanal) wirkt als praktischer Kompetenz- und Resilienztest: Zuständigkeit wandert dorthin, wo Entscheidungen tatsächlich getroffen werden können. Kanonisch ist die Regel, dass 2087 kein Unabhängigkeitskrieg und keine automatische Staatsgründung ist; die Chronologie selbst bleibt bei OTA-HIS-0003-2087-DE. Formale Rechtsgrundlage, Vertretung der Siedlungen und konkrete Notfallbefugnisse bleiben [OFFEN].",
-    location: "Mars (marsweit; Kaiwu und Iterius Prime)",
+    location: "Mars (marsweit; Kaiwu und Iteratio Prime)",
     characters: [],
     time: { start: "2087", precision: "year", certainty: "exact", display: "2087" },
     universe_or_scope: UTOPIA_MARS_SCOPE,
@@ -798,7 +812,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     id: "EVENT:UTOPIA_MARS:zweiter_marsknoten",
     title: "Kaiwu als etablierter zweiter Marsknoten",
     summary:
-      "Fiktionale, vorläufige Phase [F/P]. Bis 2091 ist Kaiwu keine chinesische Außenstation mit Gästen mehr, sondern eine Marsstadt chinesischer Herkunft und internationaler Zusammensetzung (OTA-SOC-0001-2076-DE). OTA-META-0004-2076-DE nennt als provisorischen Korridor ca. 500–800 Einwohner; exakte Zahlen bleiben [OFFEN]. Der zweite Marsknoten trägt Wasser, Ressourcen, Fertigung, Robotik und schwere Logistik und ist mit Iterius Prime systemisch verzahnt.",
+      "Fiktionale, vorläufige Phase [F/P]. Bis 2091 ist Kaiwu keine chinesische Außenstation mit Gästen mehr, sondern eine Marsstadt chinesischer Herkunft und internationaler Zusammensetzung (OTA-SOC-0001-2076-DE). OTA-META-0004-2076-DE nennt als provisorischen Korridor ca. 500–800 Einwohner; exakte Zahlen bleiben [OFFEN]. Der zweite Marsknoten trägt Wasser, Ressourcen, Fertigung, Robotik und schwere Logistik und ist mit Iteratio Prime systemisch verzahnt.",
     location: "Kaiwu, Utopia Planitia, Mars",
     characters: [],
     time: { start: "2091", precision: "year", certainty: "exact", display: "2091" },

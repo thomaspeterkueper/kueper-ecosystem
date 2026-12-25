@@ -42,7 +42,7 @@ export const CANON_EVENTS: UniverseEvent[] = [
   },
   {
     id: "EVENT:NOXIA:ssf_mars_buero",
-    title: "SSF-Mars-Büro (Iterius Prime B-4)",
+    title: "SSF-Mars-Büro (Iteratio Prime B-4)",
     summary: "Die SSF richtet ein Büro auf dem Mars ein.",
     characters: [],
     time: { start: "2052", precision: "year", certainty: "exact", display: "2052" },
