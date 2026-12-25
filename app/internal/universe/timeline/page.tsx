@@ -327,11 +327,13 @@ export default function UniverseTimelinePage() {
     new Set(["established", "theoretical", "speculative", "fictional"])
   );
   const [canonFilter, setCanonFilter] = useState<string>("all");
+  // Figuren sind viele und deshalb anfangs ausgeblendet.
+  const [kinds, setKinds] = useState<Set<string>>(new Set(["event", "epoch", "book"]));
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<UniverseEvent | null>(null);
 
   useEffect(() => {
-    const saved = typeof window !== "undefined" ? sessionStorage.getItem("uv-timeline-token") : null;
+    const saved = typeof window !== "undefined" ? sessionStorage.getItem("kres-research-token") : null;
     if (saved) setToken(saved);
   }, []);
 
@@ -346,13 +348,13 @@ export default function UniverseTimelinePage() {
       if (res.status === 401) {
         setError("Zugriffscode falsch oder abgelaufen.");
         setToken(null);
-        sessionStorage.removeItem("uv-timeline-token");
+        sessionStorage.removeItem("kres-research-token");
         return;
       }
       const json = await res.json();
       if (!res.ok) throw new Error(json?.error || `HTTP ${res.status}`);
       setData(json);
-      sessionStorage.setItem("uv-timeline-token", t);
+      sessionStorage.setItem("kres-research-token", t);
     } catch (e: unknown) {
       setError(e instanceof Error ? e.message : "Unbekannter Fehler");
     } finally {
@@ -375,10 +377,11 @@ export default function UniverseTimelinePage() {
     return data.events
       .filter((e) => scopeFilter === "all" || e.universe_or_scope === scopeFilter)
       .filter((e) => epiFilter.has(e.epistemic_status))
+      .filter((e) => kinds.has(e.kind ?? "event"))
       .filter((e) => canonFilter === "all" || e.canonicality === canonFilter)
       .filter((e) => !normalizedQuery || e.title.toLowerCase().includes(normalizedQuery) || e.id.toLowerCase().includes(normalizedQuery))
       .sort((a, b) => sortKey(a) - sortKey(b));
-  }, [data, scopeFilter, epiFilter, canonFilter, query]);
+  }, [data, scopeFilter, epiFilter, canonFilter, kinds, query]);
 
   const toggleEpi = (k: string) => {
     setEpiFilter((prev) => {
@@ -422,12 +425,14 @@ export default function UniverseTimelinePage() {
       <header style={{ textAlign: "center", marginBottom: "1.6rem" }}>
         <div style={styles.eyebrow}>Küper Ecosystem · Internal · v0.2 Histography View</div>
         <h1 style={styles.h1}>Universe Timeline</h1>
-        {data && <p style={{ color: "#7b8494", fontStyle: "italic" }}>{filtered.length} / {data.events.length} Ereignisse</p>}
+        {data && <p style={{ color: "#cba25f", margin: "0 0 0.3rem" }}>{data.note}</p>}
+        {data && <p style={{ color: "#7b8494", fontStyle: "italic" }}>{filtered.length} / {data.events.length} Einträge</p>}
+        <a href="/internal/research" style={{ color: "#a9c1e8" }}>→ Forschungsübersicht</a>
       </header>
 
       {data && data.caveats && data.caveats.length > 0 && (
         <details style={styles.caveatBox}>
-          <summary style={styles.listSummary}>Projektionshinweise ({data.caveats.length}) · nicht kanonisch</summary>
+          <summary style={styles.listSummary}>Hinweise ({data.caveats.length})</summary>
           <ul style={styles.caveatList}>
             {data.caveats.map((caveat) => <li key={caveat}>{caveat}</li>)}
           </ul>
@@ -453,6 +458,24 @@ export default function UniverseTimelinePage() {
           <option value="draft">draft</option>
           <option value="deprecated">deprecated</option>
         </select>
+        {([["event", "Ereignisse"], ["book", "Bücher"], ["life", "Figuren"]] as const).map(([k, label]) => (
+          <button
+            type="button"
+            key={k}
+            aria-pressed={kinds.has(k)}
+            onClick={() =>
+              setKinds((prev) => {
+                const next = new Set(prev);
+                if (next.has(k)) next.delete(k);
+                else next.add(k);
+                return next;
+              })
+            }
+            style={{ ...styles.chip, background: kinds.has(k) ? "#cba25f" : "transparent", color: kinds.has(k) ? "#05070c" : "#7b8494", borderColor: "#cba25f" }}
+          >
+            {label}
+          </button>
+        ))}
         {["established", "theoretical", "speculative", "fictional"].map((k) => (
           <button
             type="button"

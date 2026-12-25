@@ -189,6 +189,7 @@ export default function ResearchOverviewPage() {
         <button type="button" onClick={() => token && load(token)} style={styles.smallButton} disabled={loading}>
           {loading ? "Lädt …" : "Aktualisieren"}
         </button>
+        <a href="/internal/universe/timeline" style={{ marginLeft: "0.8rem", color: "#a9c1e8" }}>→ Zeitstrahl</a>
       </header>
 
       {error && <div style={{ ...styles.box, borderLeftColor: "#c77", color: "#e2a0a0" }}>{error}</div>}
