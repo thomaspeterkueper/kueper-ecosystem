@@ -11,11 +11,15 @@ type Person = Row & {
 };
 type Tabelle = { stand?: string; ereignisse: Ereignis[]; buecher: Buch[]; personen: Person[] };
 
-type View = "zeit" | "ereignisse" | "buecher" | "personen";
+import type { UniverseEvent } from "./seed-projection";
+import { temporalToYear } from "./timeline-math";
+
+type Projection = { note?: string; caveats?: string[]; events: UniverseEvent[] };
+type View = "zeit" | "ereignisse" | "buecher" | "personen" | "projektion";
 type Line = { jahr: number | null; zeit: string; art: string; titel: string; zusatz: string; status: string; hinweis: string; quelle: string };
 
 const TOKEN_KEY = "kres-research-token";
-const VIEWS: [View, string][] = [["zeit", "Zeitstrahl (alles)"], ["ereignisse", "Ereignisse"], ["buecher", "Bücher"], ["personen", "Figuren"]];
+const VIEWS: [View, string][] = [["zeit", "Zeitstrahl (alles)"], ["ereignisse", "Ereignisse"], ["buecher", "Bücher"], ["personen", "Figuren"], ["projektion", "Projektion (Code)"]];
 
 function lines(t: Tabelle, view: View): Line[] {
   const rest = (r: Row) => ({ status: r.status ?? "offen", hinweis: r.hinweis ?? "", quelle: r.quelle ?? "" });
@@ -42,6 +46,9 @@ export default function ZeitstrahlPage() {
   const [input, setInput] = useState("");
   const [token, setToken] = useState<string | null>(null);
   const [data, setData] = useState<Tabelle | null>(null);
+  const [proj, setProj] = useState<Projection | null>(null);
+  const [scope, setScope] = useState("");
+  const [hideOld, setHideOld] = useState(true);
   const [error, setError] = useState("");
   const [view, setView] = useState<View>("zeit");
   const [status, setStatus] = useState("");
@@ -65,6 +72,12 @@ export default function ZeitstrahlPage() {
       if (!res.ok) throw new Error(json?.error || `HTTP ${res.status}`);
       sessionStorage.setItem(TOKEN_KEY, t);
       setData(json);
+      try {
+        const pr = await fetch("/api/internal/universe-timeline/projection", { headers: { "x-internal-token": t }, cache: "no-store" });
+        if (pr.ok) setProj(await pr.json());
+      } catch {
+        /* Projektion ist optional */
+      }
     } catch (e) {
       setError(e instanceof Error ? e.message : "Unbekannter Fehler");
     }
@@ -91,10 +104,22 @@ export default function ZeitstrahlPage() {
     );
   }
 
-  const all = data ? lines(data, view) : [];
+  const all = data && view !== "projektion" ? lines(data, view) : [];
   const q = query.trim().toLowerCase();
   const shown = all.filter(
     (l) => (!status || l.status === status) && (!q || Object.values(l).join(" ").toLowerCase().includes(q))
+  );
+
+  const pq = q;
+  const pAll = (proj?.events ?? [])
+    .map((e) => ({ e, y: temporalToYear(e.time) }))
+    .sort((a, b) => (a.y ?? Infinity) - (b.y ?? Infinity));
+  const scopes = Array.from(new Set(pAll.map((x) => x.e.universe_or_scope))).sort();
+  const pShown = pAll.filter(
+    ({ e }) =>
+      (!scope || e.universe_or_scope === scope) &&
+      (!hideOld || e.canonicality !== "deprecated" || scope === "Historisch") &&
+      (!pq || JSON.stringify(e).toLowerCase().includes(pq))
   );
 
   return (
@@ -112,14 +137,64 @@ export default function ZeitstrahlPage() {
           </button>
         ))}
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Suchen (Name, Werk, Jahr …)" style={{ ...s.input, minWidth: 240 }} />
-        <select value={status} onChange={(e) => setStatus(e.target.value)} style={s.input}>
-          <option value="">jeder Status</option>
-          {Array.from(new Set(all.map((l) => l.status))).sort().map((x) => <option key={x}>{x}</option>)}
-        </select>
+        {view === "projektion" ? (
+          <>
+            <select value={scope} onChange={(e) => setScope(e.target.value)} style={s.input}>
+              <option value="">jeder Scope</option>
+              {scopes.map((x) => <option key={x}>{x}</option>)}
+            </select>
+            <label style={{ ...s.input, border: "none" }}>
+              <input type="checkbox" checked={hideOld} onChange={(e) => setHideOld(e.target.checked)} /> historische Einträge ausblenden
+            </label>
+          </>
+        ) : (
+          <select value={status} onChange={(e) => setStatus(e.target.value)} style={s.input}>
+            <option value="">jeder Status</option>
+            {Array.from(new Set(all.map((l) => l.status))).sort().map((x) => <option key={x}>{x}</option>)}
+          </select>
+        )}
       </div>
       {error && <p style={s.error}>{error}</p>}
       {!data && !error && <p>Lädt …</p>}
-      {data && (
+      {data && view === "projektion" && (
+        <>
+          {!proj && <p>Projektion nicht geladen.</p>}
+          {proj && (
+            <>
+              <p>{pShown.length} von {pAll.length} Einträgen aus dem Code. {proj.note}</p>
+              <div style={{ overflowX: "auto" }}>
+                <table style={s.table}>
+                  <thead>
+                    <tr>{["Zeit", "Scope", "Titel", "Status", "Quellen"].map((h) => <th key={h} style={s.th}>{h}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {pShown.map(({ e }, i) => (
+                      <tr key={e.id} style={{ background: e.canonicality === "deprecated" ? "#fdf3e0" : i % 2 ? "#f4f4f4" : "#fff" }}>
+                        <td style={{ ...s.td, width: 170 }}>{e.time.display}</td>
+                        <td style={s.td}>{e.universe_or_scope}</td>
+                        <td style={{ ...s.td, minWidth: 280 }}>
+                          <strong>{e.title}</strong>
+                          <div style={s.small}>{e.summary}</div>
+                          <div style={s.small}>{e.id}</div>
+                        </td>
+                        <td style={s.td}>{e.canonicality} · {e.epistemic_status} · {e.time.certainty}</td>
+                        <td style={{ ...s.td, ...s.small, maxWidth: 260, overflowWrap: "anywhere" }}>
+                          {e.source_refs.map((r) =>
+                            /^https:\/\//.test(r)
+                              ? <div key={r}><a href={r} target="_blank" rel="noreferrer noopener">{decodeURIComponent(r.split("/").pop() ?? r)}</a></div>
+                              : <div key={r}>{r}</div>
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
+        </>
+      )}
+      {data && view !== "projektion" && (
         <>
           <p>{shown.length} von {all.length} Einträgen</p>
           <div style={{ overflowX: "auto" }}>
