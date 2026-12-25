@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-23 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-25 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -191,5 +191,9 @@ Nachtrag 2026-12-21: OTA-SCI-0016-2150-DE – OTA-REQ-20261216-002 A umgesetzt 2
 Geprüft 2026-12-23 (nachgetragen, fehlten in der Inventur): OTA-TEC-0019-2095-DE – KUE-Gegenstück vorhanden (KUE-SCI-0223 v0.2), Realteil bereits minimal, Helios-Base-Setzung bleibt; Verweis per OTA-REQ-20261223-001 (sofort). OTA-TEC-0020-2091-DE – bleibt OTA (Staubparameter als dienender Anker); Korrektur per OTA-REQ-20261223-002 (A sofort, B nach KUE-Merge), KUE-Seite EXT-OTA-KUE-20261223-001 (KUE-SCI-0185). OTA-TEC-0022-2025-DE – bleibt OTA (Antriebsatlas der Saga); Korrekturen per OTA-REQ-20261223-003 (sofort), KUE-Seite Nachtrag EXT-OTA-KUE-20261221-001 (KUE-SCI-0242). OTA-TEC-0023-2089-DE – bleibt OTA (Werkdokument, Archivhinweis aktuell; Abschluss vorgeschlagen).
 
 Nachtrag 2026-12-23: OTA-SCI-0097-2026-DE – OTA-REQ-20261218-001 A umgesetzt 2026-12-23 (v1.2; B wartet auf Thomas). OTA-SCI-0088-2026-DE – OTA-REQ-20261218-002 umgesetzt 2026-12-23 (v1.3).
+
+Geprüft 2026-12-25 (nachgetragen, fehlten in der Inventur): OTA-TEC-0023-2091-DE – bleibt OTA (MCR-Währungssetzung, Lichtlaufzeit/Konjunktion als dienende Anker), aktuell, kein Request. OTA-TEC-0024-2150-DE – bleibt OTA (RFV-1, Omnizedenz-kompatibel; Relativität als Lehrbuchanker); Korrektur per OTA-REQ-20261225-001 (A/B sofort, C wartet auf Thomas). OTA-TEC-0025-2050-DE – bleibt OTA (cislunare Fahrzeug- und Föderationssetzung; Mondstaub in KUE-SCI-0185, Perchlorate in KUE-SCI-0186); Korrektur per OTA-REQ-20261225-002 (sofort), KUE-Seite Ergänzung EXT-OTA-KUE-20261223-001. OTA-TEC-0026-2091-DE – KUE-Gegenstück vorhanden (KUE-SCI-0212 v0.1, KUE-SCI-0211), Realteil bereits minimal; Verweis und Korrekturen per OTA-REQ-20261225-003 (sofort).
+
+Nachtrag 2026-12-25: OTA-TEC-0003-2087-DE – OTA-REQ-20261218-003 A umgesetzt 2026-12-25 (v1.2; B wartet auf Thomas). OTA-TEC-0004-2087-DE – OTA-REQ-20261221-001 umgesetzt 2026-12-25 (v1.2).
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
