@@ -5,6 +5,8 @@ import {
   PROJECTION_SOURCE,
   SEED_EVENTS,
 } from "../../../internal/universe/timeline/seed-projection";
+import { mapZeittabelle } from "../../../internal/universe/timeline/zeittabelle-map";
+import { fileAt } from "../research/github";
 
 // Server-only. Diese Datei wird nie ins Client-Bundle aufgenommen.
 // Zugriffsschutz: einfacher geteilter Code über Header, serverseitig geprüft.
@@ -31,12 +33,41 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   }
 
+  // Aktueller Stand: Zeittabelle aus dem privaten Kanon-Repo. Die alte
+  // Seed-Projektion dient nur noch als Rückfall, falls das Lesen scheitert.
+  let problem = "Kein GitHub-Token (GH_TOKEN/KUEPER_BOT_TOKEN) in der Server-Umgebung.";
+  for (const gh of [process.env.GH_TOKEN, process.env.KUEPER_BOT_TOKEN]) {
+    if (!gh) continue;
+    try {
+      const file = await fileAt("thomaspeterkueper/noxia-universe", "canon/timeline/zeittabelle.json", gh);
+      if (file.text === null) {
+        problem = `Zeittabelle nicht lesbar (GitHub ${file.status}). Hat das Token Lesezugriff auf noxia-universe?`;
+        continue;
+      }
+      const z = JSON.parse(file.text);
+      const { events, undated } = mapZeittabelle(z);
+      return NextResponse.json({
+        generated_at: new Date().toISOString(),
+        source: "noxia-universe/canon/timeline/zeittabelle.json",
+        canonical: false,
+        note: `Zeittabelle, Stand ${z.stand ?? "unbekannt"}`,
+        caveats: [
+          "Zusammenschau, keine neue Quelle der Wahrheit.",
+          `${undated} Einträge ohne Jahreszahl sind nicht eingezeichnet.`,
+        ],
+        events,
+      });
+    } catch (e) {
+      problem = `Zeittabelle konnte nicht geladen werden: ${e instanceof Error ? e.message : "unbekannter Fehler"}`;
+    }
+  }
+
   return NextResponse.json({
     generated_at: new Date().toISOString(),
     source: PROJECTION_SOURCE,
     canonical: false,
-    note: PROJECTION_NOTE,
-    caveats: PROJECTION_CAVEATS,
+    note: `Alter Stand. ${problem}`,
+    caveats: [`ALTER STAND – ${problem}`, ...PROJECTION_CAVEATS],
     events: SEED_EVENTS,
   });
 }
