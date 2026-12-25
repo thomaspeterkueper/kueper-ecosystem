@@ -35,6 +35,56 @@ export const UTOPIA_MARS_SCOPE = "Utopia/Mars";
 
 export const SEED_EVENTS: UniverseEvent[] = [
   {
+    id: "STRIP:BAUMEISTER:epoche_prae_baumeister",
+    kind: "epoch",
+    title: "Prä-Baumeister-Zeit",
+    summary:
+      "Die lange Epoche vor der eigentlichen Baumeister-Ära: Entdeckung der Natur und wie man sie nutzen kann, ohne zu zerstören. Resonanz wird erlebt und verstanden, aber noch nicht gebaut. Beginnt mit der Ära des Lebendigen (~60.000 BCE) und reicht bis zum Ende der letzten Eiszeit; erst danach setzt mit Göbekli Tepe die eigentliche Baumeister-Technologie ein.",
+    characters: [],
+    time: { start: "-60000", end: "-10000", precision: "millennium", certainty: "approximate", display: "~60.000 – ~10.000 BCE" },
+    universe_or_scope: "Baumeister",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["OTA-FND-0025"],
+    relation_refs: ["EVENT:BAUMEISTER:aera_des_lebendigen"],
+  },
+  {
+    id: "STRIP:BAUMEISTER:epoche_baumeister",
+    kind: "epoch",
+    title: "Baumeister-Ära",
+    summary:
+      "Nach dem Ende der letzten Eiszeit setzt die eigentliche Baumeister-Technologie ein: Resonanz wird nicht mehr nur erlebt, sondern gebaut. Von Göbekli Tepe über Stonehenge bis zum Untergang Dvārakās und der beginnenden Mishkenaz-Diaspora.",
+    characters: [],
+    time: { start: "-9500", end: "-1470", precision: "century", certainty: "approximate", display: "~9500 – ~1470 BCE" },
+    universe_or_scope: "Baumeister",
+    canonicality: "provisional",
+    epistemic_status: "fictional",
+    source_refs: ["OTA-OBS-0004", "OTA-HIS-0002"],
+    relation_refs: ["EVENT:BAUMEISTER:goebekli_tepe", "EVENT:BAUMEISTER:dvaraka_untergang"],
+  },
+  {
+    id: "STRIP:BAUMEISTER:linie_hueterinnen",
+    kind: "epoch",
+    title: "Die Hüterinnen-Linie",
+    summary:
+      "Durchgehende, über Jahrtausende zunächst unbewusste Überlieferungslinie, die das Baumeister-Wissen in Fragmenten weiterträgt: Amrita (Dvārakā) → Anya Bat Sarah (Kreta) → namenlose Tempelfrau (Jerusalem) → namenlose Gelehrte (Alexandria) → Martha Rachael → Lilith Adar (erkennt die Linie als Linie) → Zereya → Soraya → Aviya → Valeda (Kalgaii). Keine Trägerin kennt das vollständige Bild.",
+    characters: ["Amrita", "Anya Bat Sarah", "Lilith Adar", "Zereya"],
+    time: { start: "-1500", end: "2180", precision: "era", certainty: "approximate", display: "~1500 BCE – 23. Jh. CE" },
+    universe_or_scope: "Baumeister",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["OTA-HIS-0004"],
+    relation_refs: [
+      "EVENT:BAUMEISTER:amrita_rettet_samen",
+      "EVENT:BAUMEISTER:anya_bat_sarah",
+      "EVENT:BAUMEISTER:tempelfrau_josia",
+      "EVENT:BAUMEISTER:frau_alexandria",
+      "EVENT:BAUMEISTER:martha_rachael",
+      "EVENT:BAUMEISTER:lilith_erkennt_linie",
+      "EVENT:BAUMEISTER:kalgaii_erste_partitur",
+    ],
+  },
+  {
     id: "EVENT:BAUMEISTER:aera_des_lebendigen",
     title: "Die Ära des Lebendigen",
     summary:
@@ -74,7 +124,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     canonicality: "provisional",
     epistemic_status: "speculative",
     source_refs: ["OTA-ARC-0002", "https://github.com/thomaspeterkueper/buecherwelten/blob/main/works/uralten-baumeister/research/resonanzorte-weltachse_V1-1_2026-12-24.md"],
-    relation_refs: [],
+    relation_refs: ["EVENT:BAUMEISTER:carnyx", "EVENT:NOXIA:flucht_global_array"],
   },
   {
     id: "EVENT:BAUMEISTER:resonanz_goseck_externsteine",
@@ -284,7 +334,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     canonicality: "provisional",
     epistemic_status: "speculative",
     source_refs: ["OTA-ARC-0002"],
-    relation_refs: [],
+    relation_refs: ["EVENT:BAUMEISTER:stonehenge", "EVENT:NOXIA:flucht_global_array"],
   },
   {
     id: "EVENT:BAUMEISTER:tempelfrau_josia",
@@ -438,7 +488,7 @@ export const SEED_EVENTS: UniverseEvent[] = [
     canonicality: "canonical",
     epistemic_status: "fictional",
     source_refs: ["OTA-NAR-0001"],
-    relation_refs: ["WORK:NOXIA:generation_mars"],
+    relation_refs: ["WORK:NOXIA:generation_mars", "EVENT:BAUMEISTER:stonehenge", "EVENT:BAUMEISTER:carnyx"],
   },
   {
     id: "EVENT:NOXIA:axis_kuppel_entdeckt",
@@ -607,6 +657,20 @@ export const SEED_EVENTS: UniverseEvent[] = [
     epistemic_status: "fictional",
     source_refs: ["OTA-HIS-0003"],
     relation_refs: ["WORK:BAUMEISTER:lian_thorn"],
+  },
+  {
+    id: "EVENT:BAUMEISTER:eigenzeit_wiederentdeckung",
+    title: "Eigenzeit — Wiederentdeckung der Zeitraten-Manipulation",
+    summary:
+      "Was die Baumeister als Resonanz bauten und die prä-Baumeister-Zeit nur erlebte, wird wissenschaftlich rekonstruiert: die lokale Manipulation effektiver Zeitraten (AVI — Trennung von fundamentaler Raumzeit-Metrik und effektiver Simulations-/Bewusstseinszeit). Astronomische Beobachtung entfernter Galaxien macht die Zeitraten-Unterschiede messbar; daraus entsteht die Grundlage, auf der später der Reso-Sprung möglich wird. Einordnung in der χ-Feld-Linie, zeitliche Verortung noch offen.",
+    location: "nicht näher spezifiziert",
+    characters: [],
+    time: { start: "2140", precision: "decade", certainty: "speculative", display: "um 2140 (offen)" },
+    universe_or_scope: "Baumeister",
+    canonicality: "draft",
+    epistemic_status: "speculative",
+    source_refs: [],
+    relation_refs: ["EVENT:NOXIA:chi_feld", "EVENT:NOXIA:lich_expedition"],
   },
   {
     id: "EVENT:BAUMEISTER:ins_offene",
