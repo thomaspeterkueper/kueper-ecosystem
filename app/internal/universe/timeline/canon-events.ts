@@ -464,6 +464,119 @@ export const CANON_EVENTS: UniverseEvent[] = [
 // in den Autorenentscheidungen stehen; offene Enden bleiben offen (kein Enddatum).
 export const STRIP_EVENTS: UniverseEvent[] = [
   {
+    id: "STRIP:NOXIA:schicht_1_uralte",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 1 – Die Uralten (Symphonie von Ursprung und Trennung)",
+    summary: "[W] Fünfbändige Symphonie der Uralten-Saga mit sechs Hauptfiguren (Kythara, Symon, Theron, Vera, Caius, Liora) und sechs Menschheitszweigen. Kythara als Ur-Trägerin der späteren Hüterinnen-Linie. [R] Realweltlicher Anker (belegt, nicht Teil der Fiktion): Cognitive Revolution, Mycelial Networks, Buphandrin-Pfeilspitzen Umhlatuzana.",
+    time: {
+      start: "-62000",
+      end: "-50000",
+      precision: "millennium",
+      certainty: "approximate",
+      display: "ca. 62.000 – 50.000 v. Chr. (Datierung approximate; realhistorische Anker in der Cognitive Revolution)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §3.17", "Uralten-Saga", "OTA-HIS-0004-2026-DE"],
+    relation_refs: []
+  },
+  {
+    id: "STRIP:NOXIA:schicht_2_mythische_zwischenzeit",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 2 – Mythische Zwischenzeit",
+    summary: "Der Zeitraum zwischen den Uralten und Dvārakā, bewusst unscharf gehalten. Mythische Überlieferungen, keine konkret datierten Werke. Varianten in der Rahmenstruktur offen; mögliche Füllung über spätere Werke.",
+    time: {
+      start: "-50000",
+      end: "-1700",
+      precision: "millennium",
+      certainty: "speculative",
+      display: "ca. 50.000 – 1.700 v. Chr. (Rahmen bewusst weit und unbestimmt)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "provisional",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §4.4", "OTA-HIS-0004-2026-DE"],
+    relation_refs: []
+  },
+  {
+    id: "STRIP:NOXIA:schicht_4_diaspora",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 4 – Diaspora-Zeit",
+    summary: "Die fünf Galut-Schichten entstehen und wandern: Galut-Bri'ith (hebräisch), Galut-Sahara (arabisch), Galut-Eil (keltisch), Galut-Saraswath (vedisch), Galut-Yin (ostasiatisch). Anya bat Sarah und die frühe Hüterinnen-Linie.",
+    time: {
+      start: "-1600",
+      end: "70",
+      precision: "decade",
+      certainty: "approximate",
+      display: "ca. 1.600 v. Chr. bis 70 n. Chr. (grober Rahmen, Übergänge unscharf)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §4.4", "§9.2", "OTA-HIS-0004-2026-DE"],
+    relation_refs: ["STRIP:NOXIA:dvaraka_fuenf_wege"]
+  },
+  {
+    id: "STRIP:NOXIA:schicht_5_spaetzeit",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 5 – Spätzeit",
+    summary: "Weitergabe der Galut-Linien durch Antike und Mittelalter bis zur frühen Neuzeit. Werke dieser Schicht: Bayt al-Mîrâ (~1050–1115, arabisch-alexandrinischer Geodät auf Malta in der normannisch-arabischen Übergangszeit). Weitere Werke offen.",
+    time: {
+      start: "70",
+      end: "1500",
+      precision: "year",
+      certainty: "approximate",
+      display: "70 – 1500 n. Chr. (Rahmen)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §4.4", "§3.18 Bayt al-Mîrâ"],
+    relation_refs: []
+  },
+  {
+    id: "STRIP:NOXIA:schicht_6_gegenwart",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 6 – Gegenwart",
+    summary: "Die Adar-Linie und ihre Trägerinnen in der realen Welt. Werke dieser Schicht: Nalgae (Hana Ra, Frankfurt 2020), Zereya-Saga, Yin Hua-Saga, Biogenesis (~2032), Omni & Quant (wanderndes Buch, von Hana erschaffen). AVI gilt hier als fundierte Hintergrund-Physik.",
+    time: {
+      start: "1500",
+      end: "2050",
+      precision: "year",
+      certainty: "approximate",
+      display: "1500 – 2050 n. Chr. (umfasst die reale Welt des Autors)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §4.4"],
+    relation_refs: []
+  },
+  {
+    id: "STRIP:NOXIA:schicht_7_kragoss",
+    kind: "epoch",
+    characters: [],
+    title: "Schicht 7 – K'ragoss und die Zukunft",
+    summary: "Interstellare Reise, K'ragoss, der Konvergenzpunkt. NOVA CORP als späteste Verkörperung der Kontroll-Linie. Mögliche neue Omnizedenz um 2500 (bewusst als mögliche Konvergenz, nicht als vorbestimmtes Ziel). Werkphysik: Hexade (Ori, AVI, Reso, Kran, Ira, Numa).",
+    time: {
+      start: "2050",
+      precision: "decade",
+      certainty: "speculative",
+      display: "ab ca. 2050 n. Chr. (umfasst Generation Mars ab 2091 und die Große Stille 2087; Ende offen, mögliche Konvergenz um 2500)"
+    },
+    universe_or_scope: "NOXIA",
+    canonicality: "canonical",
+    epistemic_status: "fictional",
+    source_refs: ["Der große Rahmen §4.4", "§10", "OTA-HIS-0004-2026-DE"],
+    relation_refs: []
+  },
+  {
     id: "STRIP:NOXIA:epoche_ssf_prometheus",
     kind: "epoch",
     title: "SSF bis PROMETHEUS",
