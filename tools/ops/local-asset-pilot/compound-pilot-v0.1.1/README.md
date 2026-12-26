@@ -1,0 +1,9 @@
+# Modular habitat compound — 2026-12-26
+
+Creation and revision 2026-12-26. Noncanonical original visual candidate, no gameplay or publication approval.
+
+Three copies of the pinned habitat module and one pinned utility module form a small compound with an open-air central service walk (not a sealed connector). Source mesh bounds and placement AABBs are checked against the existing canonical reference service envelope of 28 × 22 m; actual assembly bounds are 24.08 × 16.0687 × 3.85 m. No module AABB overlap. The visual envelope check is not a collider, pathfinding, pressure/safety or engineering assessment; no capacity or simulation behavior is inferred. The walkway is intentionally an open exterior surface, not a livable pressurized corridor.
+
+v0.1.0 rendered in 37.39 s but showed z-fighting on coplanar crossing deck slabs. v0.1.1 uses separate nonoverlapping deck arms and interrupted edge markings; render and export in 35.26 s, task exit 0. Visual exterior check shows corrected walkway; 768 × 768 map sprite retains 32-degree camera, (0.50, 0.82) anchor but requires scale/anchor-aware map integration review, especially because wide low assemblies occupy the lower part of the canvas. GLB header/JSON structural preflight passed, with 1,272 meshes, 1,312 nodes and 7.98 MB; mesh batching/instancing, official conformance and runtime tests still needed. All outputs archived on node01 in worker data/compound-pilot-v0.1.1; SHA256 in receipt. No new workflow, service or paid provider. The rendered media is not uploaded to this public repository.
+
+Next: develop original solar and water-recycler reference assets, then connected pressure-rated visual studies and a real map placement preview without changing game state. See NOXIA visual bible, noxiagame#945, kueper-ecosystem#193 and Draft #198.

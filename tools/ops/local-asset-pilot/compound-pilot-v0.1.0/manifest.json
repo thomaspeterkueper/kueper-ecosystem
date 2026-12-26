@@ -1,0 +1,141 @@
+{
+  "id": "pilot.habitat.compound.001",
+  "version": "0.1.0",
+  "created": "2026-12-26",
+  "status": "noncanonical visual design candidate",
+  "rights": "original procedural models and materials; no external assets",
+  "reference_service_envelope_m": [
+    28,
+    22
+  ],
+  "actual_geometry_extent_m": [
+    24.08,
+    16.0687,
+    3.85
+  ],
+  "geometry_bounds_m": [
+    [
+      -12.039999961853027,
+      -8.0,
+      0.0
+    ],
+    [
+      12.040000915527344,
+      8.06874942779541,
+      3.8500001430511475
+    ]
+  ],
+  "modules": [
+    {
+      "id": "HAB-A",
+      "source": "habitat",
+      "center_enu_m": [
+        6.8,
+        -5.35,
+        0
+      ],
+      "rotation_z_deg": 0,
+      "bounds_m": [
+        [
+          1.5600005388259888,
+          -7.903000354766846,
+          0.0
+        ],
+        [
+          12.040000915527344,
+          -2.796999931335449,
+          3.7350001335144043
+        ]
+      ]
+    },
+    {
+      "id": "HAB-B",
+      "source": "habitat",
+      "center_enu_m": [
+        6.8,
+        5.35,
+        0
+      ],
+      "rotation_z_deg": 0,
+      "bounds_m": [
+        [
+          1.5600005388259888,
+          2.796999931335449,
+          0.0
+        ],
+        [
+          12.040000915527344,
+          7.9029998779296875,
+          3.7350001335144043
+        ]
+      ]
+    },
+    {
+      "id": "HAB-C",
+      "source": "habitat",
+      "center_enu_m": [
+        -6.8,
+        -5.35,
+        0
+      ],
+      "rotation_z_deg": 180,
+      "bounds_m": [
+        [
+          -12.039999961853027,
+          -7.902999401092529,
+          0.0
+        ],
+        [
+          -1.559999942779541,
+          -2.79699969291687,
+          3.7350001335144043
+        ]
+      ]
+    },
+    {
+      "id": "UTIL-A",
+      "source": "utility",
+      "center_enu_m": [
+        -6.8,
+        5.35,
+        0
+      ],
+      "rotation_z_deg": 180,
+      "bounds_m": [
+        [
+          -11.328102111816406,
+          2.6312496662139893,
+          0.0
+        ],
+        [
+          -2.2718992233276367,
+          8.06874942779541,
+          3.8500001430511475
+        ]
+      ]
+    }
+  ],
+  "map": {
+    "anchor_normalized": [
+      0.5,
+      0.82
+    ],
+    "camera_pitch_deg": 32,
+    "canvas_px": [
+      768,
+      768
+    ],
+    "projected_bounds": [
+      0.22125601768493652,
+      0.611782431602478,
+      0.791857123374939,
+      0.958614107221365
+    ]
+  },
+  "limits": [
+    "envelope check is visual not collision validation",
+    "open-air visual walkway; no airtight connector",
+    "no simulation integration or capacity inference",
+    "no official glTF conformance or publication approval"
+  ]
+}
