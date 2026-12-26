@@ -1,0 +1,95 @@
+# Authentication-only pilot. No inference and no production worker activation.
+name: KUEPER AI Broker - WIF authentication probe
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/kueper-ai-broker.yml'
+
+permissions: {}
+
+jobs:
+  authenticate:
+    if: ${{ vars.KUEPER_ANTHROPIC_WIF_TEST_ENABLED == 'true' && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      id-token: write
+    steps:
+      - name: Verify OIDC exchange without inference
+        env:
+          FEDERATION_RULE_ID: ${{ vars.KUEPER_ANTHROPIC_FEDERATION_RULE_ID }}
+          ORGANIZATION_ID: ${{ vars.KUEPER_ANTHROPIC_ORGANIZATION_ID }}
+          SERVICE_ACCOUNT_ID: ${{ vars.KUEPER_ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          WORKSPACE_ID: ${{ vars.KUEPER_ANTHROPIC_WORKSPACE_ID }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          opener = urllib.request.build_opener(NoRedirect())
+
+          def request_json(stage, request):
+              try:
+                  with opener.open(request, timeout=20) as response:
+                      data = json.load(response)
+                      if not isinstance(data, dict):
+                          raise ValueError("Unexpected response type")
+                      return data
+              except urllib.error.HTTPError as error:
+                  raise SystemExit(f"{stage} failed (HTTP {error.code}); response withheld") from None
+              except Exception:
+                  raise SystemExit(f"{stage} failed; details withheld") from None
+
+          fields = {
+              "federation_rule_id": "FEDERATION_RULE_ID",
+              "organization_id": "ORGANIZATION_ID",
+              "service_account_id": "SERVICE_ACCOUNT_ID",
+              "workspace_id": "WORKSPACE_ID",
+          }
+          payload = {field: os.environ.get(var, "") for field, var in fields.items()}
+          if not all(payload.values()):
+              raise SystemExit("Required WIF configuration is missing.")
+
+          oidc_url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL", "")
+          oidc_request_token = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN", "")
+          if not oidc_url or not oidc_request_token:
+              raise SystemExit("GitHub OIDC request environment missing.")
+          parts = urllib.parse.urlsplit(oidc_url)
+          if parts.scheme != "https" or not parts.hostname or parts.username or parts.password:
+              raise SystemExit("Unexpected GitHub OIDC endpoint.")
+          query = urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+          query = [(key, value) for key, value in query if key != "audience"]
+          query.append(("audience", "https://api.anthropic.com"))
+          url = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query)))
+          oidc = request_json("GitHub OIDC", urllib.request.Request(
+              url, headers={"Authorization": "Bearer " + oidc_request_token}
+          ))
+          jwt = oidc.get("value")
+          if not isinstance(jwt, str) or not jwt:
+              raise SystemExit("GitHub OIDC token missing.")
+          payload.update({
+              "grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+              "assertion": jwt,
+          })
+          exchange = request_json("Anthropic token exchange", urllib.request.Request(
+              "https://api.anthropic.com/v1/oauth/token",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          ))
+          token = exchange.get("access_token")
+          if not isinstance(token, str) or not token:
+              raise SystemExit("Anthropic access token missing.")
+          # Do not log, export, store, or use either token for any other API.
+          print("OIDC token exchange succeeded. No model request was made.")
+          PY
