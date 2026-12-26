@@ -1,13 +1,13 @@
 {
-  "version": 4,
+  "version": 5,
   "timezone": "UTC",
-  "notes": "DeepSeek is an escalation resource, not a default control-plane dependency. Peak windows are configuration, not provider truth. v4 (2026-11-15): fallback chain over the Vercel AI Gateway when DeepSeek is unavailable (decision Thomas, 2026-11-14).",
+  "notes": "DeepSeek is an escalation resource, not a default control-plane dependency. Peak windows are configuration, not provider truth. v4 (2026-11-15): fallback chain over the Vercel AI Gateway when DeepSeek is unavailable (decision Thomas, 2026-11-14). v5 (2026-12-26): reserve disabled direct Anthropic identity and prevent cross-account fallbacks; no live adapter or price catalog.",
   "providers": {
     "deepseek": {
       "enabled": true,
       "default_model": "deepseek-v4-flash",
       "complex_model": "deepseek-v4-pro",
-      "peak_multiplier": 2.0,
+      "peak_multiplier": 2,
       "peak_windows": [
         {
           "start": "01:00",
@@ -37,6 +37,15 @@
       "transport": "vercel-ai-gateway",
       "credential_env": "AI_GATEWAY_API_KEY",
       "notes": "Fallback tier for Pro escalations; separate budget row 'gateway-heavy' (max 2 calls/day)."
+    },
+    "anthropic-direct": {
+      "enabled": false,
+      "transport": "anthropic-wif",
+      "allowed_models": [],
+      "allow_fallback": false,
+      "allow_as_fallback": false,
+      "budget_currency": "USD",
+      "notes": "Reserved profile only; no model, dispatch or production budget until direct adapter and owner-approved cost guard are ready."
     }
   },
   "routing": {

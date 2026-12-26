@@ -121,5 +121,34 @@ class ProviderRouterTest(unittest.TestCase):
         d = route(task, dt.datetime(2026,7,26,5,0,tzinfo=UTC), policy)
         self.assertEqual(fallback_chain(task, d, policy), [])
 
+    def test_direct_provider_is_disabled_by_default(self):
+        with self.assertRaisesRegex(RuntimeError, "provider disabled"):
+            route({"type": "CLASSIFY", "preferred_provider": "anthropic-direct"}, policy=self.policy)
+
+    def test_accidental_direct_enable_does_not_allow_arbitrary_model(self):
+        self.policy["providers"]["anthropic-direct"]["enabled"] = True
+        with self.assertRaisesRegex(RuntimeError, "model not allowed"):
+            route({"type": "CLASSIFY", "preferred_provider": "anthropic-direct", "preferred_model": "unapproved"}, policy=self.policy)
+
+    def test_direct_route_does_not_fall_back_to_other_accounts(self):
+        direct = self.policy["providers"]["anthropic-direct"]
+        direct.update(enabled=True, allowed_models=["mock-approved"], default_model="mock-approved")
+        task = {"type": "CLASSIFY", "preferred_provider": "anthropic-direct"}
+        decision = route(task, policy=self.policy)
+        self.assertEqual(decision.model, "mock-approved")
+        self.assertEqual(fallback_chain(task, decision, self.policy), [])
+
+    def test_direct_is_not_a_fallback_even_if_enabled(self):
+        direct = self.policy["providers"]["anthropic-direct"]
+        direct.update(enabled=True, allowed_models=["mock-approved"], default_model="mock-approved")
+        self.policy["fallback_chain"]["low"].insert(0, {"provider": "anthropic-direct", "model": "mock-approved"})
+        task = {"type": "CLASSIFY"}
+        self.assertEqual(fallback_chain(task, route(task, policy=self.policy), self.policy), [("gateway", "anthropic/claude-haiku-5.5")])
+
+    def test_configured_model_allowlist_applies_to_fallback(self):
+        self.policy["providers"]["gateway"]["allowed_models"] = ["mock-approved"]
+        task = {"type": "CLASSIFY"}
+        self.assertEqual(fallback_chain(task, route(task, policy=self.policy), self.policy), [])
+
 if __name__ == "__main__":
     unittest.main()

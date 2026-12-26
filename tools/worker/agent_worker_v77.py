@@ -36,6 +36,7 @@ from provider_router import fallback_chain, load_policy  # noqa: E402
 
 SOURCE = "agent-worker-v7"
 GATEWAY_PROVIDERS = {"gateway", "gateway-heavy"}
+SUPPORTED_PROVIDERS = frozenset({"deepseek", *GATEWAY_PROVIDERS})
 _ACTIVE: dict[str, str | None] = {"provider": None, "model": None}
 
 
@@ -43,11 +44,22 @@ def gateway_enabled() -> bool:
     return bool(os.environ.get("AI_GATEWAY_API_KEY"))
 
 
+def require_supported_provider(provider: str) -> None:
+    if provider not in SUPPORTED_PROVIDERS:
+        raise worker.WorkerError(f"unsupported provider in V7.7: {provider}")
+
+
+def require_supported_chain(chain: list[tuple[str, str]]) -> None:
+    for provider, _model in chain:
+        require_supported_provider(provider)
+
+
 def candidates_for(task: dict[str, Any], decision: Any, policy: dict[str, Any] | None = None) -> list[tuple[str, str]]:
     first = [(decision.provider, decision.model)]
-    if not gateway_enabled():
-        return first
-    return first + fallback_chain(task, decision, policy)
+    require_supported_chain(first)
+    chain = first + fallback_chain(task, decision, policy) if gateway_enabled() else first
+    require_supported_chain(chain)
+    return chain
 
 
 # --- gateway execution -------------------------------------------------------------------
@@ -150,7 +162,8 @@ def active_provider(provider: str, model: str) -> Iterator[None]:
 
 
 def execute(task: dict[str, Any], provider: str, model: str) -> dict[str, Any]:
-    if provider not in GATEWAY_PROVIDERS:
+    require_supported_provider(provider)
+    if provider == "deepseek":
         return worker.execute_task(task, model)
     with active_provider(provider, model):
         try:
@@ -187,6 +200,7 @@ def run_chain(
     Returns (outcome, provider, model, depth, last_provider_error). outcome is None when the
     whole chain is exhausted.
     """
+    require_supported_chain(chain)
     last_error: Exception | None = None
     task_id = str(task["id"])
     for depth in range(start_depth, len(chain)):
@@ -219,6 +233,7 @@ def claim_along_chain(
     db: Any, candidate: dict[str, Any], worker_id: str, decision: Any, chain: list[tuple[str, str]]
 ) -> tuple[dict[str, Any] | None, dict[str, Any], int]:
     """Claim with the first available provider whose budget allows it. Returns (task, info, depth)."""
+    require_supported_chain(chain)
     info: dict[str, Any] = {"reason": "provider-paused"}
     for depth, (provider, model) in enumerate(chain):
         if not db.rpc("kueper_provider_available", {"p_provider": provider}):
