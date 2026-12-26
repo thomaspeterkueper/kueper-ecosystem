@@ -1,0 +1,132 @@
+{
+  "schema_version": "0.1.0",
+  "created": "2026-12-26",
+  "status": "draft-offline-only",
+  "os": {
+    "family": "windows",
+    "edition": "Windows 11 Pro",
+    "architecture": "amd64",
+    "locale": "de-DE",
+    "media_source": "https://www.microsoft.com/software-download/windows11",
+    "source_sha256": null,
+    "validation": "pending-official-ISO-and-matching-ADK/WSIM",
+    "disk_selection": "manual",
+    "license_per_node": "verify",
+    "auto_logon": false,
+    "require_secure_boot": true,
+    "require_tpm2": true
+  },
+  "enrollment": {
+    "mode": "manual-per-node-after-os-setup",
+    "include_credentials": false,
+    "network_provisioning": false,
+    "production_worker": false
+  },
+  "packages": [
+    {
+      "id": "python",
+      "version": "3.12.10",
+      "reference": "Node-01 installation log",
+      "source": "https://www.python.org/downloads/",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management",
+        "archive"
+      ]
+    },
+    {
+      "id": "git",
+      "version": "2.56.1.windows.2",
+      "reference": "Node-01 installation log",
+      "source": "https://git-scm.com/download/win",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management"
+      ]
+    },
+    {
+      "id": "blender",
+      "version": "4.5.17",
+      "reference": "Ecosystem #193 local pilot",
+      "source": "https://www.blender.org/download/lts/",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "asset",
+        "cpu-render",
+        "gpu"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "version": "9.1",
+      "reference": "Ecosystem #193 Gyan ZIP verified on Node-01",
+      "source": "https://www.gyan.dev/ffmpeg/builds/",
+      "artifact_sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+      "ready": false,
+      "roles": [
+        "asset",
+        "cpu-render",
+        "gpu"
+      ]
+    },
+    {
+      "id": "sentinelx",
+      "version": null,
+      "reference": "Node-01 installed service; unique enrollment required",
+      "source": "https://get.sentinelx.app/install.ps1",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management",
+        "archive"
+      ]
+    }
+  ],
+  "roles": {
+    "management": {
+      "recommended_ram_gib": 8
+    },
+    "ci": {
+      "recommended_ram_gib": 8
+    },
+    "asset": {
+      "recommended_ram_gib": 16
+    },
+    "cpu-render": {
+      "recommended_ram_gib": 32
+    },
+    "gpu": {
+      "recommended_ram_gib": 16
+    },
+    "archive": {
+      "recommended_ram_gib": 8
+    }
+  },
+  "gates": [
+    "official-media-hash",
+    "individual-license-and-hardware",
+    "answer-file-validation",
+    "package-artifact-identity-and-hash",
+    "local-admin-reviewed-install",
+    "individual-enrollment",
+    "offline-health-and-controlled-reboot",
+    "lab-network-isolation",
+    "broker-lease-and-security-review"
+  ],
+  "source_of_truth": "KUEPER Ecosystem #193; #194 blocks productive broker integration"
+}
