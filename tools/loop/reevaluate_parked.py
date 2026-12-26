@@ -115,7 +115,7 @@ def assess(token,p,branch,item,payload,text):
     root=Path(tempfile.mkdtemp(prefix=f"parked-{p['id']}-"))
     try:
         run(["git","clone","--quiet","--branch",branch,"--single-branch",auth_url(p["repository"],token),str(root)])
-        cmd=shlex.split(os.environ.get("KUEPER_PARKED_AGENT_CMD","claude -p --dangerously-skip-permissions"))
+        cmd=shlex.split(os.environ.get("KUEPER_PARKED_AGENT_CMD","false"))
         cp=run(cmd,cwd=root,check=False,stdin=prompt(p["repository"],text))
         if cp.returncode: return {"task":item["name"],"result":"assessment-failed","error":(cp.stdout or "")[-2000:]}
         jf=root/".parked-assessment.json"
