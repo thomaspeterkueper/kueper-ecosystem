@@ -1,0 +1,229 @@
+{
+  "id": "pilot.solar.field.001",
+  "version": "0.1.0",
+  "created": "2026-12-26",
+  "status": "noncanonical visual design candidate",
+  "entity_reference": "solar",
+  "world_reference": "mars",
+  "rights": "original procedural mesh/materials, no external assets",
+  "reference_service_envelope_m": [
+    60,
+    40
+  ],
+  "reference_clearance_m": 4,
+  "actual_geometry_extent_m": [
+    51.2,
+    32.2418,
+    2.9797
+  ],
+  "geometry_bounds_m": [
+    [
+      -24.5,
+      -19.100000381469727,
+      0.0
+    ],
+    [
+      26.700000762939453,
+      13.141763687133789,
+      2.9796600341796875
+    ]
+  ],
+  "tables": [
+    {
+      "id": "PV_TABLE_1_1",
+      "center_enu_m": [
+        -20,
+        -11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_1_2",
+      "center_enu_m": [
+        -10,
+        -11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_1_3",
+      "center_enu_m": [
+        0,
+        -11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_1_4",
+      "center_enu_m": [
+        10,
+        -11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_1_5",
+      "center_enu_m": [
+        20,
+        -11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_2_1",
+      "center_enu_m": [
+        -20,
+        0,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_2_2",
+      "center_enu_m": [
+        -10,
+        0,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_2_3",
+      "center_enu_m": [
+        0,
+        0,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_2_4",
+      "center_enu_m": [
+        10,
+        0,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_2_5",
+      "center_enu_m": [
+        20,
+        0,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_3_1",
+      "center_enu_m": [
+        -20,
+        11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_3_2",
+      "center_enu_m": [
+        -10,
+        11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_3_3",
+      "center_enu_m": [
+        0,
+        11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_3_4",
+      "center_enu_m": [
+        10,
+        11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    },
+    {
+      "id": "PV_TABLE_3_5",
+      "center_enu_m": [
+        20,
+        11,
+        0
+      ],
+      "fixed_visual_tilt_deg": 24,
+      "panel_count": 8
+    }
+  ],
+  "visual_panel_count": 120,
+  "map_default": {
+    "file": "solar-map-default.png",
+    "anchor_normalized": [
+      0.5,
+      0.82
+    ],
+    "camera_pitch_deg": 32,
+    "canvas_px": [
+      768,
+      768
+    ],
+    "projected_bounds": [
+      0.2624266743659973,
+      0.6822654008865356,
+      0.7863543629646301,
+      0.9586140550673008
+    ],
+    "ortho_scale": 114.61324766704011
+  },
+  "map_wide_candidate": {
+    "file": "solar-map-wide.png",
+    "anchor_normalized": [
+      0.5,
+      0.68
+    ],
+    "camera_pitch_deg": 32,
+    "canvas_px": [
+      768,
+      768
+    ],
+    "projected_bounds": [
+      0.12214044481515884,
+      0.4609335660934448,
+      0.9554455876350403,
+      0.900465115904808
+    ],
+    "ortho_scale": 72.06130181892864
+  },
+  "limits": [
+    "fixed illustrative tilt, not location-optimized",
+    "panel count and geometry do not determine energy yield, cost or capacity",
+    "not an electrical or structural design",
+    "wide anchor requires metadata-aware renderer and review",
+    "no simulation integration or publication approval"
+  ]
+}
