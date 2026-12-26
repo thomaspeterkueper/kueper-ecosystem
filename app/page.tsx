@@ -79,6 +79,9 @@ export default function Hub() {
       <footer className="hub-foot">
         Regeln und Task-Formate: <a href={`${REPO}/tree/main/decisions`} target="_blank" rel="noopener noreferrer">decisions/</a> ·{" "}
         <a href={`${REPO}/tree/main/docs`} target="_blank" rel="noopener noreferrer">docs/</a>
+        <br />
+        <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a> ·{" "}
+        <a href="/nutzungsbedingungen">Nutzungsbedingungen</a>
       </footer>
     </main>
   );
