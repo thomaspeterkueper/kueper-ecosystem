@@ -24,6 +24,8 @@ als External Tasks.
 | Piazzi-Lights / Ceres 2091 | Zuständigkeitsgrenze NOXIA-Autorenarbeit ↔ Engineering für die Ceres-Siedlung; Autorenparameter provisional-selected bis zur Kanonisierung | [`piazzi-lights.md`](piazzi-lights.md) | registriert 2026-11-15 |
 | ECCI – Emergent Cognition and Collective Intelligence | Kognition künstlicher Systeme (Arbeitsraum, Gedächtnis, Bedeutungsbildung, verteilte Information, Treue von Selbstauskünften); Koordination KRES, Beobachtung NOXIA; Registrierung ist keine experimentelle Freigabe | [`ecci.md`](ecci.md) | registriert 2026-12-17 |
 
+| KUEPER Media Engine (SME-Produktionsschicht) | Redaktion, audiovisuelle Derivate, lokaler Schnitt, Rechte, Budget und persönliche Veröffentlichungsfreigabe; keine zweite Semantic Media Engine | [`media-engine.md`](media-engine.md) | Konzept 2026-12-26, Review ausstehend |
+
 ## Aufnahme weiterer Programme
 
 Ein Programm wird hier registriert, wenn es mehrere Repositories verbindet und
