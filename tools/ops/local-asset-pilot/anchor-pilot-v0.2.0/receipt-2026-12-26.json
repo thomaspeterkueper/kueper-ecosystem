@@ -1,0 +1,109 @@
+{
+  "status": "candidate only; no map integration or publication",
+  "seconds": 26.08,
+  "account_sid": "S-1-5-19",
+  "files": {
+    "utility": {
+      "png_sha256": "fa7c3ddf15e1ee36ab8af50fbcc79f0c43cab1e617eab2a5a3f5b5109ab676d7",
+      "metadata_sha256": "aa8e16ed93b05bceb3a641691b46010456649490e56e5d0410e329a1122701ff",
+      "source_sha256": "ec0fbb23272f7770d58f4b23773f136726f8ae5c94ea2a4ef02313510fc7e183",
+      "geometry": {
+        "candidate": "utility",
+        "status": "noncanonical module; model-envelope support center, not game footprint",
+        "camera_pitch_deg": 32,
+        "canvas_px": [
+          768,
+          768
+        ],
+        "anchor_normalized": [
+          0.5,
+          0.82
+        ],
+        "model_bounds_blender": [
+          [
+            -5.166202545166016,
+            -2.940000057220459,
+            0.0
+          ],
+          [
+            3.8899998664855957,
+            2.497499942779541,
+            3.8500001430511475
+          ]
+        ],
+        "model_extent_blender": [
+          9.0562,
+          5.4375,
+          3.85
+        ],
+        "anchor_model": [
+          -0.63810133934021,
+          -0.22125005722045898,
+          0.0
+        ],
+        "projected_envelope_normalized": [
+          0.15949960052967072,
+          0.40279173851013184,
+          0.8917025923728943,
+          0.9586141966283321
+        ],
+        "ortho_scale": 12.684946773307663,
+        "unit_settings": {
+          "system": "METRIC",
+          "scale_length": 1.0
+        }
+      }
+    },
+    "habitat": {
+      "png_sha256": "8874c4106b40278a3240ef7325324213ac1a1ad798b9135f615cf00bbc141316",
+      "metadata_sha256": "a22f9453388ebd70adae451405411d0500452e0aa6e834d39fc481f8291bf234",
+      "source_sha256": "9926e304ba4068d544430a5f40ca6746d2997270f4a4b7208891eaae4a30383f",
+      "geometry": {
+        "candidate": "habitat",
+        "status": "noncanonical module; model-envelope support center, not game footprint",
+        "camera_pitch_deg": 32,
+        "canvas_px": [
+          768,
+          768
+        ],
+        "anchor_normalized": [
+          0.5,
+          0.82
+        ],
+        "model_bounds_blender": [
+          [
+            -6.380000114440918,
+            -2.5260000228881836,
+            -0.03999999910593033
+          ],
+          [
+            4.099999904632568,
+            2.5799999237060547,
+            3.695000171661377
+          ]
+        ],
+        "model_extent_blender": [
+          10.48,
+          5.106,
+          3.735
+        ],
+        "anchor_model": [
+          -1.1400001049041748,
+          0.026999950408935547,
+          -0.03999999910593033
+        ],
+        "projected_envelope_normalized": [
+          0.09770580381155014,
+          0.3693634867668152,
+          0.9401642680168152,
+          0.9586143679916859
+        ],
+        "ortho_scale": 12.7438991601978,
+        "unit_settings": {
+          "system": "METRIC",
+          "scale_length": 1.0
+        }
+      }
+    }
+  }
+}
