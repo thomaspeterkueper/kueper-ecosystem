@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "seeded_from": "Morgenberichte bis 2026-12-07; historische Angaben, live erneut prüfen",
+  "controls": [
+    {
+      "id": "CTRL-001",
+      "subject": "NOXIA #918",
+      "area": "CI",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Triggeranalyse und Verbrauchsnachweis",
+      "history": []
+    },
+    {
+      "id": "CTRL-002",
+      "subject": "NOXIA #1020",
+      "area": "Betrieb",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Liga-Freigabegate vollständig nachweisen",
+      "history": []
+    },
+    {
+      "id": "CTRL-003",
+      "subject": "KG #355–357",
+      "area": "Governance",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Merge-Akteur, Freigabe und Quellenauflagen klären",
+      "history": []
+    },
+    {
+      "id": "CTRL-004",
+      "subject": "Ecosystem #155",
+      "area": "Governance",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Freigabekette nachweisen",
+      "history": []
+    },
+    {
+      "id": "CTRL-005",
+      "subject": "KG #338 / SSF #96 / KG #337",
+      "area": "Legal",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Produktive Gesamtfreigabe",
+      "history": []
+    },
+    {
+      "id": "CTRL-006",
+      "subject": "NOXIA #1232",
+      "area": "Migration",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Produktionsdeployment nachweisen",
+      "history": []
+    },
+    {
+      "id": "CTRL-007",
+      "subject": "NOXIA #1230",
+      "area": "Security",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Produktive Schreibrechte verifizieren",
+      "history": []
+    },
+    {
+      "id": "CTRL-008",
+      "subject": "NOXIA #1115 / #1129",
+      "area": "Wirtschaft",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Reale Produktions- und Zahlungsbuchungen",
+      "history": []
+    },
+    {
+      "id": "CTRL-009",
+      "subject": "NOXIA #1213 / #1226",
+      "area": "Mond",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Runtime-Kacheln und Platzierbarkeit nachweisen",
+      "history": []
+    },
+    {
+      "id": "CTRL-010",
+      "subject": "NOXIA #915 / #1000",
+      "area": "CI",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Wartende main-Läufe und Concurrency messen",
+      "history": []
+    },
+    {
+      "id": "CTRL-011",
+      "subject": "Audit-Telemetrie",
+      "area": "Infrastruktur",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Billing, Laufzeiten und vollständige PR/Ref-Abfragen ermöglichen",
+      "history": []
+    },
+    {
+      "id": "CTRL-012",
+      "subject": "NOXIA Alt-Branches",
+      "area": "Git",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "Patch-Äquivalenz und Schutzstatus prüfen; core/world-development-foundation ausnehmen",
+      "history": []
+    },
+    {
+      "id": "CTRL-013",
+      "subject": "Review Agent / Ingest / KG Curator / SSF Watch",
+      "area": "Agenten",
+      "status": "open",
+      "owner": null,
+      "first_seen": null,
+      "last_verified": null,
+      "exit_criteria": "End-to-End-Ausführungsnachweise",
+      "history": []
+    }
+  ]
+}
