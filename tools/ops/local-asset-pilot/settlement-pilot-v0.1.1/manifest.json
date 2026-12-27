@@ -1,0 +1,155 @@
+{
+  "id": "pilot.mars.reference-settlement.001",
+  "version": "0.1.1",
+  "created": "2026-12-27",
+  "status": "fictional noncanonical visual scene, no live game placement",
+  "coordinate_system": "LOCAL_ENU_METERS (candidate origin is fictional)",
+  "rights": "original procedural assets, no external art",
+  "sites": [
+    {
+      "id": "HABITAT",
+      "reference": "habitat",
+      "center": [
+        -30,
+        -16,
+        0
+      ],
+      "footprint": [
+        28,
+        22
+      ],
+      "clearance": 3,
+      "source_mesh_objects": 1312,
+      "actual_extent_m": [
+        24.08,
+        16.0687,
+        3.85
+      ],
+      "world_bounds_m": [
+        [
+          -42.040000915527344,
+          -24.0,
+          0.0
+        ],
+        [
+          -17.959999084472656,
+          -7.93125057220459,
+          3.8500001430511475
+        ]
+      ],
+      "reference_rect_m": [
+        -44.0,
+        -27.0,
+        -16.0,
+        -5.0
+      ],
+      "clearance_rect_m": [
+        -47.0,
+        -30.0,
+        -13.0,
+        -2.0
+      ],
+      "batched_meshes": 5
+    },
+    {
+      "id": "SOLAR",
+      "reference": "solar",
+      "center": [
+        0,
+        28,
+        0
+      ],
+      "footprint": [
+        60,
+        40
+      ],
+      "clearance": 4,
+      "source_mesh_objects": 16,
+      "actual_extent_m": [
+        51.2,
+        32.2418,
+        2.9797
+      ],
+      "world_bounds_m": [
+        [
+          -24.5,
+          8.899999618530273,
+          0.0
+        ],
+        [
+          26.700000762939453,
+          41.141761779785156,
+          2.9796600341796875
+        ]
+      ],
+      "reference_rect_m": [
+        -30.0,
+        8.0,
+        30.0,
+        48.0
+      ],
+      "clearance_rect_m": [
+        -34.0,
+        4.0,
+        34.0,
+        52.0
+      ],
+      "batched_meshes": 16
+    },
+    {
+      "id": "WATER",
+      "reference": "water_recycler",
+      "center": [
+        12,
+        -16,
+        0
+      ],
+      "footprint": [
+        36,
+        26
+      ],
+      "clearance": 4,
+      "source_mesh_objects": 11,
+      "actual_extent_m": [
+        24.0,
+        19.5,
+        4.7
+      ],
+      "world_bounds_m": [
+        [
+          -0.3000001907348633,
+          -24.799999237060547,
+          0.0
+        ],
+        [
+          23.700000762939453,
+          -5.300000190734863,
+          4.699999809265137
+        ]
+      ],
+      "reference_rect_m": [
+        -6.0,
+        -29.0,
+        30.0,
+        -3.0
+      ],
+      "clearance_rect_m": [
+        -10.0,
+        -33.0,
+        34.0,
+        1.0
+      ],
+      "batched_meshes": 11
+    }
+  ],
+  "clearance_overlap": false,
+  "terrain": "fictional visual patch 100 x 100 m; not real terrain, height or map data",
+  "route": "illustrative service lane; no game navigation",
+  "limits": [
+    "reference dimensions checked, not engineering or collision certification",
+    "terrain not geographically identified",
+    "no simulation, player position, room transition, capacity or canonical import",
+    "GLB material export structurally verified only",
+    "no media publication"
+  ]
+}

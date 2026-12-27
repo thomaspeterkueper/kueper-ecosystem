@@ -1,0 +1,39 @@
+{
+  "status": "candidate only; structural GLB preflight, no integration or publication",
+  "seconds": 105.06,
+  "account_sid": "S-1-5-19",
+  "inputs": {
+    "habitat": "cc98ba6950c32a0e1fcd21b7cf3f7a94d5f7f80f95d4b8a4c4c8fc6aae14439f",
+    "solar": "858bbb4ddd94a0e8b5df7f23ad2776e9466c9973154eba145a7a052292a422a6",
+    "water": "53cb7a465c41057153dfefdefc4fdab0e34860550e9b8f319c152b8b4f1bf823"
+  },
+  "glb_meshes": 37,
+  "glb_nodes": 37,
+  "glb_triangles": 202332,
+  "files": {
+    "settlement-overview.png": {
+      "sha256": "623c18247c2ad514029c7a154706110953d278f3aeff784a572f27dae37b439a",
+      "bytes": 1413776
+    },
+    "settlement-map.png": {
+      "sha256": "ae953fe22b431060804f8f62bfd2978ced22ee998d52ffd014f76a6ef26520ac",
+      "bytes": 1083195
+    },
+    "settlement-detail.png": {
+      "sha256": "99b2e27afc48ddd431caa6bfad7aedd0077e7342c7cc48d476838ae5a878424d",
+      "bytes": 1865613
+    },
+    "settlement.blend": {
+      "sha256": "b5e7de3fd753bc8c126ca49a87284aeb9066c174e5a64f69ee211121e71a23ef",
+      "bytes": 22647941
+    },
+    "settlement.glb": {
+      "sha256": "172b5ec0237f22495ca20ae20101c2d0dc9d810e579d3ed8426c6a0623c12118",
+      "bytes": 11012828
+    },
+    "manifest.json": {
+      "sha256": "c8111092bca106575d0ff189af30c9e7930dfbb9ff0b4f86167c00cccd762387",
+      "bytes": 3248
+    }
+  }
+}
