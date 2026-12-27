@@ -30,7 +30,8 @@
       "answer_file_present": false,
       "boot_test_date": "2026-12-27",
       "boot_test_evidence": "Thomas confirms Windows installer starts on next HP Mini; no remote observation",
-      "installation_completed": false
+      "installation_completed": true,
+      "installation_evidence": "Node-02 operator provided Win32_OperatingSystem output; Windows 11 Pro build 26300"
     }
   },
   "enrollment": {
@@ -256,10 +257,54 @@
   },
   "node02_pilot": {
     "date": "2026-12-27",
-    "status": "Windows installer started (operator report); installation and hardware inventory pending",
+    "status": "Windows 11 Pro installed; operator inventory received; quarantine-review-required",
     "proposed_name": "KUEPER-NODE-02",
     "sentinel_enrolled": false,
     "production_worker": false,
-    "role": "unassigned"
+    "role": "unassigned",
+    "reported_hostname": "NODE-02",
+    "proposed_role": "ci-cpu-worker; asset-preparation",
+    "manufacturer": "HP",
+    "model": "HP EliteDesk 800 G3 DM 65W",
+    "cpu": "Intel(R) Core(TM) i5-6600 CPU @ 3.30GHz",
+    "ram_bytes": 34228891648,
+    "gpu": "Intel(R) HD Graphics 530",
+    "os_caption": "Microsoft Windows 11 Pro",
+    "os_build": "26300",
+    "winget_version": "1.11.510",
+    "disks": [
+      {
+        "media": "SSD",
+        "bytes": 256060514304,
+        "reported_health": "Healthy"
+      },
+      {
+        "media": "HDD",
+        "bytes": 500107862016,
+        "reported_health": "Healthy"
+      },
+      {
+        "media": "Unspecified",
+        "bytes": 31457280000,
+        "reported_health": "Healthy",
+        "identity": "unverified; likely USB installation medium"
+      }
+    ],
+    "windows11_cpu_support": "not officially supported",
+    "os_decision_pending": true,
+    "network_provisioning": false,
+    "sentinel_limit": 1,
+    "source": "user-reported PowerShell output; no remote validation",
+    "pending_checks": [
+      "system-disk mapping",
+      "free space",
+      "TPM",
+      "Secure Boot",
+      "license",
+      "patch and support eligibility",
+      "node identity",
+      "LAB isolation",
+      "worker broker gates #194"
+    ]
   }
 }
