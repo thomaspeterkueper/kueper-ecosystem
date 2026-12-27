@@ -18,7 +18,13 @@ class BootstrapContract(unittest.TestCase):
     def test_manual_disk_and_no_autologon(self):
         self.assertEqual(self.manifest["os"]["disk_selection"], "manual")
         self.assertFalse(self.manifest["os"]["auto_logon"])
-        self.assertIsNone(self.manifest["os"]["source_sha256"])
+        self.assertRegex(self.manifest["os"]["source_sha256"], r"^[a-f0-9]{64}$")
+        evidence = self.manifest["os"]["media_evidence"]
+        self.assertEqual(evidence["verified_base_files"], 1064)
+        self.assertEqual(evidence["verified_split_files"], 3)
+        self.assertEqual(evidence["edition_id"], "Professional")
+        self.assertFalse(evidence["boot_test_passed"])
+        self.assertFalse(evidence["answer_file_present"])
 
     def test_roles_and_artifact_checksums(self):
         roles = self.manifest["roles"]

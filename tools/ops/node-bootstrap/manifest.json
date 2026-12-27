@@ -8,13 +8,27 @@
     "architecture": "amd64",
     "locale": "de-DE",
     "media_source": "https://www.microsoft.com/software-download/windows11",
-    "source_sha256": null,
-    "validation": "pending-official-ISO-and-matching-ADK/WSIM",
+    "source_sha256": "193bbde65ec84e298a1c798959489c8375ed501cf973c6d37fa52bb22ee8d43b",
+    "validation": "verified-iso-and-usb-files; physical-boot-and-ADK/WSIM-pending",
     "disk_selection": "manual",
     "license_per_node": "verify",
     "auto_logon": false,
     "require_secure_boot": true,
-    "require_tpm2": true
+    "require_tpm2": true,
+    "media_evidence": {
+      "verified_date": "2026-12-27",
+      "iso_bytes": 9052962816,
+      "image_index": 5,
+      "edition_id": "Professional",
+      "image_version": "10.0.26300.9457",
+      "image_language": "de-DE",
+      "usb_filesystem": "FAT32",
+      "usb_partition_style": "MBR",
+      "verified_base_files": 1064,
+      "verified_split_files": 3,
+      "boot_test_passed": false,
+      "answer_file_present": false
+    }
   },
   "enrollment": {
     "mode": "manual-per-node-after-os-setup",
@@ -128,5 +142,6 @@
     "lab-network-isolation",
     "broker-lease-and-security-review"
   ],
-  "source_of_truth": "KUEPER Ecosystem #193; #194 blocks productive broker integration"
+  "source_of_truth": "KUEPER Ecosystem #193; #194 blocks productive broker integration",
+  "revised": "2026-12-27"
 }
