@@ -9,7 +9,7 @@
     "locale": "de-DE",
     "media_source": "https://www.microsoft.com/software-download/windows11",
     "source_sha256": "193bbde65ec84e298a1c798959489c8375ed501cf973c6d37fa52bb22ee8d43b",
-    "validation": "verified-iso-and-usb-files; physical-boot-and-ADK/WSIM-pending",
+    "validation": "verified-iso-and-usb-files; physical-boot-user-confirmed; OS-install-ADK/WSIM-pending",
     "disk_selection": "manual",
     "license_per_node": "verify",
     "auto_logon": false,
@@ -26,8 +26,11 @@
       "usb_partition_style": "MBR",
       "verified_base_files": 1064,
       "verified_split_files": 3,
-      "boot_test_passed": false,
-      "answer_file_present": false
+      "boot_test_passed": true,
+      "answer_file_present": false,
+      "boot_test_date": "2026-12-27",
+      "boot_test_evidence": "Thomas confirms Windows installer starts on next HP Mini; no remote observation",
+      "installation_completed": false
     }
   },
   "enrollment": {
@@ -204,23 +207,23 @@
     },
     "isolation": {
       "windows_sandbox": "disabled",
-      "hyper_v_feature": "disabled",
+      "hyper_v_feature": "staged-restart-required",
       "virtual_machine_platform": "disabled",
       "hypervisor_present": true,
       "verified_vm_isolation": false,
-      "reboot_performed": false
+      "reboot_performed": true
     }
   },
   "node01_vm_pilot": {
     "date": "2026-12-27",
-    "status": "preflight-passed; existing Windows reboot pending; ISO verification job pending",
+    "status": "Windows reboot verified without login; Hyper-V staging succeeded; second reboot required; ISO incomplete",
     "hyperv_enabled": false,
     "vm_created": false,
     "boot_test": false,
-    "reboot_performed": false,
+    "reboot_performed": true,
     "reboot_pending_before_changes": true,
-    "host_free_ram_gib": 9.5,
-    "host_free_ssd_gib": 395.4,
+    "host_free_ram_gib": 13.1,
+    "host_free_ssd_gib": 395.3,
     "vm": {
       "name": "KUEPER-NOXIA-Test-01",
       "generation": 2,
@@ -238,9 +241,25 @@
       "source": "https://releases.ubuntu.com/24.04.5/",
       "signing_fingerprint": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
       "verified": false,
-      "verification_job": "job_33fc70f6ccb2"
+      "verification_job": "job_59355b67bc96",
+      "release_signature_verified": true,
+      "status": "timeout after manifest signature verification; ISO partial only",
+      "partial_bytes": 1730281472
     },
     "paid_api_calls": 0,
-    "usb_modified": false
+    "usb_modified": false,
+    "hyperv_stage_succeeded": true,
+    "hyperv_restart_required": true,
+    "boot_time": "2026-12-27T11:28:10.5000000+01:00",
+    "windows_build": "26300",
+    "sentinel_autostart_no_login_verified": true
+  },
+  "node02_pilot": {
+    "date": "2026-12-27",
+    "status": "Windows installer started (operator report); installation and hardware inventory pending",
+    "proposed_name": "KUEPER-NODE-02",
+    "sentinel_enrolled": false,
+    "production_worker": false,
+    "role": "unassigned"
   }
 }
