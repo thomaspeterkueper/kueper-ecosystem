@@ -1,0 +1,38 @@
+{
+  "status": "candidate only; structural GLB preflight, no integration or publication",
+  "seconds": 65.62,
+  "account_sid": "S-1-5-19",
+  "glb_meshes": 11,
+  "glb_nodes": 11,
+  "glb_triangles": 8888,
+  "files": {
+    "water-map-default.png": {
+      "sha256": "3d1c97f0c0afbcd409467a4e9bf2754702a6ab4f4099a8ef1851c3edb798ab21",
+      "bytes": 223278
+    },
+    "water-map-wide.png": {
+      "sha256": "6889b5b2ec0528072896ed309cd1ab70272e0e1b5a94c8f18777ce6ed63c0e9b",
+      "bytes": 314506
+    },
+    "water-exterior.png": {
+      "sha256": "8fdd53995afdf7aeb16168a0fbbe3f226aa92df205e9f7ad61f5cbc86e2e5573",
+      "bytes": 681041
+    },
+    "water-cutaway.png": {
+      "sha256": "bfaeef95bf826a3bbc38b1c337fc06fd1ff8a686bb2d6036490b09025854b4d4",
+      "bytes": 1079347
+    },
+    "water.blend": {
+      "sha256": "a7623a643f7c5c240080a75c1a1354cbd2f5a3409d25a1028e4738a4e8c477a7",
+      "bytes": 967056
+    },
+    "water.glb": {
+      "sha256": "53cb7a465c41057153dfefdefc4fdab0e34860550e9b8f319c152b8b4f1bf823",
+      "bytes": 424664
+    },
+    "manifest.json": {
+      "sha256": "b62b8a9ee84e5c5997a006d0e573da4343fe35ccf87b1185b77a36bb7b2f2fa2",
+      "bytes": 1820
+    }
+  }
+}
