@@ -244,8 +244,9 @@
       "verified": false,
       "verification_job": "job_59355b67bc96",
       "release_signature_verified": true,
-      "status": "timeout after manifest signature verification; ISO partial only",
-      "partial_bytes": 1730281472
+      "status": "resumable transfer started; full verification pending",
+      "partial_bytes": 1730281472,
+      "resume_job": "job_49337f74dc1d"
     },
     "paid_api_calls": 0,
     "usb_modified": false,
@@ -261,7 +262,7 @@
     "proposed_name": "KUEPER-NODE-02",
     "sentinel_enrolled": false,
     "production_worker": false,
-    "role": "unassigned",
+    "role": "windows-offline-test",
     "reported_hostname": "NODE-02",
     "proposed_role": "ci-cpu-worker; asset-preparation",
     "manufacturer": "HP",
@@ -291,7 +292,7 @@
       }
     ],
     "windows11_cpu_support": "not officially supported",
-    "os_decision_pending": true,
+    "os_decision_pending": false,
     "network_provisioning": false,
     "sentinel_limit": 1,
     "source": "user-reported PowerShell output; no remote validation",
@@ -305,6 +306,18 @@
       "node identity",
       "LAB isolation",
       "worker broker gates #194"
-    ]
+    ],
+    "os_decision": "retain existing Windows 11 Pro by operator decision; offline/quarantine only"
+  },
+  "node03_pilot": {
+    "date": "2026-12-27",
+    "status": "planned native Ubuntu Server LTS worker; no hardware selected or disk approved",
+    "os": "Ubuntu Server 24.04.5 LTS",
+    "role": "cpu-ci-asset-worker; pending inventory",
+    "production_worker": false,
+    "network_provisioning": false,
+    "boot_media_verified": false,
+    "boot_test": false,
+    "installation_completed": false
   }
 }
