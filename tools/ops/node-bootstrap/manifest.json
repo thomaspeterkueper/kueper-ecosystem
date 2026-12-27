@@ -258,9 +258,9 @@
   },
   "node02_pilot": {
     "date": "2026-12-27",
-    "status": "Windows 11 Pro installed; operator inventory received; quarantine-review-required",
+    "status": "remote inventory verified; SentinelX connected; Windows update reboot pending; quarantine-review-required",
     "proposed_name": "KUEPER-NODE-02",
-    "sentinel_enrolled": false,
+    "sentinel_enrolled": true,
     "production_worker": false,
     "role": "windows-offline-test",
     "reported_hostname": "NODE-02",
@@ -294,20 +294,42 @@
     "windows11_cpu_support": "not officially supported",
     "os_decision_pending": false,
     "network_provisioning": false,
-    "sentinel_limit": 1,
-    "source": "user-reported PowerShell output; no remote validation",
+    "sentinel_limit": 10,
+    "source": "remote read-only inventory 2026-12-27; operator-reported HDD capacity",
     "pending_checks": [
-      "system-disk mapping",
-      "free space",
-      "TPM",
-      "Secure Boot",
+      "controlled reboot after USB removal",
+      "no-login reconnect",
+      "Secure Boot review; no firmware change",
       "license",
       "patch and support eligibility",
-      "node identity",
       "LAB isolation",
       "worker broker gates #194"
     ],
-    "os_decision": "retain existing Windows 11 Pro by operator decision; offline/quarantine only"
+    "os_decision": "retain existing Windows 11 Pro by operator decision; offline/quarantine only",
+    "host_label": "kueper-node-02",
+    "cores": 4,
+    "threads": 4,
+    "free_ram_gib": 26.63,
+    "system_disk": {
+      "bus": "NVMe",
+      "partition_style": "GPT",
+      "size_bytes": 256060514304,
+      "free_bytes": 204614569984,
+      "health": "Healthy"
+    },
+    "usb_confirmed_connected": true,
+    "secure_boot_enabled": false,
+    "tpm_present": true,
+    "tpm_ready": true,
+    "python_version": "3.12.10",
+    "git_version": "2.56.1.windows.2",
+    "sentinel_service": {
+      "status": "Running",
+      "start_mode": "Auto",
+      "account": "LocalSystem",
+      "no_login_after_reboot_verified": false
+    },
+    "reboot_pending": true
   },
   "node03_pilot": {
     "date": "2026-12-27",
@@ -319,5 +341,15 @@
     "boot_media_verified": false,
     "boot_test": false,
     "installation_completed": false
+  },
+  "sentinelx_plan": {
+    "date": "2026-12-27",
+    "tier": "Plus",
+    "active_host_limit": 10,
+    "monthly_usd": 9,
+    "renewal_date": "2027-01-27",
+    "active_hosts": 2,
+    "source": "operator purchase, dashboard and connector confirmed",
+    "budget_category": "infrastructure-separate-from-media"
   }
 }
