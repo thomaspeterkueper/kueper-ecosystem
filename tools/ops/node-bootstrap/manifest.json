@@ -241,12 +241,12 @@
       "expected_sha256": "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
       "source": "https://releases.ubuntu.com/24.04.5/",
       "signing_fingerprint": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
-      "verified": false,
+      "verified": true,
       "verification_job": "job_59355b67bc96",
       "release_signature_verified": true,
-      "status": "resumable transfer started; full verification pending",
+      "status": "signed release manifest and full SHA256 verified; receipt created; job succeeded",
       "partial_bytes": 1730281472,
-      "resume_job": "job_49337f74dc1d"
+      "resume_job": "job_c521dacd771b"
     },
     "paid_api_calls": 0,
     "usb_modified": false,
@@ -258,7 +258,7 @@
   },
   "node02_pilot": {
     "date": "2026-12-27",
-    "status": "remote inventory verified; SentinelX connected; Windows update reboot pending; quarantine-review-required",
+    "status": "remote inventory verified; reboot and no-login reconnect verified; quarantine",
     "proposed_name": "KUEPER-NODE-02",
     "sentinel_enrolled": true,
     "production_worker": false,
@@ -297,8 +297,6 @@
     "sentinel_limit": 10,
     "source": "remote read-only inventory 2026-12-27; operator-reported HDD capacity",
     "pending_checks": [
-      "controlled reboot after USB removal",
-      "no-login reconnect",
       "Secure Boot review; no firmware change",
       "license",
       "patch and support eligibility",
@@ -317,7 +315,7 @@
       "free_bytes": 204614569984,
       "health": "Healthy"
     },
-    "usb_confirmed_connected": true,
+    "usb_confirmed_connected": false,
     "secure_boot_enabled": false,
     "tpm_present": true,
     "tpm_ready": true,
@@ -327,9 +325,11 @@
       "status": "Running",
       "start_mode": "Auto",
       "account": "LocalSystem",
-      "no_login_after_reboot_verified": false
+      "no_login_after_reboot_verified": true
     },
-    "reboot_pending": true
+    "reboot_pending": false,
+    "boot_time": "2026-12-27T12:39:00.5000000+01:00",
+    "ac_standby_timeout_seconds": 0
   },
   "node03_pilot": {
     "date": "2026-12-27",
@@ -348,8 +348,38 @@
     "active_host_limit": 10,
     "monthly_usd": 9,
     "renewal_date": "2027-01-27",
-    "active_hosts": 2,
+    "active_hosts": 3,
     "source": "operator purchase, dashboard and connector confirmed",
     "budget_category": "infrastructure-separate-from-media"
+  },
+  "qa01_pilot": {
+    "date": "2026-12-27",
+    "host_label": "kueper-qa-01",
+    "status": "connected; read-only inventory verified; user-operated QA only",
+    "manufacturer": "HP",
+    "model": "HP ProBook 650 G4",
+    "cpu": "Intel Core i7-8650U @ 1.90GHz",
+    "cores": 4,
+    "threads": 8,
+    "ram_gib": 15.85,
+    "gpu": "Intel UHD Graphics 620",
+    "graphics_driver": "31.0.101.2140",
+    "os": "Windows 11 Pro",
+    "build": 26200,
+    "system_volume_bytes": 999000371200,
+    "system_free_bytes": 925086752768,
+    "battery_present": true,
+    "secure_boot_enabled": false,
+    "service": {
+      "state": "Running",
+      "start": "Auto",
+      "account": "LocalSystem"
+    },
+    "reboot_pending": false,
+    "production_worker": false,
+    "role": "NOXIA interactive QA and performance baseline; no automated load without explicit opt-in",
+    "no_login_after_reboot_verified": false,
+    "private_data_access": false,
+    "network_config_changed": false
   }
 }
