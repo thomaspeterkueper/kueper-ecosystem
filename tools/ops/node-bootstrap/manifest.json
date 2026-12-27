@@ -109,6 +109,18 @@
         "management",
         "archive"
       ]
+    },
+    {
+      "id": "nodejs",
+      "version": "24.24.0",
+      "reference": "Node-01 portable runtime, verified 2026-12-27; OpenJS Authenticode Valid; npm 11.21.3",
+      "source": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+      "artifact_sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+      "ready": false,
+      "roles": [
+        "ci",
+        "management"
+      ]
     }
   ],
   "roles": {
@@ -143,5 +155,24 @@
     "broker-lease-and-security-review"
   ],
   "source_of_truth": "KUEPER Ecosystem #193; #194 blocks productive broker integration",
-  "revised": "2026-12-27"
+  "revised": "2026-12-27",
+  "node01_test_pilot": {
+    "date": "2026-12-27",
+    "status": "offline-native-smoke-passed; full checkout blocked pending readonly deploy key",
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "noxia_commit": "da6bae32440af49d17efdf961b1d99bc586cdd1b",
+    "snapshot_sha256": "f40afa36ebf110a99c40b3de84c27f4a35d3e5619725f31465f4efdf223c3579",
+    "source_files_verified": 10,
+    "assertions": 110,
+    "task": "KUEPER-NOXIA-Map-Smoke-v010",
+    "identity_sid": "S-1-5-19",
+    "task_exit": 0,
+    "production_config": false,
+    "external_dependencies": false,
+    "full_vitest": false,
+    "browser_test": false,
+    "network_isolation": false,
+    "repo_key_activated": false
+  }
 }
