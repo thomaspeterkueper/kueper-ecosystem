@@ -121,6 +121,18 @@
         "ci",
         "management"
       ]
+    },
+    {
+      "id": "pnpm",
+      "version": "10.28.0",
+      "reference": "NOXIA CI version; Node-01 portable staged; official registry SHA512 and ECDSA signature + SSH-format public-key fingerprint verified, not executed",
+      "source": "https://registry.npmjs.org/pnpm/-/pnpm-10.28.0.tgz",
+      "artifact_sha256": "9b0b04e6e79945566917f8411bb6f65fd2f3e1590426904e8500e1acc4b33561",
+      "ready": false,
+      "roles": [
+        "ci",
+        "management"
+      ]
     }
   ],
   "roles": {
@@ -158,7 +170,7 @@
   "revised": "2026-12-27",
   "node01_test_pilot": {
     "date": "2026-12-27",
-    "status": "offline-native-smoke-passed; full checkout blocked pending readonly deploy key",
+    "status": "offline-native-smoke-passed; read-only fetch and source export verified; isolated full tests pending",
     "node": "24.24.0",
     "npm": "11.21.3",
     "noxia_commit": "da6bae32440af49d17efdf961b1d99bc586cdd1b",
@@ -173,6 +185,30 @@
     "full_vitest": false,
     "browser_test": false,
     "network_isolation": false,
-    "repo_key_activated": false
+    "repo_key_activated": true,
+    "full_source": {
+      "git_ref": "fix/claude-utility-detail-pilot-20261226",
+      "git_commit": "da6bae32440af49d17efdf961b1d99bc586cdd1b",
+      "files": 5882,
+      "blob_hashes_verified": 5882,
+      "unpacked_bytes": 79413095,
+      "archive_sha256": "1b22b8f357a31dd6344008512ebdcd1d3442f80aeba39d38c180a134c0b63ed1",
+      "package_sha256": "8adf4f8f635d0da9be46f0a33376c2bcf24436e4cd610bdfef591c67d4cdfee2",
+      "lockfile_sha256": "9bcfb88dac556e7716ae899055ed2089ed50eb3c4c30c8cefc97b29560bf5266",
+      "lockfile_integrity_lines": 607,
+      "external_resolution_indicators": 0,
+      "symlinks_or_submodules": 0,
+      "source_code_executed": false,
+      "git_metadata_in_export": false,
+      "dependency_install": false
+    },
+    "isolation": {
+      "windows_sandbox": "disabled",
+      "hyper_v_feature": "disabled",
+      "virtual_machine_platform": "disabled",
+      "hypervisor_present": true,
+      "verified_vm_isolation": false,
+      "reboot_performed": false
+    }
   }
 }
