@@ -1,0 +1,20 @@
+﻿{
+    "Version":  "0.1.0",
+    "Created":  "2026-12-27",
+    "Node":  "kueper-node-01",
+    "VM":  "KUEPER-NOXIA-Test-01",
+    "Generation":  2,
+    "Cpu":  2,
+    "RamGiB":  4,
+    "DynamicVhdxGiB":  64,
+    "AutomaticStart":  false,
+    "NicCount":  0,
+    "Guest":  "Ubuntu Server 24.04.5 LTS",
+    "IsoSHA256":  "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
+    "HostRebootRequiredAlready":  true,
+    "HyperVEnabled":  false,
+    "VmCreated":  false,
+    "ScriptSyntaxVerified":  true,
+    "ScriptSHA256":  "4da04e44554dd3d7105a8be6e306ee0429e5538a3d828403a9f9d3f73b8e7872",
+    "NoProductionConfig":  true
+}
