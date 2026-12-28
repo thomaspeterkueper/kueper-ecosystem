@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T12:55:38+00:00",
+  "generated_at": "2026-12-28T14:11:38+00:00",
   "repos": {
     "thomaspeterkueper/kueper-ecosystem": {
       "workflows": {
         "OTA Tech Object Audit": {
-          "runs": 56,
-          "success": 56,
+          "runs": 8,
+          "success": 8,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
@@ -24,11 +24,18 @@
           "longest_red_hours": 0.0,
           "red_now": false
         },
+        "External Tasks Lint": {
+          "runs": 2,
+          "success": 2,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        },
         "KUEPER Governance Sweep": {
           "runs": 7,
-          "success": 6,
-          "rate": 0.857,
-          "longest_red_hours": 23.4,
+          "success": 7,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
           "red_now": false
         },
         "KUEPER Credential Health": {
@@ -45,58 +52,16 @@
           "longest_red_hours": 0.0,
           "red_now": false
         },
-        "External Tasks Lint": {
-          "runs": 3,
-          "success": 1,
-          "rate": 0.333,
-          "longest_red_hours": 1.8,
-          "red_now": false
-        },
-        "KUEPER Agent Worker V7": {
-          "runs": 11,
-          "success": 11,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Autonomous Ecosystem Loop": {
-          "runs": 16,
-          "success": 16,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "Research Config Check": {
+        "KUEPER AI Broker - WIF authentication probe": {
           "runs": 1,
           "success": 1,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         },
-        "KUEPER Canon Conflict Loop": {
-          "runs": 4,
-          "success": 4,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "OTA Workqueue Research": {
-          "runs": 4,
-          "success": 4,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Knowledge Research Loop": {
-          "runs": 4,
-          "success": 4,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "KUEPER Automated PR Review": {
-          "runs": 7,
-          "success": 7,
+        "Timeline checks": {
+          "runs": 2,
+          "success": 2,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
@@ -110,20 +75,20 @@
         }
       },
       "summary": {
-        "runs": 138,
-        "success": 135,
-        "rate": 0.978
+        "runs": 45,
+        "success": 45,
+        "rate": 1.0
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 5,
-          "8-30": 4,
-          ">30": 20
+          "0-7": 6,
+          "8-30": 9,
+          ">30": 17
         },
-        "total": 29,
+        "total": 32,
         "oldest": "2026-09-14"
       },
-      "branches": 407
+      "branches": 446
     },
     "thomaspeterkueper/noxiagame": {
       "error": "HTTP 403"
@@ -134,35 +99,28 @@
     "thomaspeterkueper/solarsciencefoundation": {
       "workflows": {
         "SSF tests": {
-          "runs": 14,
-          "success": 14,
-          "rate": 1.0,
-          "longest_red_hours": 0.0,
-          "red_now": false
-        },
-        "SSF mantle-water module build": {
-          "runs": 2,
-          "success": 2,
+          "runs": 22,
+          "success": 22,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         }
       },
       "summary": {
-        "runs": 16,
-        "success": 16,
+        "runs": 22,
+        "success": 22,
         "rate": 1.0
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 2,
-          "8-30": 3,
+          "0-7": 7,
+          "8-30": 5,
           ">30": 9
         },
-        "total": 14,
+        "total": 21,
         "oldest": "2026-09-01"
       },
-      "branches": 141
+      "branches": 155
     },
     "thomaspeterkueper/kueper-knowledge-graph": {
       "error": "HTTP 403"
@@ -170,61 +128,61 @@
     "thomaspeterkueper/overtime-archive.org": {
       "workflows": {
         "Sync canonical documents to Google Drive": {
-          "runs": 22,
-          "success": 22,
+          "runs": 17,
+          "success": 17,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         },
         "Validate OTA": {
-          "runs": 29,
+          "runs": 27,
           "success": 27,
-          "rate": 0.931,
-          "longest_red_hours": 9.9,
-          "red_now": false
-        }
-      },
-      "summary": {
-        "runs": 51,
-        "success": 49,
-        "rate": 0.961
-      },
-      "pull_requests": {
-        "buckets": {
-          "0-7": 5,
-          "8-30": 3,
-          ">30": 8
-        },
-        "total": 16,
-        "oldest": "2026-10-07"
-      },
-      "branches": 463
-    },
-    "thomaspeterkueper/kueper.com": {
-      "workflows": {
-        "Sync canonical documents to Google Drive": {
-          "runs": 11,
-          "success": 11,
           "rate": 1.0,
           "longest_red_hours": 0.0,
           "red_now": false
         }
       },
       "summary": {
-        "runs": 11,
-        "success": 11,
+        "runs": 44,
+        "success": 44,
         "rate": 1.0
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 0,
+          "0-7": 7,
+          "8-30": 7,
+          ">30": 9
+        },
+        "total": 23,
+        "oldest": "2026-10-07"
+      },
+      "branches": 486
+    },
+    "thomaspeterkueper/kueper.com": {
+      "workflows": {
+        "Sync canonical documents to Google Drive": {
+          "runs": 8,
+          "success": 8,
+          "rate": 1.0,
+          "longest_red_hours": 0.0,
+          "red_now": false
+        }
+      },
+      "summary": {
+        "runs": 8,
+        "success": 8,
+        "rate": 1.0
+      },
+      "pull_requests": {
+        "buckets": {
+          "0-7": 7,
           "8-30": 2,
           ">30": 10
         },
-        "total": 12,
+        "total": 19,
         "oldest": "2026-10-06"
       },
-      "branches": 193
+      "branches": 207
     },
     "thomaspeterkueper/thomas-kueper.de": {
       "workflows": {},
@@ -235,14 +193,14 @@
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 1,
-          "8-30": 0,
+          "0-7": 3,
+          "8-30": 1,
           ">30": 2
         },
-        "total": 3,
+        "total": 6,
         "oldest": "2026-09-16"
       },
-      "branches": 56
+      "branches": 61
     },
     "thomaspeterkueper/noxia-universe": {
       "error": "HTTP 403"
@@ -263,7 +221,7 @@
         "total": 3,
         "oldest": "2026-08-29"
       },
-      "branches": 25
+      "branches": 28
     },
     "thomaspeterkueper/omnizedenz.org": {
       "workflows": {},
@@ -274,14 +232,14 @@
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 2,
-          "8-30": 0,
+          "0-7": 7,
+          "8-30": 2,
           ">30": 4
         },
-        "total": 6,
+        "total": 13,
         "oldest": "2026-07-19"
       },
-      "branches": 188
+      "branches": 203
     },
     "thomaspeterkueper/avi-modell": {
       "workflows": {},
@@ -292,14 +250,14 @@
       },
       "pull_requests": {
         "buckets": {
-          "0-7": 0,
+          "0-7": 4,
           "8-30": 0,
           ">30": 0
         },
-        "total": 0,
-        "oldest": null
+        "total": 4,
+        "oldest": "2026-12-22"
       },
-      "branches": 29
+      "branches": 38
     },
     "thomaspeterkueper/contracomology": {
       "workflows": {},
@@ -317,7 +275,7 @@
         "total": 1,
         "oldest": "2026-10-05"
       },
-      "branches": 16
+      "branches": 25
     },
     "thomaspeterkueper/kueper-archive-schema": {
       "workflows": {},
@@ -371,7 +329,7 @@
         "total": 0,
         "oldest": null
       },
-      "branches": 3
+      "branches": 4
     },
     "thomaspeterkueper/davaru.de": {
       "workflows": {},
@@ -425,7 +383,7 @@
         "total": 1,
         "oldest": "2026-11-14"
       },
-      "branches": 8
+      "branches": 9
     },
     "thomaspeterkueper/buecherwelten": {
       "error": "HTTP 403"
@@ -445,12 +403,12 @@
   },
   "external_tasks": {
     "buckets": {
-      "0-7": 1,
-      "8-30": 1,
+      "0-7": 2,
+      "8-30": 3,
       ">30": 0
     },
     "unknown": 0,
-    "total": 2,
+    "total": 5,
     "over_limit": []
   },
   "research_queue": {
@@ -480,8 +438,7 @@
       }
     ],
     "created_per_week": {
-      "2026-W44": 11,
-      "2026-W45": 23,
+      "2026-W45": 20,
       "2026-W46": 31,
       "2026-W47": 24,
       "2026-W48": 31,
@@ -552,7 +509,7 @@
     {
       "kind": "pr",
       "severity": 1.0,
-      "text": "thomaspeterkueper/kueper-ecosystem: 20 offene PR(s) älter als 30 Tage",
+      "text": "thomaspeterkueper/kueper-ecosystem: 17 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/kueper-ecosystem sichten: übernehmen, neu aufsetzen oder schließen."
     },
     {
@@ -569,15 +526,9 @@
     },
     {
       "kind": "pr",
-      "severity": 0.7,
-      "text": "thomaspeterkueper/overtime-archive.org: 8 offene PR(s) älter als 30 Tage",
+      "severity": 0.75,
+      "text": "thomaspeterkueper/overtime-archive.org: 9 offene PR(s) älter als 30 Tage",
       "action": "Alte PRs in thomaspeterkueper/overtime-archive.org sichten: übernehmen, neu aufsetzen oder schließen."
-    },
-    {
-      "kind": "workflow",
-      "severity": 0.667,
-      "text": "thomaspeterkueper/kueper-ecosystem: Workflow „External Tasks Lint“ nur 33% grün (1/3)",
-      "action": "Letzten roten Lauf von „External Tasks Lint“ in thomaspeterkueper/kueper-ecosystem ansehen; gleicher Fehler in Folge → Task anlegen."
     },
     {
       "kind": "pr",
