@@ -587,10 +587,10 @@ export const SEED_EVENTS: UniverseEvent[] = [
     id: "EVENT:NOXIA:flucht_global_array",
     title: "Die Flucht — Marek Kowalski & Dr. Eri Shirakawa entdecken das Global Array",
     summary:
-      "Auf der Flucht durch das Valles Marineris stoßen Marek Kowalski und Dr. Eri Shirakawa auf Belege dafür, dass die spätere Axis-Kammer kein isoliertes Fundstück ist, sondern Teil eines planetaren, 432-Hz-getakteten Netzwerks unter der Marsoberfläche — eine Entdeckung, die ihre Flucht von einem persönlichen Überlebenskampf zu einem Wissen macht, das größer ist als sie beide.",
+      "Auf der Flucht durch das Valles Marineris stoßen Marek Kowalski und Dr. Eri Shirakawa auf Belege dafür, dass die Axis-Kammer kein isoliertes Fundstück ist, sondern Teil eines planetaren, 432-Hz-getakteten Netzwerks unter der Marsoberfläche — eine Entdeckung, die ihre Flucht von einem persönlichen Überlebenskampf zu einem Wissen macht, das größer ist als sie beide.",
     location: "Valles Marineris, Mars",
     characters: ["Marek Kowalski", "Dr. Eri Shirakawa"],
-    time: { start: "2087-01", precision: "day", certainty: "approximate", display: "Januar 2087" },
+    time: { start: "2087-04", precision: "day", certainty: "approximate", display: "Ende April 2087" },
     universe_or_scope: "NOXIA",
     canonicality: "canonical",
     epistemic_status: "fictional",
