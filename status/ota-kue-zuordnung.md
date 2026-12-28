@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-25 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-28 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -195,5 +195,9 @@ Nachtrag 2026-12-23: OTA-SCI-0097-2026-DE – OTA-REQ-20261218-001 A umgesetzt 2
 Geprüft 2026-12-25 (nachgetragen, fehlten in der Inventur): OTA-TEC-0023-2091-DE – bleibt OTA (MCR-Währungssetzung, Lichtlaufzeit/Konjunktion als dienende Anker), aktuell, kein Request. OTA-TEC-0024-2150-DE – bleibt OTA (RFV-1, Omnizedenz-kompatibel; Relativität als Lehrbuchanker); Korrektur per OTA-REQ-20261225-001 (A/B sofort, C wartet auf Thomas). OTA-TEC-0025-2050-DE – bleibt OTA (cislunare Fahrzeug- und Föderationssetzung; Mondstaub in KUE-SCI-0185, Perchlorate in KUE-SCI-0186); Korrektur per OTA-REQ-20261225-002 (sofort), KUE-Seite Ergänzung EXT-OTA-KUE-20261223-001. OTA-TEC-0026-2091-DE – KUE-Gegenstück vorhanden (KUE-SCI-0212 v0.1, KUE-SCI-0211), Realteil bereits minimal; Verweis und Korrekturen per OTA-REQ-20261225-003 (sofort).
 
 Nachtrag 2026-12-25: OTA-TEC-0003-2087-DE – OTA-REQ-20261218-003 A umgesetzt 2026-12-25 (v1.2; B wartet auf Thomas). OTA-TEC-0004-2087-DE – OTA-REQ-20261221-001 umgesetzt 2026-12-25 (v1.2).
+
+Geprüft 2026-12-28 (nachgetragen, fehlten in der Inventur): OTA-TEC-0027-2091-DE – bleibt OTA (ASCE-Shuttle, SABRE-Realteil dienend, ausführlich in OTA-SCI-0026); Realstand Reaction Engines (Liquidation 19.11.2026) per OTA-REQ-20261228-001 (sofort, zugleich OTA-SCI-0026 §3.3). OTA-TEC-0032-2091-DE – KUE-Gegenstück vorhanden (KUE-SCI-0175 v0.3), Realteil bereits kurz, Geräteklassen und Λ-Bezug bleiben Setzung; Angleichung, Kühlung und Verweis per OTA-REQ-20261228-002 (A/B sofort, C wartet auf Thomas). OTA-TEC-0035-2026-DE – bleibt OTA (Artefakt-Setzung; Realanker in KUE-SCI-0170/KUE-SCI-0059); Kennzeichnung IV.1 per OTA-REQ-20261228-003 (sofort). OTA-TEC-0036-2026-DE – bleibt OTA (NOXIA-Rover, Realanker dienend und aktuell), kein Request.
+
+Nachtrag 2026-12-28: OTA-TEC-0015-2082-DE – OTA-REQ-20261221-002 umgesetzt 2026-12-28 (v1.5). OTA-TEC-0019-2095-DE – OTA-REQ-20261223-001 umgesetzt 2026-12-28 (v1.3).
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
