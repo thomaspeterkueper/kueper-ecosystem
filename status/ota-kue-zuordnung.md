@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-28 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2026-12-30 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -199,5 +199,9 @@ Nachtrag 2026-12-25: OTA-TEC-0003-2087-DE – OTA-REQ-20261218-003 A umgesetzt 2
 Geprüft 2026-12-28 (nachgetragen, fehlten in der Inventur): OTA-TEC-0027-2091-DE – bleibt OTA (ASCE-Shuttle, SABRE-Realteil dienend, ausführlich in OTA-SCI-0026); Realstand Reaction Engines (Liquidation 19.11.2026) per OTA-REQ-20261228-001 (sofort, zugleich OTA-SCI-0026 §3.3). OTA-TEC-0032-2091-DE – KUE-Gegenstück vorhanden (KUE-SCI-0175 v0.3), Realteil bereits kurz, Geräteklassen und Λ-Bezug bleiben Setzung; Angleichung, Kühlung und Verweis per OTA-REQ-20261228-002 (A/B sofort, C wartet auf Thomas). OTA-TEC-0035-2026-DE – bleibt OTA (Artefakt-Setzung; Realanker in KUE-SCI-0170/KUE-SCI-0059); Kennzeichnung IV.1 per OTA-REQ-20261228-003 (sofort). OTA-TEC-0036-2026-DE – bleibt OTA (NOXIA-Rover, Realanker dienend und aktuell), kein Request.
 
 Nachtrag 2026-12-28: OTA-TEC-0015-2082-DE – OTA-REQ-20261221-002 umgesetzt 2026-12-28 (v1.5). OTA-TEC-0019-2095-DE – OTA-REQ-20261223-001 umgesetzt 2026-12-28 (v1.3).
+
+Geprüft 2026-12-30 (nachgetragen, fehlten in der Inventur): OTA-TEC-0038-2026-DE – bleibt OTA (Tharsis-Hub-Architektur, Evidenzrahmen referenziert SSF); KUE-Verweise (KUE-SCI-0208/0172/0186/0181) per OTA-REQ-20261230-001 (sofort). OTA-TEC-0081-2026-DE – bleibt OTA (Artefaktdossier; Realgrundlage in OTA-SCI-0081 bzw. KUE-SCI-0221/0222); Version/Statuskopf direkt angeglichen, Korrekturen per OTA-REQ-20261230-002 (A sofort, B–D warten auf Thomas). OTA-TEC-0082-2026-DE – Teile nach KUE (§5 Rotationsgravitation, §9 cislunare Strahlung; Transfer/Hydrolox/Kryo schon in KUE-SCI-0173/0179/0182), CYGNUS-Werte bleiben; EXT-OTA-KUE-20261230-001, OTA-REQ-20261230-003 (A sofort, B nach KUE-Merge). OTA-TEC-0083-2026-DE – bleibt OTA (Starport-Launcher; Prüfgrenzen dienend, Tsiolkovsky/Hydrolox in KUE-SCI-0173/0179); Wiederverwendungs-Realanker per OTA-REQ-20261230-004 (sofort).
+
+Nachtrag 2026-12-30: OTA-TEC-0020-2091-DE – OTA-REQ-20261223-002 A umgesetzt 2026-12-30 (v1.1; B wartet auf KUE-Merge). OTA-TEC-0022-2025-DE – OTA-REQ-20261223-003 umgesetzt 2026-12-30 (v1.2).
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
