@@ -305,8 +305,10 @@ Do not fabricate citations, URLs, dates, authors, quotations, or source contents
 }
 
 function runUnderlyingAgent(prompt) {
-  const command = process.env.KUEPER_SYNTHESIS_AGENT_BIN || 'claude';
-  const args = ['-p', '--dangerously-skip-permissions'];
+  // KUEPER-SEC-0001: the synthesis model only writes files; run it through the guarded launcher
+  // (scrubbed environment, no credentials in the git remote, no Bash, no permission bypass).
+  const command = 'python3';
+  const args = [fileURLToPath(new URL('../security/run_agent.py', import.meta.url)), '--tools', 'local'];
   const child = spawnSync(command, args, {
     env: process.env,
     input: prompt,

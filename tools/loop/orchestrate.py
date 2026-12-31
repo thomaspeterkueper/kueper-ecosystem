@@ -185,7 +185,7 @@ def main():
     token=os.environ.get("KUEPER_BOT_TOKEN");api_key=os.environ.get("OPENAI_API_KEY")
     if not token:print("KUEPER_BOT_TOKEN is required",file=sys.stderr);return 2
     if not api_key:print("OPENAI_API_KEY is required",file=sys.stderr);return 2
-    max_tasks=max(1,int(os.environ.get("KUEPER_MAX_TASKS","3")));auto_merge=os.environ.get("KUEPER_AUTO_MERGE","true").lower() in {"1","true","yes","on"};agent_cmd=os.environ.get("KUEPER_AGENT_CMD","codex exec --full-auto");work_root=Path(os.environ.get("KUEPER_WORKDIR","/tmp/kueper-ecosystem-loop"));work_root.mkdir(parents=True,exist_ok=True)
+    max_tasks=max(1,int(os.environ.get("KUEPER_MAX_TASKS","3")));auto_merge=os.environ.get("KUEPER_AUTO_MERGE","false").lower() in {"1","true","yes","on"};agent_cmd=os.environ.get("KUEPER_AGENT_CMD","codex exec --full-auto");work_root=Path(os.environ.get("KUEPER_WORKDIR","/tmp/kueper-ecosystem-loop"));work_root.mkdir(parents=True,exist_ok=True)
     tasks=[]
     for project in load_projects():
         try:tasks.extend(list_open_tasks(token,project))

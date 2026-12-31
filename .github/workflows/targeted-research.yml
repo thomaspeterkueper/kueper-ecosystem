@@ -71,7 +71,7 @@ jobs:
           node-version: "22"
 
       - name: Install Claude Code agent frontend
-        run: npm install --global @anthropic-ai/claude-code
+        run: npm install --global @anthropic-ai/claude-code@2.1.352
 
       - name: Install AI Gateway research tooling
         run: npm install --no-save --package-lock=false ai@6.0.332

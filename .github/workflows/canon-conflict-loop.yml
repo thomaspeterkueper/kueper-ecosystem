@@ -26,7 +26,7 @@ jobs:
       ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4-flash"
       ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4-flash"
       KUEPER_MAX_CANDIDATE_VALIDATIONS: "3"
-      KUEPER_VALIDATION_AGENT_CMD: claude -p --dangerously-skip-permissions
+      KUEPER_VALIDATION_AGENT_CMD: python3 ${{ github.workspace }}/tools/security/run_agent.py --tools local
     steps:
       - name: Checkout control plane
         uses: actions/checkout@v4
@@ -37,7 +37,7 @@ jobs:
           node-version: "22"
 
       - name: Install Claude Code agent frontend
-        run: npm install --global @anthropic-ai/claude-code
+        run: npm install --global @anthropic-ai/claude-code@2.1.352
 
       - name: Verify configuration
         shell: bash

@@ -74,7 +74,7 @@ jobs:
 
       - name: Install Claude Code reviewer frontend
         if: steps.lease.outputs.should_run == 'true'
-        run: npm install --global @anthropic-ai/claude-code
+        run: npm install --global @anthropic-ai/claude-code@2.1.352
 
       - name: Verify required secrets
         if: steps.lease.outputs.should_run == 'true'

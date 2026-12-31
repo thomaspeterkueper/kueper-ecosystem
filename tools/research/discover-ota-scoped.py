@@ -296,7 +296,7 @@ def main() -> int:
     agent_started = time.monotonic()
     try:
         cmd = os.environ.get(
-            "KUEPER_DISCOVERY_AGENT_CMD", "claude -p --dangerously-skip-permissions"
+            "KUEPER_DISCOVERY_AGENT_CMD", "false"
         ).split()
         core.run(
             cmd
