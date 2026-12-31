@@ -121,6 +121,10 @@ def route(task: dict[str, Any], now: dt.datetime | None = None, policy: dict[str
         raise RuntimeError(f"provider disabled or unknown: {provider}")
 
     model, model_reason = _select_model(task, task_policy, provider_policy, policy)
+    if "allowed_models" in provider_policy:
+        allowed_models = provider_policy["allowed_models"]
+        if not isinstance(allowed_models, list) or not model or model not in allowed_models:
+            raise RuntimeError(f"model not allowed for provider: {provider}")
 
     windows = provider_policy.get("peak_windows", [])
     in_peak = any(_in_window(now, w) for w in windows)
@@ -164,6 +168,8 @@ def fallback_chain(task: dict[str, Any], decision: RouteDecision, policy: dict[s
     policy = policy or load_policy()
     chains = policy.get("fallback_chain") or {}
     primary = policy.get("providers", {}).get(decision.provider, {})
+    if primary.get("allow_fallback", True) is not True:
+        return []
     if decision.model and decision.model == primary.get("complex_model"):
         key = "pro"
     else:
@@ -176,7 +182,12 @@ def fallback_chain(task: dict[str, Any], decision: RouteDecision, policy: dict[s
         model = str(entry.get("model") or "")
         if not provider or not model or (provider, model) == (decision.provider, decision.model):
             continue
-        if not policy.get("providers", {}).get(provider, {}).get("enabled", False):
+        target = policy.get("providers", {}).get(provider, {})
+        if not target.get("enabled", False) or target.get("allow_as_fallback", True) is not True:
             continue
+        if "allowed_models" in target:
+            allowed_models = target["allowed_models"]
+            if not isinstance(allowed_models, list) or model not in allowed_models:
+                continue
         result.append((provider, model))
     return result

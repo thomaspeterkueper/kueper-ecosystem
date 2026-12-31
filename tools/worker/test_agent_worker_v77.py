@@ -132,6 +132,45 @@ class WorkerV77Tests(unittest.TestCase):
         with mock.patch.dict(os.environ, {}, clear=True):
             self.assertEqual(v77.candidates_for({"type": "CLASSIFY"}, decision), [("deepseek", "deepseek-v4-flash")])
 
+    def test_unsupported_direct_provider_never_reaches_legacy_transport(self):
+        with mock.patch.object(worker, "execute_task") as legacy, mock.patch.object(v77, "gateway_chat") as gateway:
+            with self.assertRaisesRegex(worker.WorkerError, "unsupported provider"):
+                v77.execute(TASK, "anthropic-direct", "mock-model")
+            legacy.assert_not_called()
+            gateway.assert_not_called()
+
+    def test_unsupported_primary_is_rejected_before_claim(self):
+        decision = SimpleNamespace(provider="anthropic-direct", model="mock-model", reason="r")
+        with mock.patch.dict(os.environ, {"AI_GATEWAY_API_KEY": "mock"}, clear=True):
+            with self.assertRaisesRegex(worker.WorkerError, "unsupported provider"):
+                v77.candidates_for(TASK, decision)
+
+    def test_unknown_fallback_is_rejected_before_claim(self):
+        decision = SimpleNamespace(provider="deepseek", model="deepseek-v4-flash", reason="r")
+        with mock.patch.dict(os.environ, {"AI_GATEWAY_API_KEY": "mock"}, clear=True), mock.patch.object(v77, "fallback_chain", return_value=[("typo", "mock-model")]):
+            with self.assertRaisesRegex(worker.WorkerError, "unsupported provider"):
+                v77.candidates_for(TASK, decision)
+
+    def test_direct_claim_chain_rejected_before_any_database_call(self):
+        db = ScriptedDB({})
+        decision = SimpleNamespace(provider="anthropic-direct", model="mock-model", reason="r")
+        with self.assertRaisesRegex(worker.WorkerError, "unsupported provider"):
+            v77.claim_along_chain(db, TASK, "worker", decision, [("anthropic-direct", "mock-model")])
+        self.assertEqual(db.calls, [])
+
+    def test_direct_run_chain_rejected_before_any_database_call(self):
+        db = ScriptedDB({})
+        executor = mock.Mock()
+        with self.assertRaisesRegex(worker.WorkerError, "unsupported provider"):
+            v77.run_chain(db, TASK, "lease", [("deepseek", "mock-model"), ("anthropic-direct", "mock-model")], "r", executor)
+        self.assertEqual(db.calls, [])
+        executor.assert_not_called()
+
+    def test_deepseek_still_uses_legacy_transport(self):
+        with mock.patch.object(worker, "execute_task", return_value={"kind": "analysis"}) as legacy:
+            self.assertEqual(v77.execute(TASK, "deepseek", "mock-model"), {"kind": "analysis"})
+            legacy.assert_called_once_with(TASK, "mock-model")
+
     def test_gateway_env_points_claude_code_at_gateway(self):
         with mock.patch.dict(os.environ, {"AI_GATEWAY_API_KEY": "k"}):
             env = v77.gateway_agent_env({"ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic", "ANTHROPIC_API_KEY": "x"}, "google/gemini-3-flash")
