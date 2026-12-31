@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "metric": "vitest_duration_seconds",
+      "value": 482.41,
+      "source": "NOXIA run 47254819393 job 144779313492; historical report",
+      "billing": false
+    }
+  ],
+  "daily": [],
+  "unknown_is_null": true
+}
