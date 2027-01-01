@@ -1,6 +1,6 @@
 # OTA → kueper.com: Zuordnungsinventur
 
-Stand: 2026-12-30 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
+Stand: 2027-01-01 · Grundlage: ECO-ARC-0038-2026-DE (accepted), ECO-ARC-0036, `docs/repository-roles.md`
 Gepflegt von: geplanter Aufgabe „KUE/OTA-Dokumente begutachten“ (Spalte „Stand“)
 
 ## Wie die Liste entstanden ist
@@ -203,5 +203,9 @@ Nachtrag 2026-12-28: OTA-TEC-0015-2082-DE – OTA-REQ-20261221-002 umgesetzt 202
 Geprüft 2026-12-30 (nachgetragen, fehlten in der Inventur): OTA-TEC-0038-2026-DE – bleibt OTA (Tharsis-Hub-Architektur, Evidenzrahmen referenziert SSF); KUE-Verweise (KUE-SCI-0208/0172/0186/0181) per OTA-REQ-20261230-001 (sofort). OTA-TEC-0081-2026-DE – bleibt OTA (Artefaktdossier; Realgrundlage in OTA-SCI-0081 bzw. KUE-SCI-0221/0222); Version/Statuskopf direkt angeglichen, Korrekturen per OTA-REQ-20261230-002 (A sofort, B–D warten auf Thomas). OTA-TEC-0082-2026-DE – Teile nach KUE (§5 Rotationsgravitation, §9 cislunare Strahlung; Transfer/Hydrolox/Kryo schon in KUE-SCI-0173/0179/0182), CYGNUS-Werte bleiben; EXT-OTA-KUE-20261230-001, OTA-REQ-20261230-003 (A sofort, B nach KUE-Merge). OTA-TEC-0083-2026-DE – bleibt OTA (Starport-Launcher; Prüfgrenzen dienend, Tsiolkovsky/Hydrolox in KUE-SCI-0173/0179); Wiederverwendungs-Realanker per OTA-REQ-20261230-004 (sofort).
 
 Nachtrag 2026-12-30: OTA-TEC-0020-2091-DE – OTA-REQ-20261223-002 A umgesetzt 2026-12-30 (v1.1; B wartet auf KUE-Merge). OTA-TEC-0022-2025-DE – OTA-REQ-20261223-003 umgesetzt 2026-12-30 (v1.2).
+
+Geprüft 2027-01-01 (nachgetragen, fehlten in der Inventur): OTA-TEC-0088-2026-DE – KUE-Gegenstück vorhanden (KUE-SCI-0181 v0.2), Realteil bereits knapp, M0–M3-Architektur bleibt; Crew-11-Evakuierung nach KUE per EXT-OTA-KUE-20270101-001, keine Kürzung. OTA-TEC-0089-2026-DE – Teile nach KUE (§3 In-Space-Fertigung, ohne Quellen und ohne Gegenstück), P0–P5/Qualification Ladder bleiben; EXT-OTA-KUE-20270101-002, danach Kürzung OTA-REQ-20270101-001. OTA-TEC-0090-2026-DE – KUE-Gegenstück vorhanden (KUE-SCI-0180 v0.2), Realteil knapp, R0–G2 bleiben; FLOAT/LunA-10 nach KUE per EXT-OTA-KUE-20270101-003. OTA-TEC-0091-2026-DE – bleibt OTA (Utilidor-Architektur, Realteil dienend), aktuell, kein Request.
+
+Nachtrag 2027-01-01: OTA-TEC-0024-2150-DE – OTA-REQ-20261225-001 A/B umgesetzt 2027-01-01 (v1.1; C wartet auf Thomas). OTA-TEC-0025-2050-DE – OTA-REQ-20261225-002 umgesetzt 2027-01-01 (v1.4).
 
 122 Dokumente: Biografien, Weltdokumente, Mars-/Tharsis-Infrastruktur der Romanwelt, Artefakte, In-universe-Handbücher. Ihr Realteil ist Anker für die Setzung und bleibt dort, verweist aber nach Möglichkeit auf KUE bzw. KG.
