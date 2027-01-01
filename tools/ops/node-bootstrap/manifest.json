@@ -1,0 +1,385 @@
+{
+  "schema_version": "0.1.0",
+  "created": "2026-12-26",
+  "status": "draft-offline-only",
+  "os": {
+    "family": "windows",
+    "edition": "Windows 11 Pro",
+    "architecture": "amd64",
+    "locale": "de-DE",
+    "media_source": "https://www.microsoft.com/software-download/windows11",
+    "source_sha256": "193bbde65ec84e298a1c798959489c8375ed501cf973c6d37fa52bb22ee8d43b",
+    "validation": "verified-iso-and-usb-files; physical-boot-user-confirmed; OS-install-ADK/WSIM-pending",
+    "disk_selection": "manual",
+    "license_per_node": "verify",
+    "auto_logon": false,
+    "require_secure_boot": true,
+    "require_tpm2": true,
+    "media_evidence": {
+      "verified_date": "2026-12-27",
+      "iso_bytes": 9052962816,
+      "image_index": 5,
+      "edition_id": "Professional",
+      "image_version": "10.0.26300.9457",
+      "image_language": "de-DE",
+      "usb_filesystem": "FAT32",
+      "usb_partition_style": "MBR",
+      "verified_base_files": 1064,
+      "verified_split_files": 3,
+      "boot_test_passed": true,
+      "answer_file_present": false,
+      "boot_test_date": "2026-12-27",
+      "boot_test_evidence": "Thomas confirms Windows installer starts on next HP Mini; no remote observation",
+      "installation_completed": true,
+      "installation_evidence": "Node-02 operator provided Win32_OperatingSystem output; Windows 11 Pro build 26300"
+    }
+  },
+  "enrollment": {
+    "mode": "manual-per-node-after-os-setup",
+    "include_credentials": false,
+    "network_provisioning": false,
+    "production_worker": false
+  },
+  "packages": [
+    {
+      "id": "python",
+      "version": "3.12.10",
+      "reference": "Node-01 installation log",
+      "source": "https://www.python.org/downloads/",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management",
+        "archive"
+      ]
+    },
+    {
+      "id": "git",
+      "version": "2.56.1.windows.2",
+      "reference": "Node-01 installation log",
+      "source": "https://git-scm.com/download/win",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management"
+      ]
+    },
+    {
+      "id": "blender",
+      "version": "4.5.17",
+      "reference": "Ecosystem #193 local pilot",
+      "source": "https://www.blender.org/download/lts/",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "asset",
+        "cpu-render",
+        "gpu"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "version": "9.1",
+      "reference": "Ecosystem #193 Gyan ZIP verified on Node-01",
+      "source": "https://www.gyan.dev/ffmpeg/builds/",
+      "artifact_sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+      "ready": false,
+      "roles": [
+        "asset",
+        "cpu-render",
+        "gpu"
+      ]
+    },
+    {
+      "id": "sentinelx",
+      "version": null,
+      "reference": "Node-01 installed service; unique enrollment required",
+      "source": "https://get.sentinelx.app/install.ps1",
+      "artifact_sha256": null,
+      "ready": false,
+      "roles": [
+        "ci",
+        "asset",
+        "cpu-render",
+        "gpu",
+        "management",
+        "archive"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "version": "24.24.0",
+      "reference": "Node-01 portable runtime, verified 2026-12-27; OpenJS Authenticode Valid; npm 11.21.3",
+      "source": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+      "artifact_sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+      "ready": false,
+      "roles": [
+        "ci",
+        "management"
+      ]
+    },
+    {
+      "id": "pnpm",
+      "version": "10.28.0",
+      "reference": "NOXIA CI version; Node-01 portable staged; official registry SHA512 and ECDSA signature + SSH-format public-key fingerprint verified, not executed",
+      "source": "https://registry.npmjs.org/pnpm/-/pnpm-10.28.0.tgz",
+      "artifact_sha256": "9b0b04e6e79945566917f8411bb6f65fd2f3e1590426904e8500e1acc4b33561",
+      "ready": false,
+      "roles": [
+        "ci",
+        "management"
+      ]
+    }
+  ],
+  "roles": {
+    "management": {
+      "recommended_ram_gib": 8
+    },
+    "ci": {
+      "recommended_ram_gib": 8
+    },
+    "asset": {
+      "recommended_ram_gib": 16
+    },
+    "cpu-render": {
+      "recommended_ram_gib": 32
+    },
+    "gpu": {
+      "recommended_ram_gib": 16
+    },
+    "archive": {
+      "recommended_ram_gib": 8
+    }
+  },
+  "gates": [
+    "official-media-hash",
+    "individual-license-and-hardware",
+    "answer-file-validation",
+    "package-artifact-identity-and-hash",
+    "local-admin-reviewed-install",
+    "individual-enrollment",
+    "offline-health-and-controlled-reboot",
+    "lab-network-isolation",
+    "broker-lease-and-security-review"
+  ],
+  "source_of_truth": "KUEPER Ecosystem #193; #194 blocks productive broker integration",
+  "revised": "2026-12-27",
+  "node01_test_pilot": {
+    "date": "2026-12-27",
+    "status": "offline-native-smoke-passed; read-only fetch and source export verified; isolated full tests pending",
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "noxia_commit": "da6bae32440af49d17efdf961b1d99bc586cdd1b",
+    "snapshot_sha256": "f40afa36ebf110a99c40b3de84c27f4a35d3e5619725f31465f4efdf223c3579",
+    "source_files_verified": 10,
+    "assertions": 110,
+    "task": "KUEPER-NOXIA-Map-Smoke-v010",
+    "identity_sid": "S-1-5-19",
+    "task_exit": 0,
+    "production_config": false,
+    "external_dependencies": false,
+    "full_vitest": false,
+    "browser_test": false,
+    "network_isolation": false,
+    "repo_key_activated": true,
+    "full_source": {
+      "git_ref": "fix/claude-utility-detail-pilot-20261226",
+      "git_commit": "da6bae32440af49d17efdf961b1d99bc586cdd1b",
+      "files": 5882,
+      "blob_hashes_verified": 5882,
+      "unpacked_bytes": 79413095,
+      "archive_sha256": "1b22b8f357a31dd6344008512ebdcd1d3442f80aeba39d38c180a134c0b63ed1",
+      "package_sha256": "8adf4f8f635d0da9be46f0a33376c2bcf24436e4cd610bdfef591c67d4cdfee2",
+      "lockfile_sha256": "9bcfb88dac556e7716ae899055ed2089ed50eb3c4c30c8cefc97b29560bf5266",
+      "lockfile_integrity_lines": 607,
+      "external_resolution_indicators": 0,
+      "symlinks_or_submodules": 0,
+      "source_code_executed": false,
+      "git_metadata_in_export": false,
+      "dependency_install": false
+    },
+    "isolation": {
+      "windows_sandbox": "disabled",
+      "hyper_v_feature": "staged-restart-required",
+      "virtual_machine_platform": "disabled",
+      "hypervisor_present": true,
+      "verified_vm_isolation": false,
+      "reboot_performed": true
+    }
+  },
+  "node01_vm_pilot": {
+    "date": "2026-12-27",
+    "status": "Windows reboot verified without login; Hyper-V staging succeeded; second reboot required; ISO incomplete",
+    "hyperv_enabled": false,
+    "vm_created": false,
+    "boot_test": false,
+    "reboot_performed": true,
+    "reboot_pending_before_changes": true,
+    "host_free_ram_gib": 13.1,
+    "host_free_ssd_gib": 395.3,
+    "vm": {
+      "name": "KUEPER-NOXIA-Test-01",
+      "generation": 2,
+      "vcpu": 2,
+      "ram_gib": 4,
+      "dynamic_vhdx_gib": 64,
+      "network_adapter": false,
+      "automatic_start": false,
+      "secure_boot_template": "MicrosoftUEFICertificateAuthority"
+    },
+    "script_sha256": "4da04e44554dd3d7105a8be6e306ee0429e5538a3d828403a9f9d3f73b8e7872",
+    "iso": {
+      "name": "ubuntu-24.04.5-live-server-amd64.iso",
+      "expected_sha256": "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
+      "source": "https://releases.ubuntu.com/24.04.5/",
+      "signing_fingerprint": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
+      "verified": true,
+      "verification_job": "job_59355b67bc96",
+      "release_signature_verified": true,
+      "status": "signed release manifest and full SHA256 verified; receipt created; job succeeded",
+      "partial_bytes": 1730281472,
+      "resume_job": "job_c521dacd771b"
+    },
+    "paid_api_calls": 0,
+    "usb_modified": false,
+    "hyperv_stage_succeeded": true,
+    "hyperv_restart_required": true,
+    "boot_time": "2026-12-27T11:28:10.5000000+01:00",
+    "windows_build": "26300",
+    "sentinel_autostart_no_login_verified": true
+  },
+  "node02_pilot": {
+    "date": "2026-12-27",
+    "status": "remote inventory verified; reboot and no-login reconnect verified; quarantine",
+    "proposed_name": "KUEPER-NODE-02",
+    "sentinel_enrolled": true,
+    "production_worker": false,
+    "role": "windows-offline-test",
+    "reported_hostname": "NODE-02",
+    "proposed_role": "ci-cpu-worker; asset-preparation",
+    "manufacturer": "HP",
+    "model": "HP EliteDesk 800 G3 DM 65W",
+    "cpu": "Intel(R) Core(TM) i5-6600 CPU @ 3.30GHz",
+    "ram_bytes": 34228891648,
+    "gpu": "Intel(R) HD Graphics 530",
+    "os_caption": "Microsoft Windows 11 Pro",
+    "os_build": "26300",
+    "winget_version": "1.11.510",
+    "disks": [
+      {
+        "media": "SSD",
+        "bytes": 256060514304,
+        "reported_health": "Healthy"
+      },
+      {
+        "media": "HDD",
+        "bytes": 500107862016,
+        "reported_health": "Healthy"
+      },
+      {
+        "media": "Unspecified",
+        "bytes": 31457280000,
+        "reported_health": "Healthy",
+        "identity": "unverified; likely USB installation medium"
+      }
+    ],
+    "windows11_cpu_support": "not officially supported",
+    "os_decision_pending": false,
+    "network_provisioning": false,
+    "sentinel_limit": 10,
+    "source": "remote read-only inventory 2026-12-27; operator-reported HDD capacity",
+    "pending_checks": [
+      "Secure Boot review; no firmware change",
+      "license",
+      "patch and support eligibility",
+      "LAB isolation",
+      "worker broker gates #194"
+    ],
+    "os_decision": "retain existing Windows 11 Pro by operator decision; offline/quarantine only",
+    "host_label": "kueper-node-02",
+    "cores": 4,
+    "threads": 4,
+    "free_ram_gib": 26.63,
+    "system_disk": {
+      "bus": "NVMe",
+      "partition_style": "GPT",
+      "size_bytes": 256060514304,
+      "free_bytes": 204614569984,
+      "health": "Healthy"
+    },
+    "usb_confirmed_connected": false,
+    "secure_boot_enabled": false,
+    "tpm_present": true,
+    "tpm_ready": true,
+    "python_version": "3.12.10",
+    "git_version": "2.56.1.windows.2",
+    "sentinel_service": {
+      "status": "Running",
+      "start_mode": "Auto",
+      "account": "LocalSystem",
+      "no_login_after_reboot_verified": true
+    },
+    "reboot_pending": false,
+    "boot_time": "2026-12-27T12:39:00.5000000+01:00",
+    "ac_standby_timeout_seconds": 0
+  },
+  "node03_pilot": {
+    "date": "2026-12-27",
+    "status": "planned native Ubuntu Server LTS worker; no hardware selected or disk approved",
+    "os": "Ubuntu Server 24.04.5 LTS",
+    "role": "cpu-ci-asset-worker; pending inventory",
+    "production_worker": false,
+    "network_provisioning": false,
+    "boot_media_verified": false,
+    "boot_test": false,
+    "installation_completed": false
+  },
+  "sentinelx_plan": {
+    "date": "2026-12-27",
+    "tier": "Plus",
+    "active_host_limit": 10,
+    "monthly_usd": 9,
+    "renewal_date": "2027-01-27",
+    "active_hosts": 3,
+    "source": "operator purchase, dashboard and connector confirmed",
+    "budget_category": "infrastructure-separate-from-media"
+  },
+  "qa01_pilot": {
+    "date": "2026-12-27",
+    "host_label": "kueper-qa-01",
+    "status": "connected; read-only inventory verified; user-operated QA only",
+    "manufacturer": "HP",
+    "model": "HP ProBook 650 G4",
+    "cpu": "Intel Core i7-8650U @ 1.90GHz",
+    "cores": 4,
+    "threads": 8,
+    "ram_gib": 15.85,
+    "gpu": "Intel UHD Graphics 620",
+    "graphics_driver": "31.0.101.2140",
+    "os": "Windows 11 Pro",
+    "build": 26200,
+    "system_volume_bytes": 999000371200,
+    "system_free_bytes": 925086752768,
+    "battery_present": true,
+    "secure_boot_enabled": false,
+    "service": {
+      "state": "Running",
+      "start": "Auto",
+      "account": "LocalSystem"
+    },
+    "reboot_pending": false,
+    "production_worker": false,
+    "role": "NOXIA interactive QA and performance baseline; no automated load without explicit opt-in",
+    "no_login_after_reboot_verified": false,
+    "private_data_access": false,
+    "network_config_changed": false
+  }
+}

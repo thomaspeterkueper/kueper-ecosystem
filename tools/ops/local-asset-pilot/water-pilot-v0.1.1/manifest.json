@@ -1,0 +1,80 @@
+{
+  "id": "pilot.water.recycler.001",
+  "version": "0.1.1",
+  "created": "2026-12-27",
+  "status": "noncanonical visual design candidate",
+  "entity_reference": "water_recycler",
+  "world_reference": "mars",
+  "rights": "original procedural mesh/materials, no external assets",
+  "reference_service_envelope_m": [
+    36,
+    26
+  ],
+  "reference_clearance_m": 4,
+  "actual_geometry_extent_m": [
+    24.0,
+    19.5,
+    4.7
+  ],
+  "geometry_bounds_m": [
+    [
+      -12.300000190734863,
+      -8.800000190734863,
+      0.0
+    ],
+    [
+      11.699999809265137,
+      10.699999809265137,
+      4.699999809265137
+    ]
+  ],
+  "visual_groups": [
+    "insulated hall",
+    "two illustrative process trains",
+    "two insulated storage tanks",
+    "transfer manifold",
+    "service cabinets"
+  ],
+  "map_default": {
+    "file": "water-map-default.png",
+    "anchor_normalized": [
+      0.5,
+      0.82
+    ],
+    "camera_pitch_deg": 32,
+    "canvas_px": [
+      768,
+      768
+    ],
+    "projected_bounds": [
+      0.20504766702651978,
+      0.6312700808048248,
+      0.7408961653709412,
+      0.9586137346923351
+    ]
+  },
+  "map_wide_candidate": {
+    "file": "water-map-wide.png",
+    "anchor_normalized": [
+      0.5,
+      0.68
+    ],
+    "camera_pitch_deg": 32,
+    "canvas_px": [
+      768,
+      768
+    ],
+    "projected_bounds": [
+      0.04455472528934479,
+      0.3885761499404907,
+      0.8719754815101624,
+      0.8940380066633224
+    ]
+  },
+  "limits": [
+    "fictional appearance only; no water-quality, yield, capacity, pressure, thermal or engineering validation",
+    "cutaway is not a navigable game interior",
+    "wide anchor requires metadata-aware renderer",
+    "no simulation integration or publication approval"
+  ]
+}

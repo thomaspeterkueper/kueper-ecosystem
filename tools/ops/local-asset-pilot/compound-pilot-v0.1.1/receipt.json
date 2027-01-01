@@ -1,0 +1,33 @@
+{
+  "status": "candidate only, structural header check, no map integration or publication",
+  "seconds": 35.26,
+  "account_sid": "S-1-5-19",
+  "inputs": {
+    "habitat": "9926e304ba4068d544430a5f40ca6746d2997270f4a4b7208891eaae4a30383f",
+    "utility": "ec0fbb23272f7770d58f4b23773f136726f8ae5c94ea2a4ef02313510fc7e183"
+  },
+  "glb_meshes": 1272,
+  "glb_nodes": 1312,
+  "files": {
+    "compound-map.png": {
+      "sha256": "684465c959d6d25c358f09b10221d2039080a603dce89b874c3ce72dc5f462d9",
+      "bytes": 253447
+    },
+    "compound-exterior.png": {
+      "sha256": "e6df2e3458b393afe9c4490c7db7672d5f619baf0fa612fbd21d5f2526a1ac30",
+      "bytes": 762341
+    },
+    "compound.blend": {
+      "sha256": "078c03f45867d4caedf3f662bcbe4322b8d8df5e7b7d33df7a883df382dbf422",
+      "bytes": 7769910
+    },
+    "compound.glb": {
+      "sha256": "cc98ba6950c32a0e1fcd21b7cf3f7a94d5f7f80f95d4b8a4c4c8fc6aae14439f",
+      "bytes": 7976612
+    },
+    "manifest.json": {
+      "sha256": "c0413b698020b6f74d57cf993352d107f32920b50a8a8aa951e2bb24c146f7a1",
+      "bytes": 2773
+    }
+  }
+}
