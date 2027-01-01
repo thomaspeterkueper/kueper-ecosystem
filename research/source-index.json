@@ -13,8 +13,8 @@
  },
  "inputs": {
   "queue_entries": 400,
-  "candidates": 247,
-  "kg_ref": "446bc9a"
+  "candidates": 262,
+  "kg_ref": "f1a4fbe"
  },
  "rules": {
   "overlap_threshold": 3,
@@ -28,7 +28,7 @@
   ]
  },
  "summary": {
-  "sources": 5624,
+  "sources": 5724,
   "foundational": 0,
   "overlap_pairs": 67,
   "overlap_pairs_linked": 5,
@@ -1462,6 +1462,9 @@
   "arxiv:1204.6384": [
    "RES-20260919-97BB266E"
   ],
+  "arxiv:1210.1748": [
+   "RES-20261228-AC8A5D23"
+  ],
   "arxiv:1303.2446": [
    "RES-20261103-2F2CCD44"
   ],
@@ -1657,6 +1660,9 @@
   "arxiv:2210.10812": [
    "RES-20261212-B1997CF1"
   ],
+  "arxiv:2210.17308": [
+   "RES-20261228-AC8A5D23"
+  ],
   "arxiv:2212.09153": [
    "RES-20261217-6957BED1"
   ],
@@ -1681,8 +1687,14 @@
   "arxiv:2305.02268": [
    "RES-20261007-D6D8ABE3"
   ],
+  "arxiv:2305.04388": [
+   "RES-20261230-0B17045B"
+  ],
   "arxiv:2306.10094": [
    "RES-20261209-83290242"
+  ],
+  "arxiv:2307.13702": [
+   "RES-20261230-0B17045B"
   ],
   "arxiv:2308.08708": [
    "RES-20260914-D7721CCA"
@@ -1781,6 +1793,9 @@
   "arxiv:2410.04821v4": [
    "RES-20261011-FCA2165B"
   ],
+  "arxiv:2410.13787": [
+   "RES-20261230-0B17045B"
+  ],
   "arxiv:2410.20382": [
    "RES-20260916-0D488933"
   ],
@@ -1865,6 +1880,9 @@
   ],
   "arxiv:2505.03483": [
    "RES-20261217-6957BED1"
+  ],
+  "arxiv:2505.05410": [
+   "RES-20261230-0B17045B"
   ],
   "arxiv:2505.19029": [
    "RES-20260825-DEC86F81"
@@ -2040,6 +2058,9 @@
    "RES-20261124-2F66AB6D",
    "RES-20261217-4FB7F496"
   ],
+  "arxiv:2601.01828": [
+   "RES-20261230-0B17045B"
+  ],
   "arxiv:2601.14559": [
    "RES-20260825-DEC86F81",
    "RES-20260920-9FF410A2"
@@ -2067,6 +2088,9 @@
   ],
   "arxiv:2602.10065": [
    "RES-20260829-A7BD20AF"
+  ],
+  "arxiv:2602.14095": [
+   "RES-20261230-0B17045B"
   ],
   "arxiv:2602.18554": [
    "RES-20260920-D8270DC5"
@@ -2132,6 +2156,9 @@
   "arxiv:2606.03294": [
    "RES-20261013-90685E99",
    "RES-20261021-9D5F27AC"
+  ],
+  "arxiv:2606.03811": [
+   "RES-20261230-C44A550B"
   ],
   "arxiv:2606.17240": [
    "RES-20260829-OTA0037R"
@@ -2252,6 +2279,15 @@
   ],
   "arxiv:2612.07907": [
    "RES-20261212-7664406F"
+  ],
+  "arxiv:2612.11828": [
+   "RES-20261221-643C4020"
+  ],
+  "arxiv:2612.24445": [
+   "RES-20261230-C44A550B"
+  ],
+  "arxiv:2612.26743v1": [
+   "RES-20261222-4AE67CD2"
   ],
   "arxiv:astro-ph/0007297": [
    "RES-20260920-D8270DC5"
@@ -2608,6 +2644,9 @@
   "doi:10.1007/s10677-024-10445-0": [
    "RES-20260826-A904149E"
   ],
+  "doi:10.1007/s10686-011-9252-3": [
+   "RES-20261221-643C4020"
+  ],
   "doi:10.1007/s10699-021-09806-0": [
    "RES-20261021-640F4624"
   ],
@@ -2933,6 +2972,15 @@
   "doi:10.1016/j.chemgeo.2004.11.013": [
    "RES-20261210-05011BEB"
   ],
+  "doi:10.1016/j.chemgeo.2024.122415": [
+   "RES-20261230-8FC43655"
+  ],
+  "doi:10.1016/j.chemgeo.2025.122627": [
+   "RES-20261230-8FC43655"
+  ],
+  "doi:10.1016/j.chemgeo.2025.122628": [
+   "RES-20261230-8FC43655"
+  ],
   "doi:10.1016/j.chemosphere.2013.08.063": [
    "RES-20261201-CA2EE4A9"
   ],
@@ -3172,6 +3220,9 @@
   "doi:10.1016/j.ijrefrig.2025.08.007": [
    "RES-20261127-E1BB87FE"
   ],
+  "doi:10.1016/j.ijrmms.2020.104514": [
+   "RES-20261222-1A353F21"
+  ],
   "doi:10.1016/j.infbeh.2011.06.008": [
    "RES-20260918-37BCA156"
   ],
@@ -3409,6 +3460,9 @@
   ],
   "doi:10.1016/j.physletb.2023.137955": [
    "RES-20261217-6957BED1"
+  ],
+  "doi:10.1016/j.physletb.2026.140947": [
+   "RES-20261230-A7249E97"
   ],
   "doi:10.1016/j.pmatsci.2017.10.005": [
    "RES-20261127-E1BB87FE"
@@ -3656,6 +3710,9 @@
   "doi:10.1017/s0033822200056083": [
    "RES-20261127-76AD5DB9"
   ],
+  "doi:10.1017/s0140525x10001354": [
+   "RES-20261230-0B17045B"
+  ],
   "doi:10.1017/s0140525x25000032": [
    "RES-20260914-D7721CCA"
   ],
@@ -3736,6 +3793,9 @@
   ],
   "doi:10.1029/2003gl017265": [
    "RES-20261102-0988FCE0"
+  ],
+  "doi:10.1029/2004jb003354": [
+   "RES-20261222-1A353F21"
   ],
   "doi:10.1029/2004je002350": [
    "RES-20261011-3AE8B95C"
@@ -3841,6 +3901,9 @@
    "RES-20260915-19607D54",
    "RES-20261029-9BDD2E8E",
    "RES-20261113-2E01358E"
+  ],
+  "doi:10.1029/2020gl088693": [
+   "RES-20261222-1A353F21"
   ],
   "doi:10.1029/2020gl088953": [
    "RES-20261021-46F98CB7"
@@ -3972,6 +4035,9 @@
   "doi:10.1029/2026je009721": [
    "RES-20261119-5F7FA554"
   ],
+  "doi:10.1029/2026jf009275": [
+   "RES-20261222-1A353F21"
+  ],
   "doi:10.1029/92je02355": [
    "RES-20261011-3AE8B95C"
   ],
@@ -4013,7 +4079,8 @@
    "RES-20261009-CC828645"
   ],
   "doi:10.1037/0033-295x.84.3.231": [
-   "RES-20261101-092EDFEE"
+   "RES-20261101-092EDFEE",
+   "RES-20261230-0B17045B"
   ],
   "doi:10.1037/0278-7393.33.2.263": [
    "RES-20261009-FE52EA01"
@@ -4214,6 +4281,9 @@
   ],
   "doi:10.1038/s41467-024-50130-5": [
    "RES-20261105-3E55F317"
+  ],
+  "doi:10.1038/s41467-024-51887-5": [
+   "RES-20261230-65B0FD83"
   ],
   "doi:10.1038/s41467-024-54303-0": [
    "RES-20260829-20AB97DF"
@@ -4444,6 +4514,9 @@
   "doi:10.1038/s41586-023-06557-9": [
    "RES-20260914-7AFD24DB"
   ],
+  "doi:10.1038/s41586-024-07126-4": [
+   "RES-20261230-65B0FD83"
+  ],
   "doi:10.1038/s41586-024-07170-0": [
    "RES-20260829-A7BD20AF",
    "RES-20261107-34465AF9",
@@ -4485,6 +4558,12 @@
   "doi:10.1038/s41586-026-10696-0": [
    "RES-20261102-D7BAF1F1"
   ],
+  "doi:10.1038/s41586-026-11329-2": [
+   "RES-20261205-BE660001"
+  ],
+  "doi:10.1038/s41586-026-11349-y": [
+   "RES-20261230-AD38CB70"
+  ],
   "doi:10.1038/s41597-023-02902-9": [
    "RES-20261210-05011BEB"
   ],
@@ -4494,6 +4573,9 @@
   "doi:10.1038/s41598-018-29766-z": [
    "RES-20260902-A2A10C95",
    "RES-20260921-966FA674"
+  ],
+  "doi:10.1038/s41598-019-40613-7": [
+   "RES-20261222-A2610478"
   ],
   "doi:10.1038/s41598-019-56033-6": [
    "RES-20261014-5CB2DFAE"
@@ -4636,6 +4718,9 @@
   "doi:10.1051/0004-6361/202347811": [
    "RES-20261003-5DD6D031",
    "RES-20261212-B1997CF1"
+  ],
+  "doi:10.1051/0004-6361/202449569": [
+   "RES-20261230-8FC43655"
   ],
   "doi:10.1051/0004-6361/202450052": [
    "RES-20260920-9FF410A2"
@@ -4991,6 +5076,9 @@
   "doi:10.1088/0004-637x/761/2/88": [
    "RES-20260916-6BAF76EA"
   ],
+  "doi:10.1088/0004-637x/811/2/76": [
+   "RES-20261221-C0B1A4A0"
+  ],
   "doi:10.1088/0026-1394/38/1/4": [
    "RES-20260831-4CE6D2E5"
   ],
@@ -5028,6 +5116,9 @@
   ],
   "doi:10.1088/1475-7516/2008/07/020": [
    "RES-20261106-F7014785"
+  ],
+  "doi:10.1088/1475-7516/2012/10/031": [
+   "RES-20261228-AC8A5D23"
   ],
   "doi:10.1088/1475-7516/2016/06/041": [
    "RES-20260828-0806A449"
@@ -5152,6 +5243,9 @@
   ],
   "doi:10.1093/gji/ggab242": [
    "RES-20261004-AF8D72D7"
+  ],
+  "doi:10.1093/gji/ggae202": [
+   "RES-20261230-8FC43655"
   ],
   "doi:10.1093/gji/ggaf337": [
    "RES-20261107-34465AF9",
@@ -5310,6 +5404,9 @@
   "doi:10.1098/rspb.2001.1866": [
    "RES-20261003-3A897DEE"
   ],
+  "doi:10.1098/rspb.2024.1562": [
+   "RES-20261230-65B0FD83"
+  ],
   "doi:10.1098/rsta.2019.0305": [
    "RES-20261013-90685E99",
    "RES-20261021-9D5F27AC"
@@ -5369,6 +5466,9 @@
    "RES-20261102-D7BAF1F1",
    "RES-20261201-8B517A60"
   ],
+  "doi:10.1103/6qlw-cjr2": [
+   "RES-20261231-CE3289AB"
+  ],
   "doi:10.1103/6x5z-q9ml": [
    "RES-20261102-D7BAF1F1"
   ],
@@ -5379,6 +5479,9 @@
   ],
   "doi:10.1103/ff9j-skyj": [
    "RES-20261129-2ABBCD75"
+  ],
+  "doi:10.1103/fwtw-h9xd": [
+   "RES-20261231-CE3289AB"
   ],
   "doi:10.1103/kw5g-d732": [
    "RES-20261102-D7BAF1F1",
@@ -5391,8 +5494,20 @@
   "doi:10.1103/physrev.136.b1224": [
    "RES-20261003-5DD6D031"
   ],
+  "doi:10.1103/physrevapplied.10.054023": [
+   "RES-20261231-CE3289AB"
+  ],
+  "doi:10.1103/physrevapplied.13.028001": [
+   "RES-20261231-CE3289AB"
+  ],
+  "doi:10.1103/physrevapplied.13.028002": [
+   "RES-20261231-CE3289AB"
+  ],
   "doi:10.1103/physrevapplied.22.054081": [
    "RES-20261003-DB910392"
+  ],
+  "doi:10.1103/physrevapplied.6.014017": [
+   "RES-20261231-CE3289AB"
   ],
   "doi:10.1103/physrevd.102.083504": [
    "RES-20261007-D6D8ABE3"
@@ -5511,6 +5626,9 @@
   "doi:10.1103/physrevmaterials.4.091601": [
    "RES-20261105-3E55F317"
   ],
+  "doi:10.1103/physrevresearch.7.013285": [
+   "RES-20261231-CE3289AB"
+  ],
   "doi:10.1103/physrevx.16.011065": [
    "RES-20260829-20AB97DF"
   ],
@@ -5524,12 +5642,21 @@
   "doi:10.1103/revmodphys.87.637": [
    "RES-20260831-4CE6D2E5"
   ],
+  "doi:10.1103/tnvr-r2bn": [
+   "RES-20261230-A7249E97"
+  ],
   "doi:10.1103/tr6y-kpc6": [
    "RES-20260920-D8270DC5",
    "RES-20261213-DE260B5B"
   ],
   "doi:10.1103/v8y3-m75b": [
    "RES-20261007-D6D8ABE3"
+  ],
+  "doi:10.1103/zdyq-bwbp": [
+   "RES-20261228-AC8A5D23"
+  ],
+  "doi:10.1103/zh6b-1771": [
+   "RES-20261230-A7249E97"
   ],
   "doi:10.1108/ajim-05-2025-0286": [
    "RES-20261016-3E78EBDE",
@@ -5754,6 +5881,9 @@
   "doi:10.1111/maps.13952": [
    "RES-20260829-DA7FADB5"
   ],
+  "doi:10.1111/maps.14227": [
+   "RES-20261205-BE660001"
+  ],
   "doi:10.1111/maps.70242": [
    "RES-20261108-0D905B9C"
   ],
@@ -5873,6 +6003,9 @@
   ],
   "doi:10.1126/sciadv.aef3128": [
    "RES-20260825-A58F2D7C"
+  ],
+  "doi:10.1126/science.1111709": [
+   "RES-20261230-0B17045B"
   ],
   "doi:10.1126/science.1122165": [
    "RES-20261216-6FE81088"
@@ -6498,6 +6631,9 @@
    "RES-20260913-B694419C",
    "RES-20261107-D24958B9"
   ],
+  "doi:10.15184/aqy.2026.10478": [
+   "RES-20261222-A2610478"
+  ],
   "doi:10.1523/eneuro.0038-18.2018": [
    "RES-20261014-5CB2DFAE"
   ],
@@ -6573,6 +6709,9 @@
   "doi:10.1667/rr13480.1": [
    "RES-20260917-CAE06395"
   ],
+  "doi:10.17182/hepdata.182472": [
+   "RES-20261230-A7249E97"
+  ],
   "doi:10.17192/obst.2024.103.8715": [
    "RES-20261114-5288D5BC"
   ],
@@ -6598,6 +6737,9 @@
    "RES-20261002-B1647AAF",
    "RES-20261003-3A897DEE",
    "RES-20261201-3B3A2789"
+  ],
+  "doi:10.18653/v1/2020.acl-main.386": [
+   "RES-20261230-0B17045B"
   ],
   "doi:10.18814/epiiugs/2023/023023": [
    "RES-20261102-0988FCE0"
@@ -6949,6 +7091,9 @@
   "doi:10.3389/fnhum.2014.00020": [
    "RES-20261014-5CB2DFAE"
   ],
+  "doi:10.3389/fnhum.2014.00443": [
+   "RES-20261230-0B17045B"
+  ],
   "doi:10.3389/fnhum.2024.1482872": [
    "RES-20260829-F4846287",
    "RES-20260902-A2A10C95"
@@ -7266,6 +7411,9 @@
    "RES-20260913-14D0D473",
    "RES-20260915-19607D54"
   ],
+  "doi:10.3847/1538-3881/ae0713": [
+   "RES-20261222-4AE67CD2"
+  ],
   "doi:10.3847/1538-3881/ae0c16": [
    "RES-20261004-9D79B665"
   ],
@@ -7297,12 +7445,18 @@
    "RES-20260920-9FF410A2",
    "RES-20261129-2ABBCD75"
   ],
+  "doi:10.3847/1538-4357/ac8eac": [
+   "RES-20261230-8FC43655"
+  ],
   "doi:10.3847/1538-4357/acb13f": [
    "RES-20261002-E2757B4E",
    "RES-20261126-449C89A7"
   ],
   "doi:10.3847/1538-4357/acc85c": [
    "RES-20261007-D6D8ABE3"
+  ],
+  "doi:10.3847/1538-4357/ace421": [
+   "RES-20261230-8FC43655"
   ],
   "doi:10.3847/1538-4357/ad0f1d": [
    "RES-20261126-449C89A7"
@@ -7377,8 +7531,20 @@
   "doi:10.3847/2041-8213/aea794": [
    "RES-20261201-CCF8D37B"
   ],
+  "doi:10.3847/2515-5172/ad03f9": [
+   "RES-20261230-8FC43655"
+  ],
+  "doi:10.3847/2515-5172/ad2370": [
+   "RES-20261230-8FC43655"
+  ],
+  "doi:10.3847/2515-5172/ae1448": [
+   "RES-20261230-8FC43655"
+  ],
   "doi:10.3847/25c2cfeb.3bed9772": [
    "RES-20261216-6FE81088"
+  ],
+  "doi:10.3847/psj/abdfc3": [
+   "RES-20261221-643C4020"
   ],
   "doi:10.3847/psj/ac0b3e": [
    "RES-20261125-E5D945DC"
@@ -7440,6 +7606,9 @@
   ],
   "doi:10.48550/arxiv.2606.24642": [
    "RES-20261214-62819F18"
+  ],
+  "doi:10.48550/arxiv.2612.11828": [
+   "RES-20261221-643C4020"
   ],
   "doi:10.48783/gameviron.v17i17.199": [
    "RES-20260826-A904149E"
@@ -7658,6 +7827,9 @@
   ],
   "pmcid:PMC13196749": [
    "RES-20261014-5CB2DFAE"
+  ],
+  "pmcid:PMC13830134": [
+   "RES-20261205-BE660001"
   ],
   "pmcid:PMC165709": [
    "RES-20260829-1DB3FDB1"
@@ -8448,6 +8620,9 @@
   "url:aleph.lobid.org/resources/HT020247256": [
    "RES-20260828-633A5186"
   ],
+  "url:alignment.anthropic.com/2026/pretraining-misalignment": [
+   "RES-20261230-0B17045B"
+  ],
   "url:alliancememory.com/wp-content/uploads/AS9F38G08SA-25BIN_Reliability-report.pdf": [
    "RES-20261210-9C767087"
   ],
@@ -8495,6 +8670,15 @@
   ],
   "url:antarctica.gov.au/antarctic-operations/travel-and-logistics/ground-transport/field-support-vehicles": [
    "RES-20261204-5F3FFA04"
+  ],
+  "url:anthropic.com/research/global-workspace": [
+   "RES-20261230-65B0FD83"
+  ],
+  "url:anthropic.com/research/tracing-thoughts-language-model": [
+   "RES-20261230-0B17045B"
+  ],
+  "url:antiquity.ac.uk/news/2026/rare-iron-armour-discovered-mausoleum-chinas-first-emperor": [
+   "RES-20261222-A2610478"
   ],
   "url:apa.org/monitor/2010/06/memory-transfer": [
    "RES-20261014-5CB2DFAE"
@@ -9420,6 +9604,9 @@
   "url:cas.cn/cm/202611/t20261109_5123760.shtml": [
    "RES-20261212-D61F60A1"
   ],
+  "url:casrai.org/news/nature-osiris-rex-bennu-samples-phosphoesters-2026": [
+   "RES-20261205-BE660001"
+  ],
   "url:casrai.org/news/openalex-api-keys-mandatory-usage-based-pricing-2026": [
    "RES-20260824-4FF2ADD3"
   ],
@@ -9552,6 +9739,9 @@
   ],
   "url:chillventa.de/en/exhibitors/magnotherm-2321565/eclipse-2386634": [
    "RES-20261127-E1BB87FE"
+  ],
+  "url:chinadailyhk.com/hk/article/644491": [
+   "RES-20261230-D51AE1A7"
   ],
   "url:christianlehmann.eu/ling/ling_meth/representations/gloss/zero.php": [
    "RES-20261114-5288D5BC"
@@ -9729,6 +9919,9 @@
   ],
   "url:corelab.ku.edu.tr/wp-content/uploads/2024/09/2024_Communications_for_the_Planet_Mars_Past_Present_and_Future.pdf": [
    "RES-20260920-E760DC70"
+  ],
+  "url:cosmo.bnl.gov/node/5": [
+   "RES-20261221-643C4020"
   ],
   "url:cosmos.esa.int/documents/1566003/1642650/eslab2017-abstract+35.pdf/7c84c23a-4fef-c56c-0419-2f09e4abade1": [
    "RES-20261209-6597A15F"
@@ -10192,6 +10385,9 @@
   ],
   "url:discovery.ucl.ac.uk/id/eprint/10230331": [
    "RES-20261013-CB368404"
+  ],
+  "url:discovery.ucl.ac.uk/id/eprint/10233978": [
+   "RES-20261222-A2610478"
   ],
   "url:discovery.ucl.ac.uk/id/eprint/1430496": [
    "RES-20260829-7DE7EDC3"
@@ -11179,6 +11375,15 @@
   "url:esapub.esrin.esa.it/sp/sp1219/4.5.2.externalISS.qxd.pdf": [
    "RES-20261212-7664406F"
   ],
+  "url:esawebb.org/copyright": [
+   "RES-20261222-4AE67CD2"
+  ],
+  "url:esawebb.org/images/potm2612a": [
+   "RES-20261222-4AE67CD2"
+  ],
+  "url:esawebb.org/news/weic2212": [
+   "RES-20261221-C0B1A4A0"
+  ],
   "url:esd.copernicus.org/articles/14/733/2023": [
    "RES-20260830-089E7B21"
   ],
@@ -11193,6 +11398,9 @@
   ],
   "url:esmats.eu/amspapers/pastpapers/pdfs/2024/gibson.pdf": [
    "RES-20261018-B5BD1FEE"
+  ],
+  "url:eso.org/public/images/eso0613b": [
+   "RES-20261221-C0B1A4A0"
   ],
   "url:esst.cip.com.cn/EN/Y2024/V13/I8/2550": [
    "RES-20260917-0E02295F"
@@ -11279,6 +11487,12 @@
   ],
   "url:eurekalert.org/news-releases/1148972": [
    "RES-20261116-D0CA0941"
+  ],
+  "url:eurekalert.org/news-releases/1156023": [
+   "RES-20261230-AD38CB70"
+  ],
+  "url:eurekalert.org/news-releases/1156074": [
+   "RES-20261230-AD38CB70"
   ],
   "url:eurekalert.org/news-releases/923620": [
    "RES-20261021-640F4624"
@@ -11427,6 +11641,9 @@
   "url:fnp.de/welt/elon-musks-spacex-birgt-starship-und-hat-nun-seltene-chance-zr-94453279.html": [
    "RES-20260830-TEC0083B"
   ],
+  "url:focus.de/wissen/2-steine-lagen-jahrelang-in-gluehend-heissen-wuesten-nun-haben-forscher-etwas-entdeckt-das-niemand-im-inneren-erwartet-haette_b66c0008-e085-47d1-943f-e0e18ff950fb.html": [
+   "RES-20261222-1A353F21"
+  ],
   "url:focus.de/wissen/forscher-entdecken-ein-neues-funksignal-aus-dem-weltall-etwas-wirklich-aufregendes_7d59e49b-0bba-4048-80aa-0245a774dadb.html": [
    "RES-20261219-5E1AEBB2"
   ],
@@ -11438,6 +11655,15 @@
   ],
   "url:forcesnews.com/services/raf/flying-nemo-nato-tests-submarine-rescue-vehicle-response-raf-aircraft": [
    "RES-20261204-5F3FFA04"
+  ],
+  "url:forschung-und-wissen.de/nachrichten/astronomie/auf-asteroid-bennu-entstand-ohne-lebewesen-eine-chemische-bindung-der-dna-133716698": [
+   "RES-20261205-BE660001"
+  ],
+  "url:forschung-und-wissen.de/nachrichten/physik/physiker-erzeugen-erstmals-strom-aus-der-erdrotation-133718430": [
+   "RES-20261231-CE3289AB"
+  ],
+  "url:forschung-und-wissen.de/nachrichten/technik/chinas-privater-booster-setzt-nach-freiem-fall-auf-zwei-meter-genau-auf-133717705": [
+   "RES-20261230-D51AE1A7"
   ],
   "url:forskning.ruc.dk/en/publications/jakobsons-zero-and-the-pleasure-and-pitfalls-of-structural-beauty": [
    "RES-20261114-5288D5BC"
@@ -11658,6 +11884,9 @@
   "url:globaltimes.cn/page/202610/1371939.shtml": [
    "RES-20261119-5F7FA554"
   ],
+  "url:globaltimes.cn/page/202612/1376507.shtml": [
+   "RES-20261230-D51AE1A7"
+  ],
   "url:glossary.ametsoc.org/wiki/inertial-period": [
    "RES-20260914-7AF3F420"
   ],
@@ -11669,6 +11898,9 @@
   ],
   "url:gnosis.library.ucy.ac.cy/bitstream/handle/7/64837/Chryso_E_Pelekani_PhD.pdf": [
    "RES-20260822-69C82BFA"
+  ],
+  "url:golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html": [
+   "RES-20261221-643C4020"
   ],
   "url:golemlab.eu/publications/swj_grounding": [
    "RES-20261103-2F2CCD44"
@@ -12378,6 +12610,9 @@
   "url:interestingengineering.com/science/worlds-first-particle-collider-shows-matter-emerges-from-nothing-in-quantum-vacuum": [
    "RES-20260828-OTA0037P"
   ],
+  "url:interestingengineering.com/space/chinas-galactic-energy-lands-reusable-rocket": [
+   "RES-20261230-D51AE1A7"
+  ],
   "url:internationaldeepspacestandards.com/wp-content/uploads/2026/01/M2M-IDSS-IDD-Rev-G-1-23-2026.pdf": [
    "RES-20261213-97B12287"
   ],
@@ -12501,6 +12736,12 @@
   ],
   "url:itp.uni-hannover.de/fileadmin/itp/user/ag_flohr/lectures/proseminar/ss13/KAM.pdf": [
    "RES-20260919-97BB266E"
+  ],
+  "url:itu.int/hub/2022/05/moon-based-radio-astronomy-spectrum": [
+   "RES-20261221-643C4020"
+  ],
+  "url:itu.int/hub/2026/08/cosmology-from-the-moon-in-a-radio-quiet-environment": [
+   "RES-20261221-643C4020"
   ],
   "url:itu.int/rec/R-REC-P.1238/en": [
    "RES-20261116-9F2F79BA"
@@ -13538,6 +13779,9 @@
    "RES-20260903-F765D0E9",
    "RES-20261115-DA2529FB"
   ],
+  "url:nasa.gov/missions/osiris-rex/surprising-phosphate-finding-in-nasas-osiris-rex-asteroid-sample": [
+   "RES-20261205-BE660001"
+  ],
   "url:nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station": [
    "RES-20261115-DA2529FB"
   ],
@@ -14027,6 +14271,9 @@
   "url:natureasia.com/en/info/press-releases/detail/9384": [
    "RES-20260824-1BCF9EC2"
   ],
+  "url:natureasia.com/en/info/press-releases/detail/9493": [
+   "RES-20261205-BE660001"
+  ],
   "url:navalnews.com/naval-news/2024/11/nato-submarine-rescue-system-nsrs-mobilized-for-dynamic-monarch-exercise": [
    "RES-20261204-5F3FFA04"
   ],
@@ -14098,8 +14345,14 @@
   "url:newindianexpress.com/lifestyle/spirituality/2022/Apr/09/did-krishnas-dvaraka-really-exist-2439249.html": [
    "RES-20260822-DAEE2229"
   ],
+  "url:news.agu.org/press-release/rocks-remember-the-stress-of-everyday-heat-and-cold-and-it-makes-them-more-resilient-up-to-a-point": [
+   "RES-20261222-1A353F21"
+  ],
   "url:news.cgtn.com/news/2026-01-07/China-s-Mars-rover-discovers-longer-water-existence-on-red-planet-1JK2l8PFUtO/p.html": [
    "RES-20261119-5F7FA554"
+  ],
+  "url:news.cgtn.com/news/2026-12-18/China-s-reusable-rocket-test-craft-lands-within-2-meters-of-target-1SYF1JDfboI/p.html": [
+   "RES-20261230-D51AE1A7"
   ],
   "url:news.cornell.edu/stories/2022/09/layering-not-liquid-astronomers-explain-mars-watery-reflections": [
    "RES-20261216-6FE81088"
@@ -14957,6 +15210,9 @@
   ],
   "url:ntrs.nasa.gov/citations/20250000173": [
    "RES-20260830-TEC0084B"
+  ],
+  "url:ntrs.nasa.gov/citations/20250001334": [
+   "RES-20261221-643C4020"
   ],
   "url:ntrs.nasa.gov/citations/20250001897": [
    "RES-20261115-DA2529FB",
@@ -16052,6 +16308,9 @@
   "url:repository.arizona.edu/handle/10150/656230": [
    "RES-20260829-DA7FADB5"
   ],
+  "url:repository.cam.ac.uk/items/54b68599-84e4-4579-a714-615ff42cc36b": [
+   "RES-20261222-A2610478"
+  ],
   "url:repository.cam.ac.uk/items/6b63d405-a0b3-41f9-81ce-381f51e15c26": [
    "RES-20260830-415E863B",
    "RES-20261004-12206595"
@@ -16239,6 +16498,9 @@
   ],
   "url:robotics.jpl.nasa.gov/media/documents/final-2045-rankin-2020-0130.pdf": [
    "RES-20261114-CF45C0BC"
+  ],
+  "url:robotics.jpl.nasa.gov/what-we-do/research-tasks/lunar-crater-radio-telescope-lcrt-farside-moon": [
+   "RES-20261221-643C4020"
   ],
   "url:roche.com/investors/updates/inv-update-2025-10-13b": [
    "RES-20261130-B0EB51F2"
@@ -16501,11 +16763,17 @@
   "url:science.nasa.gov/apod/the-great-debate-what-really-happened": [
    "RES-20261203-6DDFF697"
   ],
+  "url:science.nasa.gov/asset/hubble/30-doradus-a-massive-star-forming-region": [
+   "RES-20261221-C0B1A4A0"
+  ],
   "url:science.nasa.gov/biological-physical/focus-areas/plant-biology/hardware": [
    "RES-20261115-DA2529FB"
   ],
   "url:science.nasa.gov/dwarf-planets/ceres/facts": [
    "RES-20261125-E5D945DC"
+  ],
+  "url:science.nasa.gov/image-article/apod-2023-april-27-the-tarantula-nebula-from-superbit": [
+   "RES-20261221-C0B1A4A0"
   ],
   "url:science.nasa.gov/image-article/apod/apod-2008-august-1-moon-games": [
    "RES-20261107-D24958B9"
@@ -16535,6 +16803,9 @@
   ],
   "url:science.nasa.gov/mission/mars-reconnaissance-orbiter/science-instruments": [
    "RES-20261216-6FE81088"
+  ],
+  "url:science.nasa.gov/missions/hubble/hubbles-new-view-of-the-tarantula-nebula": [
+   "RES-20261221-C0B1A4A0"
   ],
   "url:science.nasa.gov/resource/steady-temperatures-at-mars-gale-crater": [
    "RES-20260919-D820B5A7"
@@ -17081,8 +17352,17 @@
   "url:scinexx.de/news/biowissen/koennte-das-erdmagnetfeld-beeinflussen-wie-lebewesen-altern": [
    "RES-20261002-B1647AAF"
   ],
+  "url:scinexx.de/news/kosmos/dunkle-materie-koennte-neutronensterne-kleiner-erscheinen-lassen": [
+   "RES-20261228-AC8A5D23"
+  ],
+  "url:scinexx.de/news/kosmos/entsteht-in-der-kleinen-magellanschen-wolke-ein-neuer-sternhaufen": [
+   "RES-20261222-4AE67CD2"
+  ],
   "url:scinexx.de/news/kosmos/gravitation-deutet-auf-gewaltige-tunnel-unter-der-mondoberflaeche-hin": [
    "RES-20261130-8308C7CD"
+  ],
+  "url:scinexx.de/news/kosmos/riesiges-radioteleskop-soll-mit-harpunen-auf-dem-mond-verankert-werden": [
+   "RES-20261221-643C4020"
   ],
   "url:scinexx.de/news/medizin/die-giftige-seite-des-mondes": [
    "RES-20260830-TEC0084B"
@@ -17349,6 +17629,9 @@
   "url:simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS+J07273754-0254540": [
    "RES-20260829-7802BB92"
   ],
+  "url:simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+30+DOR+CLUSTER": [
+   "RES-20261221-C0B1A4A0"
+  ],
   "url:simoc.space/wp-content/uploads/2018/09/Agriculture-for-Space-People-and-Places-WHEELER-2017.pdf": [
    "RES-20261115-DA2529FB"
   ],
@@ -17412,6 +17695,9 @@
   ],
   "url:space.com/blue-origin-1st-be-7-engine-test.html": [
    "RES-20260830-TEC0084A"
+  ],
+  "url:space.com/space-exploration/launches-spacecraft/chinas-private-reusable-pallas-1-rocket-aces-debut-launch-video": [
+   "RES-20261230-D51AE1A7"
   ],
   "url:space.nss.org/wp-content/uploads/NSS-JOURNAL-ECLSS-for-Large-Orbital-Habitats-Ventilation-and-Heat-Transport.pdf": [
    "RES-20261122-4FB6F525"
@@ -17513,6 +17799,9 @@
   ],
   "url:spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification.html": [
    "RES-20261016-88579799"
+  ],
+  "url:spektrum.de/alias/wunder-des-weltalls/ngc-2070-the-tarentula-nebula/2359486": [
+   "RES-20261221-C0B1A4A0"
   ],
   "url:spektrum.de/news/soundscapes-der-steinzeit-als-hoehlen-noch-sprechen-konnten/2221114": [
    "RES-20260829-AE1A40C0"
@@ -17878,6 +18167,9 @@
   "url:timesofindia.indiatimes.com/city/rajkot/asi-finds-evidence-of-ancient-maritime-trade-at-bet-dwarka/articleshow/130722664.cms": [
    "RES-20260822-DAEE2229"
   ],
+  "url:tohoku.ac.jp/japanese/2026/12/press20261203-01-bennu.html": [
+   "RES-20261205-BE660001"
+  ],
   "url:tolino-media.de/blog/barrierefreiheit-im-selfpublishing": [
    "RES-20261203-E9CFCBA2"
   ],
@@ -18229,6 +18521,9 @@
   "url:universetoday.com/articles/pluto-like-worlds-thin-atmosphere-poses-a-mystery-for-astronomers": [
    "RES-20260825-D5E30168"
   ],
+  "url:universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object": [
+   "RES-20261230-8FC43655"
+  ],
   "url:universetoday.com/articles/webb-reveals-a-plethora-of-organic-molecules-in-a-bright-local-infrared-galaxy": [
    "RES-20260829-7802BB92"
   ],
@@ -18458,6 +18753,9 @@
   "url:wedocs.unep.org/bitstreams/84958e7d-71dd-43ea-9624-fdb210cf128f/download": [
    "RES-20261108-5DA5CE14"
   ],
+  "url:welt.de/geschichte/article6b23a3532864999b0c269d7f/chinas-terrakotta-armee-archaeologen-entdecken-aussergewoehnliche-ruestung-im-kaisergrab.html": [
+   "RES-20261222-A2610478"
+  ],
   "url:wfneurology.org/activities/news-events/archived-news/2025-11-27-nature": [
    "RES-20260829-A1C3950F"
   ],
@@ -18548,6 +18846,9 @@
   ],
   "url:winbond.com/resource-files/w25q128jv revf 03272018 plus.pdf": [
    "RES-20261210-9C767087"
+  ],
+  "url:winfuture.de/news,163307.html": [
+   "RES-20261221-643C4020"
   ],
   "url:wisdomlib.org/definition/gandhaka": [
    "RES-20260829-04521EF6"

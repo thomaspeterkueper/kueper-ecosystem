@@ -29,3 +29,7 @@ Ab dem 27.12.2026 (vorher nicht bereit):
 ## Geparkt
 
 Geparkt am 20.12.2026 (Claude, Ökosystem-Kreislauf): Wiedervorlage am 27.12.2026, nach Ende der einwöchigen Probephase. Vor diesem Datum nicht wieder öffnen.
+
+## Zwischenstand 01.01.2027 (Claude, Ökosystem-Kreislauf)
+
+Schritt 1 ist erledigt: Index mit KG `f1a4fbe` neu erzeugt (262 Candidates, 5.724 Quellen, 67 Überschneidungspaare). Schritt 2 lässt sich nicht auswerten: Seit dem 17.12.2026 ist kein Queue-Eintrag mehr entstanden, weil die Recherche-Workflows seit dem 18.12. abgeschaltet sind. Die Probephase hatte also keinen einzigen Fall. Keine Pflicht einführen; neu ansetzen, sobald wieder Queue-Einträge entstehen (siehe `ECO-OPS-20270101-outbox-zustellung`).
