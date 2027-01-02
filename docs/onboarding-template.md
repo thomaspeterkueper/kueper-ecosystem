@@ -1,5 +1,7 @@
 # Onboarding-Template: Beitritt zum KUEPER-Ökosystem
 
+**Erstfassung:** 2026-07-12 (Änderungshistorie) · **Letzte vorgeschlagene Überarbeitung:** 2027-01-01 · **Revision:** 2027-01-01.1 (Entwurf des Zusatzes; bisherige Fassung weiterhin maßgeblich)
+
 Von: KUEPER Ecosystem (zentrale Normierungs- und Standardisierungsstelle)
 An: jedes neue Projekt, das dem Ökosystem beitritt
 Grundlage: `decisions/ECO-ARC-0005..0008`, `docs/repository-roles.md`,
@@ -67,6 +69,10 @@ Sobald in `{PROJEKT}` Entwicklungsarbeit über mehr als eine Sitzung läuft, leg
 „Entwicklungsstand“ in der `README.md`, der auf deinen vorhandenen Ort verweist).
 Format und Statusstufen: `kueper-ecosystem/docs/development-checkpoints.md`.
 Offene Aufgaben bleiben in `external-tasks/` – der Checkpoint verweist nur darauf.
+
+### Dokumentenkopf und Provenienz
+
+Neue und fachlich überarbeitete Dokumente erhalten einen sichtbaren, möglichst maschinenlesbaren Kopf mit stabiler ID/Signatur, Titel/Typ, Urheberschaft, belegter Erstfassung, letzter tatsächlicher Überarbeitung, Version, Status, Erkenntnisstatus, zuständigem Projekt, Quellen und typisierten Dokumentverweisen. Bestehende Fachschemas gelten weiter. Google-Drive-Werkstattkopien von Essays, Forschungsberichten und Ideen tragen dieselbe Inhaltsversion und Git-Referenz. Ältere Dokumente schrittweise aufarbeiten; Datierungsunsicherheit explizit kennzeichnen. Details: [ECO-ARC-0045](../decisions/ECO-ARC-0045-2027-DE.md) (Entscheidungsentwurf).
 
 ## 3. Cross-Repository-Kommunikation läuft ausschließlich über External Tasks
 
@@ -201,3 +207,4 @@ Vollständige Regeln: `docs/` und `decisions/` in diesem Repository
 |---|---|
 | 2026-07-12 | Erstfassung, aus dem Onboarding von `noxia-universe` und `mishkenaz.org` abgeleitet. |
 | 2026-11-29 | §5: Impressumspflicht auf § 5 Abs. 1 DDG (geschäftsmäßig) und § 18 Abs. 1 MStV (Auffangnorm) gestützt; Abgrenzung zu Art. 13 DSGVO und § 25 TDDDG (EXT-KG-ECO-20261128-001, Normtext geprüft 29.11.2026). |
+| 2027-01-01 | Ergänzung Dokumentenkopf und Provenienz nach Owner-Auftrag (ECO-ARC-0045, Entwurf). |

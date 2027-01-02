@@ -1,5 +1,7 @@
 # kueper-ecosystem – Regeln für Claude
 
+**Erstfassung:** unbekannt · **Letzte vorgeschlagene Überarbeitung:** 2027-01-01 · **Revision:** 2027-01-01.1 (Ergänzungsentwurf)
+
 Architektur und Governance für alle KUEPER-Repositories. **Dieses Repository ist öffentlich:** keine Geheimnisse, keine privaten Texte, keine persönlichen Daten.
 
 ## Zuerst lesen
@@ -9,6 +11,7 @@ Architektur und Governance für alle KUEPER-Repositories. **Dieses Repository is
 - Wer welche Läufe macht, Merge-Regeln, was Claude selbst entscheidet: `docs/operations/claude-laeufe.md`
 - Wie Claude Code eingesetzt wird: `docs/operations/claude-code-arbeitsweise.md`
 - Entwicklungsstand: `docs/development/README.md`
+- Dokumentenkopf und Provenienz: `decisions/ECO-ARC-0045-2027-DE.md` (Entscheidungsentwurf)
 
 ## Regeln
 
@@ -18,3 +21,6 @@ Architektur und Governance für alle KUEPER-Repositories. **Dieses Repository is
 - `registry/merge-gates.json` und Repo-Einstellungen nur mit Thomas' Freigabe ändern.
 - Eigener Branch `claude/<thema>`, nach grünen Prüfungen Merge auf `main`, kein Force-Push. Viele Läufe arbeiten hier gleichzeitig: vor dem Merge neu holen.
 - Texte auf Deutsch, Gedankenstrich „–“.
+- Fachliche Dokumente mit dem bestehenden Metadatenschema und dem Mindestprofil aus ECO-ARC-0045 erstellen; Quellen, Versionen, historische Datierung und Dokumentbeziehungen bewahren. Keine neuen IDs oder Freigaben erfinden; Drive-Kopien nach ECO-ARC-0039.
+
+Letzte Ergänzung: 2027-01-01 (ECO-ARC-0045, Entwurf).

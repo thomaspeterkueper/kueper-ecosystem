@@ -1,5 +1,7 @@
 # Source of Truth
 
+**Erstfassung:** nicht ermittelt · **Letzte vorgeschlagene Überarbeitung:** 2027-01-01 · **Revision:** 2027-01-01.1 (Ergänzungsentwurf)
+
 Status: draft  
 Repository: `kueper-ecosystem`
 
@@ -25,7 +27,7 @@ Kein Repository darf fremde Domänen stillschweigend kanonisieren.
 | Repository-Zuständigkeiten | `kueper-ecosystem` |
 | Cross-Repository-Workflow | `kueper-ecosystem` |
 | Systemweite Publikations- und KI-Transparenzpolicy | `kueper-ecosystem` (`config/publication-transparency.json`) |
-| Gemeinsame ID- und Metadatenregeln | `kueper-ecosystem`, sofern systemweit; sonst jeweiliges Fachrepo |
+| Gemeinsame ID- und Metadatenregeln | `kueper-ecosystem`, sofern systemweit; sonst jeweiliges Fachrepo. Ergänzungsentwurf: [ECO-ARC-0045](../decisions/ECO-ARC-0045-2027-DE.md) |
 | Arbeitsartefakte, Entwürfe, Reviews, LLM-Übergaben und Bild-/Binärdaten in Google Drive (Exchange/Workshop) | **kein Source of Truth**; nach bewusster Übernahme das zuständige Repository (`decisions/ECO-ARC-0039-2026-DE.md`) |
 | Entitäten und Relationen | `kueper-knowledge-graph` |
 | Knowledge Domains | `kueper-knowledge-graph` |
@@ -108,3 +110,4 @@ Bis zur Entscheidung bleiben fachliche Grundlagen dort, wo sie ausdrücklich ang
 - 02.12.2026: Zeile `kueper-products` ergänzt (EXT-ENG-ECO-20261002-kueper-products-bootstrap, Thomas-Entscheidung 02.12.2026).
 - 09.12.2026: Zeile `kueper-research` ergänzt (EXT-KUE-ECO-20261209-001, ECO-ARC-0041).
 - 09.12.2026: Zeilen `resonanz-linguistik` und `chronoglyphik` ergänzt (EXT-OMNI-ECO-20261208-001, ECO-ARC-0042).
+- 01.01.2027: Verweis auf ECO-ARC-0045 (Entwurf Dokumentenkopf/Provenienz) ergänzt; keine Zuständigkeitsänderung.

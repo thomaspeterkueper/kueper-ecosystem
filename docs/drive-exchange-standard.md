@@ -1,5 +1,7 @@
 # Drive-Exchange- und Asset-Workshop-Standard
 
+**Erstfassung:** nicht ermittelt · **Letzte vorgeschlagene Überarbeitung:** 2027-01-01 · **Revision:** 2027-01-01.1 (Ergänzungsentwurf)
+
 Status: verbindlich (`ECO-ARC-0039`)  
 Stand: 2026-11-24  
 Geltung: alle registrierten Repositories mit Google-Drive- oder Asset-/Spezifikations-Workflow
@@ -178,7 +180,11 @@ Integration: <Commit/PR-Referenz nach Übernahme>
 Offene Fragen: <bekannte Unsicherheiten>
 ```
 
-### 6.1 Beispiel-Asset
+### 6.1 Fachliche Texte und Provenienz (Ergänzungsentwurf 2027-01-01)
+
+Für Essays, Forschungsberichte, Ideen und weitere fachliche Dokumente gilt ergänzend das Mindestprofil aus [ECO-ARC-0045](../decisions/ECO-ARC-0045-2027-DE.md) nach dessen Annahme. Der sichtbare Dokumentenkopf der Drive-Fassung muss dieselbe stabile Dokument-ID, Inhaltsversion, belegte Erstfassung und letzte inhaltliche Überarbeitung, Status, Quellen und Dokumentbeziehungen wie die zugehörige Git-Fassung tragen. Git-Pfad und PR/Commit oder noch offenen Zielpfad angeben; Upload-/Sync-Datum separat führen. Die Werkstattkopie ist keine Source of Truth. Bei unbekannter historischer Datierung ausdrücklich unbekannt vermerken; keine privaten Links in öffentlichen Repos, keine Doppelablage bei bestehendem Spiegel.
+
+### 6.2 Beispiel-Asset
 
 ```text
 graphics/vehicles/surface/cargo-rover/
@@ -283,3 +289,5 @@ Dieser Standard ist **nicht**:
 - eine Erlaubnis, fremde Zuständigkeiten direkt zu ändern,
 - eine Freigabe zur Veröffentlichung privater oder sensibler Daten,
 - eine Aussage über konkrete Drive-Ordner-IDs oder Freigabeberechtigungen.
+
+Ergänzungsentwurf 2027-01-01: Dokumentenkopf und Inhaltsversion gemäß ECO-ARC-0045; bestehender Standard ECO-ARC-0039 bleibt maßgeblich.
